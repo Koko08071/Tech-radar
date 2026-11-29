@@ -14,20 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.11.28
+## 最新刊期 · 2026.11.29
 
-本期精选 6 项产品与技术更新，按发布市场区分海外与中国相关动态：
+- 联想来酷 行者 ONE：11月28日开售，首发价6999元。
+- RoboOH 2.0：11月28日开源鸿蒙具身智能操作系统发布。
+- HUAWEI MateBook Fold S：11月28日系统更新。
+- STORM SG2：11月28日日本开售。
+- ASUS ROG GR70：11月27日日本开售，28日媒体报道。
+- HMD Rise：印度入门手机，12月2日计划开售。
 
-- **KT 三丽鸥儿童手机**：基于 Galaxy A18 LTE，11 月 27 日韩国开售。
-- **XREAL AURA**：Android XR 空间计算眼镜在日本上市。
-- **ASRock Arc Pro B65 Creator 32GB**：专业工作站显卡在日本渠道发售。
-- **OlloBot OlloNi SS1**：家庭陪伴机器人预订计划公告，尚未上市。
-- **智元精灵 G2**：龙旗产线精密装配部署新进展。
-- **LingBot-Map 2.0 / Navi**：蚂蚁灵波发布开源三维重建与空间记忆导航模型。
-
-工具实验室：Excalidraw、Squoosh。产品研习：费茨定律（Fitts's Law），以初代 iPhone 多点触控为经典案例。背景摄影：[ThisIsEngineering · Pexels](https://www.pexels.com/photo/engineers-holding-circuit-board-3912373/)；动态背景：Engin Altundağ · Pexels。实际图片来源见 [线上素材清单](https://tech-radar-daily.vercel.app/assets/2026-11-28-image-sources.json)。
-
-正式域名保持不变；手机端采用双行导航、单列内容、按需加载图片及低流量背景策略。发布检查涵盖 320 / 375 / 390 / 430 / 768 px 浏览器视口，正式站与仓库首页刊期一致后才录制 README 动图。
+工具实验室：Wokwi、Mermaid Live Editor。产品研习：识别优于回忆——Google 搜索自动补全。配图来源见线上素材清单；未获取到真实配图时明确标注，不以其他产品图片冒充。
 
 ## 产品研习内容原则
 
@@ -57,14 +53,14 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html             # 2026-11-28 首页快照
-│   ├── archive/               # 11 月 17–27 日历史日报
+│   ├── index.html             # 2026-11-29 首页快照
+│   ├── archive/               # 11 月 17–28 日历史日报
 │   ├── calendar-lunar.js
 │   └── *.css / *.js
 ├── source/
-│   ├── nov28-final.html       # 当期生产页面源码
-│   ├── nov28-final-build.js   # 当期构建入口
-│   ├── nov28-final-release.js # 图片校验、归档与发布检查
+│   ├── nov29-final.html       # 当期生产页面源码
+│   ├── nov29-final-build.js   # 当期构建入口
+│   ├── nov29-final-release.js # 图片校验、归档与发布检查
 │   ├── EXPORT-MANIFEST.json   # 最新 production deployment 文件清单
 │   ├── vercel.json
 │   └── 历史刊期及构建脚本
@@ -96,7 +92,7 @@ python -m http.server 8000 --directory site
 
 ## 源码恢复说明
 
-当前生产部署已同步至 `source/EXPORT-MANIFEST.json`。历史恢复过程中有两个旧文件未纳入公开源码：`issue23-images.js` 需要进一步检查，`fogg-zh-annotated.webp` 需要核实素材再分发许可。当前 11 月 28 日刊期已通过构建脚本完成 Production 发布；后续继续保留原始来源与许可记录。
+当前生产部署已同步至 `source/EXPORT-MANIFEST.json`。历史恢复过程中有两个旧文件未纳入公开源码：`issue23-images.js` 需要进一步检查，`fogg-zh-annotated.webp` 需要核实素材再分发许可。当前 11 月 29 日刊期已更新源码，生产部署状态以 Vercel 正式域名为准；后续继续保留原始来源与许可记录。
 
 ## 图片与版权
 
