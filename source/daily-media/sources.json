@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "deep-star-map",
+    "title": "深空星图",
+    "page": "https://svs.gsfc.nasa.gov/4851/",
+    "original": "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004851/starmap_2020_tour_1080p30.mp4"
+  },
+  {
+    "slug": "lunar-libration",
+    "title": "月面天平动",
+    "page": "https://svs.gsfc.nasa.gov/5195/",
+    "original": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005195/libration_longitude_closeup_1080p30.mp4"
+  },
+  {
+    "slug": "solar-flare",
+    "title": "太阳活动区耀斑",
+    "page": "https://svs.gsfc.nasa.gov/5387/",
+    "original": "https://svs.gsfc.nasa.gov/vis/a000000/a005300/a005387/20240913_AR13811M54_AIA.0171A_PSF_stamped_1024p30.mp4"
+  },
+  {
+    "slug": "stereo-flyby",
+    "title": "STEREO-A 飞越地球",
+    "page": "https://svs.gsfc.nasa.gov/5136/",
+    "original": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005136/STEREOflyby.STEREOflybyZoom.HD1080_p30.mp4"
+  },
+  {
+    "slug": "antarctic-sea-ice",
+    "title": "南极海冰",
+    "page": "https://svs.gsfc.nasa.gov/5163/",
+    "original": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005163/antarctic_sea_ice_max_2023_2160p60.mp4"
+  },
+  {
+    "slug": "carbon-dioxide",
+    "title": "全球温室气体",
+    "page": "https://svs.gsfc.nasa.gov/5115/",
+    "original": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005115/GHG_Composite_1920x1080p30.mp4"
+  },
+  {
+    "slug": "water-cycle",
+    "title": "全球水循环",
+    "page": "https://svs.gsfc.nasa.gov/5087/",
+    "original": "https://svs.gsfc.nasa.gov/vis/a000000/a005000/a005087/WaterExtremes.mp4"
+  }
+]

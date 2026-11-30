@@ -14,16 +14,18 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.11.29
+## 最新刊期 · 2026.11.30
 
-- 联想来酷 行者 ONE：11月28日开售，首发价6999元。
-- RoboOH 2.0：11月28日开源鸿蒙具身智能操作系统发布。
-- HUAWEI MateBook Fold S：11月28日系统更新。
-- STORM SG2：11月28日日本开售。
-- ASUS ROG GR70：11月27日日本开售，28日媒体报道。
-- HMD Rise：印度入门手机，12月2日计划开售。
+- FCNT F-53G 适老手机在日本开放预约，采用可区分轻触与按压的触屏。
+- 米家窗帘伴侣卷帘版开启众筹，259 元起，可驱动现有卷帘珠链。
+- 泰坦军团 G34E9T 发售，34 英寸超宽 QD-OLED 面板支持 360 Hz。
+- Pulsar X2 CrazyLight 2 国行发售，标准版 849 元。
+- Creative BlasterX B5 桌面条形音箱发售，368 元。
+- AOC 24B45X 显示器发售，23.8 英寸 IPS 面板支持 144 Hz，489 元。
 
-工具实验室：Wokwi、Mermaid Live Editor。产品研习：识别优于回忆——Google 搜索自动补全。配图来源见线上素材清单；未获取到真实配图时明确标注，不以其他产品图片冒充。
+工具实验室收录 WebAIM Contrast Checker 和 TestUFO。产品研习以 Gmail 的发送反馈和限时撤销说明系统状态可见性。
+
+首页按北京时间零点轮换七段 NASA 科学可视化视频。同一天刷新使用同一段，启用减少动态效果或节省流量时显示当天视频的静帧。11 月 28 日起的归档按刊期固定背景。
 
 ## 产品研习内容原则
 
@@ -53,15 +55,15 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html             # 2026-11-29 首页快照
-│   ├── archive/               # 11 月 17–28 日历史日报
+│   ├── index.html             # 2026-11-30 首页快照
+│   ├── archive/               # 11 月 17–29 日历史日报
 │   ├── calendar-lunar.js
 │   └── *.css / *.js
 ├── source/
-│   ├── nov29-final.html       # 当期生产页面源码
-│   ├── nov29-final-build.js   # 当期构建入口
-│   ├── nov29-final-release.js # 图片校验、归档与发布检查
-│   ├── EXPORT-MANIFEST.json   # 最新 production deployment 文件清单
+│   ├── nov30-final.html       # 当期生产页面源码
+│   ├── nov30-final-build.js   # 当期构建入口
+│   ├── daily-background.js    # 每日视频轮换与归档选片
+│   ├── EXPORT-MANIFEST.json   # 历史 production deployment 文件清单
 │   ├── vercel.json
 │   └── 历史刊期及构建脚本
 └── vercel.json
@@ -92,7 +94,7 @@ python -m http.server 8000 --directory site
 
 ## 源码恢复说明
 
-当前生产部署已同步至 `source/EXPORT-MANIFEST.json`。历史恢复过程中有两个旧文件未纳入公开源码：`issue23-images.js` 需要进一步检查，`fogg-zh-annotated.webp` 需要核实素材再分发许可。当前 11 月 29 日刊期已更新源码，生产部署状态以 Vercel 正式域名为准；后续继续保留原始来源与许可记录。
+历史生产部署清单保存在 `source/EXPORT-MANIFEST.json`。历史恢复过程中有两个旧文件未纳入公开源码：`issue23-images.js` 需要进一步检查，`fogg-zh-annotated.webp` 需要核实素材再分发许可。当前 11 月 30 日刊期已更新源码，生产部署状态以 Vercel 正式域名为准；后续继续保留原始来源与许可记录。
 
 ## 图片与版权
 
