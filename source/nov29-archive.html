@@ -1263,18 +1263,30 @@ html body .scene.radar-video-playing::after,html body.light .scene.radar-video-p
 @media(prefers-reduced-motion:reduce){html body .scene #radar-background-video.radar-bg-video{transition:none}}
 </style><style id="radar-compact-card-v7">
 html body #home #radar #products{align-items:start!important;gap:20px!important}
-html body #home #radar #products .product{min-height:0!important;height:auto!important;align-self:start!important;grid-template-rows:auto auto!important;overflow:hidden!important}
-html body #home #radar #products .product .visual{height:clamp(200px,18vw,280px)!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;padding:10px 12px!important;background:#172433!important;display:flex!important;align-items:center!important;justify-content:center!important}
-html body.light #home #radar #products .product .visual{background:#e9eff6!important}
-html body #home #radar #products .product .visual::before,html body #home #radar #products .product .visual::after{display:none!important}
-html body #home #radar #products .product .visual img{width:100%!important;height:100%!important;max-height:100%!important;object-fit:contain!important;filter:none!important}
-html body #home #radar #products .product .visual.image-failed{height:72px!important;min-height:0!important;padding:8px!important}
+html body #home #radar #products .product{min-height:0!important;height:auto!important;align-self:start!important;overflow:hidden!important}
+/* Match the earlier edition: the image fills the card width with its own softly blurred backdrop. */
+html body #home #radar #products .product .visual{min-height:0!important;overflow:hidden!important}
+html body #home #radar #products .feed-story .visual{grid-area:auto / 1 / auto / -1;aspect-ratio:16 / 9!important;height:auto!important}
+html body #home #radar #products .product .visual img{display:block;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;padding:10px 16px 28px;box-sizing:border-box}
+html body #home #radar #products .product .visual.image-failed{height:72px!important;min-height:0!important;aspect-ratio:auto!important}
 html body #home #radar #products .product .visual-fallback{font-size:14px!important;padding:8px!important}
-html body #home #radar #products .product .visual .credit{left:9px!important;bottom:8px!important;max-width:90%;font-size:10px!important}
+html body #home #radar #products .product .visual .credit{left:15px!important;bottom:12px!important;max-width:calc(100% - 30px)}
 html body #home #radar #products .product .body{padding:18px 22px 20px!important;min-height:0!important;height:auto!important;align-self:start!important}
 html body #home #radar #products .product .body h3{font-size:clamp(21px,2vw,29px)!important;line-height:1.25!important;margin:8px 0 12px!important}
 html body #home #radar #products .product .body p{margin:8px 0!important;line-height:1.65!important}
-@media(max-width:760px){html body #home #radar #products{gap:14px!important}html body #home #radar #products .product .visual{height:clamp(180px,52vw,245px)!important;padding:8px!important}html body #home #radar #products .product .visual.image-failed{height:66px!important}html body #home #radar #products .product .body{padding:15px 16px!important}}
+@media(min-width:901px){
+ html body #home #radar #products .cover-story .visual{position:relative!important;align-self:stretch;min-height:380px!important;height:auto!important;aspect-ratio:auto!important}
+ html body #home #radar #products .cover-story .visual:not(.image-failed) img{position:absolute!important;inset:0}
+}
+@media(max-width:900px){
+ html body #home #radar #products .cover-story .visual:not(.image-failed){height:auto!important;aspect-ratio:16 / 10!important}
+}
+@media(max-width:760px){
+ html body #home #radar #products{gap:14px!important}
+ html body #home #radar #products .product .visual img{padding:8px 10px 24px}
+ html body #home #radar #products .product .visual .credit{left:9px!important;bottom:8px!important}
+ html body #home #radar #products .product .body{padding:15px 16px!important}
+}
 </style></head><body><div class="scene"><div class="radar-bg-fallback" aria-hidden="true"></div><video id="radar-background-video" class="radar-bg-video" muted loop playsinline preload="none" aria-hidden="true" poster="/assets/daily-motion/water-cycle.jpg"></video></div><header class="top"><div class="wrap nav"><a class="brand" href="/" aria-label="科技新品雷达 · 返回首页" title="返回首页"><b aria-hidden="true">✧</b></a><nav class="links"><a href="#try">工具实验室</a><a href="#radar">前沿雷达</a><a href="#insight">科技洞察</a><a href="#academy">产品研习</a><a href="#archive">往期档案</a></nav><div class="radar-nav-controls"><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.11.29 · 周日</span><time id="time">12:09:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
 <div aria-label="中国农历及国家节假日" class="china-calendar" hidden="" id="china-calendar" role="dialog">
 <div class="cal-top"><button aria-label="关闭日历" class="cal-close" id="cal-close" type="button">×</button></div>

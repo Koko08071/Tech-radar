@@ -1,5 +1,5 @@
 {
-  "deployment": "dpl_7Q9oK8R1PacLtc7zVs2hTi5GYBEb",
+  "deployment": "dpl_Hp1o6KQHSUW2f9D4jLXssHXDXmqP",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
@@ -10,12 +10,12 @@
     "image_sources": "/assets/2026-11-30/sources.json",
     "background_sources": "/assets/daily-motion/sources.json"
   },
-  "verification": "Public homepage and 39 resources matched the local release byte for byte. Chromium desktop and mobile playback, Shanghai midnight rollover, reduced motion, news filters, theme, calendar and archives passed.",
+  "verification": "Public homepage and 39 resources matched the local release byte for byte. Chromium verified all six product images and their same-source backdrops, desktop/tablet/mobile layout, theme switching, archive navigation and refresh to the latest homepage.",
   "verified_public_files": [
     {
       "path": "index.html",
-      "bytes": 229972,
-      "sha256": "051bff85216e04d47c91cfa74315587545652ff799c6b1277ecf49b4bc276b89"
+      "bytes": 230208,
+      "sha256": "ff2d1e808e7a831d08ab62547c853664e367c9e2849620e8a3f42146446db77c"
     },
     {
       "path": "daily-background.js",
@@ -24,8 +24,8 @@
     },
     {
       "path": "assets/2026-11-30/sources.json",
-      "bytes": 1926,
-      "sha256": "a1e23ab074e8e31e473e2f37b4cd931115d7eb6808f3c819bac12f1571fd5dce"
+      "bytes": 1963,
+      "sha256": "29077b12aea72ebab070e0ee03092757a5f3edf44278dc4111278a6d7c817f9a"
     },
     {
       "path": "assets/daily-motion/sources.json",
@@ -34,68 +34,68 @@
     },
     {
       "path": "archive/2026-11-17.html",
-      "bytes": 98929,
-      "sha256": "898db9d7d0eb6a0d9b9ec1a72494cf4ce5a06959f226bc572924140c463f5bee"
+      "bytes": 99304,
+      "sha256": "3089d5699aa60c7cdfd41931561a7668beaebc8aa2970e935f7c18284be30f91"
     },
     {
       "path": "archive/2026-11-18.html",
-      "bytes": 98783,
-      "sha256": "8c44b5c32a25d24e4f4f7f74689c52697acf875e414018300368ed7e01675412"
+      "bytes": 99158,
+      "sha256": "183632c25258adb57f070b5d23037768d1607b26b3a59a4f6f6e994d6836b72c"
     },
     {
       "path": "archive/2026-11-19.html",
-      "bytes": 40791,
-      "sha256": "d9a5b5a0fc3acdde62c259d6a660617896ac66f512e45e4410851017e8576173"
+      "bytes": 40387,
+      "sha256": "1d296b02ea8245d3de2c87612da617db60a3db9e41af7ff2af86759a6d471ec0"
     },
     {
       "path": "archive/2026-11-20.html",
-      "bytes": 100385,
-      "sha256": "6fd533899a5b0ad6f44beb641a1801ac39eedecdf71fedbb85d6e72aa4c399ae"
+      "bytes": 99981,
+      "sha256": "ffaca2d5cd7cd4900eaaa7a458a2f61586a3eb13fea97e77632b5fafd6f320c7"
     },
     {
       "path": "archive/2026-11-21.html",
-      "bytes": 128952,
-      "sha256": "8190073ce6ea207d04edac5678a480dd912b1668eb8b62d42c72965011a21b64"
+      "bytes": 128786,
+      "sha256": "856ff00ada99e0774d640619697286fc5ccb24b116872e3e8796e80a6383c668"
     },
     {
       "path": "archive/2026-11-22.html",
-      "bytes": 138435,
-      "sha256": "8afe345ce71517739cf8aaeeefdcbf576212a419eb957ae8c19f18f78fb50e54"
+      "bytes": 138269,
+      "sha256": "5baf0b5c025bbacd30d20a8d6cf0ee25fc7fd972dc6ca7380b6ccd7785428635"
     },
     {
       "path": "archive/2026-11-23.html",
-      "bytes": 140578,
-      "sha256": "9a4657253904115ac6a67e1fb2245bc6283c97c8424fbe1d8eb2b8b3164bffa7"
+      "bytes": 140412,
+      "sha256": "d8d24786674fd2fd4d63c7a20a92dcc83e13cf97f4f9630163885d7fa8ecb0c8"
     },
     {
       "path": "archive/2026-11-24.html",
-      "bytes": 177192,
-      "sha256": "67caee0b19d5a5f4769451de7c38b90c5e9a2018b7fe00f107f1fb41c55f60be"
+      "bytes": 177026,
+      "sha256": "9af3c6a85418e7b0141fb39e7062ec0a6df880f6cde0c665205c09ae5f601231"
     },
     {
       "path": "archive/2026-11-25.html",
-      "bytes": 179357,
-      "sha256": "6d067f9c6698a7429c2b4042ef4d0a8f2fa0b199e5837e064c048e3bdd12880f"
+      "bytes": 179191,
+      "sha256": "6380e7ffc01ca59c45d904d9a92ffff2ad3c5e29aeec36f6142b105f35d1746e"
     },
     {
       "path": "archive/2026-11-26.html",
-      "bytes": 186829,
-      "sha256": "552bf0ac1a8082c0cff25be8f64bef377ab66609d6acd0912533c84db588adcb"
+      "bytes": 186663,
+      "sha256": "c151e94a0f7bd9ac82442fd621a99e86def936844fcddcdfa8fcb1c31d012a4c"
     },
     {
       "path": "archive/2026-11-27.html",
-      "bytes": 240058,
-      "sha256": "20c7ed6785b0ed3f67ab863041ddf0c56b2fc5145ce7b1ecc8760868b1ff4af2"
+      "bytes": 239892,
+      "sha256": "40c09147d558c1d22044eac2bee9b2066ce36cd19d02f240acc3021c413f405f"
     },
     {
       "path": "archive/2026-11-28.html",
-      "bytes": 229452,
-      "sha256": "db788f5e065633997dfa6cae0645a26f3b92bb3564533a40c339e7f165087ac4"
+      "bytes": 229324,
+      "sha256": "623b1851fc06a26700cc13258370d4887978a6e07848a92cb979002a8b028c60"
     },
     {
       "path": "archive/2026-11-29.html",
-      "bytes": 230988,
-      "sha256": "6a36263dd16a5e32cecf503770325e91056eff54d356e19e8c64755d1cd7620c"
+      "bytes": 231132,
+      "sha256": "604073c04e8880ba5dad992b1d87682dc45c9cca6c14c73959bf6666394695b6"
     },
     {
       "path": "assets/daily-motion/antarctic-sea-ice.jpg",
@@ -169,13 +169,13 @@
     },
     {
       "path": "assets/2026-11-30/aoc.webp",
-      "bytes": 33570,
-      "sha256": "4e0c7645597d69e41dd2a883457b9775ba2e827baedea6c701bb49c6dcbf1152"
+      "bytes": 45454,
+      "sha256": "6b347e13a577a475f681bf70a3bd5fd5f0cc3f78c83533e83554f7e7f1d62a6b"
     },
     {
       "path": "assets/2026-11-30/b5.webp",
-      "bytes": 61190,
-      "sha256": "75b1f59305ac76c27741d3efc1ea63fd152f3e460b77820440897e04b950b641"
+      "bytes": 24746,
+      "sha256": "5e42d98d15ea84e2445e67d71b47ec312bc691e8d673d47dfbb3faf3550c3b7b"
     },
     {
       "path": "assets/2026-11-30/contrast.jpg",
@@ -184,13 +184,13 @@
     },
     {
       "path": "assets/2026-11-30/fcnt.webp",
-      "bytes": 29808,
-      "sha256": "19e8b5563ee191e617b2218e7e18a0a8752a23392299da8e893f8977510d7a9b"
+      "bytes": 16832,
+      "sha256": "9991839324dd1a7dbd2aa527333a445200c01470a1343d2edfd2cf1ff0422310"
     },
     {
       "path": "assets/2026-11-30/g34.webp",
-      "bytes": 87134,
-      "sha256": "d46eeb269f4a2b89f7c763a26f9142c4cda20b490e4a8f27699043ff5e2e8929"
+      "bytes": 108580,
+      "sha256": "f68902ed3266d14a1b333e0646f83c4aee6c90202287e679daf6e8f1916cdfaf"
     },
     {
       "path": "assets/2026-11-30/mijia.webp",

@@ -1,4 +1,21 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07101f"><title>科技新品雷达 · 2026.11.18</title>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><script id="reload-home">(() => {
+  const navigation = performance.getEntriesByType?.("navigation")[0];
+  const reloaded = navigation ? navigation.type === "reload" : performance.navigation?.type === 1;
+  if (!reloaded) return;
+
+  history.scrollRestoration = "manual";
+  const homepage = "/" + location.search;
+  if (location.pathname !== "/") {
+    location.replace(homepage);
+    return;
+  }
+
+  if (location.hash) history.replaceState(history.state, "", homepage);
+  window.addEventListener("pageshow", () => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, { once: true });
+})();
+</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07101f"><title>科技新品雷达 · 2026.11.18</title>
 <style>
 :root{--ink:#edf4ff;--muted:#b5c5da;--line:#ffffff20;--panel:rgba(12,26,46,.88);--panel2:rgba(15,32,55,.92);--accent:#a99aff;--cyan:#8eeaff;--page:#07101f;--shadow:0 18px 55px rgba(0,0,0,.22)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;transition:background .35s,color .35s}
@@ -1041,7 +1058,7 @@ background-position:center center!important;background-size:cover!important;back
 body.light .beijing-clock .clock-date{color:#526781!important}
 @media(max-width:780px){.beijing-clock{min-width:128px!important;min-height:52px!important;padding:6px 10px 7px!important;gap:3px!important}.beijing-clock .clock-date{font-size:10px;letter-spacing:.025em}.beijing-clock time{font-size:19px!important}}
 @media(max-width:390px){.beijing-clock{min-width:120px!important;padding:5px 8px 6px!important}.beijing-clock .clock-date{font-size:10px}.beijing-clock time{font-size:18px!important}}
-</style><style id="archive-navigation-style">.archive-latest{position:fixed;right:16px;bottom:17px;z-index:9999;text-decoration:none!important;display:flex;align-items:center;gap:8px;border:1px solid rgba(175,207,251,.35);border-radius:999px;padding:10px 16px;background:rgba(12,26,49,.87);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#f1f6ff!important;font:700 13px "Segoe UI","Microsoft YaHei",sans-serif;box-shadow:0 8px 25px rgba(2,11,29,.27)}.archive-latest:hover{background:rgba(35,64,108,.96)}body.light .archive-latest{background:rgba(248,251,255,.94);color:#25445f!important;border-color:rgba(55,110,153,.22)}.archive-date-note{position:fixed;left:14px;bottom:17px;z-index:9998;border-radius:999px;padding:8px 11px;background:rgba(11,28,48,.73);backdrop-filter:blur(12px);color:#dfecfa;font:600 11px "Segoe UI",sans-serif}body.light .archive-date-note{background:rgba(255,255,255,.87);color:#375773}@media(max-width:500px){.archive-date-note{bottom:69px}.archive-latest{bottom:12px}}</style><script id="archive-reload-fix">(function(){try{history.scrollRestoration="manual";var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(n&&n.type==="reload"){location.replace("/");}}catch(e){}})();</script><style id="daily-scenery-style">
+</style><style id="archive-navigation-style">.archive-latest{position:fixed;right:16px;bottom:17px;z-index:9999;text-decoration:none!important;display:flex;align-items:center;gap:8px;border:1px solid rgba(175,207,251,.35);border-radius:999px;padding:10px 16px;background:rgba(12,26,49,.87);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#f1f6ff!important;font:700 13px "Segoe UI","Microsoft YaHei",sans-serif;box-shadow:0 8px 25px rgba(2,11,29,.27)}.archive-latest:hover{background:rgba(35,64,108,.96)}body.light .archive-latest{background:rgba(248,251,255,.94);color:#25445f!important;border-color:rgba(55,110,153,.22)}.archive-date-note{position:fixed;left:14px;bottom:17px;z-index:9998;border-radius:999px;padding:8px 11px;background:rgba(11,28,48,.73);backdrop-filter:blur(12px);color:#dfecfa;font:600 11px "Segoe UI",sans-serif}body.light .archive-date-note{background:rgba(255,255,255,.87);color:#375773}@media(max-width:500px){.archive-date-note{bottom:69px}.archive-latest{bottom:12px}}</style><style id="daily-scenery-style">
 :root{--daily-scenery-photo:url("https://images.pexels.com/photos/39918896/pexels-photo-39918896.jpeg?auto=compress&cs=tinysrgb&w=1920")}
 body:not(.light) .scene{background:linear-gradient(180deg,rgba(4,13,30,.40),rgba(4,13,30,.53) 60%,rgba(4,11,23,.68)),var(--daily-scenery-photo) center center/cover fixed no-repeat!important;filter:none!important}
 body.light .scene{background:linear-gradient(180deg,rgba(243,249,255,.50),rgba(241,248,254,.67) 62%,rgba(241,248,254,.75)),var(--daily-scenery-photo) center center/cover fixed no-repeat!important;filter:none!important}
