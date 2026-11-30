@@ -63,7 +63,7 @@ Tech-radar/
 │   ├── nov30-final.html       # 当期生产页面源码
 │   ├── nov30-final-build.js   # 当期构建入口
 │   ├── daily-background.js    # 每日视频轮换与归档选片
-│   ├── EXPORT-MANIFEST.json   # 历史 production deployment 文件清单
+│   ├── EXPORT-MANIFEST.json   # 当前 production deployment 核验清单
 │   ├── vercel.json
 │   └── 历史刊期及构建脚本
 └── vercel.json
@@ -94,7 +94,7 @@ python -m http.server 8000 --directory site
 
 ## 源码恢复说明
 
-历史生产部署清单保存在 `source/EXPORT-MANIFEST.json`。历史恢复过程中有两个旧文件未纳入公开源码：`issue23-images.js` 需要进一步检查，`fogg-zh-annotated.webp` 需要核实素材再分发许可。当前 11 月 30 日刊期已更新源码，生产部署状态以 Vercel 正式域名为准；后续继续保留原始来源与许可记录。
+当前生产部署核验清单保存在 `source/EXPORT-MANIFEST.json`。历史恢复过程中有两个旧文件未纳入公开源码：`issue23-images.js` 需要进一步检查，`fogg-zh-annotated.webp` 需要核实素材再分发许可。11 月 30 日刊期已部署至正式域名，并核验了首页、13 期归档、产品配图和背景视频；后续继续保留原始来源与许可记录。
 
 ## 图片与版权
 
