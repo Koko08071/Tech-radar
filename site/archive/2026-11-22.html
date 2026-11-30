@@ -867,6 +867,64 @@ html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
   overflow-wrap: anywhere;
 }
 
+#archive[data-archive-layout] .archive-more {
+  margin-top: 12px;
+}
+
+#archive[data-archive-layout] .archive-more > summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--archive-border);
+  border-radius: 10px;
+  background: var(--archive-surface);
+  color: var(--archive-date-color);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 650;
+  list-style: none;
+}
+
+#archive[data-archive-layout] .archive-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+#archive[data-archive-layout] .archive-more > summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-right: 1.5px solid;
+  border-bottom: 1.5px solid;
+  transform: rotate(45deg);
+}
+
+#archive[data-archive-layout] .archive-more[open] > summary::after {
+  margin-top: 3px;
+  transform: rotate(225deg);
+}
+
+#archive[data-archive-layout] .archive-more > summary:hover {
+  background: var(--archive-surface-hover);
+}
+
+#archive[data-archive-layout] .archive-more > summary:focus-visible {
+  outline: 2px solid var(--archive-focus);
+  outline-offset: 2px;
+}
+
+#archive[data-archive-layout] .archive-more:not([open]) .archive-collapse,
+#archive[data-archive-layout] .archive-more[open] .archive-expand {
+  display: none;
+}
+
+#archive[data-archive-layout] .archive-more > .archive-grid {
+  margin-top: 12px;
+}
+
 @media (max-width: 980px) {
   html :is(#home, body) #archive[data-archive-layout] .archive-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
