@@ -2,16 +2,21 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const titles = {
-  try: "Tool Lab",
-  radar: "Frontier Radar",
-  insight: "Tech Insights",
-  academy: "Product Playbook",
-  archive: "Issue Archive",
+  try: "Tool Directory",
+  radar: "Innovation Briefs",
+  insight: "Technology Analysis",
+  academy: "Product Frameworks",
+  archive: "Edition Archive",
 };
 
 const mobileStyle = `<style id="radar-section-titles">
 @media (max-width: 760px) {
+  html body header.top .nav nav.links {
+    grid-template-columns: repeat(5, minmax(min-content, 1fr)) !important;
+  }
   html body header.top .nav nav.links > a[lang="en"] {
+    min-width: min-content !important;
+    padding-inline: 2px !important;
     font-size: clamp(10px, 2.8vw, 13px) !important;
     white-space: normal !important;
     text-align: center;

@@ -1065,7 +1065,12 @@ body.light .scene{background:linear-gradient(180deg,rgba(243,249,255,.50),rgba(2
 @media(max-width:720px){body:not(.light) .scene,body.light .scene{background-attachment:scroll!important;background-position:center center!important}}
 </style><style id="radar-section-titles">
 @media (max-width: 760px) {
+  html body header.top .nav nav.links {
+    grid-template-columns: repeat(5, minmax(min-content, 1fr)) !important;
+  }
   html body header.top .nav nav.links > a[lang="en"] {
+    min-width: min-content !important;
+    padding-inline: 2px !important;
     font-size: clamp(10px, 2.8vw, 13px) !important;
     white-space: normal !important;
     text-align: center;
@@ -1253,16 +1258,16 @@ html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
 }
 </style>
 </head><body><div class="archive-date-note">ARCHIVE · 2026.11.18</div><a class="archive-latest" href="/" aria-label="返回科技新品雷达最新一期">✦ 最新一期</a><canvas id="cosmos"></canvas><div class="ambient"></div>
-<header class="top"><div class="nav"><div class="brand"><span class="brand-mark">✧</span>科技新品雷达</div><nav class="navlinks"><a href="#try" lang="en">Tool Lab</a><a href="#radar" lang="en">Frontier Radar</a><a href="#insight" lang="en">Tech Insights</a><a href="#academy" lang="en">Product Playbook</a><a href="#archive" lang="en">Issue Archive</a></nav><div class="beijing-clock" role="timer" aria-label="北京时间日期与时间"><span id="beijing-date" class="clock-date" aria-live="off"></span><time id="beijing-time" aria-live="off">--:--:--</time></div><button class="toggle" id="theme">☼ 浅色模式</button></div></header>
+<header class="top"><div class="nav"><div class="brand"><span class="brand-mark">✧</span>科技新品雷达</div><nav class="navlinks"><a href="#try" lang="en">Tool Directory</a><a href="#radar" lang="en">Innovation Briefs</a><a href="#insight" lang="en">Technology Analysis</a><a href="#academy" lang="en">Product Frameworks</a><a href="#archive" lang="en">Edition Archive</a></nav><div class="beijing-clock" role="timer" aria-label="北京时间日期与时间"><span id="beijing-date" class="clock-date" aria-live="off"></span><time id="beijing-time" aria-live="off">--:--:--</time></div><button class="toggle" id="theme">☼ 浅色模式</button></div></header>
 <section class="hero" id="home"><div class="hero-inner"><div class="eyebrow">GLOBAL TECH BRIEFING　/　2026.11.17</div><h1>科技新品雷达<br><span class="glow">穿越创新宇宙。</span></h1><p class="hero-copy">从 AI 编程工具到智能硬件，沿着技术演进的轨迹，发现真正值得体验、值得投入的全球创新。</p><div class="chips"><span>AI 编程</span><span>AI Agent</span><span>模型与基础设施</span><span>智能硬件</span></div><div class="hero-meta"><div class="metric"><b>11.17</b><small>今日更新</small></div><div class="metric"><b>08</b><small>精选项目</small></div><div class="metric"><b>03</b><small>重点推荐</small></div></div></div><div class="photo-credit">地球摄影：NASA / ISS Expedition 70 · <a href="https://science.nasa.gov/earth/earth-observatory/sunrise-from-the-station-152259/" target="_blank" rel="noopener">图片来源</a></div></section>
 <main class="content-shell"><div class="wrap"><div class="stats"><span><b>08</b>精选项目</span><span><b>02</b>现在就试</span><span><b>04</b>近期发布 / 更新</span><span>信息截点：11月17日</span></div>
-<section id="try"><div class="section-head"><div><div class="eyebrow">01 / FIELD STATION</div><h2 lang="en">Tool Lab</h2></div><p>第一站 · 立刻接入工作流的工具</p></div><div class="picks">
+<section id="try"><div class="section-head"><div><div class="eyebrow">01 / FIELD STATION</div><h2 lang="en">Tool Directory</h2></div><p>第一站 · 立刻接入工作流的工具</p></div><div class="picks">
 <article class="glass pick"><div class="tag">AI CODING CONTROL</div><h3>T3 Code</h3><p>将 Codex、Claude Code、Cursor 等本地编程 Agent 放入统一控制台，管理线程、审批、Diff 和 Worktree。</p><p><strong>Windows：</strong>支持。<strong>费用：</strong>MIT 开源免费，模型订阅/API 另计。</p><div class="command">PowerShell：<code>irm https://t3.codes/install.ps1 | iex</code><br>随后运行 <code>t3</code>。</div><a class="pick-link" href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener">GitHub 官方仓库 ↗</a></article>
 <article class="glass pick"><div class="tag">REVERSE ENGINEERING MCP</div><h3>REA</h3><p>让编程 Agent 检查 Electron/JavaScript 应用、Android APK 与原生二进制，返回带证据的分析结果。</p><p><strong>Windows：</strong>支持 x64。<strong>费用：</strong>MIT 开源免费；部分深度分析依赖外部逆向工具。</p><div class="command">安装 Node.js 后运行：<code>npx rea-agents setup</code></div><a class="pick-link" href="https://github.com/morluto/rea" target="_blank" rel="noopener">GitHub 官方仓库 ↗</a></article>
 </div></section>
-<section id="radar"><div class="section-head"><div><div class="eyebrow">02 / DISCOVERY ZONE</div><h2 lang="en">Frontier Radar</h2></div><p>优先展示官方产品截图、项目图标与官方品牌素材</p></div><div class="filters"><button class="active" data-filter="all">全部</button><button data-filter="model">模型</button><button data-filter="agent">Agent</button><button data-filter="dev">开发者工具</button><input class="search" id="search" placeholder="搜索项目或关键词"></div><div class="feed" id="feed"></div></section>
-<section id="insight"><div class="section-head"><div><div class="eyebrow">03 / OBSERVATION DECK</div><h2 lang="en">Tech Insights</h2></div><p>从技术信号提炼产品机会</p></div><div class="insights"><article class="glass insight"><div class="tag">01 / ORCHESTRATION</div><h3>Agent 管理层成为新入口</h3><p>多 Agent 运行、权限、审批和产物集中管理。机会在任务可观测、失败恢复与人工接管。</p></article><article class="glass insight"><div class="tag">02 / COST ROUTING</div><h3>模型分层路由更有价值</h3><p>旗舰模型覆盖复杂推理，低成本模型负责高频执行。按难度、延迟、成本和风险动态选模型。</p></article><article class="glass insight"><div class="tag">03 / TRUST</div><h3>可验证性是 Agent 的护城河</h3><p>用户不仅关心 Agent 做了什么，还会追问依据、证据和结果能否复现。</p></article></div></section>
-<section id="academy"><div class="section-head"><div><div class="eyebrow">04 / PRODUCT THINKING</div><h2 lang="en">Product Playbook</h2></div><p>每天一个经典理论 · 以硬件产品实践为主线</p></div>
+<section id="radar"><div class="section-head"><div><div class="eyebrow">02 / DISCOVERY ZONE</div><h2 lang="en">Innovation Briefs</h2></div><p>优先展示官方产品截图、项目图标与官方品牌素材</p></div><div class="filters"><button class="active" data-filter="all">全部</button><button data-filter="model">模型</button><button data-filter="agent">Agent</button><button data-filter="dev">开发者工具</button><input class="search" id="search" placeholder="搜索项目或关键词"></div><div class="feed" id="feed"></div></section>
+<section id="insight"><div class="section-head"><div><div class="eyebrow">03 / OBSERVATION DECK</div><h2 lang="en">Technology Analysis</h2></div><p>从技术信号提炼产品机会</p></div><div class="insights"><article class="glass insight"><div class="tag">01 / ORCHESTRATION</div><h3>Agent 管理层成为新入口</h3><p>多 Agent 运行、权限、审批和产物集中管理。机会在任务可观测、失败恢复与人工接管。</p></article><article class="glass insight"><div class="tag">02 / COST ROUTING</div><h3>模型分层路由更有价值</h3><p>旗舰模型覆盖复杂推理，低成本模型负责高频执行。按难度、延迟、成本和风险动态选模型。</p></article><article class="glass insight"><div class="tag">03 / TRUST</div><h3>可验证性是 Agent 的护城河</h3><p>用户不仅关心 Agent 做了什么，还会追问依据、证据和结果能否复现。</p></article></div></section>
+<section id="academy"><div class="section-head"><div><div class="eyebrow">04 / PRODUCT THINKING</div><h2 lang="en">Product Frameworks</h2></div><p>每天一个经典理论 · 以硬件产品实践为主线</p></div>
 <article class="glass academy"><div class="academy-top"><div><div class="lesson-kicker">TODAY'S FRAMEWORK　/　01</div><h3 class="lesson-title">Kano 模型：别把所有用户需求都当成同等重要</h3><p class="lesson-lead">Kano 模型由狩野纪昭等研究者于 1984 年提出。它提醒产品经理：功能做得更好，不一定总能带来同等幅度的满意度提升；有些能力缺失会让用户强烈不满，有些则能带来惊喜。</p></div><span class="badge">需求分析 · 产品定义</span></div>
 <div class="lesson-grid">
 <div class="lesson-type"><div class="type-en">MUST-BE</div><h4>基本型需求</h4><p>没有会强烈不满；做好了只是理所当然。先保证底线，不要无限堆成本。</p></div>
@@ -1281,7 +1286,7 @@ html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
 <section class="end"><div class="eyebrow">END OF TRANSMISSION</div><h2>宇宙很大，<br>值得探索的产品更多。</h2><p>下一期，继续追踪全球创新信号。</p><a class="backtop" href="#home">↑ 返回星际起点</a></section></div>
 <section data-archive-layout id="archive" class="archive-section">
  <div class="section-head">
-  <div><div class="eyebrow">05 / DAILY ARCHIVE</div><h2 lang="en">Issue Archive</h2></div>
+  <div><div class="eyebrow">05 / DAILY ARCHIVE</div><h2 lang="en">Edition Archive</h2></div>
   <p>按日期回看已发布的完整刊期</p>
  </div>
  <div class="archive-grid">

@@ -1,5 +1,5 @@
 {
-  "deployment": "dpl_2pZYgZPpDiuknRvCDWzUtQVbVvW3",
+  "deployment": "dpl_Bx9VCrEE4gpKJ5xrQox7qFM5PqFU",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
@@ -14,8 +14,8 @@
   "verified_public_files": [
     {
       "path": "index.html",
-      "bytes": 240221,
-      "sha256": "b35d3ec75bcbd49965f90b44f7d91bfe54abc6e6f38914b4d6194d6ac2fe4a8b"
+      "bytes": 240453,
+      "sha256": "9dad42b33b29c30850f75c69d8ef4a9f77f20a6962f52e364d1b0ce2a134b909"
     },
     {
       "path": "daily-background.js",
@@ -34,68 +34,68 @@
     },
     {
       "path": "archive/2026-11-17.html",
-      "bytes": 104655,
-      "sha256": "596c4e94bf7017b62cc692827000e4befb2bdde3072f36b9f7496d45c1204097"
+      "bytes": 104887,
+      "sha256": "08d41671147a5db046ebae7656432c19440d69f0019e2b7a9577c54d670239eb"
     },
     {
       "path": "archive/2026-11-18.html",
-      "bytes": 104509,
-      "sha256": "51fae8e3e69c5234df097c102440c5a190c43c9257adf9c24d7328bae87c347a"
+      "bytes": 104741,
+      "sha256": "d02ee32015bc029b7be4da1bd47eee4764bc7da0f58e06816fd00deba7474e34"
     },
     {
       "path": "archive/2026-11-19.html",
-      "bytes": 45810,
-      "sha256": "9355055d5aa223ae8b037056936036dfbadb71df2f3a5b61c691885440e1ef79"
+      "bytes": 46042,
+      "sha256": "f6386a8c94484d22476e28a804efd6949bfd7f0287bb0d6d38490dd47ada472c"
     },
     {
       "path": "archive/2026-11-20.html",
-      "bytes": 105467,
-      "sha256": "c5f12ad82ba29f78c069711f32115be707f4b56f08a4a06303a6f14680e866f3"
+      "bytes": 105699,
+      "sha256": "eb2d68d8e3493f07c29281c3a4718a41eb4a8d96f7322bd798c52df8e338c851"
     },
     {
       "path": "archive/2026-11-21.html",
-      "bytes": 134340,
-      "sha256": "d72eda866f0136e15751f8277005da8edd85f884c6d58741d9127a74252b7bc7"
+      "bytes": 134572,
+      "sha256": "c0c80842895021f04351bc819e64813457c3dddbb4195f4de7c5e64d10a0c39b"
     },
     {
       "path": "archive/2026-11-22.html",
-      "bytes": 143891,
-      "sha256": "d08e75478160f1c0b994729d4095bea8ef17eed3711dc88994dc644cbccee09d"
+      "bytes": 144123,
+      "sha256": "06db0f2e88346bb65d3f8728cf7f46cb3769cb8f766a474c58632bb50492f5ac"
     },
     {
       "path": "archive/2026-11-23.html",
-      "bytes": 146102,
-      "sha256": "521a857cdccb7912442834983405e773ef770f2dfdf16c370f1d953bf3a0e8ad"
+      "bytes": 146334,
+      "sha256": "474d6bf176573fb9d848fbca5a4d2ca14825b9a86faa69c54ee10b41d8bfef43"
     },
     {
       "path": "archive/2026-11-24.html",
-      "bytes": 183022,
-      "sha256": "908a80ff03a87cb107123488c32474027ec99ea6b2a5f3e4794aeb0d04c8d3e0"
+      "bytes": 183254,
+      "sha256": "029a20ec439cf9d7e9e103f279473f6f49ee1ad30ea4635a3eb99ce2deacc27b"
     },
     {
       "path": "archive/2026-11-25.html",
-      "bytes": 185277,
-      "sha256": "3001709aa1276e3d45b6b9c75e33263419de440b0853f2e196886d823862c71e"
+      "bytes": 185509,
+      "sha256": "a3894481f7ce68af61f3f5e1ed6a146989724036b2fa992e4b079d9d38bc5c55"
     },
     {
       "path": "archive/2026-11-26.html",
-      "bytes": 192839,
-      "sha256": "ba31c4287224419c2d0f90643e142b89f9b9a0da58b81ae670c295c5032bd2b3"
+      "bytes": 193071,
+      "sha256": "9885352bd9e08b43628b0f8dde97ae6dba2c21122dba24c356fbc5ec4fb9ac68"
     },
     {
       "path": "archive/2026-11-27.html",
-      "bytes": 246126,
-      "sha256": "3922bf2aaf005c430df6ef5739db61ac0c061735bda9598eb7cec42b700f0b9f"
+      "bytes": 246358,
+      "sha256": "01e43bc0d7cd91263e01974e1340b2a34ccd7a5bd4206d401409f4b4c60ad9b4"
     },
     {
       "path": "archive/2026-11-28.html",
-      "bytes": 235648,
-      "sha256": "1dcc78a79c8572035ff77af97d21eb916feb41a96520bd9252e5301c3efd0515"
+      "bytes": 235880,
+      "sha256": "0706583d7f778b5b0235a4219b225e59cdf5709065c4350e822de3558880c68a"
     },
     {
       "path": "archive/2026-11-29.html",
-      "bytes": 237544,
-      "sha256": "d84325845b9a3bcb6824c83ffcd8865a8ab756595fcfd915aa726ba74fd1f72d"
+      "bytes": 237776,
+      "sha256": "eb0582cb112f8bb0628faff9b77923062a0995e394067ecec453a636cc5e02c4"
     },
     {
       "path": "assets/daily-motion/antarctic-sea-ice.jpg",
