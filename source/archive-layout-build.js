@@ -15,8 +15,8 @@ function addArchiveDisclosure(section) {
     if (allCards.replace(cardPattern, "").trim()) return original;
     if (entries.length <= recentArchiveCount) return opening + allCards + closing;
     return opening + "\n" + entries.slice(0, recentArchiveCount).join("\n") + "\n" + closing +
-      '<details class="archive-more"><summary><span class="archive-expand">展开全部（' +
-      entries.length + ' 期）</span><span class="archive-collapse">收起往期档案</span></summary>' +
+      '<details class="archive-more"><summary lang="en"><span class="archive-expand">Show all ' +
+      entries.length + ' issues</span><span class="archive-collapse">Collapse archive</span></summary>' +
       opening + "\n" + entries.slice(recentArchiveCount).join("\n") + "\n" + closing + "</details>";
   });
 }

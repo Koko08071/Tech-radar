@@ -3,6 +3,7 @@ const path = require("node:path");
 const { execFileSync } = require("node:child_process");
 const installReloadHome = require("./reload-home-build");
 const installArchiveLayout = require("./archive-layout-build");
+const { installSectionTitles } = require("./section-titles");
 
 const output = path.resolve(__dirname, "src");
 const snapshot = path.resolve(__dirname, "../site");
@@ -49,7 +50,8 @@ for (const match of latest.matchAll(/href="\/(archive\/\d{4}-\d{2}-\d{2}\.html)"
   restore(rel);
 }
 installReloadHome(output);
-const pages = installArchiveLayout(output);
+installArchiveLayout(output);
+const pages = installSectionTitles(output);
 const resources = new Set();
 for (const page of pages) {
   for (const match of page.matchAll(/["'(]\/(assets\/[\w./-]+|[\w-]+\.(?:css|js))(?=["')?#])/g)) {
