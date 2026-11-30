@@ -1306,6 +1306,7 @@ html body #home #radar #products .product .body p{margin:8px 0!important;line-he
 }
 </style><style id="archive-layout">
 #archive[data-archive-layout] {
+  --archive-gap: 12px;
   --archive-surface: rgba(18, 27, 40, .92);
   --archive-surface-hover: #1c2b3e;
   --archive-border: rgba(176, 205, 237, .22);
@@ -1328,7 +1329,7 @@ body.light #archive[data-archive-layout] {
 html :is(#home, body) #archive[data-archive-layout] .archive-grid {
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 12px !important;
+  gap: var(--archive-gap) !important;
   align-items: stretch;
 }
 
@@ -1395,18 +1396,27 @@ html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
 }
 
 #archive[data-archive-layout] .archive-more {
-  margin-top: 12px;
+  margin-top: var(--archive-gap);
+}
+
+#archive[data-archive-layout] .archive-more[open] {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: var(--archive-gap);
+  overflow-anchor: none;
 }
 
 #archive[data-archive-layout] .archive-more > summary {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 9px;
+  width: fit-content;
   min-height: 44px;
-  padding: 8px 16px;
+  margin-inline: auto;
+  padding: 7px 15px;
   border: 1px solid var(--archive-border);
-  border-radius: 10px;
+  border-radius: 22px;
   background: var(--archive-surface);
   color: var(--archive-date-color);
   cursor: pointer;
@@ -1434,6 +1444,11 @@ html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
   transform: rotate(225deg);
 }
 
+#archive[data-archive-layout] .archive-more[open] > summary {
+  border-color: transparent;
+  background: transparent;
+}
+
 #archive[data-archive-layout] .archive-more > summary:hover {
   background: var(--archive-surface-hover);
 }
@@ -1448,10 +1463,6 @@ html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
   display: none;
 }
 
-#archive[data-archive-layout] .archive-more > .archive-grid {
-  margin-top: 12px;
-}
-
 @media (max-width: 980px) {
   html :is(#home, body) #archive[data-archive-layout] .archive-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
@@ -1459,9 +1470,12 @@ html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
 }
 
 @media (max-width: 590px) {
+  #archive[data-archive-layout] {
+    --archive-gap: 9px;
+  }
+
   html :is(#home, body) #archive[data-archive-layout] .archive-grid {
     grid-template-columns: minmax(0, 1fr) !important;
-    gap: 9px !important;
   }
 
   html :is(#home, body) #archive[data-archive-layout] .archive-item {

@@ -1,5 +1,5 @@
 {
-  "deployment": "dpl_68gaZR9GLYdBQe9KGoWutXV7MRzQ",
+  "deployment": "dpl_BhJVCDd1bRbJveiHKCyLdLWA8yYd",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
@@ -10,12 +10,12 @@
     "image_sources": "/assets/2026-11-30/sources.json",
     "background_sources": "/assets/daily-motion/sources.json"
   },
-  "verification": "The public homepage and 41 published files matched the local release. Chromium verified the latest six archives are visible by default, all 13 links are accessible when expanded, and keyboard expand and collapse, light theme, archive navigation, and refresh to the latest homepage work on desktop, tablet and mobile. The disclosure also works without JavaScript.",
+  "verification": "The public homepage and 41 published files matched the local release. Chromium verified the latest six archives are visible by default, the expanded rows have uniform gaps and the compact collapse control follows the last issue, with working keyboard controls, theme switching, archive navigation and reload at desktop, tablet and mobile widths. Disclosure also works without JavaScript.",
   "verified_public_files": [
     {
       "path": "index.html",
-      "bytes": 239328,
-      "sha256": "e9b47be7e0432188950ab236c5ed60203cb2ff6cf87b847f092df1514f1c4f13"
+      "bytes": 239655,
+      "sha256": "b51730e7468ecc1f5beba270fc890542110a8f295d2992a5d71ba86dfdd2893b"
     },
     {
       "path": "daily-background.js",
@@ -34,68 +34,68 @@
     },
     {
       "path": "archive/2026-11-17.html",
-      "bytes": 103769,
-      "sha256": "83b7cd9acf4cb7ecf336e719cdd4ff8cba2d98bb03c184cd766616d27c8866ef"
+      "bytes": 104096,
+      "sha256": "1d3b0ad7109bd9c64a8f195ed9807e93f6f6fdca998ed9ba3bde881446539132"
     },
     {
       "path": "archive/2026-11-18.html",
-      "bytes": 103623,
-      "sha256": "2493c45e4d8be5cdb793d8cf989b2787cc4195b84c80a7395bbe553110e778f4"
+      "bytes": 103950,
+      "sha256": "46612b6852649f389cf9d7da17bd43847f676cf88bae7a1e37f9a2d18d6a6645"
     },
     {
       "path": "archive/2026-11-19.html",
-      "bytes": 44924,
-      "sha256": "cdb7216804f0e029884f4e95e1ff6a749a509ee130ed84e54efb2d051a2d170a"
+      "bytes": 45251,
+      "sha256": "fa047d7ce8e830beb3a4356dd8ff1420b095dab5ec5f5bf9ba7c04bc80c77f50"
     },
     {
       "path": "archive/2026-11-20.html",
-      "bytes": 104586,
-      "sha256": "61ce5160d93f914aa7791d0d1c638652fa5d3888bffa48e8a78855df965bca3c"
+      "bytes": 104913,
+      "sha256": "66a2ae6fee5b694eddbe645043e2528f534d221d792f9f6948b26f98b0bc1134"
     },
     {
       "path": "archive/2026-11-21.html",
-      "bytes": 133459,
-      "sha256": "05cc71c2d60f60eed657fa92b7ce4a4efb26458eb54ca949c2e38164d6735a8d"
+      "bytes": 133786,
+      "sha256": "cad75dd453e007c4af8d27f8e7728efcec4be3a1a0276089fcb35389ca52beb4"
     },
     {
       "path": "archive/2026-11-22.html",
-      "bytes": 143010,
-      "sha256": "e4b8c7f321dcb67f515af88b77136bba7410a14fd42ce08c84790ca50c356cab"
+      "bytes": 143337,
+      "sha256": "7a45bbccb6650464e48450ef25f70ec26c6297023011effe0c75c27489228dac"
     },
     {
       "path": "archive/2026-11-23.html",
-      "bytes": 145221,
-      "sha256": "5269cc8c4fa74d64b5fac99e711646121f5327a09dd50daadb9580887b954f0f"
+      "bytes": 145548,
+      "sha256": "f0b49894b8586f5e16ade66c0c92e6e8f6bd01ff810a76943d192c165c25d947"
     },
     {
       "path": "archive/2026-11-24.html",
-      "bytes": 182139,
-      "sha256": "44708dbe5de14c61fce693192bb375b76772ff47a801a47e0c081ff35047cf89"
+      "bytes": 182466,
+      "sha256": "9dd3f5bb6ded20f9091a8c5a47d2cbd41afa1cd3d6730af587a468e9bab954f8"
     },
     {
       "path": "archive/2026-11-25.html",
-      "bytes": 184394,
-      "sha256": "4a7f7aaf987f1175803d1d4aac6a96993d03ebc1995d6a95f9ecb074b417ee3e"
+      "bytes": 184721,
+      "sha256": "2a01d65a968335d92987990e5a57c3c12e9e13c651d8542669b86d57625c6259"
     },
     {
       "path": "archive/2026-11-26.html",
-      "bytes": 191956,
-      "sha256": "8d1d3c5d44b5c4d5d3c9b4c594260ec2ab303b12567b66a2bbaeb5ba8fdd4280"
+      "bytes": 192283,
+      "sha256": "f98d55a858a9b87f28d8e78474c873f25e51466c90884d0b855e9e58a416c917"
     },
     {
       "path": "archive/2026-11-27.html",
-      "bytes": 245233,
-      "sha256": "0834a78aa9b0fd628bd7a2052b56fd842538b481b21492d3710912b071de2914"
+      "bytes": 245560,
+      "sha256": "48a2a83c87b547e10ed8e248ff14238cf4067157ab03a310b1d483bf480146e0"
     },
     {
       "path": "archive/2026-11-28.html",
-      "bytes": 234755,
-      "sha256": "b2908aa454b7033c9e17fa1696b8c5c5aaacbaec032973dbb69028ea73d38d20"
+      "bytes": 235082,
+      "sha256": "169e21649fb95e22c400e926d37ff2e6c1012048842afd5aff6565856f2cb618"
     },
     {
       "path": "archive/2026-11-29.html",
-      "bytes": 236651,
-      "sha256": "c60d3590d3162f006450609ef2fcbe9f4ee81d012bfdaaa19761e13f81a0308d"
+      "bytes": 236978,
+      "sha256": "d6bdee674c6a188f93a4f627313c00e207e432b103afda293735ef69bf5f8470"
     },
     {
       "path": "assets/daily-motion/antarctic-sea-ice.jpg",
