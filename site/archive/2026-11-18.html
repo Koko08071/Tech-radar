@@ -1063,7 +1063,114 @@ body.light .beijing-clock .clock-date{color:#526781!important}
 body:not(.light) .scene{background:linear-gradient(180deg,rgba(4,13,30,.40),rgba(4,13,30,.53) 60%,rgba(4,11,23,.68)),var(--daily-scenery-photo) center center/cover fixed no-repeat!important;filter:none!important}
 body.light .scene{background:linear-gradient(180deg,rgba(243,249,255,.50),rgba(241,248,254,.67) 62%,rgba(241,248,254,.75)),var(--daily-scenery-photo) center center/cover fixed no-repeat!important;filter:none!important}
 @media(max-width:720px){body:not(.light) .scene,body.light .scene{background-attachment:scroll!important;background-position:center center!important}}
-</style></head><body><div class="archive-date-note">ARCHIVE · 2026.11.18</div><a class="archive-latest" href="/" aria-label="返回科技新品雷达最新一期">✦ 最新一期</a><canvas id="cosmos"></canvas><div class="ambient"></div>
+</style><style id="archive-layout">
+#archive[data-archive-layout] {
+  --archive-surface: rgba(18, 27, 40, .92);
+  --archive-surface-hover: #1c2b3e;
+  --archive-border: rgba(176, 205, 237, .22);
+  --archive-date-color: #accdf0;
+  --archive-title-color: #f1f5fa;
+  --archive-meta-color: #b6c5d6;
+  --archive-focus: #9ac9fb;
+}
+
+body.light #archive[data-archive-layout] {
+  --archive-surface: rgba(249, 252, 255, .96);
+  --archive-surface-hover: #eaf3fc;
+  --archive-border: rgba(47, 86, 124, .25);
+  --archive-date-color: #285984;
+  --archive-title-color: #193047;
+  --archive-meta-color: #4c6075;
+  --archive-focus: #386b9d;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  align-items: stretch;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+  gap: 5px;
+  min-width: 0;
+  min-height: 0;
+  padding: 14px 17px !important;
+  border: 1px solid var(--archive-border) !important;
+  border-radius: 10px !important;
+  background: var(--archive-surface) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item:hover {
+  border-color: var(--archive-focus) !important;
+  background: var(--archive-surface-hover) !important;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item:focus-visible {
+  outline: 2px solid var(--archive-focus);
+  outline-offset: 2px;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > .archive-date {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin: 0;
+  color: var(--archive-date-color) !important;
+  font-size: 13px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+
+#archive[data-archive-layout] .archive-date .archive-status {
+  color: var(--archive-meta-color);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > strong {
+  margin: 0;
+  color: var(--archive-title-color) !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
+  margin: 0;
+  color: var(--archive-meta-color) !important;
+  font-size: 13px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 980px) {
+  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 590px) {
+  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 9px !important;
+  }
+
+  html :is(#home, body) #archive[data-archive-layout] .archive-item {
+    padding: 12px 14px !important;
+  }
+}
+</style>
+</head><body><div class="archive-date-note">ARCHIVE · 2026.11.18</div><a class="archive-latest" href="/" aria-label="返回科技新品雷达最新一期">✦ 最新一期</a><canvas id="cosmos"></canvas><div class="ambient"></div>
 <header class="top"><div class="nav"><div class="brand"><span class="brand-mark">✧</span>科技新品雷达</div><nav class="navlinks"><a href="#try">现在就试</a><a href="#radar">新品与趋势</a><a href="#insight">产品观察</a><a href="#academy">Product Thinking</a><a href="#archive">历史日报</a></nav><div class="beijing-clock" role="timer" aria-label="北京时间日期与时间"><span id="beijing-date" class="clock-date" aria-live="off"></span><time id="beijing-time" aria-live="off">--:--:--</time></div><button class="toggle" id="theme">☼ 浅色模式</button></div></header>
 <section class="hero" id="home"><div class="hero-inner"><div class="eyebrow">GLOBAL TECH BRIEFING　/　2026.11.17</div><h1>科技新品雷达<br><span class="glow">穿越创新宇宙。</span></h1><p class="hero-copy">从 AI 编程工具到智能硬件，沿着技术演进的轨迹，发现真正值得体验、值得投入的全球创新。</p><div class="chips"><span>AI 编程</span><span>AI Agent</span><span>模型与基础设施</span><span>智能硬件</span></div><div class="hero-meta"><div class="metric"><b>11.17</b><small>今日更新</small></div><div class="metric"><b>08</b><small>精选项目</small></div><div class="metric"><b>03</b><small>重点推荐</small></div></div></div><div class="photo-credit">地球摄影：NASA / ISS Expedition 70 · <a href="https://science.nasa.gov/earth/earth-observatory/sunrise-from-the-station-152259/" target="_blank" rel="noopener">图片来源</a></div></section>
 <main class="content-shell"><div class="wrap"><div class="stats"><span><b>08</b>精选项目</span><span><b>02</b>现在就试</span><span><b>04</b>近期发布 / 更新</span><span>信息截点：11月17日</span></div>
@@ -1090,14 +1197,14 @@ body.light .scene{background:linear-gradient(180deg,rgba(243,249,255,.50),rgba(2
 <div class="lesson-example"><h3>怎么真正使用？四步就够</h3><div class="lesson-steps"><div class="lesson-step"><b>01 · 列需求</b><span>把功能拆成用户能理解、能评价的具体属性。</span></div><div class="lesson-step"><b>02 · 正反提问</b><span>分别询问“有这个功能”和“没有这个功能”时的感受。</span></div><div class="lesson-step"><b>03 · 分类判断</b><span>结合 Kano 评价表统计基本、期望、兴奋、无差异与反向需求。</span></div><div class="lesson-step"><b>04 · 做取舍</b><span>先补基本体验短板，再比较期望型收益与兴奋型差异化。</span></div></div><p class="lesson-lead"><strong>别把 Kano 当成自动排期器：</strong>还要结合用户覆盖面、战略价值、研发难度、BOM 成本、供应链风险和上市节奏做最终决策。</p></div>
 <div class="lesson-sources">理论出处：<a href="https://doi.org/10.20684/quality.14.2_147" target="_blank" rel="noopener">Kano et al. (1984), Attractive Quality and Must-Be Quality</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5584930/" target="_blank" rel="noopener">Kano 模型实证研究与五类需求说明</a></div></article></section>
 <section class="end"><div class="eyebrow">END OF TRANSMISSION</div><h2>宇宙很大，<br>值得探索的产品更多。</h2><p>下一期，继续追踪全球创新信号。</p><a class="backtop" href="#home">↑ 返回星际起点</a></section></div>
-<section id="archive" class="archive-section">
+<section data-archive-layout id="archive" class="archive-section">
  <div class="section-head">
   <div><div class="eyebrow">05 / DAILY ARCHIVE</div><h2>历史日报</h2></div>
   <p>按日期回看已发布的完整刊期</p>
  </div>
  <div class="archive-grid">
   <a class="glass archive-item" href="/archive/2026-11-17.html">
-   <span class="archive-date">2026.11.17 <i>已归档</i></span>
+   <span class="archive-date"><time datetime="2026-11-17">2026.11.17</time> <span class="archive-status">已归档</span></span>
    <strong>科技新品雷达 · 11月17日</strong>
    <small>8 条精选项目 · 2 个现在就试 · Product Thinking：Kano 模型</small>
    <span class="archive-open">查看这一期 ↗</span>

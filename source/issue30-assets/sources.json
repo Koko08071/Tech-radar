@@ -1,39 +1,51 @@
 [
   {
-    "path": "/assets/2026-11-30/fcnt.webp",
-    "origin": "https://www.docomo.ne.jp/flcache_data/product/f53g/mv_01.png?ver=1795651215",
-    "page": "https://www.docomo.ne.jp/product/f53g/",
-    "credit": "Docomo 官方产品图（裁切）"
+    "path": "/assets/2026-11-30/led.webp",
+    "origin": "https://img.ithome.com/newsuploadfiles/2026/11/e2ec0a9c-6fea-46dd-a5dd-8a7e8cb0cde7.jpg",
+    "page": "https://www.ithome.com/1/034/344.htm",
+    "credit": "样卡演示图 · IT之家"
+  },
+  {
+    "path": "/assets/2026-11-30/chatterfly.webp",
+    "origin": "https://img.ithome.com/newsuploadfiles/2026/11/016d7771-98cf-42fe-9617-6c2227d4709e.png",
+    "page": "https://www.ithome.com/1/034/342.htm",
+    "credit": "腾讯官网界面 · IT之家报道截图"
+  },
+  {
+    "path": "/assets/2026-11-30/walker.webp",
+    "origin": "https://inews.gtimg.com/om_bt/OeRYU6eE0y1muYEdejkQa_x1cktLJVMapHV1G3pVPy7GgAA/641",
+    "page": "https://news.qq.com/rain/a/20261129A0AKYW00",
+    "credit": "搬运试训画面 · 雷递网 / 腾讯新闻"
+  },
+  {
+    "path": "/assets/2026-11-30/pico.webp",
+    "origin": "https://www.cnx-software.com/wp-content/uploads/2026/11/pico6502-installed-in-the-BBC-Micro-Model-B-motherboard.jpg",
+    "page": "https://www.cnx-software.com/2026/11/30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/",
+    "credit": "BBC Micro 安装实拍 · CNX Software"
+  },
+  {
+    "path": "/assets/2026-11-30/keychron.webp",
+    "origin": "https://img14.360buyimg.com/pop/jfs/t1/595179/11/1232/190300/6b0683fdFb61395cb/08ee320320bfd9c3.png",
+    "page": "https://www.ithome.com/1/034/139.htm",
+    "credit": "Keychron 商品页配图 · 京东"
   },
   {
     "path": "/assets/2026-11-30/mijia.webp",
     "origin": "https://img.ithome.com/newsuploadfiles/2026/11/d86b386d-e5fc-4250-b551-20d79e0f3375.png",
     "page": "https://www.ithome.com/1/034/292.htm",
-    "credit": "产品图 · IT之家报道"
+    "credit": "米家安装场景图 · IT之家报道"
   },
   {
-    "path": "/assets/2026-11-30/g34.webp",
-    "origin": "https://img14.360buyimg.com/pop/jfs/t1/557351/15/6649/163404/6ae999e0Fa47acfe9/0083320320673090.png",
-    "page": "https://www.ithome.com/1/034/302.htm",
-    "credit": "泰坦军团产品图（京东商品页，裁切）"
+    "path": "/assets/2026-11-30/system-status-feedback.webp",
+    "origin": "https://media.nngroup.com/media/editor/2018/05/22/systemstatus-ui_feedback.png",
+    "page": "https://www.nngroup.com/articles/visibility-system-status/",
+    "credit": "Nielsen Norman Group 原文截图，裁切聚焦所选状态和下载进度条。"
   },
   {
-    "path": "/assets/2026-11-30/pulsar.webp",
-    "origin": "https://img.ithome.com/newsuploadfiles/2026/11/1f3c5a6f-4678-4801-bac1-6588b7345046.jpg",
-    "page": "https://www.ithome.com/1/034/280.htm",
-    "credit": "产品图 · IT之家报道"
-  },
-  {
-    "path": "/assets/2026-11-30/b5.webp",
-    "origin": "https://img14.360buyimg.com/pop/jfs/t1/596265/20/441/83152/6b0a2630F8dc4f9e0/0083320320ea521b.jpg",
-    "page": "https://www.ithome.com/1/034/275.htm",
-    "credit": "创新科技产品图（京东商品页，裁切）"
-  },
-  {
-    "path": "/assets/2026-11-30/aoc.webp",
-    "origin": "https://img14.360buyimg.com/pop/jfs/t1/588853/26/11360/52371/6b092338F9ab6741c/0083320320f623ac.png",
-    "page": "https://www.ithome.com/1/034/299.htm",
-    "credit": "AOC 产品图（京东商品页，裁切）"
+    "path": "/assets/2026-11-30/gmail-undo-send.webp",
+    "origin": "https://lh3.googleusercontent.com/QygNiKhEoqUmFx89yIzlcam2XIp3ZwJEhbG5SDC-Hk0mqD-V3gDMqoWQK1t6IjqlalM=w895",
+    "page": "https://support.google.com/mail/answer/2819488?hl=en",
+    "credit": "Google 帮助中心官方演示，第 204 帧截取并裁切。"
   },
   {
     "path": "/assets/2026-11-30/contrast.jpg",

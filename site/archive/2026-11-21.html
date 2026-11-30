@@ -696,7 +696,114 @@ body.light .cal-day.is-estimated.is-work{background:#e6f8ee;border-color:#8bccaa
 body:not(.light) .scene{background:linear-gradient(180deg,rgba(4,13,30,.40),rgba(4,13,30,.53) 60%,rgba(4,11,23,.68)),var(--daily-scenery-photo) center center/cover fixed no-repeat!important;filter:none!important}
 body.light .scene{background:linear-gradient(180deg,rgba(243,249,255,.50),rgba(241,248,254,.67) 62%,rgba(241,248,254,.75)),var(--daily-scenery-photo) center center/cover fixed no-repeat!important;filter:none!important}
 @media(max-width:720px){body:not(.light) .scene,body.light .scene{background-attachment:scroll!important;background-position:center center!important}}
-</style></head><body><a href="/" class="archive-latest" aria-label="返回科技新品雷达最新一期">✦ 最新一期</a><a class="latest22" href="/">✦ 最新一期</a><span class="arch22">ARCHIVE · 2026.11.21</span><div class="scene"></div><header class="top"><div class="wrap nav"><a class="brand" href="#home"><b>✧</b>科技新品雷达</a><nav class="links"><a href="#try">现在就试</a><a href="#radar">新品与趋势</a><a href="#insight">Tech Insights</a><a href="#academy">Product Thinking</a><a href="#archive">历史日报</a></nav><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.11.21 · 周六</span><time id="time">00:00:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
+</style><style id="archive-layout">
+#archive[data-archive-layout] {
+  --archive-surface: rgba(18, 27, 40, .92);
+  --archive-surface-hover: #1c2b3e;
+  --archive-border: rgba(176, 205, 237, .22);
+  --archive-date-color: #accdf0;
+  --archive-title-color: #f1f5fa;
+  --archive-meta-color: #b6c5d6;
+  --archive-focus: #9ac9fb;
+}
+
+body.light #archive[data-archive-layout] {
+  --archive-surface: rgba(249, 252, 255, .96);
+  --archive-surface-hover: #eaf3fc;
+  --archive-border: rgba(47, 86, 124, .25);
+  --archive-date-color: #285984;
+  --archive-title-color: #193047;
+  --archive-meta-color: #4c6075;
+  --archive-focus: #386b9d;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  align-items: stretch;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+  gap: 5px;
+  min-width: 0;
+  min-height: 0;
+  padding: 14px 17px !important;
+  border: 1px solid var(--archive-border) !important;
+  border-radius: 10px !important;
+  background: var(--archive-surface) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item:hover {
+  border-color: var(--archive-focus) !important;
+  background: var(--archive-surface-hover) !important;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item:focus-visible {
+  outline: 2px solid var(--archive-focus);
+  outline-offset: 2px;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > .archive-date {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin: 0;
+  color: var(--archive-date-color) !important;
+  font-size: 13px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+
+#archive[data-archive-layout] .archive-date .archive-status {
+  color: var(--archive-meta-color);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > strong {
+  margin: 0;
+  color: var(--archive-title-color) !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
+  margin: 0;
+  color: var(--archive-meta-color) !important;
+  font-size: 13px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 980px) {
+  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 590px) {
+  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 9px !important;
+  }
+
+  html :is(#home, body) #archive[data-archive-layout] .archive-item {
+    padding: 12px 14px !important;
+  }
+}
+</style>
+</head><body><a href="/" class="archive-latest" aria-label="返回科技新品雷达最新一期">✦ 最新一期</a><a class="latest22" href="/">✦ 最新一期</a><span class="arch22">ARCHIVE · 2026.11.21</span><div class="scene"></div><header class="top"><div class="wrap nav"><a class="brand" href="#home"><b>✧</b>科技新品雷达</a><nav class="links"><a href="#try">现在就试</a><a href="#radar">新品与趋势</a><a href="#insight">Tech Insights</a><a href="#academy">Product Thinking</a><a href="#archive">历史日报</a></nav><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.11.21 · 周六</span><time id="time">00:00:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
 <div aria-label="中国农历及国家节假日" class="china-calendar" hidden="" id="china-calendar" role="dialog">
 <div class="cal-top"><button aria-label="关闭日历" class="cal-close" id="cal-close" type="button">×</button></div>
 <div aria-label="日历查看方式" class="cal-tabs" role="tablist"><button aria-selected="true" class="cal-tab active" data-cal-view="month" role="tab" type="button">月历</button><button aria-selected="false" class="cal-tab" data-cal-view="schedule" role="tab" type="button">放假安排</button></div>
@@ -734,7 +841,7 @@ body.light .scene{background:linear-gradient(180deg,rgba(243,249,255,.50),rgba(2
 <details class="rice-expand"><summary><span>展开完整实操方法</span><small>调研方法 · 计算步骤 · 决策边界</small><span class="rice-plus" aria-hidden="true"></span></summary><div class="rice-expand-body"><div><b>1. 统一口径</b><p>明确目标用户群、任务和评估周期，避免把不同场景的数字直接比较。</p></div><div><b>2. 收集证据</b><p>通过埋点、访谈和小规模实验估算 Reach 与 Impact，给出 Confidence 的依据。</p></div><div><b>3. 核对投入</b><p>与研发评估 Effort，同时计入兼容、权限审核、故障恢复与后续维护。</p></div><div><b>4. 排序并验证</b><p>在同一单位下计算 RICE 得分，先做小范围试点，再根据实际结果修正排序。</p></div><p class="rice-warning"><strong>注意：</strong>RICE 是辅助排序工具。安全、隐私、法律法规等底线要求，不应只因得分低就被推迟。</p></div></details>
 <div class="rice-source">参考资料：<a href="https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers" target="_blank" rel="noopener">Intercom · RICE 优先级方法</a></div>
 </article></section>
-<section class="section" id="archive"><div class="section-head"><div><div class="eyebrow">05 / DAILY ARCHIVE</div><h2>历史日报</h2></div><p>按日期回看已发布的完整刊期</p></div><div class="archive-grid"><a class="panel archive-item" href="/archive/2026-11-20.html"><span class="archive-date">2026.11.20 · 已归档</span><strong>科技新品雷达 · 11月20日</strong><small>完整刊期 · AI Agent 与世界模型</small></a><a class="panel archive-item" href="/archive/2026-11-19.html"><span class="archive-date">2026.11.19 · 已归档</span><strong>科技新品雷达 · 11月19日</strong><small>完整刊期 · Product Thinking：JTBD</small></a><a class="panel archive-item" href="/archive/2026-11-18.html"><span class="archive-date">2026.11.18 · 已归档</span><strong>科技新品雷达 · 11月18日</strong><small>完整刊期 · Product Thinking：Kano 模型</small></a><a class="panel archive-item" href="/archive/2026-11-17.html"><span class="archive-date">2026.11.17 · 已归档</span><strong>科技新品雷达 · 11月17日</strong><small>历史完整刊期 · 产品与趋势观察</small></a></div></section><footer class="foot">11月21日刊期：重点更新11月20日及过去7天的官方发布；所有事件日期在条目内标明，图片与参数以原始链接为准。</footer></main>
+<section data-archive-layout class="section" id="archive"><div class="section-head"><div><div class="eyebrow">05 / DAILY ARCHIVE</div><h2>历史日报</h2></div><p>按日期回看已发布的完整刊期</p></div><div class="archive-grid"><a class="panel archive-item" href="/archive/2026-11-20.html"><span class="archive-date"><time datetime="2026-11-20">2026.11.20</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月20日</strong><small>完整刊期 · AI Agent 与世界模型</small></a><a class="panel archive-item" href="/archive/2026-11-19.html"><span class="archive-date"><time datetime="2026-11-19">2026.11.19</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月19日</strong><small>完整刊期 · Product Thinking：JTBD</small></a><a class="panel archive-item" href="/archive/2026-11-18.html"><span class="archive-date"><time datetime="2026-11-18">2026.11.18</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月18日</strong><small>完整刊期 · Product Thinking：Kano 模型</small></a><a class="panel archive-item" href="/archive/2026-11-17.html"><span class="archive-date"><time datetime="2026-11-17">2026.11.17</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月17日</strong><small>历史完整刊期 · 产品与趋势观察</small></a></div></section><footer class="foot">11月21日刊期：重点更新11月20日及过去7天的官方发布；所有事件日期在条目内标明，图片与参数以原始链接为准。</footer></main>
 <script>const items=[{"region":"美国","date":"11月20日 · 重大更新","category":"AI 协作","name":"ChatGPT Space","short":"ChatGPT Space","image":"https://tech-radar-daily.vercel.app/assets/space.webp","alt":"ChatGPT Space 官方发布图 / 官方产品截图","source":"https://help.openai.com/en/articles/6825453-chatgpt-release-notes","desc":"向符合资格的全球 Plus 成年用户逐步开放可协作的交互页面、演示文稿与连接应用的自动更新能力。","why":"从一次性回答变为可持续迭代的协作资产，关键是权限、版本与更新可信度。","who":"产品经理、知识工作者","heat":"11月20日 · 重大更新；以官方入口为准","cost":"Plus 资格；Windows 浏览器可用，未公布单独价格","try":"在 ChatGPT 侧栏寻找 Space，创建工作页面","url":"https://help.openai.com/en/articles/6825453-chatgpt-release-notes"},{"region":"德国 · 欧洲","date":"11月17日 · 首次发布","category":"AI 音频 / 视频后期","name":"Mirelo Sound Agent","short":"Mirelo Sound Agent","image":"https://tech-radar-daily.vercel.app/assets/mirelo-sound-agent.jpg","alt":"Mirelo Sound Agent 官方产品发布图","source":"https://mirelo.ai/blog/mirelo-sound-agent","url":"https://mirelo.ai/blog/mirelo-sound-agent","desc":"Mirelo 于11月17日推出视频声音设计 Agent，通过自然语言指令为视频制作和修改音效，强调反复调整而非一次性生成。","why":"把声音后期从逐轨编辑转向目标驱动的协作；产品价值要以修改次数、最终可用率与节省时间衡量。","who":"短视频创作者、后期剪辑师、独立内容团队","heat":"官方博客标注2026年11月17日首次发布","cost":"浏览器服务，Windows 可通过网页访问；具体免费额度与订阅价格以官网为准","try":"上传有权使用的短视频，描述需要的环境声并迭代修改"},{"region":"美国","date":"11月17日 · 开发者工具发布","category":"机器人 / AI Agent","name":"Gemini 4 Hydrogen Robotics","short":"Hydrogen Robotics","image":"https://tech-radar-daily.vercel.app/assets/gemini-robotics.jpg","alt":"Google 官方 Gemini 4 Hydrogen Robotics 发布配图","source":"https://developers.googleblog.com/en/gemini-hydrogen-for-robotics/","url":"https://developers.googleblog.com/en/gemini-hydrogen-for-robotics/","desc":"Google 在11月17日公布面向通用机器人任务的 Gemini 4 Hydrogen 开发者工作流，涉及机器人控制、工具和仿真验证；并非面向普通消费者开售的实体机器人。","why":"机器人 Agent 从模型演示走向工具链，关键要验证仿真成功率能否转化成真实环境中的稳定执行。","who":"机器人研发工程师、具身智能产品团队、开发者","heat":"Google for Developers 2026年11月17日技术发布","cost":"开发者工具与模型使用条件依官方页面及账号资格；Windows 开发环境可阅读和使用相关接口","try":"阅读官方示例，从限定任务与可重复评测指标开始"},{"region":"美国","date":"11月17日 · 首次发布","category":"开发者 Agent","name":"Replit Missions","short":"Replit Missions","image":"https://tech-radar-daily.vercel.app/assets/replit.jpg","alt":"Replit Missions 官方发布图 / 官方产品截图","source":"https://replit.com/blog/introducing-replit-missions","desc":"由多 Agent 在预算与目标约束内规划、开发、测试、迭代软件。","why":"将验收标准和预算纳入产品设计，才能评估是否真正交付结果。","who":"开发者与创业者","heat":"11月17日 · 首次发布；以官方入口为准","cost":"Windows 浏览器；费用见官网","try":"从小型可验收软件任务开始","url":"https://replit.com/blog/introducing-replit-missions"},{"region":"日本市场 / 中国品牌","date":"11月17日 · 日本市场官宣；11月27日计划开售","category":"智能穿戴 / 耳夹音频","name":"Xiaomi Clip · Japan Launch","short":"Xiaomi Clip","image":"https://tech-radar-daily.vercel.app/assets/xiaomi-clip-japan.jpg","alt":"小米日本官方新闻稿 Xiaomi Clip 产品展示图","source":"https://prtimes.jp/main/html/rd/p/000000263.000098799.html","url":"https://www.mi.com/global/product/xiaomi-clip/","desc":"小米日本11月17日宣布引入耳夹式无线耳机 Xiaomi Clip，并公布11月27日的日本开售计划；本条报道的是日本市场官宣，不将现有产品误称全球首发。","why":"开放式耳夹产品需要长期比较佩戴稳固性、耳形适配、漏音与通勤场景下的听音可用性。","who":"不喜欢入耳式耳机的用户、通勤人群、开放式音频爱好者","heat":"小米日本官方新闻稿2026年11月17日发布；日本计划11月27日发售","cost":"日本市场预定上市，具体零售价及地区购买条件以小米日本官方公告为准","try":"查看官方产品资料并对比耳夹结构、续航及开放式听音场景"},{"region":"美国","date":"11月17日 · 正式发布","category":"影音创作","name":"Suno Visuals","short":"Suno Visuals","image":"https://tech-radar-daily.vercel.app/assets/suno.avif","alt":"Suno Visuals 官方发布图 / 官方产品截图","source":"https://suno.com/blog/introducing-visuals","desc":"围绕歌曲生成视频短片、歌词视频和视觉素材，支持参考图、文本创作，Visual 积分独立计费。","why":"从音乐到可传播视频的完整工作流比单点生成更重要。","who":"音乐人和视频创作者","heat":"11月17日 · 正式发布；以官方入口为准","cost":"Windows 浏览器；视觉积分单独购买","try":"用原创曲做15秒短片","url":"https://suno.com/blog/introducing-visuals"},{"region":"中国 · 全球市场","date":"11月18日 · 全球预售","category":"创客硬件","name":"Makera A1S","short":"Makera A1S","image":"https://tech-radar-daily.vercel.app/assets/makera.webp","alt":"Makera A1S 官方发布图 / 官方产品截图","source":"https://global.makera.com/pages/a1s","desc":"金属桌面 CNC 全球预售，定位钢、钛等材料加工；交付承诺及选配以官网为准。","why":"硬件体验取决于刀具、软件、夹具、安全和精度的闭环。","who":"硬件工程师与创客","heat":"11月18日 · 全球预售；以官方入口为准","cost":"预售价格按官网套餐；Windows 兼容待核实","try":"查看材料样件、配置及交付条款","url":"https://global.makera.com/pages/a1s"},{"region":"中国 · 全球众筹","date":"11月18日 · Kickstarter 众筹上线","category":"3D 扫描 / 创客硬件","name":"Revopoint MIRACO 2","short":"MIRACO 2","image":"https://tech-radar-daily.vercel.app/assets/revopoint-miraco2.jpg","alt":"Revopoint MIRACO 2 官方发布产品图","source":"https://store.revopoint3d.com/blogs/news/revopoint-launches-miraco-2-on-kickstarter-scan-in-one-create-with-agents","url":"https://store.revopoint3d.com/blogs/news/revopoint-launches-miraco-2-on-kickstarter-scan-in-one-create-with-agents","desc":"Revopoint 11月18日在 Kickstarter 上线一体式 3D 扫描仪 MIRACO 2，强调现场扫描与 Revo Agents 辅助的建模工作流；现阶段属于众筹而非现货交付。","why":"3D 扫描设备的闭环取决于后处理、导出 CAD 的可用率及真实尺寸精度，而不是只看扫描帧率。","who":"工业设计师、硬件原型团队、创客与3D打印用户","heat":"Revopoint 官方2026年11月18日公告 Kickstarter 启动","cost":"官网披露众筹限时早鸟起价 US$1,425；实际档位、运费及交付风险以 Kickstarter 为准","try":"核对官方扫描样例、交付计划与 CAD 导出流程"}];const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));document.getElementById("products").innerHTML=items.map((x,i)=>'<article class="panel product"><div class="visual '+(x.logo?"logo":"")+'"><img src="'+esc(x.image)+'" alt="'+esc(x.alt)+'" loading="lazy" onerror="this.hidden=true;this.parentElement.classList.add(&quot;image-failed&quot;)"><span class="visual-fallback"><strong>'+esc(x.short||x.name)+'</strong><small>官方素材暂不可用 · 查看官方来源</small></span><span class="credit">官方素材 · <a href="'+esc(x.source)+'" target="_blank" rel="noopener">来源 ↗</a></span></div><div class="body"><div class="meta"><span class="kind">'+esc(x.region)+' · '+esc(x.category)+'</span><span>'+esc(x.date)+'</span></div><h3>'+String(i+1).padStart(2,"0")+' · '+esc(x.name)+'</h3><p class="desc">'+esc(x.desc)+'</p><div class="why"><b>为什么值得关注</b><p>'+esc(x.why)+'</p></div><div class="facts"><div><small>适合人群</small><strong>'+esc(x.who)+'</strong></div><div><small>可核实热度</small><strong>'+esc(x.heat)+'</strong></div><div><small>Windows / 费用</small><strong>'+esc(x.cost)+'</strong></div><div><small>体验建议</small><strong>'+esc(x.try)+'</strong></div></div><a class="source" href="'+esc(x.url)+'" target="_blank" rel="noopener">官方来源 ↗</a></div></article>').join("");const dateEl=document.getElementById("date"),timeEl=document.getElementById("time");const df=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",year:"numeric",month:"long",day:"numeric",weekday:"long"});const tf=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"});function tick(){const d=new Date();/* Clock updates are handled by the independent date/time module below. */}tick();const btn=document.getElementById("theme");if(localStorage.getItem("radar-theme")==="light")document.body.classList.add("light");function setBtn(){btn.textContent=document.body.classList.contains("light")?"☾ 深色模式":"☼ 浅色模式"}setBtn();btn.addEventListener("click",()=>{document.body.classList.toggle("light");localStorage.setItem("radar-theme",document.body.classList.contains("light")?"light":"dark");setBtn()});</script><script>
 (function(){
   function updateRadarClock(){

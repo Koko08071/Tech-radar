@@ -1130,7 +1130,114 @@ html body.light #china-calendar{background:rgba(249,252,255,.98)!important;borde
 html body.light :is(button,a):focus-visible{outline:2px solid #216fb7;outline-offset:3px}
 @media(max-width:760px){html body.light .scene,html body.light.editorial-refresh .scene{background-image:linear-gradient(180deg,rgba(12,30,47,.60),rgba(14,32,50,.35) 65%,rgba(15,35,53,.18)),var(--daily-scenery-photo,linear-gradient(135deg,#668ba7,#c1d9e8))!important}html body.light #home .hero-copy h1{transform:skewX(-4deg)!important}}
 @media(prefers-reduced-transparency:reduce){html body.light .top,html body.light .top :is(.clock,.theme),html body.light #home :is(.panel,.metric,.lf-pill,.news-filter,.chips span,.issue-stamp){background:#f1f7fc!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
-</style></head><body><div class="scene"></div><header class="top"><div class="wrap nav"><a class="brand" href="#home"><b>✧</b>科技新品雷达</a><nav class="links"><a href="#try">现在就试</a><a href="#radar">新品与趋势</a><a href="#insight">Tech Insights</a><a href="#academy">Product Thinking</a><a href="#archive">历史日报</a></nav><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.11.26 · 周四</span><time id="time">14:40:35</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
+</style><style id="archive-layout">
+#archive[data-archive-layout] {
+  --archive-surface: rgba(18, 27, 40, .92);
+  --archive-surface-hover: #1c2b3e;
+  --archive-border: rgba(176, 205, 237, .22);
+  --archive-date-color: #accdf0;
+  --archive-title-color: #f1f5fa;
+  --archive-meta-color: #b6c5d6;
+  --archive-focus: #9ac9fb;
+}
+
+body.light #archive[data-archive-layout] {
+  --archive-surface: rgba(249, 252, 255, .96);
+  --archive-surface-hover: #eaf3fc;
+  --archive-border: rgba(47, 86, 124, .25);
+  --archive-date-color: #285984;
+  --archive-title-color: #193047;
+  --archive-meta-color: #4c6075;
+  --archive-focus: #386b9d;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  align-items: stretch;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+  gap: 5px;
+  min-width: 0;
+  min-height: 0;
+  padding: 14px 17px !important;
+  border: 1px solid var(--archive-border) !important;
+  border-radius: 10px !important;
+  background: var(--archive-surface) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item:hover {
+  border-color: var(--archive-focus) !important;
+  background: var(--archive-surface-hover) !important;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item:focus-visible {
+  outline: 2px solid var(--archive-focus);
+  outline-offset: 2px;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > .archive-date {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin: 0;
+  color: var(--archive-date-color) !important;
+  font-size: 13px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+
+#archive[data-archive-layout] .archive-date .archive-status {
+  color: var(--archive-meta-color);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > strong {
+  margin: 0;
+  color: var(--archive-title-color) !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
+  margin: 0;
+  color: var(--archive-meta-color) !important;
+  font-size: 13px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 980px) {
+  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 590px) {
+  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 9px !important;
+  }
+
+  html :is(#home, body) #archive[data-archive-layout] .archive-item {
+    padding: 12px 14px !important;
+  }
+}
+</style>
+</head><body><div class="scene"></div><header class="top"><div class="wrap nav"><a class="brand" href="#home"><b>✧</b>科技新品雷达</a><nav class="links"><a href="#try">现在就试</a><a href="#radar">新品与趋势</a><a href="#insight">Tech Insights</a><a href="#academy">Product Thinking</a><a href="#archive">历史日报</a></nav><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.11.26 · 周四</span><time id="time">14:40:35</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
 <div aria-label="中国农历及国家节假日" class="china-calendar" hidden="" id="china-calendar" role="dialog">
 <div class="cal-top"><button aria-label="关闭日历" class="cal-close" id="cal-close" type="button">×</button></div>
 <div aria-label="日历查看方式" class="cal-tabs" role="tablist"><button aria-selected="true" class="cal-tab active" data-cal-view="month" role="tab" type="button">月历</button><button aria-selected="false" class="cal-tab" data-cal-view="schedule" role="tab" type="button">放假安排</button></div>
@@ -1153,7 +1260,7 @@ html body.light :is(button,a):focus-visible{outline:2px solid #216fb7;outline-of
 <section class="section" id="radar"><div class="section-head"><div><div class="eyebrow">02 / DISCOVERY ZONE</div><h2>新品与趋势</h2></div></div><div class="news-toolbar" id="news-toolbar" aria-label="筛选本期新闻"><div class="news-filters" role="group" aria-label="新闻分类筛选"><button class="news-filter" type="button" data-news-filter="all" aria-pressed="true">全部 <small>00</small></button><button class="news-filter" type="button" data-news-filter="ai" aria-pressed="false">AI / Agent <small>00</small></button><button class="news-filter" type="button" data-news-filter="hardware" aria-pressed="false">机器人 / 硬件 <small>00</small></button><button class="news-filter" type="button" data-news-filter="av" aria-pressed="false">影像 / 音频 <small>00</small></button><button class="news-filter" type="button" data-news-filter="life" aria-pressed="false">智能生活 <small>00</small></button></div><span id="news-result" aria-live="polite">6 条精选产品与更新</span></div><div class="products" id="products"></div></section>
 <section class="section" id="insight"><div class="section-head"><div><div class="eyebrow">03 / OBSERVATION DECK</div><h2>Tech Insights</h2></div></div><div class="insights"><article class="panel insight"><div class="tag">01 / PHYSICAL AI</div><h3>人形机器人从演示走向门店</h3><p>IRON 的门店训练计划意味着产品验证重点正转向真实任务、可持续运维及顾客安全。</p><a class="source" href="https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174" target="_blank" rel="noopener">原始来源 ↗</a></article><article class="panel insight"><div class="tag">02 / CREATOR HARDWARE</div><h3>多材料打印降低原型试错成本</h3><p>P3C 把工具切换能力带入更大众的桌面打印机；材料损耗和操作门槛是值得持续跟踪的指标。</p><a class="source" href="https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/" target="_blank" rel="noopener">原始来源 ↗</a></article><article class="panel insight"><div class="tag">03 / EFFICIENT AI</div><h3>轻量模型承担高频子任务</h3><p>Mellum2.1 Instruct 和低延迟存储原型分别从模型与硬件层面切入 AI 效率问题，产品需关注实际工作负载的端到端收益。</p><a class="source" href="https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/" target="_blank" rel="noopener">原始来源 ↗</a></article></div></section>
 <section class="section" id="academy"><div class="section-head"><div><div class="eyebrow">04 / PRODUCT THINKING</div><h2>Product Thinking</h2></div><p>DAILY LESSON · 每日一课</p></div><article class="panel issue24-lesson"><div class="tag">TODAY’S FRAMEWORK / DIFFUSION OF INNOVATIONS</div><h3>创新扩散理论：从早期采用者走向大众市场</h3><p class="issue24-lead">Everett Rogers 将采用者分为创新者、早期采用者、早期大众、晚期大众和落后采用者。这个模型帮助产品团队识别不同用户对风险、价格、体验成熟度的不同需求，而不是把所有人视为同一目标群体。</p><div class="issue24-diagram"><figure><img src="/assets/2026-11-26-adoption-curve.png" alt="创新扩散采用者分布曲线" loading="eager"><figcaption><a href="https://commons.wikimedia.org/wiki/File:DiffusionOfInnovation.png" target="_blank" rel="noopener">Natebailey / Pnautilus · Wikimedia Commons · CC BY 2.5</a></figcaption></figure><div class="issue24-levels"><div><b>2.5%</b><strong>创新者</strong><p>愿意承担风险，主动尝试新技术。</p></div><div><b>13.5%</b><strong>早期采用者</strong><p>关注新能力能否解决具体痛点。</p></div><div><b>34%</b><strong>早期大众</strong><p>重视可靠性、口碑、成熟体验。</p></div><div><b>34% / 16%</b><strong>晚期大众与落后采用者</strong><p>更关注成本、习惯与采用必要性。</p></div></div></div><div class="issue24-case"><h4>案例：拓竹 P3C</h4><p>多材料打印技术从发烧友向大众创客扩展时，关键是降低购置、调试和维护门槛。用首件打印成功率、材料消耗、换料时长与复购率验证，而不是仅关注工具槽数量。</p></div></article></section>
-<section class="section" id="archive"><div class="section-head"><div><div class="eyebrow">05 / DAILY ARCHIVE</div><h2>历史日报</h2></div><p>按日期回看已发布的完整刊期</p></div><div class="archive-grid"><a class="panel archive-item" href="/archive/2026-11-25.html"><span>2026.11.25 · 已归档</span><strong>科技新品雷达 · 11月25日</strong><small>6款精选 · 双钻模型</small></a><a class="panel archive-item" href="/archive/2026-11-24.html"><span>2026.11.24 · 已归档</span><strong>科技新品雷达 · 11月24日</strong><small>6款精选 · MoSCoW 模型</small></a><a class="panel archive-item" href="/archive/2026-11-23.html"><span>2026.11.23 · 已归档</span><strong>科技新品雷达 · 11月23日</strong><small>7款新品 · Kano 模型</small></a><a class="panel archive-item" href="/archive/2026-11-22.html"><span class="archive-date">2026.11.22 · 已归档</span><strong>科技新品雷达 · 11月22日</strong><small>完整刊期 · Fogg 行为模型与新品</small></a><a class="panel archive-item" href="/archive/2026-11-21.html"><span class="archive-date">2026.11.21 · 已归档</span><strong>科技新品雷达 · 11月21日</strong><small>完整刊期 · RICE 与 Agent 产品</small></a><a class="panel archive-item" href="/archive/2026-11-20.html"><span class="archive-date">2026.11.20 · 已归档</span><strong>科技新品雷达 · 11月20日</strong><small>完整刊期 · AI Agent 与世界模型</small></a><a class="panel archive-item" href="/archive/2026-11-19.html"><span class="archive-date">2026.11.19 · 已归档</span><strong>科技新品雷达 · 11月19日</strong><small>完整刊期 · Product Thinking：JTBD</small></a><a class="panel archive-item" href="/archive/2026-11-18.html"><span class="archive-date">2026.11.18 · 已归档</span><strong>科技新品雷达 · 11月18日</strong><small>完整刊期 · Product Thinking：Kano 模型</small></a><a class="panel archive-item" href="/archive/2026-11-17.html"><span class="archive-date">2026.11.17 · 已归档</span><strong>科技新品雷达 · 11月17日</strong><small>历史完整刊期 · 产品与趋势观察</small></a></div></section><footer class="foot"><a id="daily-scenery-credit" href="https://www.pexels.com/photo/plastic-connectors-in-electronic-switch-on-server-4657256/" target="_blank" rel="noopener noreferrer">摄影：Brett Sayles · Pexels</a></footer></main>
+<section data-archive-layout class="section" id="archive"><div class="section-head"><div><div class="eyebrow">05 / DAILY ARCHIVE</div><h2>历史日报</h2></div><p>按日期回看已发布的完整刊期</p></div><div class="archive-grid"><a class="panel archive-item" href="/archive/2026-11-25.html"><span class="archive-date"><time datetime="2026-11-25">2026.11.25</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月25日</strong><small>6款精选 · 双钻模型</small></a><a class="panel archive-item" href="/archive/2026-11-24.html"><span class="archive-date"><time datetime="2026-11-24">2026.11.24</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月24日</strong><small>6款精选 · MoSCoW 模型</small></a><a class="panel archive-item" href="/archive/2026-11-23.html"><span class="archive-date"><time datetime="2026-11-23">2026.11.23</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月23日</strong><small>7款新品 · Kano 模型</small></a><a class="panel archive-item" href="/archive/2026-11-22.html"><span class="archive-date"><time datetime="2026-11-22">2026.11.22</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月22日</strong><small>完整刊期 · Fogg 行为模型与新品</small></a><a class="panel archive-item" href="/archive/2026-11-21.html"><span class="archive-date"><time datetime="2026-11-21">2026.11.21</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月21日</strong><small>完整刊期 · RICE 与 Agent 产品</small></a><a class="panel archive-item" href="/archive/2026-11-20.html"><span class="archive-date"><time datetime="2026-11-20">2026.11.20</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月20日</strong><small>完整刊期 · AI Agent 与世界模型</small></a><a class="panel archive-item" href="/archive/2026-11-19.html"><span class="archive-date"><time datetime="2026-11-19">2026.11.19</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月19日</strong><small>完整刊期 · Product Thinking：JTBD</small></a><a class="panel archive-item" href="/archive/2026-11-18.html"><span class="archive-date"><time datetime="2026-11-18">2026.11.18</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月18日</strong><small>完整刊期 · Product Thinking：Kano 模型</small></a><a class="panel archive-item" href="/archive/2026-11-17.html"><span class="archive-date"><time datetime="2026-11-17">2026.11.17</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月17日</strong><small>历史完整刊期 · 产品与趋势观察</small></a></div></section><footer class="foot"><a id="daily-scenery-credit" href="https://www.pexels.com/photo/plastic-connectors-in-electronic-switch-on-server-4657256/" target="_blank" rel="noopener noreferrer">摄影：Brett Sayles · Pexels</a></footer></main>
 <script>const items=[{"region":"中国","date":"11月25日 · 科技日亮相","category":"机器人 / 硬件","name":"XPENG IRON","short":"IRON","image":"/assets/2026-11-26-iron.jpeg","imageSource":"https://s-cdn.xpeng.com/commoncms/prod/2026-11-25/e7216a7c6b984ee9aa8486245413ea97.jpeg","alt":"XPENG IRON 官方发布视觉或报道配图","source":"https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174","desc":"小鹏展示新一代通用人形机器人 IRON 与图灵物理 AI 架构 VLA 3.0，连接认知、实时决策和物理执行。","why":"将门店导览作为早期落地场景，关注自主导航、连续工作、异常接管与现场维护。","who":"具身智能研发、机器人产品团队","heat":"11 月 25 日官方发布，计划 2027 年第一季度门店训练、第二季度正式公开发布。","cost":"尚未公布零售价格。","try":"观察真实门店任务完成率及安全边界，不将舞台演示等同量产能力。","url":"https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174"},{"region":"中国","date":"11月24日 · 新品发布","category":"机器人 / 硬件","name":"Bambu Lab P3C","short":"P3C","image":"/assets/2026-11-26-p3c.jpg","imageSource":"https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/size/w1200/2026/11/P3C-001.jpg","alt":"Bambu Lab P3C 官方发布视觉或报道配图","source":"https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/","desc":"拓竹推出 P3C 多材料 3D 打印机，采用 7 槽 Swaptek 换工具系统，预装 5 个 PrintTool，另有 2 个扩展槽。","why":"换工具减少不同材料切换时的清料需求，比较材料浪费、换料耗时、维护成本与打印成功率。","who":"创客、工业设计师、硬件原型团队","heat":"11 月 24 日发布并开始销售。","cost":"各地区售价及套装以官方商城为准。","try":"从多色样件和可溶支撑件两个场景比较整件打印时间与材料消耗。","url":"https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/"},{"region":"美国","date":"11月24日 · 众筹启动","category":"智能生活","name":"Genspark SecondBrain VoicePad","short":"VOICEPAD","image":"/assets/2026-11-26-voicepad.jpg","imageSource":"https://img.ithome.com/newsuploadfiles/2026/11/5f48acdc-3352-4510-9c31-ccaa0f836586.jpg","alt":"Genspark SecondBrain VoicePad 官方发布视觉或报道配图","source":"https://www.prnewswire.com/news-releases/genspark-launches-secondbrain-voicepad-the-fully-customizable-ai-gadget-302949151.html","desc":"Genspark 推出桌面 AI 输入设备 VoicePad，提供 5 个可配置按键与双麦克风，用于语音输入、会议记录和应用快捷操作。","why":"实体按键把高频 AI 工作流变成肌肉记忆；需要验证误触、唤醒延迟及麦克风权限。","who":"办公用户、效率工具与桌面硬件团队","heat":"11 月 24 日启动 Kickstarter 众筹；非现货。","cost":"众筹价格与交付以项目页面为准。","try":"评估在现有键盘与软件快捷键之外，独立硬件能减少多少步骤。","url":"https://www.prnewswire.com/news-releases/genspark-launches-secondbrain-voicepad-the-fully-customizable-ai-gadget-302949151.html"},{"region":"欧洲","date":"11月25日 · 模型更新","category":"AI / Agent","name":"JetBrains Mellum2.1 Instruct","short":"MELLUM","image":"/assets/2026-11-26-mellum.png","imageSource":"https://blog.jetbrains.com/wp-content/uploads/2026/11/mellum2.1-instruct-cover-2560x1440-jetbrains-nvidia-1.png","alt":"JetBrains Mellum2.1 Instruct 官方发布视觉或报道配图","source":"https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/","desc":"JetBrains 发布面向编码 Agent 的 Mellum2.1 Instruct，侧重更快的直接回答及更低 token 消耗。","why":"用轻量模型处理常规子任务，将高难推理交给更强模型，在时延、成本和正确率之间建立路由策略。","who":"开发者、IDE 与 AI 编程产品团队","heat":"11 月 25 日官方博客发布。","cost":"模型许可与部署要求见官方模型说明。","try":"用固定代码修复任务对比输出 token、耗时和测试通过率。","url":"https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/"},{"region":"日本","date":"11月25日 · 原型展示公告","category":"机器人 / 硬件","name":"KIOXIA XL-FLASH Gen 3","short":"XL-FLASH","image":"/assets/2026-11-26-xlflash.jpg","imageSource":"https://www.kioxia.com/content/dam/kioxia/shared/business/news/2026/img/20261125-1.jpg","alt":"KIOXIA XL-FLASH Gen 3 官方发布视觉或报道配图","source":"https://www.kioxia.com/en-jp/business/news/2026/20261125-1.html","desc":"铠侠宣布在 11 月 26 日东京 KIOXIA Forum 展示第三代低延迟高性能闪存原型，面向 AI 应用。","why":"探索介于 DRAM 与传统存储之间的新层级；重点关注随机读延迟、耐久性和系统集成成本。","who":"AI 基础设施、存储及硬件架构团队","heat":"11 月 25 日公告，11 月 26 日计划展示原型。","cost":"非正式零售产品，价格未公布。","try":"关注后续样品规格与实际 AI 推理工作负载验证。","url":"https://www.kioxia.com/en-jp/business/news/2026/20261125-1.html"},{"region":"中国","date":"11月25日 · 技术发布","category":"AI / Agent","name":"NIO NWM 3.0 / NOMI 4.0","short":"NWM 3.0","image":"/assets/2026-11-26-nwm.jpg","imageSource":"https://cdn-udp-public.eu.nio.com/www-nio/admin-file-upload/0/2026-11-25/cb13a2/nio-in.jpg","alt":"NIO NWM 3.0 / NOMI 4.0 官方发布视觉或报道配图","source":"https://www.nio.com/news/20261125001","desc":"蔚来创新科技日发布世界模型 NWM 3.0 与全场景情感智能 NOMI Intelligence 4.0，并公布后续推送计划。","why":"车载智能应从单项功能升级转向跨场景体验，关注控制时延、驾驶安全与座舱任务连续性。","who":"智能汽车、车载 AI 与交互产品团队","heat":"11 月 25 日发布；推送按官方计划进行。","cost":"适配车型与实际推送条件以官方为准。","try":"观察复杂路况表现与语音助手的实际任务完成率。","url":"https://www.nio.com/news/20261125001"}];const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));document.getElementById("products").innerHTML=items.map((x,i)=>'<article class="panel product"><div class="visual '+(x.image?'':'image-failed')+'">'+(x.image?'<img src="'+esc(x.image)+'" alt="'+esc(x.alt)+'" loading="eager" decoding="async" onerror="this.hidden=true;this.parentElement.classList.add(&quot;image-failed&quot;)">':'')+'<span class="visual-fallback"><strong>'+esc(x.short||x.name)+'</strong></span></div><div class="body"><div class="meta"><span class="kind">'+esc(x.region)+' · '+esc(x.category)+'</span><span>'+esc(x.date)+'</span></div><h3>'+String(i+1).padStart(2,"0")+' · '+esc(x.name)+'</h3><p class="desc">'+esc(x.desc)+'</p><div class="why"><b>为什么值得关注</b><p>'+esc(x.why)+'</p></div><div class="facts"><div><small>适合人群</small><strong>'+esc(x.who)+'</strong></div><div><small>发布证据</small><strong>'+esc(x.heat)+'</strong></div><div><small>Windows / 费用</small><strong>'+esc(x.cost)+'</strong></div><div><small>体验建议</small><strong>'+esc(x.try)+'</strong></div></div><a class="source" href="'+esc(x.url)+'" target="_blank" rel="noopener">原始来源 ↗</a></div></article>').join("");const dateEl=document.getElementById("date"),timeEl=document.getElementById("time");const df=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",year:"numeric",month:"long",day:"numeric",weekday:"long"});const tf=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"});function tick(){const d=new Date();/* Clock updates are handled by the independent date/time module below. */}tick();const btn=document.getElementById("theme");if(localStorage.getItem("radar-theme")==="light")document.body.classList.add("light");function setBtn(){btn.textContent=document.body.classList.contains("light")?"☾ 深色模式":"☼ 浅色模式"}setBtn();btn.addEventListener("click",()=>{document.body.classList.toggle("light");localStorage.setItem("radar-theme",document.body.classList.contains("light")?"light":"dark");setBtn()});</script><script>
 (function(){
   function updateRadarClock(){

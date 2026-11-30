@@ -1,0 +1,105 @@
+#archive[data-archive-layout] {
+  --archive-surface: rgba(18, 27, 40, .92);
+  --archive-surface-hover: #1c2b3e;
+  --archive-border: rgba(176, 205, 237, .22);
+  --archive-date-color: #accdf0;
+  --archive-title-color: #f1f5fa;
+  --archive-meta-color: #b6c5d6;
+  --archive-focus: #9ac9fb;
+}
+
+body.light #archive[data-archive-layout] {
+  --archive-surface: rgba(249, 252, 255, .96);
+  --archive-surface-hover: #eaf3fc;
+  --archive-border: rgba(47, 86, 124, .25);
+  --archive-date-color: #285984;
+  --archive-title-color: #193047;
+  --archive-meta-color: #4c6075;
+  --archive-focus: #386b9d;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  align-items: stretch;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+  gap: 5px;
+  min-width: 0;
+  min-height: 0;
+  padding: 14px 17px !important;
+  border: 1px solid var(--archive-border) !important;
+  border-radius: 10px !important;
+  background: var(--archive-surface) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item:hover {
+  border-color: var(--archive-focus) !important;
+  background: var(--archive-surface-hover) !important;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item:focus-visible {
+  outline: 2px solid var(--archive-focus);
+  outline-offset: 2px;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > .archive-date {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin: 0;
+  color: var(--archive-date-color) !important;
+  font-size: 13px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+
+#archive[data-archive-layout] .archive-date .archive-status {
+  color: var(--archive-meta-color);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > strong {
+  margin: 0;
+  color: var(--archive-title-color) !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
+  margin: 0;
+  color: var(--archive-meta-color) !important;
+  font-size: 13px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 980px) {
+  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 590px) {
+  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 9px !important;
+  }
+
+  html :is(#home, body) #archive[data-archive-layout] .archive-item {
+    padding: 12px 14px !important;
+  }
+}

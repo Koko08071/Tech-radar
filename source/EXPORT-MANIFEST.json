@@ -1,5 +1,5 @@
 {
-  "deployment": "dpl_Hp1o6KQHSUW2f9D4jLXssHXDXmqP",
+  "deployment": "dpl_Ca7CzftGMvWPUnyvJA3TxKLLUhcR",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
@@ -10,12 +10,12 @@
     "image_sources": "/assets/2026-11-30/sources.json",
     "background_sources": "/assets/daily-motion/sources.json"
   },
-  "verification": "Public homepage and 39 resources matched the local release byte for byte. Chromium verified all six product images and their same-source backdrops, desktop/tablet/mobile layout, theme switching, archive navigation and refresh to the latest homepage.",
+  "verification": "The public homepage and 41 published files matched the local release. Chromium verified all six product images, two original visual references in the academy, keyboard-focusable archive cards, 3/2/1 archive columns on desktop/tablet/mobile, the theme switch and navigation back to the current homepage on refresh.",
   "verified_public_files": [
     {
       "path": "index.html",
-      "bytes": 230208,
-      "sha256": "ff2d1e808e7a831d08ab62547c853664e367c9e2849620e8a3f42146446db77c"
+      "bytes": 237730,
+      "sha256": "cc435ae7969979924a65df436fae5494f425371b50ebeb5f4fd1d4d96687e7c9"
     },
     {
       "path": "daily-background.js",
@@ -24,8 +24,8 @@
     },
     {
       "path": "assets/2026-11-30/sources.json",
-      "bytes": 1963,
-      "sha256": "29077b12aea72ebab070e0ee03092757a5f3edf44278dc4111278a6d7c817f9a"
+      "bytes": 2790,
+      "sha256": "a0ca209e9f0be272e4d02e26e8c1ef733b797d2bbd311a91fc21a8990c5d7366"
     },
     {
       "path": "assets/daily-motion/sources.json",
@@ -34,68 +34,68 @@
     },
     {
       "path": "archive/2026-11-17.html",
-      "bytes": 99304,
-      "sha256": "3089d5699aa60c7cdfd41931561a7668beaebc8aa2970e935f7c18284be30f91"
+      "bytes": 102369,
+      "sha256": "a4302fbe4db585f6c3762f9589d1de4a6509b3426a8e4d87693338e778692777"
     },
     {
       "path": "archive/2026-11-18.html",
-      "bytes": 99158,
-      "sha256": "183632c25258adb57f070b5d23037768d1607b26b3a59a4f6f6e994d6836b72c"
+      "bytes": 102223,
+      "sha256": "59be954cd78eab05099203fd32a4f927cde444ee9a42dd5bc0be2acd144193c3"
     },
     {
       "path": "archive/2026-11-19.html",
-      "bytes": 40387,
-      "sha256": "1d296b02ea8245d3de2c87612da617db60a3db9e41af7ff2af86759a6d471ec0"
+      "bytes": 43524,
+      "sha256": "37e3e6e4e801d57095352f0bd48f57b68b4859190b4658571ca9e77462c2b466"
     },
     {
       "path": "archive/2026-11-20.html",
-      "bytes": 99981,
-      "sha256": "ffaca2d5cd7cd4900eaaa7a458a2f61586a3eb13fea97e77632b5fafd6f320c7"
+      "bytes": 103186,
+      "sha256": "1c3a8f8f6f7cec9bb9066e9187404699481a0cd811b71215f65d6f7d521d445f"
     },
     {
       "path": "archive/2026-11-21.html",
-      "bytes": 128786,
-      "sha256": "856ff00ada99e0774d640619697286fc5ccb24b116872e3e8796e80a6383c668"
+      "bytes": 132059,
+      "sha256": "459272415604abb780222a40296d92a48cffde9370b5396310daaf665e5f3d32"
     },
     {
       "path": "archive/2026-11-22.html",
-      "bytes": 138269,
-      "sha256": "5baf0b5c025bbacd30d20a8d6cf0ee25fc7fd972dc6ca7380b6ccd7785428635"
+      "bytes": 141610,
+      "sha256": "3e0bcbca99a0f80c39fe29c7c19b8ea372b29fb0618a982b5769e4b4a355adbc"
     },
     {
       "path": "archive/2026-11-23.html",
-      "bytes": 140412,
-      "sha256": "d8d24786674fd2fd4d63c7a20a92dcc83e13cf97f4f9630163885d7fa8ecb0c8"
+      "bytes": 143821,
+      "sha256": "b9eccb6937790b9a23dd5e6a5a8a6cb3c8c21ad3293ee1b6805452c8e276fc7f"
     },
     {
       "path": "archive/2026-11-24.html",
-      "bytes": 177026,
-      "sha256": "9af3c6a85418e7b0141fb39e7062ec0a6df880f6cde0c665205c09ae5f601231"
+      "bytes": 180524,
+      "sha256": "ac41758bc94aa009c8f113b02f3735e4fae1cf97976ac9d6ae0de52fa1f096e1"
     },
     {
       "path": "archive/2026-11-25.html",
-      "bytes": 179191,
-      "sha256": "6380e7ffc01ca59c45d904d9a92ffff2ad3c5e29aeec36f6142b105f35d1746e"
+      "bytes": 182778,
+      "sha256": "dca5b1bcdb608a79c8611f4588beddd374abe30e7b3388a40aca8f924beeaf71"
     },
     {
       "path": "archive/2026-11-26.html",
-      "bytes": 186663,
-      "sha256": "c151e94a0f7bd9ac82442fd621a99e86def936844fcddcdfa8fcb1c31d012a4c"
+      "bytes": 190339,
+      "sha256": "83b82be60f46d942780f24d51a98d3333ddbbee896aa1591a4c602521f501644"
     },
     {
       "path": "archive/2026-11-27.html",
-      "bytes": 239892,
-      "sha256": "40c09147d558c1d22044eac2bee9b2066ce36cd19d02f240acc3021c413f405f"
+      "bytes": 243636,
+      "sha256": "3c42325f83b9bcd0885ba87194a36ed60881676887f8c2ce6289debe12aaa9b7"
     },
     {
       "path": "archive/2026-11-28.html",
-      "bytes": 229324,
-      "sha256": "623b1851fc06a26700cc13258370d4887978a6e07848a92cb979002a8b028c60"
+      "bytes": 233157,
+      "sha256": "77feb364439595710928b47dc3d7a645dbb726e94bb91b4f18cc7f268ec20732"
     },
     {
       "path": "archive/2026-11-29.html",
-      "bytes": 231132,
-      "sha256": "604073c04e8880ba5dad992b1d87682dc45c9cca6c14c73959bf6666394695b6"
+      "bytes": 235054,
+      "sha256": "78eb88fec38dc2303e759a424622373d6e27783042fce35fc2917cce6b6cb839"
     },
     {
       "path": "assets/daily-motion/antarctic-sea-ice.jpg",
@@ -168,14 +168,9 @@
       "sha256": "74706989f139eccc4f03c905ba9aa271a5bd88300389b5b2f4703d17dfe2d561"
     },
     {
-      "path": "assets/2026-11-30/aoc.webp",
-      "bytes": 45454,
-      "sha256": "6b347e13a577a475f681bf70a3bd5fd5f0cc3f78c83533e83554f7e7f1d62a6b"
-    },
-    {
-      "path": "assets/2026-11-30/b5.webp",
-      "bytes": 24746,
-      "sha256": "5e42d98d15ea84e2445e67d71b47ec312bc691e8d673d47dfbb3faf3550c3b7b"
+      "path": "assets/2026-11-30/chatterfly.webp",
+      "bytes": 48692,
+      "sha256": "86e83dd60925cbd096dac8fda80d0e269bb6aec050466d68161a875c60cdd4ba"
     },
     {
       "path": "assets/2026-11-30/contrast.jpg",
@@ -183,14 +178,19 @@
       "sha256": "43a1eeac7aefb2da156aae53c63942b0f4e1048fb5c571e2f5f875dcfdd2c13f"
     },
     {
-      "path": "assets/2026-11-30/fcnt.webp",
-      "bytes": 16832,
-      "sha256": "9991839324dd1a7dbd2aa527333a445200c01470a1343d2edfd2cf1ff0422310"
+      "path": "assets/2026-11-30/gmail-undo-send.webp",
+      "bytes": 6602,
+      "sha256": "8a928e9a1e4bf2f0c625c067dc636268789d22012a28377cc15bf611dca99649"
     },
     {
-      "path": "assets/2026-11-30/g34.webp",
-      "bytes": 108580,
-      "sha256": "f68902ed3266d14a1b333e0646f83c4aee6c90202287e679daf6e8f1916cdfaf"
+      "path": "assets/2026-11-30/keychron.webp",
+      "bytes": 11018,
+      "sha256": "6ad77373c6797b61f2f94c9a3cfd0b0bfc5fc395eb49d57e33003e60251ee556"
+    },
+    {
+      "path": "assets/2026-11-30/led.webp",
+      "bytes": 42340,
+      "sha256": "cb9e1b80b502190d85f1003bfa9ed7a164d23381bfce0a48b3d45ad2eb2ea7c3"
     },
     {
       "path": "assets/2026-11-30/mijia.webp",
@@ -198,14 +198,24 @@
       "sha256": "ce38419a40af45fea986cdc3b3a7d27869ebe7dd355b8e0c6d776794817276b1"
     },
     {
-      "path": "assets/2026-11-30/pulsar.webp",
-      "bytes": 23954,
-      "sha256": "f139db5b6140c4baef055453a0ae98ade103b9f8b320f8c2b73dd237c65377a7"
+      "path": "assets/2026-11-30/pico.webp",
+      "bytes": 263404,
+      "sha256": "aa2fb7a6fcc635159d943bbed179fa317673e4bcc6ea7b1aa02bf51ace38ce95"
+    },
+    {
+      "path": "assets/2026-11-30/system-status-feedback.webp",
+      "bytes": 69110,
+      "sha256": "d01249dfbbc482418d83cf02fdf5d63e3d900fd9b81011c09d8cb4198f80b06b"
     },
     {
       "path": "assets/2026-11-30/testufo.jpg",
       "bytes": 195653,
       "sha256": "a61c6857949db3814627933e370fe880dfdf2f4488c548ea855ff6da3e940a73"
+    },
+    {
+      "path": "assets/2026-11-30/walker.webp",
+      "bytes": 98236,
+      "sha256": "977ef7c4079f7f1c3e5522b3ee27cffdc77705d18f48094ada4d367a7e855688"
     }
   ]
 }
