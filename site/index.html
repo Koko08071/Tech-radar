@@ -301,7 +301,7 @@ body.light #academy .fogg-diagram figcaption a{color:#336a9c}
  #academy .fogg-diagram{padding:18px 20px 14px}
  #academy .fogg-guide-item p{font-size:14px}
 }
-@media(max-width:760px){
+@media(max-width:768px){
  #academy .fogg-intro{flex-direction:column;gap:7px;margin-bottom:22px}
  #academy .fogg-formula{align-items:flex-start;font-size:19px;padding-top:0}
  #academy .fogg-formula small{font-size:9.5px}
@@ -1308,6 +1308,14 @@ html body #home #radar #products .product .body p{margin:8px 0!important;line-he
   html body header.top .nav nav.links { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
   html body header.top .nav nav.links > a[lang="zh-CN"] { min-width:min-content !important; padding-inline:2px !important; font-size:clamp(10px,2.8vw,13px) !important; white-space:normal !important; text-align:center; text-wrap:balance; }
 }
+
+/* Final editorial overrides: compact, neutral, and mobile-safe */
+.metric{border:0!important;border-left:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important}
+.metric+.metric{border-left:0!important}
+.lf-ecosystem-row{flex-wrap:nowrap!important;overflow-x:auto!important;justify-content:flex-start!important;scrollbar-width:none;overscroll-behavior-x:contain}
+.lf-ecosystem-row::-webkit-scrollbar{display:none}
+.lf-pill{background:rgba(255,255,255,.035)!important;border:1px solid rgba(185,204,230,.13)!important;box-shadow:none!important;border-radius:999px!important;color:var(--ink)!important}
+.lf-pill:hover{background:rgba(255,255,255,.075)!important;box-shadow:none!important;transform:none!important}
 </style>
 </head><body><div class="scene"><div class="radar-bg-fallback" aria-hidden="true"></div><video id="radar-background-video" class="radar-bg-video" muted loop playsinline preload="none" aria-hidden="true" poster="/assets/2026-11-27-background-robotics.jpg"></video></div><header class="top"><div class="wrap nav"><a class="brand" href="#home" aria-label="科技新品雷达 · 返回首页" title="返回首页"><b aria-hidden="true">✧</b></a><nav class="links"><a href="#try" lang="zh-CN">工具实验室</a><a href="#radar" lang="zh-CN">前沿雷达</a><a href="#insight" lang="zh-CN">科技洞察</a><a href="#academy" lang="zh-CN">产品研习</a><a href="#archive" lang="zh-CN">往期档案</a></nav><div class="radar-nav-controls"><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.12.01 · 周二</span><time id="time">12:09:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
 <div aria-label="中国农历及国家节假日" class="china-calendar" hidden="" id="china-calendar" role="dialog">
