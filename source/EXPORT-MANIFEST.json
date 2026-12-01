@@ -1,5 +1,5 @@
 {
-  "deployment": "dpl_HD9R1Jq1jasLhDHVmMFsQSAMefEm",
+  "deployment": "dpl_8d3Ai8ziSWE6Gjf8NXqbvGz9pRhf",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
@@ -30,8 +30,7 @@
     "editorial_diagrams_http": 200,
     "background_source": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/",
     "limitations": [
-      "Deployed HTML and CSS/JS checked; actual browser visual and DOM rendering not independently verified.",
-      "Individual media URLs not rechecked in this release.",
+      "Production HTML and generated logo cache manifest checked; browser visual rendering and every individual logo appearance not independently verified.",
       "Prior output inventory retained as restoration input, not a new deployment output inventory.",
       "README GIF refresh not yet verified."
     ],
@@ -52,7 +51,67 @@
     "decoded_frame_reveal": true,
     "early_theme_restore": true,
     "text_only_case_single_column": true,
-    "compact_source_link_row": true
+    "compact_source_link_row": true,
+    "real_brand_logo_sources": [
+      {
+        "brand": "mistral",
+        "asset": "https://avatars.githubusercontent.com/u/132372032?s=200&v=4",
+        "source": "https://github.com/mistralai",
+        "format": "png",
+        "cached": true
+      },
+      {
+        "brand": "ibm-granite",
+        "asset": "https://avatars.githubusercontent.com/u/167822367?s=200&v=4",
+        "source": "https://github.com/ibm-granite",
+        "format": "png",
+        "cached": true
+      },
+      {
+        "brand": "aws",
+        "asset": "https://avatars.githubusercontent.com/u/2232217?s=200&v=4",
+        "source": "https://github.com/aws",
+        "format": "png",
+        "cached": true
+      },
+      {
+        "brand": "seed",
+        "asset": "https://avatars.githubusercontent.com/u/202897071?s=200&v=4",
+        "source": "https://github.com/ByteDance-Seed",
+        "format": "png",
+        "cached": true
+      },
+      {
+        "brand": "qwen",
+        "asset": "https://avatars.githubusercontent.com/u/141221163?s=200&v=4",
+        "source": "https://github.com/QwenLM",
+        "format": "png",
+        "cached": true
+      },
+      {
+        "brand": "xiaomi",
+        "asset": "https://www.mi.com/favicon.ico",
+        "source": "https://www.mi.com/",
+        "format": "ico",
+        "cached": true
+      },
+      {
+        "brand": "svgomg",
+        "asset": "https://jakearchibald.github.io/svgomg/imgs/icon.png",
+        "source": "https://github.com/jakearchibald/svgomg/blob/main/gulpfile.js",
+        "format": "png",
+        "cached": true
+      },
+      {
+        "brand": "d2",
+        "asset": "https://play.d2lang.com/assets/icons/d2-logo.svg",
+        "source": "https://play.d2lang.com/",
+        "format": "svg",
+        "cached": true
+      }
+    ],
+    "brand_logo_count": 8,
+    "old_letter_placeholders": 0
   },
   "deployment_files": [
     {
@@ -477,7 +536,7 @@
     },
     {
       "path": "src/section-titles.js",
-      "uid": "4b0a44357dd6bd6de685a317840f9e8b3a519d71"
+      "uid": "14a25147df4af8a304432c23f4c0c7ae0a62ec4d"
     },
     {
       "path": "src/src/daily-background.js",
@@ -485,7 +544,7 @@
     },
     {
       "path": "src/src/index.html",
-      "uid": "008cbd421489ffd4243c6cc1967f1946538671f5"
+      "uid": "cc34626db089554c07089551418c5d7b171a9f3d"
     },
     {
       "path": "src/ui-refresh-build.js",
