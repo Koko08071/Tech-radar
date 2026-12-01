@@ -1532,6 +1532,63 @@ html body #home .lf-ecosystem a.lf-pill .radar-brand-logo{display:block!importan
 html body #home .lf-ecosystem a.lf-pill .radar-brand-logo[data-logo="seed"]{width:48px!important;height:24px!important}
 html body #home .lf-ecosystem a.lf-pill .radar-brand-logo[hidden]{display:none!important}
 </style>
+<style id="radar-clock-distinct-v1">
+/* Treat the live date/time as a utility control, not another section label. */
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock{
+  box-sizing:border-box!important;height:38px!important;min-height:38px!important;
+  padding:0 11px!important;gap:9px!important;
+  border:1px solid rgba(105,178,248,.38)!important;border-radius:11px!important;
+  background:linear-gradient(135deg,rgba(25,54,83,.91),rgba(9,24,43,.92))!important;
+  box-shadow:inset 0 1px 0 rgba(225,241,255,.11),0 4px 14px rgba(0,0,0,.16)!important;
+  color:#eaf4ff!important;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .clock-date{
+  display:inline-flex!important;align-items:center!important;
+  font-size:10px!important;font-weight:600!important;line-height:1!important;
+  letter-spacing:.025em!important;color:#a9c3df!important;white-space:nowrap!important;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time{
+  display:inline-flex!important;align-items:center!important;
+  width:auto!important;min-width:0!important;max-width:none!important;flex:0 0 auto!important;
+  padding-left:10px!important;border-left:1px solid rgba(150,190,230,.27)!important;
+  font-size:13px!important;font-weight:750!important;line-height:1!important;
+  letter-spacing:.015em!important;font-variant-numeric:tabular-nums!important;
+  color:#f3f8ff!important;text-shadow:none!important;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time::before{
+  content:'•';display:inline-block;margin-right:6px;color:#7dc8ff;font-size:12px;line-height:1;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .cal-caret{
+  margin-left:1px!important;color:#8ebbe9!important;opacity:.9!important;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock:hover{
+  border-color:rgba(125,195,255,.65)!important;
+  background:linear-gradient(135deg,rgba(31,66,101,.96),rgba(11,30,53,.96))!important;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock:focus-visible{
+  outline:2px solid rgba(125,195,255,.8)!important;outline-offset:2px!important;
+}
+html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock{
+  border-color:rgba(74,139,207,.30)!important;
+  background:linear-gradient(135deg,rgba(246,251,255,.98),rgba(222,238,253,.96))!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 3px 12px rgba(39,83,130,.10)!important;
+  color:#193d61!important;
+}
+html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .clock-date{color:#5c7693!important}
+html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time{
+  color:#193d61!important;border-left-color:rgba(74,139,207,.25)!important;
+}
+html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time::before{color:#398bd3!important}
+html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .cal-caret{color:#527da8!important}
+@media(max-width:768px){
+  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock{
+    height:34px!important;min-height:34px!important;padding:0 8px!important;gap:7px!important;
+  }
+  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .clock-date{font-size:9px!important}
+  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time{font-size:12px!important;padding-left:7px!important}
+  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time::before{font-size:10px!important;margin-right:4px!important}
+}
+</style>
 </head><body><script id="radar-first-paint">(()=>{try{if(localStorage.getItem("radar-theme")==="light")document.body.classList.add("light");}catch(_){}const check=img=>{if(!(img instanceof HTMLImageElement)||!img.closest("#academy .lesson-evidence"))return;if(!img.getAttribute("src")||(img.complete&&!img.naturalWidth))img.setAttribute("data-radar-media-failed","");const fig=img.closest(".lesson-evidence"),pair=fig.closest(".lesson-pair");if(pair&&!fig.querySelector('img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe'))pair.setAttribute("data-radar-no-media","");};document.addEventListener("error",e=>{if(e.target instanceof HTMLImageElement){e.target.setAttribute("data-radar-media-failed","");check(e.target)}},true);document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll("#academy .lesson-evidence img").forEach(check));})();</script><div class="scene radar-stable-scene"><div class="radar-bg-fallback" aria-hidden="true"></div><video id="radar-background-video" class="radar-bg-video" muted loop playsinline preload="none" aria-hidden="true" poster="/assets/2026-11-27-background-robotics.jpg"></video></div><header class="top"><div class="wrap nav"><a class="brand" href="#home" aria-label="科技新品雷达 · 返回首页" title="返回首页"><b aria-hidden="true">✧</b></a><nav class="links"><a href="#try" lang="en">Tool Directory</a><a href="#radar" lang="en">Innovation Briefs</a><a href="#insight" lang="en">Technology Analysis</a><a href="#academy" lang="en">Product Frameworks</a><a href="#archive" lang="en">Edition Archive</a></nav><div class="radar-nav-controls"><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.12.01 · 周二</span><time id="time">12:09:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
 <div aria-label="中国农历及国家节假日" class="china-calendar" hidden="" id="china-calendar" role="dialog">
 <div class="cal-top"><button aria-label="关闭日历" class="cal-close" id="cal-close" type="button">×</button></div>
