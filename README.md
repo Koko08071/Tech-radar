@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.11.30
+## 最新刊期 · 2026.12.01
 
-- 无电池发光支付卡（11 月 26 日方案发布 · 30 日报道）。卡片靠近非接触终端时，从 NFC 射频场取电并点亮卡内 LED。
-- 腾讯 Chatterfly（11 月 30 日正式发布）。把语音输入、实时翻译和 AI 指令放进统一的语音入口。
-- 优必选 Walker S3（11 月 29 日发布）。手臂与末端执行器做成可快拆快换的模块。
-- pico6502（11 月 30 日报道 · 已上架）。升级板插入原有 6502 的 DIP-40 插座。
-- Keychron G6HE（11 月 30 日 20:00 计划开售）。同一颗微动结合光学直判与磁感行程追踪，提供 12 档触发点设置和 11 档快速触发调节。
-- 米家卷帘伴侣（11 月 30 日报道 · 众筹）。电机直接驱动原有卷帘的珠链。
+- Mistral Clipstral：多模态向量检索模型。
+- IBM Granite Docling V2：文档理解模型。
+- AWS Quick Docs / Sheets / Slides：面向人与智能体协作的办公工具。
+- 字节跳动 Seed Audio 1.5：音频创作模型。
+- 阿里 Qwen-Audio-3.1-Live：全双工实时语音模型。
+- 米家冰箱巨能装 Pro 508L 系列：预售产品。
 
-Tool Directory 收录 WebAIM Contrast Checker 和 TestUFO。Product Frameworks 以 Gmail 的发送反馈和限时撤销说明系统状态可见性。
+工具实验室：SVGOMG、D2 Playground。产品研习：希克定律与 Google 搜索首页。
 
 首页固定复用 11 月 27 日的工业机器人背景视频（Freek Wolsink / Pexels），不再按日期轮换；启用减少动态效果或节省流量时显示同源静态封面。历史归档保留各自刊期背景。
 
@@ -45,7 +45,7 @@ Tool Directory 收录 WebAIM Contrast Checker 和 TestUFO。Product Frameworks �
 - 全屏真实科技主题动态背景、金属质感 TECH RADAR 标题、极简数字信息条与横向滚动科技生态标签。
 - 深色与浅色两套独立主题，太阳/月亮图标切换，支持响应式布局。
 - 导航左侧仅保留返回首页的品牌图标，五个栏目居中，日期和主题采用轻量图标控件，当前栏目随滚动高亮；首页统计数字不补前导零。
-- Tool Directory、Innovation Briefs、Technology Analysis、Product Frameworks、Edition Archive 五个栏目。
+- 工具实验室、前沿雷达、科技洞察、产品研习、往期档案五个栏目。
 - 历史日报按日期归档，日历可跳转历史刊期。
 - 首页不展示额外副标题，突出刊期和主标题。
 
@@ -61,14 +61,14 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html             # 2026-11-30 首页快照
-│   ├── archive/               # 11 月 17–29 日历史日报
+│   ├── index.html             # 2026-12-01 首页快照
+│   ├── archive/               # 11 月 17–30 日历史日报
 │   ├── calendar-lunar.js
 │   └── *.css / *.js
 ├── source/
-│   ├── nov30-final.html       # 当期生产页面源码
-│   ├── nov30-final-build.js   # 当期构建入口
-│   ├── daily-background.js    # 每日视频轮换与归档选片
+│   ├── dec01-final.html       # 当期生产页面源码
+│   ├── dec01-final-build.js   # 当期构建入口
+│   ├── daily-background.js    # 固定11月27日背景视频
 │   ├── EXPORT-MANIFEST.json   # 当前 production deployment 核验清单
 │   ├── vercel.json
 │   └── 历史刊期及构建脚本
@@ -100,7 +100,7 @@ python -m http.server 8000 --directory site
 
 ## 源码恢复说明
 
-当前生产部署核验清单保存在 `source/EXPORT-MANIFEST.json`。历史恢复过程中有两个旧文件未纳入公开源码：`issue23-images.js` 需要进一步检查，`fogg-zh-annotated.webp` 需要核实素材再分发许可。11 月 30 日刊期已部署至正式域名，并核验了首页、13 期归档、产品配图和背景视频；后续继续保留原始来源与许可记录。
+当前生产部署核验清单保存在 `source/EXPORT-MANIFEST.json`。历史恢复过程中有两个旧文件未纳入公开源码：`issue23-images.js` 需要进一步检查，`fogg-zh-annotated.webp` 需要核实素材再分发许可。12 月 1 日刊期已部署至正式域名，并通过 Vercel 授权接口核验首页、11 月 30 日归档、固定背景媒体与当日理论图。详细核验范围和未完成项目见部署清单。
 
 ## 图片与版权
 
