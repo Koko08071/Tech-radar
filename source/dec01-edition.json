@@ -1,0 +1,141 @@
+{
+  "issue": "2026-12-01",
+  "items": [
+    {
+      "slug": "clipstral",
+      "name": "Mistral Clipstral",
+      "short": "Clipstral",
+      "region": "海外",
+      "category": "AI · 多模态检索",
+      "date": "11 月 30 日 · 开放权重发布",
+      "desc": "约 1.2B 参数的多模态嵌入模型，将图片、视频和多语言文字映射到共享向量空间，支持跨媒介检索和零样本分类。",
+      "cost": "Apache 2.0 开放权重",
+      "why": "同一个检索入口覆盖多类素材，不必为每一种输入建立独立的搜索流程。",
+      "who": "AI 应用与搜索产品团队",
+      "try": "用同一组文本查询分别检索图片和视频，检查召回结果。",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "match": "clipstral|multimodal|retrieval|embedding",
+      "credit": "Mistral 官方模型图"
+    },
+    {
+      "slug": "awsquick",
+      "name": "AWS Quick Docs / Sheets / Slides",
+      "short": "AWS Quick",
+      "region": "海外",
+      "category": "AI / Agent · 办公软件",
+      "date": "11 月 30 日 · 公布，尚未全面开放",
+      "desc": "三种面向人与 Agent 共同编辑的云端办公工具，支持连接企业数据。Docs 预计 12 月预览；Sheets 和 Slides 预计 2027 年 1 月预览。",
+      "cost": "预览及费用以官方通知为准",
+      "why": "将 Agent 操作融入原有工作成果，重点是编辑权限、变更记录和人工确认。",
+      "who": "企业协作与 Agent 团队",
+      "try": "预览开放后检查 Agent 修改前后的可追溯性。",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "match": "quick.*(docs|sheets|slides)|docs|spreadsheet",
+      "credit": "Amazon 官方产品界面"
+    },
+    {
+      "slug": "applered",
+      "name": "Apple (RED) 特别产品系列",
+      "short": "Apple (RED)",
+      "region": "海外",
+      "category": "消费电子 · 特别版",
+      "date": "11 月 30 日 · 官方公布",
+      "desc": "Apple 公布 (RED) 特别系列，其中 Apple Watch Series 12 特别版提供 42 mm 和 46 mm 两种规格。属于既有产品的特别配色或刻字更新，不是新硬件世代。",
+      "cost": "各型号及地区价格以官方商店为准",
+      "why": "将公益合作与具体产品外观结合，仍保持核心产品功能一致。",
+      "who": "消费电子及品牌产品团队",
+      "try": "比较特别版与常规版的外观、规格和可购买地区。",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+      "match": "apple.*(watch|airpods|homepod|airtag)|product.*red",
+      "credit": "Apple 官方产品宣传图"
+    },
+    {
+      "slug": "ldtech",
+      "name": "LD Tech 仿生智能产品组",
+      "short": "LD Tech 仿生机器人",
+      "region": "中国",
+      "category": "机器人 / 硬件",
+      "date": "11 月 30 日 · 企业报道高交会展示",
+      "desc": "企业新闻稿介绍其仿生智能头部、全尺寸仿生人形机器人及智能接待机器人。属于展会展示，非已经面向消费者销售的产品。",
+      "cost": "未公开零售报价",
+      "why": "将人机交互从语音回答拓展到面部动作与接待场景。",
+      "who": "具身智能、人机交互团队",
+      "try": "在真实接待场景分别评估任务成功率与响应时间。",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411638/0/en/from-interaction-to-empathy-ld-tech-debuts-at-the-28th-chtf-opening-a-new-paradigm-for-human-machine-interaction-with-bionic-intelligence.html",
+      "match": "bionic|robot|LD Tech",
+      "credit": "LD Tech 企业新闻稿展品照片"
+    },
+    {
+      "slug": "kzzi",
+      "name": "珂芝 GT68HE 磁轴键盘",
+      "short": "Kzzi GT68HE",
+      "region": "中国",
+      "category": "消费电子 · 输入硬件",
+      "date": "11 月 30 日 · 公告 20:00 现货开售",
+      "desc": "全铝有线磁轴键盘，厂商宣传 0.001 mm 精度及双灯位设计，报道到手价 449 元。实际到货与精度测试需独立核验。",
+      "cost": "报道到手价 ¥449",
+      "why": "磁轴的可调触发点可适应不同输入习惯，但默认阈值与误触控制同样重要。",
+      "who": "游戏外设与输入交互团队",
+      "try": "在不同触发阈值下比较误触、漏触与完成时间。",
+      "url": "https://www.ithome.com/1/034/648.htm",
+      "match": "GT68HE|珂芝|磁轴|键盘",
+      "credit": "IT之家 · 产品报道配图"
+    },
+    {
+      "slug": "honormagic",
+      "name": "荣耀 MagicOS 12 月更新计划",
+      "short": "荣耀 MagicOS",
+      "region": "中国",
+      "category": "消费电子 · 系统更新",
+      "date": "11 月 30 日 · 更新内容公布",
+      "desc": "荣耀产品维护与升级渠道公布 12 月体验更新内容，包含丢失智能保护与远程锁定等功能。不同机型的推送范围及时间以官方公告为准。",
+      "cost": "系统更新，适用机型以官方说明为准",
+      "why": "将设备遗失时的保护措施作为系统体验，而不只依靠用户主动操作。",
+      "who": "手机系统与设备安全团队",
+      "try": "在支持的机型上核实远程锁定的入口、权限与状态反馈。",
+      "url": "https://www.ithome.com/1/034/647.htm",
+      "match": "MagicOS|荣耀|丢失|锁定",
+      "credit": "IT之家 · 荣耀更新说明图"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "svgomg",
+      "name": "SVGOMG",
+      "url": "https://jakearchibald.github.io/svgomg/",
+      "tag": "在线 SVG 优化",
+      "desc": "导入 SVG 图标，比较压缩前后体积及显示效果。",
+      "setup": "svg"
+    },
+    {
+      "slug": "trends",
+      "name": "Google Trends",
+      "url": "https://trends.google.com/trends/explore?q=robotics,AI%20agent",
+      "tag": "搜索热度对比",
+      "desc": "比较两个关键词随时间变化的相对搜索热度，不将指数误当销量。",
+      "setup": "trends"
+    }
+  ],
+  "insights": [
+    {
+      "title": "跨模态检索的评价不只看模型规模",
+      "desc": "文字、图片与视频共用检索空间后，应该分别测试跨媒介召回率、延迟和误匹配率。",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+      "title": "协作 Agent 的操作边界",
+      "desc": "当 Agent 直接编辑文件时，操作权限、历史版本和人工确认应成为核心交互。尚未开放预览的功能不能作为现有能力。",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    },
+    {
+      "title": "外设的标称精度不等于体验",
+      "desc": "磁轴标称分辨率之外，还需要测试触发一致性、误触率和默认配置是否适合多数用户。",
+      "url": "https://www.ithome.com/1/034/648.htm"
+    }
+  ],
+  "background": {
+    "url": "https://svs.gsfc.nasa.gov/vis/a030000/a030600/a030623/iss_red_camera_2015_1080p.mp4",
+    "source": "https://svs.gsfc.nasa.gov/30623/",
+    "credit": "NASA · 国际空间站 4K 摄像机真实影像"
+  }
+}
