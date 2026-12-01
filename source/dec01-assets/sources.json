@@ -1,0 +1,71 @@
+{
+  "issue": "2026-12-01",
+  "assets": [
+    {
+      "path": "granite-docling-v2-flow.svg",
+      "type": "editorial-redrawn-diagram",
+      "source": "IBM Research official release and technical report",
+      "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
+    },
+    {
+      "path": "aws-quick-workflow.svg",
+      "type": "editorial-redrawn-workflow",
+      "source": "AWS official announcement",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    },
+    {
+      "path": "seed-audio-1-5-flow.svg",
+      "type": "editorial-redrawn-workflow",
+      "source": "ByteDance Seed official release",
+      "url": "https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
+    },
+    {
+      "path": "qwen-audio-3-1-live-flow.svg",
+      "type": "editorial-redrawn-architecture",
+      "source": "QwenCloud official model documentation",
+      "url": "https://docs.qwencloud.com/models/qwen-audio-3-1-live"
+    },
+    {
+      "path": "hick-law-curve.svg",
+      "type": "editorial-theory-diagram",
+      "source": "Nielsen Norman Group and Interaction Design Foundation",
+      "url": "https://www.nngroup.com/videos/hicks-law-long-menus/"
+    },
+    {
+      "path": "/assets/2026-11-27-background-robotics.mp4",
+      "type": "fixed-background-video",
+      "source": "Freek Wolsink / Pexels",
+      "url": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/"
+    },
+    {
+      "path": "/assets/2026-11-27-background-robotics.jpg",
+      "type": "fixed-background-poster",
+      "source": "Freek Wolsink / Pexels",
+      "url": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/"
+    },
+    {
+      "path": "external:mistral-pull-figure.png",
+      "type": "official-model-diagram",
+      "source": "Mistral official GitHub repository",
+      "url": "https://github.com/mistral/mistral-multimodal-embed"
+    },
+    {
+      "path": "external:mijia-508l.jpg",
+      "type": "media-product-photo",
+      "source": "Mundo Xiaomi",
+      "url": "https://www.mundoxiaomi.com/hogar/xiaomi-tiene-nuevo-potente-frigorifico-4-puertas-que-congela-a-30-grados-ojala-llegue-a-espana-me-compro-seguro"
+    },
+    {
+      "path": "external:svgomg-screenshot.png",
+      "type": "tool-ui-screenshot",
+      "source": "Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2025/06/smashing-animations-part-4-optimising-svgs/"
+    },
+    {
+      "path": "external:d2-playground-og.png",
+      "type": "tool-ui-screenshot",
+      "source": "D2 Playground",
+      "url": "https://play.d2lang.com/"
+    }
+  ]
+}
