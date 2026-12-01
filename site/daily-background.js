@@ -1,6 +1,6 @@
 (() => {
   const video = document.getElementById("radar-background-video");
-  if (!video) return;
+  if (!video || location.pathname.startsWith("/archive/")) return;
   const scene = video.parentElement;
   const credit = document.getElementById("daily-scenery-credit");
   const videoSrc = "/assets/2026-11-27-background-robotics.mp4";
