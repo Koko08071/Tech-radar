@@ -1,0 +1,133 @@
+{
+  "issue": "2026-12-01",
+  "weekday": "星期二",
+  "timezone": "Asia/Shanghai",
+  "status": "draft-not-published",
+  "verification": {
+    "news": "官方发布索引或一手资料检索已完成；部分原文正文请求缓存未命中，价格及开放范围未确认的项目不得推断。",
+    "images": "候选图片来源页已记录，未完成图片实际内容、分辨率和HTTP检查。",
+    "background": "尚未下载和核验新视频，禁止以旧素材充当新刊背景。",
+    "publication": "未通过预览和生产验收，不得将本文件当成已发布刊期。"
+  },
+  "news": [
+    {
+      "name": "Mistral Clipstral",
+      "region": "海外",
+      "category": "AI",
+      "event": "11月30日发布开放权重",
+      "description": "1.24B 参数双编码器，将图像、视频和多语言文本映射至同一1024维向量空间；适用于跨模态检索和分类。",
+      "source": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "detail": "https://huggingface.co/mistralai/mistral-multimodal-embed-1B",
+      "imageCandidate": "官方模型报告或检索示例，待核验"
+    },
+    {
+      "name": "AWS Quick Docs / Sheets / Slides",
+      "region": "海外",
+      "category": "AI Agent / 软件",
+      "event": "11月30日公布产品组合；Quick Docs 另有预览公告",
+      "description": "面向人和智能体协作的云端文档、表格和演示工具。区分已开放的 Docs 预览与尚未确认开放的其他应用。",
+      "source": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "detail": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
+      "imageCandidate": "Amazon 官方产品界面截图，待核验"
+    },
+    {
+      "name": "Apple (RED) 产品系列",
+      "region": "海外",
+      "category": "消费电子",
+      "event": "11月30日公布并接受订购；12月1日起部分市场到店",
+      "description": "HomePod mini 2、Apple Watch Series 12、AirTag 与配件、AirPods Pro 3 与配件、AirPods Max 2 的 (RED) 系列。属于特别系列更新，不是新一代硬件发布。",
+      "source": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+      "detail": "https://red.org/reditorial/apple-unveils-new-red-collection-to-celebrate-20-years-in-the-fight-against-aids",
+      "imageCandidate": "Apple Newsroom 官方产品图，待核验"
+    },
+    {
+      "name": "字节跳动 Seed Audio 1.5",
+      "region": "中国",
+      "category": "AI / 音频",
+      "event": "11月30日正式公布",
+      "description": "支持文字、音频和视频参考，以及语音、音效等分轨输出，支持30多语种视频翻配。单次生成时长最高6分钟为发布报道所述。",
+      "source": "https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "detail": "https://seed.bytedance.com/zh/seedaudio1_5",
+      "imageCandidate": "Seed 官方演示截图，待核验"
+    },
+    {
+      "name": "Qwen-Audio-3.1-Live",
+      "region": "中国",
+      "category": "AI Agent / 语音",
+      "event": "11月30日公布实时语音模型",
+      "description": "支持全双工实时语音会话及任务协作，面向可边听边说的语音智能体。具体计费和开放范围以官方模型文档为准。",
+      "source": "https://docs.qwencloud.com/models/qwen-audio-3-1-live",
+      "detail": "https://www.ithome.com/1/034/426.htm",
+      "imageCandidate": "官方模型介绍或发布演示，待核验"
+    },
+    {
+      "name": "华为第三代音频 AI 芯片",
+      "region": "中国",
+      "category": "消费电子 / 音频",
+      "event": "11月30日技术沟通会公开细节；不是新耳机上市",
+      "description": "已应用于 FreeBuds 7；双 DSP 与 NPU 协同，官方产品页称通用算力提升100%。发布会报道披露降噪处理延迟8微秒等技术指标。",
+      "source": "https://consumer.huawei.com/cn/headphones/freebuds7/",
+      "detail": "https://www.ithome.com/1/034/470.htm",
+      "imageCandidate": "华为官网实物产品图或沟通会实拍，待核验"
+    }
+  ],
+  "tools": [
+    {
+      "name": "SVGOMG",
+      "url": "https://jakearchibald.github.io/svgomg/",
+      "source": "https://github.com/jakearchibald/svgomg",
+      "description": "在浏览器可视化压缩 SVG，调节优化选项并比较文件大小，适合产品图标交付。",
+      "imageCandidate": "实际工具界面截图待核验"
+    },
+    {
+      "name": "Photopea",
+      "url": "https://www.photopea.com/",
+      "source": "https://www.photopea.com/learn/",
+      "description": "浏览器图层式图像编辑器，适合处理产品图、PSD 和设计素材。",
+      "imageCandidate": "实际工具界面截图待核验"
+    }
+  ],
+  "insights": [
+    {
+      "title": "多模态检索从文件类型走向语义统一",
+      "text": "同一向量空间使图文、视频与文字搜索能够共享检索流程；验证时应按场景比较召回率、时延和部署成本。",
+      "basis": "Clipstral"
+    },
+    {
+      "title": "语音智能体的体验核心从识别率扩展到轮次协作",
+      "text": "全双工交互减少用户等待；产品验证需覆盖打断、误停顿恢复和后台任务反馈。",
+      "basis": "Qwen-Audio-3.1-Live"
+    },
+    {
+      "title": "音频硬件的差异化越来越依赖端侧协同",
+      "text": "DSP、NPU及算法配合影响功耗、延迟和降噪表现；应分别测量真实场景效果和续航，不仅比较算力。",
+      "basis": "华为第三代音频 AI 芯片"
+    }
+  ],
+  "lesson": {
+    "title": "识别优于回忆（候选，发布前检查是否已讲过）",
+    "summary": "尽量让用户从可见线索中识别正确操作，而不是依赖记住信息。",
+    "source": "https://www.nngroup.com/articles/recognition-and-recall/",
+    "definition": "识别是在看到线索时辨认熟悉的信息，回忆则要求用户主动从记忆中提取信息。尼尔森可用性原则第六条强调减少用户记忆负担。",
+    "diagram": {
+      "type": "原创教学示意图",
+      "left": [
+        "任务目标",
+        "自行回想完整信息",
+        "输入操作"
+      ],
+      "right": [
+        "任务目标",
+        "界面展示相关选项",
+        "识别并选择"
+      ],
+      "placement": "理论正文之后、案例之前"
+    },
+    "case": {
+      "name": "Google 搜索自动补全",
+      "source": "https://support.google.com/websearch/answer/7368877/",
+      "text": "输入部分查询时，搜索框显示候选预测，用户可识别相关选项并选择，也可继续输入自己的查询。教学推演：比较有无候选提示时的输入长度、任务完成时间和错误率；非 Google 内部实验数据。"
+    },
+    "takeaway": "将关键选项和历史信息置于操作上下文中，测试用户能否不依赖记忆完成任务；不要把预测强制当成用户意图。"
+  }
+}
