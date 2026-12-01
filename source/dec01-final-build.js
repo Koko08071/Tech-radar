@@ -59,6 +59,6 @@ for (const page of pages) {
     resources.add(match[1]);
   }
 }
-for (const rel of resources) restore(rel);
+for (const rel of resources) { if (!rel.startsWith("assets/brand-logos/")) restore(rel); }
 console.log("Built December 1 edition, " + (pages.length - 1) + " archives, and fixed November 27 background.");
 
