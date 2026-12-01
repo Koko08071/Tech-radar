@@ -6,6 +6,9 @@ on:
       - 'scripts/prepare-dec01-preview.cjs'
       - 'source/dec01-edition.json'
       - '.github/workflows/prepare-dec01-preview.yml'
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize]
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,6 +17,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   prepare:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.ref == 'release/2026-12-01-draft'
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
