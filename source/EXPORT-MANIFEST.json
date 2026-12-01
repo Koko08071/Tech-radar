@@ -1,221 +1,451 @@
 {
-  "deployment": "dpl_Bx9VCrEE4gpKJ5xrQox7qFM5PqFU",
+  "deployment": "dpl_8aPjuBBjzr28PYXB1pY9aptta79m",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
-  "issue": "2026-11-30",
+  "issue": "2026-12-01",
   "output": {
     "homepage": "/index.html",
-    "archive": "/archive/2026-11-29.html",
-    "image_sources": "/assets/2026-11-30/sources.json",
-    "background_sources": "/assets/daily-motion/sources.json"
+    "archive": "/archive/2026-11-30.html",
+    "image_sources": "/assets/2026-12-01/sources.json",
+    "background_video": "/assets/2026-11-27-background-robotics.mp4",
+    "background_poster": "/assets/2026-11-27-background-robotics.jpg"
   },
-  "verification": "All 41 listed production files matched the local build. Chromium verified that the five English navigation labels match the section titles on the homepage and 13 archives, and verified anchor navigation and archive disclosure. The homepage and previous issue navigation fit at 320, 390, 768, 1100, 1101 and 1440 pixels.",
-  "verified_public_files": [
+  "verification": {
+    "production_ready": true,
+    "authenticated_http_homepage": 200,
+    "homepage_matches_github_main_after_line_ending_normalization": true,
+    "news": 6,
+    "overseas": 3,
+    "china": 3,
+    "tools": 2,
+    "insights": 3,
+    "lesson": "Hick-Hyman Law",
+    "archive_2026_11_30": 200,
+    "archive_2026_11_27": 200,
+    "background_video_http": 200,
+    "background_poster_http": 200,
+    "background_js_http": 200,
+    "lesson_svg_http": 200,
+    "editorial_diagrams_http": 200,
+    "background_source": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/",
+    "limitations": [
+      "HTTP checks via authenticated Vercel fetch; local public DNS unavailable.",
+      "Browser viewport and actual video currentTime tests not completed.",
+      "Four news entries use clearly labeled editorial diagrams; exact external image availability and model match not fully verified.",
+      "README GIF refresh not yet verified."
+    ],
+    "inventory_type": "Vercel deployment source file tree; uid is provider file identifier, not a claimed SHA256 checksum"
+  },
+  "deployment_files": [
     {
-      "path": "index.html",
-      "bytes": 240453,
-      "sha256": "9dad42b33b29c30850f75c69d8ef4a9f77f20a6962f52e364d1b0ce2a134b909"
+      "path": "src/ambient.css",
+      "uid": "32f329120efb5d561fd7da735d8af1d426c6dad5"
     },
     {
-      "path": "daily-background.js",
-      "bytes": 2773,
-      "sha256": "7e85332b8978b7acdb57f6aeae196a564f44b29a619f4d5652ddc37c0ceb181a"
+      "path": "src/ambient.js",
+      "uid": "60628e0b98f0edf1257d30a4b3a773e08c911f7a"
     },
     {
-      "path": "assets/2026-11-30/sources.json",
-      "bytes": 2790,
-      "sha256": "a0ca209e9f0be272e4d02e26e8c1ef733b797d2bbd311a91fc21a8990c5d7366"
+      "path": "src/archive/2026-11-17.html",
+      "uid": "a956c36abfc450309763f090889a07f711e2f3d1"
     },
     {
-      "path": "assets/daily-motion/sources.json",
-      "bytes": 1634,
-      "sha256": "04df7e840be41d85a3acd5706ddd5f5bafcfa3c2e1f79afbb2856950f3b190b8"
+      "path": "src/archive/2026-11-18.html",
+      "uid": "0087ab39069c33a093b2b695d60d13f8309e9783"
     },
     {
-      "path": "archive/2026-11-17.html",
-      "bytes": 104887,
-      "sha256": "08d41671147a5db046ebae7656432c19440d69f0019e2b7a9577c54d670239eb"
+      "path": "src/archive/2026-11-19.html",
+      "uid": "6b6fd1b4e1a4a542d8f9cbbd0fbe8f0b1a595072"
     },
     {
-      "path": "archive/2026-11-18.html",
-      "bytes": 104741,
-      "sha256": "d02ee32015bc029b7be4da1bd47eee4764bc7da0f58e06816fd00deba7474e34"
+      "path": "src/archive/2026-11-20.html",
+      "uid": "717107385c71fc24ea8a9937934c820e7718cc3c"
     },
     {
-      "path": "archive/2026-11-19.html",
-      "bytes": 46042,
-      "sha256": "f6386a8c94484d22476e28a804efd6949bfd7f0287bb0d6d38490dd47ada472c"
+      "path": "src/archive/2026-11-21.html",
+      "uid": "4a6a19379b08f9543e2f980f7964435edf43294d"
     },
     {
-      "path": "archive/2026-11-20.html",
-      "bytes": 105699,
-      "sha256": "eb2d68d8e3493f07c29281c3a4718a41eb4a8d96f7322bd798c52df8e338c851"
+      "path": "src/archive/2026-11-22.html",
+      "uid": "7ed2e70e1ee6ae4f242970b40934082310ef1975"
     },
     {
-      "path": "archive/2026-11-21.html",
-      "bytes": 134572,
-      "sha256": "c0c80842895021f04351bc819e64813457c3dddbb4195f4de7c5e64d10a0c39b"
+      "path": "src/archive/2026-11-23.html",
+      "uid": "c44921e0879ceed637c1088a8e6cb8d669e7f7c0"
     },
     {
-      "path": "archive/2026-11-22.html",
-      "bytes": 144123,
-      "sha256": "06db0f2e88346bb65d3f8728cf7f46cb3769cb8f766a474c58632bb50492f5ac"
+      "path": "src/archive/2026-11-24.html",
+      "uid": "f62a14f75c2f72406f5bf731ad0fa52cc887e04c"
     },
     {
-      "path": "archive/2026-11-23.html",
-      "bytes": 146334,
-      "sha256": "474d6bf176573fb9d848fbca5a4d2ca14825b9a86faa69c54ee10b41d8bfef43"
+      "path": "src/archive/2026-11-25.html",
+      "uid": "8e3e49d8acb2712accdcca7ede2fddff183e96d5"
     },
     {
-      "path": "archive/2026-11-24.html",
-      "bytes": 183254,
-      "sha256": "029a20ec439cf9d7e9e103f279473f6f49ee1ad30ea4635a3eb99ce2deacc27b"
+      "path": "src/archive/2026-11-26.html",
+      "uid": "0f5301a98b6e0fd79ac4e3abafee91e5b76b1bd2"
     },
     {
-      "path": "archive/2026-11-25.html",
-      "bytes": 185509,
-      "sha256": "a3894481f7ce68af61f3f5e1ed6a146989724036b2fa992e4b079d9d38bc5c55"
+      "path": "src/archive/2026-11-27.html",
+      "uid": "eba35ccc6c3f9b36ede62038cdaff5d044958d38"
     },
     {
-      "path": "archive/2026-11-26.html",
-      "bytes": 193071,
-      "sha256": "9885352bd9e08b43628b0f8dde97ae6dba2c21122dba24c356fbc5ec4fb9ac68"
+      "path": "src/archive/2026-11-28.html",
+      "uid": "298bee362fa8e4ca2ec397d0435258d160dd84e5"
     },
     {
-      "path": "archive/2026-11-27.html",
-      "bytes": 246358,
-      "sha256": "01e43bc0d7cd91263e01974e1340b2a34ccd7a5bd4206d401409f4b4c60ad9b4"
+      "path": "src/archive/2026-11-29.html",
+      "uid": "065a29658e82dc0c654a882c2d5418b2ca1887fb"
     },
     {
-      "path": "archive/2026-11-28.html",
-      "bytes": 235880,
-      "sha256": "0706583d7f778b5b0235a4219b225e59cdf5709065c4350e822de3558880c68a"
+      "path": "src/archive/2026-11-30.html",
+      "uid": "a587b69505bec78c79c9489b9ba0795a860b494d"
     },
     {
-      "path": "archive/2026-11-29.html",
-      "bytes": 237776,
-      "sha256": "eb0582cb112f8bb0628faff9b77923062a0995e394067ecec453a636cc5e02c4"
+      "path": "src/assets/2026-11-25-image-sources.json",
+      "uid": "751fe206e4f02ab65f3a404b7320b0a274c7203d"
     },
     {
-      "path": "assets/daily-motion/antarctic-sea-ice.jpg",
-      "bytes": 43974,
-      "sha256": "b8b74be274c2ea4dd10a002fcf26fc753afb9442f3c4baa7278c6816ef06a7d1"
+      "path": "src/assets/2026-11-26-adoption-curve.png",
+      "uid": "c6f03377ac4d784b511ca41bd74697bf1508abb8"
     },
     {
-      "path": "assets/daily-motion/antarctic-sea-ice.mp4",
-      "bytes": 754233,
-      "sha256": "bc3ed6f9d7518bc6a86a8c0c80e29d03a9d84c6440e71085e08a5e66bec950b3"
+      "path": "src/assets/2026-11-26-background-tech.jpeg",
+      "uid": "e30168dc4fe393c9937a3ba24739d43b33d79ef1"
     },
     {
-      "path": "assets/daily-motion/carbon-dioxide.jpg",
-      "bytes": 60419,
-      "sha256": "754e4621488e70dbcc49af4cf4c7875e004ea8b73070a1048a34993b679c965c"
+      "path": "src/assets/2026-11-26-image-sources.json",
+      "uid": "58f996ab02bf66360d606f7c0453ba84d32ec8e1"
     },
     {
-      "path": "assets/daily-motion/carbon-dioxide.mp4",
-      "bytes": 1181295,
-      "sha256": "82f9562db6003db7c7349601a65afe26c228f7c21fd5b147a47152e7638169a2"
+      "path": "src/assets/2026-11-26-iron.jpeg",
+      "uid": "07d5797c06fe0f5b49cfe59a6f034f3601797972"
     },
     {
-      "path": "assets/daily-motion/deep-star-map.jpg",
-      "bytes": 55681,
-      "sha256": "b8de4d07374ace159678efc257aa59194ec7cc2e4a1dd494ad2a78c08886a19e"
+      "path": "src/assets/2026-11-26-krita.webp",
+      "uid": "b753de6970db1f9816f333956fef3513991a776e"
     },
     {
-      "path": "assets/daily-motion/deep-star-map.mp4",
-      "bytes": 1730261,
-      "sha256": "9b0a435f2f070d425f3e95391d7598bd6112c215ea5cdb1a21bef056e5facc73"
+      "path": "src/assets/2026-11-26-mellum.png",
+      "uid": "490cdf0f652d105cc38ccd86d8212578d3b56f72"
     },
     {
-      "path": "assets/daily-motion/lunar-libration.jpg",
-      "bytes": 24727,
-      "sha256": "6388ca7913b1cc006a32f7e1728464ab23726d56dff29c5a472c7043c0a7f23b"
+      "path": "src/assets/2026-11-26-nwm.jpg",
+      "uid": "52a083af703271b879a1a94070b0e06a88d53d6d"
     },
     {
-      "path": "assets/daily-motion/lunar-libration.mp4",
-      "bytes": 177575,
-      "sha256": "46048ac2bd1b9729db1edd55cdcf2b90cc92b772dbc6e52844b56f77c88f7aaa"
+      "path": "src/assets/2026-11-26-p3c.jpg",
+      "uid": "ede5c2663d7e860e4fbd263015d598dffd4b0290"
     },
     {
-      "path": "assets/daily-motion/solar-flare.jpg",
-      "bytes": 137922,
-      "sha256": "c40f6a464170621975f55b042b20a289a444a0da94026c4a337f8a745a270f9a"
+      "path": "src/assets/2026-11-26-photopea.webp",
+      "uid": "47822198040882942283b189d3af614cf89d036d"
     },
     {
-      "path": "assets/daily-motion/solar-flare.mp4",
-      "bytes": 1680007,
-      "sha256": "b9e34410fd108e6af746fa2a49c6daf450c3ef63b56b9b81a583052e7d28a188"
+      "path": "src/assets/2026-11-26-voicepad.jpg",
+      "uid": "2ec64968d369da00bef3156e4026e181b572c7b6"
     },
     {
-      "path": "assets/daily-motion/stereo-flyby.jpg",
-      "bytes": 42754,
-      "sha256": "285caa5b7286bac6575e744dd9897aa4762768d9e7c23bfe651b0c388444c377"
+      "path": "src/assets/2026-11-26-xlflash.jpg",
+      "uid": "11adaa9718f559044eb88c4020495435d361f8d5"
     },
     {
-      "path": "assets/daily-motion/stereo-flyby.mp4",
-      "bytes": 554246,
-      "sha256": "a60844a3047088c97ea6f31950165829800ad3766b0e883b10aca27d2275f087"
+      "path": "src/assets/2026-11-27-background-robotics.jpg",
+      "uid": "fc275515fd9fd93c8d0c77049846e01dd9718d1b"
     },
     {
-      "path": "assets/daily-motion/water-cycle.jpg",
-      "bytes": 129488,
-      "sha256": "5fc8a67cbec52a3a19c675be7e639e842aeed0f6153ca4bbd629cab823efc3e0"
+      "path": "src/assets/2026-11-27-background-robotics.mp4",
+      "uid": "dd2b74fc5a745ccc7b12719abd01ec08cc5fa704"
     },
     {
-      "path": "assets/daily-motion/water-cycle.mp4",
-      "bytes": 281026,
-      "sha256": "74706989f139eccc4f03c905ba9aa271a5bd88300389b5b2f4703d17dfe2d561"
+      "path": "src/assets/2026-11-27-datacanvas.jpg",
+      "uid": "476667c67b8784bbe4c0725c1fdcb88133ccfee9"
     },
     {
-      "path": "assets/2026-11-30/chatterfly.webp",
-      "bytes": 48692,
-      "sha256": "86e83dd60925cbd096dac8fda80d0e269bb6aec050466d68161a875c60cdd4ba"
+      "path": "src/assets/2026-11-27-engineai-t800.png",
+      "uid": "dae1e47e61f0e93e9e36a418d866b3d39d3ff44d"
     },
     {
-      "path": "assets/2026-11-30/contrast.jpg",
-      "bytes": 85630,
-      "sha256": "43a1eeac7aefb2da156aae53c63942b0f4e1048fb5c571e2f5f875dcfdd2c13f"
+      "path": "src/assets/2026-11-27-iplay80h.jpg",
+      "uid": "74c3af1d8372e31386bced72e15561dac1cf5abb"
     },
     {
-      "path": "assets/2026-11-30/gmail-undo-send.webp",
-      "bytes": 6602,
-      "sha256": "8a928e9a1e4bf2f0c625c067dc636268789d22012a28377cc15bf611dca99649"
+      "path": "src/assets/2026-11-27-n8n.jpg",
+      "uid": "eb0f022e2e0b22a3110c3af9c21f47e7d5429a73"
     },
     {
-      "path": "assets/2026-11-30/keychron.webp",
-      "bytes": 11018,
-      "sha256": "6ad77373c6797b61f2f94c9a3cfd0b0bfc5fc395eb49d57e33003e60251ee556"
+      "path": "src/assets/2026-11-27-openscad.png",
+      "uid": "8c1e1817026367b42afbe10269b111459e728559"
     },
     {
-      "path": "assets/2026-11-30/led.webp",
-      "bytes": 42340,
-      "sha256": "cb9e1b80b502190d85f1003bfa9ed7a164d23381bfce0a48b3d45ad2eb2ea7c3"
+      "path": "src/assets/2026-11-27-service-blueprint.webp",
+      "uid": "43f8c94581f59b8344e1489f7cd46383c6e687bf"
     },
     {
-      "path": "assets/2026-11-30/mijia.webp",
-      "bytes": 42752,
-      "sha256": "ce38419a40af45fea986cdc3b3a7d27869ebe7dd355b8e0c6d776794817276b1"
+      "path": "src/assets/2026-11-27-spire2.jpg",
+      "uid": "63690926cc1383043ac51efe153a2ea490b3452c"
     },
     {
-      "path": "assets/2026-11-30/pico.webp",
-      "bytes": 263404,
-      "sha256": "aa2fb7a6fcc635159d943bbed179fa317673e4bcc6ea7b1aa02bf51ace38ce95"
+      "path": "src/assets/2026-11-27-watch-gt2.png",
+      "uid": "155a6969f67db10ac44f923d04b87e05cd0450c7"
     },
     {
-      "path": "assets/2026-11-30/system-status-feedback.webp",
-      "bytes": 69110,
-      "sha256": "d01249dfbbc482418d83cf02fdf5d63e3d900fd9b81011c09d8cb4198f80b06b"
+      "path": "src/assets/2026-11-27-x500.jpg",
+      "uid": "27f499d087712ea400f83ffd0f15a1812506a784"
     },
     {
-      "path": "assets/2026-11-30/testufo.jpg",
-      "bytes": 195653,
-      "sha256": "a61c6857949db3814627933e370fe880dfdf2f4488c548ea855ff6da3e940a73"
+      "path": "src/assets/2026-11-28-aura.jpg",
+      "uid": "c278ced8a3f43584081c8226301c2f5c552fa492"
     },
     {
-      "path": "assets/2026-11-30/walker.webp",
-      "bytes": 98236,
-      "sha256": "977ef7c4079f7f1c3e5522b3ee27cffdc77705d18f48094ada4d367a7e855688"
+      "path": "src/assets/2026-11-28-b65.jpg",
+      "uid": "4d97cbc14239caf1fc41ef15b1d8f5b09fb6059a"
+    },
+    {
+      "path": "src/assets/2026-11-28-background.jpg",
+      "uid": "4c0554c63ab86ff05d114c0c72563a6a40930b2f"
+    },
+    {
+      "path": "src/assets/2026-11-28-excalidraw.png",
+      "uid": "0ce49cd632385c03a2cbb2999c27b25247d6323d"
+    },
+    {
+      "path": "src/assets/2026-11-28-g2.jpg",
+      "uid": "034377e563884f3b642d70eed8004391e75c675d"
+    },
+    {
+      "path": "src/assets/2026-11-28-kt.jpg",
+      "uid": "bb77e8747d24d417a22c8d68a042063ef2593c60"
+    },
+    {
+      "path": "src/assets/2026-11-28-ling.png",
+      "uid": "832bb3258cbdc134b61f0a6ed961e85adc0f42b5"
+    },
+    {
+      "path": "src/assets/2026-11-28-ollo.png",
+      "uid": "8bf619f015c3199d3cb73445e8933c3f71d8e7c8"
+    },
+    {
+      "path": "src/assets/2026-11-28-squoosh.jpg",
+      "uid": "a03ef25c0f0a9d97c23b48179970c22ce3d6403b"
+    },
+    {
+      "path": "src/assets/2026-11-29-background.jpg",
+      "uid": "4b2c5c904e4d8618c9baaff28e1ef7cc274c3509"
+    },
+    {
+      "path": "src/assets/2026-11-29-hmd.jpg",
+      "uid": "f2328fdcb164534b4bbe1fa5b35b5b11da1e14f4"
+    },
+    {
+      "path": "src/assets/2026-11-29-lecoo.jpg",
+      "uid": "e52953828c439b76588f47eb547dbc88a95948c7"
+    },
+    {
+      "path": "src/assets/2026-11-29-matebook.jpg",
+      "uid": "890a19ec1f1c1161c69711e0810a4d574e126657"
+    },
+    {
+      "path": "src/assets/2026-11-29-mermaid.png",
+      "uid": "bbce14f80d8846245f576cf64a7fb67299a099b0"
+    },
+    {
+      "path": "src/assets/2026-11-29-robooh.png",
+      "uid": "150e2cdb1d0d52cc9fe0dd4535fe68f2c6a97fc3"
+    },
+    {
+      "path": "src/assets/2026-11-29-rog.jpg",
+      "uid": "429a32c6851b862058caa5d6fc936d6e5e62ea52"
+    },
+    {
+      "path": "src/assets/2026-11-29-storm.jpg",
+      "uid": "54251abc28961e31b61012424d2f6f572d8cecaf"
+    },
+    {
+      "path": "src/assets/2026-11-29-wokwi.png",
+      "uid": "f08ea73854908ab88a1401bf761e9bfd4d694dd6"
+    },
+    {
+      "path": "src/assets/2026-11-30/chatterfly.webp",
+      "uid": "d58445201ba479314f09234822a1bc4cb9b0800a"
+    },
+    {
+      "path": "src/assets/2026-11-30/contrast.jpg",
+      "uid": "76d9c1da77f3b4f1a763de71879b3a4c8cdd1fc1"
+    },
+    {
+      "path": "src/assets/2026-11-30/gmail-undo-send.webp",
+      "uid": "ea6743a00f33f95cd729d7fbc0d0a19b2c33d1ff"
+    },
+    {
+      "path": "src/assets/2026-11-30/keychron.webp",
+      "uid": "8aaab4e6afb1f67d8ccb339e74d968fb5dfe6dc9"
+    },
+    {
+      "path": "src/assets/2026-11-30/led.webp",
+      "uid": "f3f0a8d90b79dba31e58b3480b8726f0efc662a0"
+    },
+    {
+      "path": "src/assets/2026-11-30/mijia.webp",
+      "uid": "16da02997849b0e59c4125ea859fc624854157b7"
+    },
+    {
+      "path": "src/assets/2026-11-30/pico.webp",
+      "uid": "f50026b3a86cd6aefa6c34c854c7919eb880e321"
+    },
+    {
+      "path": "src/assets/2026-11-30/sources.json",
+      "uid": "f7c65692832bbd885a8eebe22fe914e5ce010618"
+    },
+    {
+      "path": "src/assets/2026-11-30/system-status-feedback.webp",
+      "uid": "b3618c312ebb7205cdc039ba57ab2808881b30ae"
+    },
+    {
+      "path": "src/assets/2026-11-30/testufo.jpg",
+      "uid": "a726762aaf5d0194f17e316f76b150ad6943f412"
+    },
+    {
+      "path": "src/assets/2026-11-30/walker.webp",
+      "uid": "763c417d93133331646eef3c8a95bb8c4740d611"
+    },
+    {
+      "path": "src/assets/2026-12-01/aws-quick-workflow.svg",
+      "uid": "3fec46e48668912b08e0b8cc9744bd6820dc3ea4"
+    },
+    {
+      "path": "src/assets/2026-12-01/granite-docling-v2-flow.svg",
+      "uid": "0acf57f79dce401e122ffa3054016e0b25f07ad9"
+    },
+    {
+      "path": "src/assets/2026-12-01/hick-law-curve.svg",
+      "uid": "f12a48d5a879b53c0a3fd9b5990bd254ed242a66"
+    },
+    {
+      "path": "src/assets/2026-12-01/qwen-audio-3-1-live-flow.svg",
+      "uid": "6f23db6e2a1d5e3bd91ba36d68ce380900ae033f"
+    },
+    {
+      "path": "src/assets/2026-12-01/seed-audio-1-5-flow.svg",
+      "uid": "561199718af4792eeca168f8453521de875e0ba6"
+    },
+    {
+      "path": "src/assets/2026-12-01/sources.json",
+      "uid": "a5226ba391aa3772dcb2f33e634c5df283652844"
+    },
+    {
+      "path": "src/assets/22-nasa.jpg",
+      "uid": "87e04c0d669a9014bc0bab4e2094ebf43c04679c"
+    },
+    {
+      "path": "src/assets/23-nasa-ngc7129.jpg",
+      "uid": "a7ac4da410a3e962ebb9e4698a9651bab6434c64"
+    },
+    {
+      "path": "src/assets/daily-motion/antarctic-sea-ice.jpg",
+      "uid": "1ec2efc5ba00a6fa85fa8ab18fee4debc8497403"
+    },
+    {
+      "path": "src/assets/daily-motion/antarctic-sea-ice.mp4",
+      "uid": "99bb0fcf88dbc4ca48a0915d69d92590c4450963"
+    },
+    {
+      "path": "src/assets/daily-motion/carbon-dioxide.jpg",
+      "uid": "037686ca96aeb744b190bb38c668c4773a5a7659"
+    },
+    {
+      "path": "src/assets/daily-motion/carbon-dioxide.mp4",
+      "uid": "628786ea7edf539073675ee3dc525603d463030c"
+    },
+    {
+      "path": "src/assets/daily-motion/deep-star-map.jpg",
+      "uid": "cc96cdcfccc5d3e3aeb718c06f05884eb22ae9a0"
+    },
+    {
+      "path": "src/assets/daily-motion/deep-star-map.mp4",
+      "uid": "559b6f574d030f1199bb5a6c4466c19be49e02b1"
+    },
+    {
+      "path": "src/assets/daily-motion/lunar-libration.jpg",
+      "uid": "371d9365473376d51912698bd8c9c82586947bbb"
+    },
+    {
+      "path": "src/assets/daily-motion/lunar-libration.mp4",
+      "uid": "d0426bf2e6a994cd3ad77ed58dbf3d25390c46fb"
+    },
+    {
+      "path": "src/assets/daily-motion/solar-flare.jpg",
+      "uid": "fe9377528e242d3da25cfe0e4e83cc410ddc9c5f"
+    },
+    {
+      "path": "src/assets/daily-motion/solar-flare.mp4",
+      "uid": "e9f2727921e4916581e3e4e40efd6a08c1ab7718"
+    },
+    {
+      "path": "src/assets/daily-motion/sources.json",
+      "uid": "475312c77986c2aa7d74fec2444e67e6ca07e8bd"
+    },
+    {
+      "path": "src/assets/daily-motion/stereo-flyby.jpg",
+      "uid": "f3d48fc4bbacc7ea312537106efa56d881fb4683"
+    },
+    {
+      "path": "src/assets/daily-motion/stereo-flyby.mp4",
+      "uid": "9e90ae3847e14cf56a88efdf74db123fa943c577"
+    },
+    {
+      "path": "src/assets/daily-motion/water-cycle.jpg",
+      "uid": "7acefd08945517202def39103466f4915799a710"
+    },
+    {
+      "path": "src/assets/daily-motion/water-cycle.mp4",
+      "uid": "19656be19360edfcf5ea1878319f13ac2f35cb1e"
+    },
+    {
+      "path": "src/assets/radar-motion-hd-v6.webp",
+      "uid": "bb992ad5d4dd9778f697fe4b2cd2ee6196202a3d"
+    },
+    {
+      "path": "src/assets/radar-motion-mobile-hd-v6.webp",
+      "uid": "2f75ce2f73088bdc834ab549552679031df28b0c"
+    },
+    {
+      "path": "src/calendar-lunar.js",
+      "uid": "b56368be483c1dad779eafb81fd3f0dbe7efb23d"
+    },
+    {
+      "path": "src/daily-background.js",
+      "uid": "c7fe09fb436381e977db3d76a53abd8235140ed4"
+    },
+    {
+      "path": "src/editorial.css",
+      "uid": "d0e915ea129f6771600d403a9828d75b8c9a029a"
+    },
+    {
+      "path": "src/editorial.js",
+      "uid": "9bd5d7a41bb2d43d2ce71a0be43c2446fb00a97b"
+    },
+    {
+      "path": "src/index.html",
+      "uid": "0609f32cc87d12eafc22f84de7a2cc05590f707e"
+    },
+    {
+      "path": "src/licensed-fogg.css",
+      "uid": "fac3c234a19f8f41ddc06b188881cb7d0b1fadf8"
+    },
+    {
+      "path": "src/polish.js",
+      "uid": "06e15b4ffc2edb97cb5dfbeed59327fc973259fc"
+    },
+    {
+      "path": "src/site-polish.css",
+      "uid": "e70fe39714796d154520d704dcf20defe518bec9"
     }
-  ]
+  ],
+  "inventory_context": {
+    "totalFiles": 101,
+    "returnedFiles": 101,
+    "truncated": false
+  }
 }
