@@ -32,20 +32,20 @@ try{
  // Extract ONLY images with meaningful source-page labels, not generic social/OG covers.
  // Each image has to be reviewed in evidence before this preview can be promoted.
  for(const item of D.items){
-   const page=await ctx.newPage();const resp=await page.goto(item.url,{waitUntil:'domcontentloaded',timeout:60000});
+   const page=await ctx.newPage();const mediaUrl=item.mediaUrl||item.url;const resp=await page.goto(mediaUrl,{waitUntil:'domcontentloaded',timeout:60000});
    if(!resp||resp.status()>=400)throw Error('Source unreachable: '+item.url);
-   await page.waitForTimeout(1200);await page.locator('body').evaluate(e=>e.scrollIntoView());
+   await page.waitForTimeout(1200);await page.locator('img').evaluateAll(imgs=>imgs.forEach(im=>im.loading='eager'));for(let y=0;y<3000;y+=650){await page.evaluate(y=>scrollTo(0,y),y);await page.waitForTimeout(150);}await page.waitForTimeout(1500);
    const candidates=await page.locator('img').evaluateAll(imgs=>imgs.map(im=>({url:im.currentSrc||im.src,alt:im.alt||'',context:im.closest('figure')?.querySelector('figcaption')?.innerText||'',width:im.naturalWidth,height:im.naturalHeight})));
    const valid=candidates.filter(c=>/^https?:/.test(c.url)&&!/(logo|avatar|favicon|placeholder|banner|社交|二维码|logo|icon|二维码)/i.test(c.alt+' '+c.url)&&c.width>=480&&c.height>=220&&new RegExp(item.match,'i').test(c.alt+' '+c.context+' '+c.url));
    fs.writeFileSync(path.join(out,item.slug+'-candidates.json'),JSON.stringify(candidates,null,2));
    if(!valid.length)throw Error('No matching editorial image for '+item.name);
    const img=valid.sort((a,b)=>b.width*b.height-a.width*a.height)[0];
    const image=path.join(assets,item.slug+'.webp'),temp=path.join(out,item.slug+'.download');
-   download(img.url,temp,item.url);
+   download(img.url,temp,mediaUrl);
    const p=probe(temp);if(p.width<480||p.height<220)throw Error('Invalid image dimensions '+item.name);
    run('ffmpeg',['-hide_banner','-loglevel','error','-y','-i',temp,'-frames:v','1','-vf','scale=min(1440\\,iw):-2','-c:v','libwebp','-quality','85',image]);fs.unlinkSync(temp);
-   item.image='/assets/'+D.issue+'/'+item.slug+'.webp';item.imageSource=img.url;item.alt=img.alt||item.name;item.heat=item.date;item.source=item.url;item.official='';
-   record.images.push({name:item.name,source:item.url,image:img.url,alt:img.alt,caption:img.context,local:item.image,sha256:hash(image),dimensions:probe(image),visualReview:'pending'});
+   item.image='/assets/'+D.issue+'/'+item.slug+'.webp';item.imageSource=img.url;item.alt=img.alt||item.name;item.heat=item.date;item.source=item.url;item.official=item.mediaUrl||'';
+   record.images.push({name:item.name,source:mediaUrl,announcement:item.url,image:img.url,alt:img.alt,caption:img.context,local:item.image,sha256:hash(image),dimensions:probe(image),visualReview:'pending'});
    fs.copyFileSync(image,path.join(out,item.slug+'.webp'));await page.close();
  }
  for(const tool of D.tools){
@@ -59,7 +59,7 @@ try{
      await paste.click();const ta=page.locator('textarea').first();await ta.fill(svg);await page.waitForTimeout(700);
      const btn=page.getByRole('button',{name:/apply|paste|open|done|save/i}).last();if(await btn.isVisible())await btn.click();
      await page.waitForTimeout(700);
-   }else if(!/robotics|AI agent/i.test(await page.locator('body').innerText()))throw Error('Trends did not load requested chart');
+   }else if(tool.setup==='caniuse'&&!/webp/i.test(await page.locator('body').innerText()))throw Error('Compatibility table did not load requested result');
    const shot=path.join(assets,tool.slug+'.jpg');await page.screenshot({path:shot,type:'jpeg',quality:90});fs.copyFileSync(shot,path.join(out,tool.slug+'.jpg'));
    record.tools.push({name:tool.name,url:tool.url,image:'/assets/'+D.issue+'/'+tool.slug+'.jpg',sha256:hash(shot),type:'real browser screenshot; visual review pending'});await page.close();
  }
