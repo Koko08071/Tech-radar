@@ -14,7 +14,7 @@ const mobileStyle = `<style id="radar-section-titles">
   html body header.top .nav nav.links {
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   }
-  html body header.top .nav nav.links > a[lang="en"] {
+  html body header.top .nav nav.links > a[lang="zh-CN"] {
     min-width: min-content !important;
     padding-inline: 2px !important;
     font-size: clamp(10px, 2.8vw, 13px) !important;
@@ -28,7 +28,7 @@ const mobileStyle = `<style id="radar-section-titles">
 function applySectionTitles(page) {
   const nav = /<nav\b[^>]*>[\s\S]*?<\/nav>/gi;
   const link = /(<a\b[^>]*\bhref="#(try|radar|insight|academy|archive)"[^>]*?)(?: lang="(?:en|zh-CN)")?>[^<]*(<\/a>)/g;
-  const sectionHeading = /(<section\b[^>]*\bid="(try|radar|insight|academy|archive)"[^>]*>(?:(?!<\/section>)[\s\S])*?<h2\b[^>]*?)(?: lang="en")?>[^<]*(<\/h2>)/g;
+  const sectionHeading = /(<section\b[^>]*\bid="(try|radar|insight|academy|archive)"[^>]*>(?:(?!<\/section>)[\s\S])*?<h2\b[^>]*?)(?: lang="(?:en|zh-CN)")?>[^<]*(<\/h2>)/g;
   const useTitle = (_, opening, id, closing) => `${opening} lang="zh-CN">${titles[id]}${closing}`;
   const updated = page.replace(nav, markup => markup.replace(link, useTitle))
     .replace(sectionHeading, useTitle);
