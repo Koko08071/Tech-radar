@@ -2,17 +2,17 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const titles = {
-  try: "Tool Directory",
-  radar: "Innovation Briefs",
-  insight: "Technology Analysis",
-  academy: "Product Frameworks",
-  archive: "Edition Archive",
+  try: "工具实验室",
+  radar: "前沿雷达",
+  insight: "科技洞察",
+  academy: "产品研习",
+  archive: "往期档案",
 };
 
 const mobileStyle = `<style id="radar-section-titles">
 @media (max-width: 760px) {
   html body header.top .nav nav.links {
-    grid-template-columns: repeat(5, minmax(min-content, 1fr)) !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   }
   html body header.top .nav nav.links > a[lang="en"] {
     min-width: min-content !important;
@@ -27,9 +27,9 @@ const mobileStyle = `<style id="radar-section-titles">
 
 function applySectionTitles(page) {
   const nav = /<nav\b[^>]*>[\s\S]*?<\/nav>/gi;
-  const link = /(<a\b[^>]*\bhref="#(try|radar|insight|academy|archive)"[^>]*?)(?: lang="en")?>[^<]*(<\/a>)/g;
+  const link = /(<a\b[^>]*\bhref="#(try|radar|insight|academy|archive)"[^>]*?)(?: lang="(?:en|zh-CN)")?>[^<]*(<\/a>)/g;
   const sectionHeading = /(<section\b[^>]*\bid="(try|radar|insight|academy|archive)"[^>]*>(?:(?!<\/section>)[\s\S])*?<h2\b[^>]*?)(?: lang="en")?>[^<]*(<\/h2>)/g;
-  const useTitle = (_, opening, id, closing) => `${opening} lang="en">${titles[id]}${closing}`;
+  const useTitle = (_, opening, id, closing) => `${opening} lang="zh-CN">${titles[id]}${closing}`;
   const updated = page.replace(nav, markup => markup.replace(link, useTitle))
     .replace(sectionHeading, useTitle);
 
