@@ -25,7 +25,7 @@
 
 Tool Directory 收录 WebAIM Contrast Checker 和 TestUFO。Product Frameworks 以 Gmail 的发送反馈和限时撤销说明系统状态可见性。
 
-首页按北京时间零点轮换七段 NASA 科学可视化视频。同一天刷新使用同一段，启用减少动态效果或节省流量时显示当天视频的静帧。11 月 28 日起的归档按刊期固定背景。
+首页固定复用 11 月 27 日的工业机器人背景视频（Freek Wolsink / Pexels），不再按日期轮换；启用减少动态效果或节省流量时显示同源静态封面。历史归档保留各自刊期背景。
 
 ## 日报选品与配图
 
