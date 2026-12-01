@@ -1,5 +1,5 @@
 {
-  "deployment": "dpl_8d3Ai8ziSWE6Gjf8NXqbvGz9pRhf",
+  "deployment": "dpl_B6SmWynv2wLrfehMifh32RKUJEZW",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
@@ -32,7 +32,8 @@
     "limitations": [
       "Production HTML and generated logo cache manifest checked; browser visual rendering and every individual logo appearance not independently verified.",
       "Prior output inventory retained as restoration input, not a new deployment output inventory.",
-      "README GIF refresh not yet verified."
+      "README GIF refresh not yet verified.",
+      "Production HTML and CSS selectors verified over HTTP; actual browser visual rendering has not been independently inspected."
     ],
     "inventory_type": "Vercel deployment source file tree; uid is provider file identifier, not a claimed SHA256 checksum",
     "english_section_titles": [
@@ -111,7 +112,13 @@
       }
     ],
     "brand_logo_count": 8,
-    "old_letter_placeholders": 0
+    "old_letter_placeholders": 0,
+    "distinct_date_time_component": true,
+    "calendar_click_preserved": true,
+    "clock_date_time_hierarchical_typography": true,
+    "clock_live_indicator": true,
+    "clock_dark_light_modes": true,
+    "clock_mobile_responsive": true
   },
   "deployment_files": [
     {
@@ -536,7 +543,7 @@
     },
     {
       "path": "src/section-titles.js",
-      "uid": "14a25147df4af8a304432c23f4c0c7ae0a62ec4d"
+      "uid": "318250e3607d579358d3eead68a1dbe1c2c8287a"
     },
     {
       "path": "src/src/daily-background.js",
@@ -544,7 +551,7 @@
     },
     {
       "path": "src/src/index.html",
-      "uid": "cc34626db089554c07089551418c5d7b171a9f3d"
+      "uid": "bd43684b86ab2fa2d5174b341e1381d5839031a2"
     },
     {
       "path": "src/ui-refresh-build.js",
