@@ -1,5 +1,5 @@
 {
-  "deployment": "dpl_BDCjKTwBKsNSeEox3bJdFriu9aFQ",
+  "deployment": "dpl_HD9R1Jq1jasLhDHVmMFsQSAMefEm",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
@@ -30,8 +30,8 @@
     "editorial_diagrams_http": 200,
     "background_source": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/",
     "limitations": [
-      "HTTP and deployed HTML/JS verified; actual browser viewport and refresh-frame luminance recording not available in this session.",
-      "Individual media URLs not rechecked in this release; existing background paths retained.",
+      "Deployed HTML and CSS/JS checked; actual browser visual and DOM rendering not independently verified.",
+      "Individual media URLs not rechecked in this release.",
       "Prior output inventory retained as restoration input, not a new deployment output inventory.",
       "README GIF refresh not yet verified."
     ],
@@ -51,7 +51,8 @@
     "shared_poster_video_scrim": true,
     "decoded_frame_reveal": true,
     "early_theme_restore": true,
-    "text_only_case_single_column": true
+    "text_only_case_single_column": true,
+    "compact_source_link_row": true
   },
   "deployment_files": [
     {
@@ -476,7 +477,7 @@
     },
     {
       "path": "src/section-titles.js",
-      "uid": "5eabbe6055d2f8f8cec1c6bedb1fe807149cd95c"
+      "uid": "4b0a44357dd6bd6de685a317840f9e8b3a519d71"
     },
     {
       "path": "src/src/daily-background.js",
@@ -484,7 +485,7 @@
     },
     {
       "path": "src/src/index.html",
-      "uid": "5a2788716dce1717d40d2273153ce241501d0925"
+      "uid": "008cbd421489ffd4243c6cc1967f1946538671f5"
     },
     {
       "path": "src/ui-refresh-build.js",
