@@ -10,7 +10,7 @@ const titles = {
 };
 
 const mobileStyle = `<style id="radar-section-titles">
-@media (max-width: 760px) {
+@media (max-width: 768px) {
   html body header.top .nav nav.links {
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   }
