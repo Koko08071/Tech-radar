@@ -42,10 +42,46 @@ const sourceLinksStyle = "<style id=\"radar-source-links-v1\">\nhtml body #radar
 const sourceLinksScript = "<script id=\"radar-source-links-script\">(()=>{function group(){document.querySelectorAll(\"#radar .product .body\").forEach(body=>{const links=Array.from(body.children).filter(el=>el.matches(\"a.source\"));if(!links.length)return;const row=document.createElement(\"div\");row.className=\"radar-source-links\";row.setAttribute(\"role\",\"group\");row.setAttribute(\"aria-label\",\"产品资料链接\");links[0].before(row);links.forEach(link=>row.append(link));});}if(document.readyState===\"complete\")group();else document.addEventListener(\"DOMContentLoaded\",()=>requestAnimationFrame(group),{once:true});})();</script>";
 function applySourceLinks(page){return page.replace(/<style id="radar-source-links-v1">[\s\S]*?<\/style>\s*/g,"").replace(/<script id="radar-source-links-script">[\s\S]*?<\/script>/g,"").replace(/<\/head>/i,sourceLinksStyle+"\n</head>").replace(/<\/body>/i,sourceLinksScript+"</body>");}
 
+
+const brandLogos = [["mistral.ai/","mistral","https://avatars.githubusercontent.com/u/132372032?s=200&v=4","https://github.com/mistralai","png"],["research.ibm.com/","ibm-granite","https://avatars.githubusercontent.com/u/167822367?s=200&v=4","https://github.com/ibm-granite","png"],["aboutamazon.com/news/aws/","aws","https://avatars.githubusercontent.com/u/2232217?s=200&v=4","https://github.com/aws","png"],["seed.bytedance.com/","seed","https://avatars.githubusercontent.com/u/202897071?s=200&v=4","https://github.com/ByteDance-Seed","png"],["docs.qwencloud.com/","qwen","https://avatars.githubusercontent.com/u/141221163?s=200&v=4","https://github.com/QwenLM","png"],["mi.com/","xiaomi","https://www.mi.com/favicon.ico","https://www.mi.com/","ico"],["jakearchibald.github.io/svgomg/","svgomg","https://jakearchibald.github.io/svgomg/imgs/icon.png","https://github.com/jakearchibald/svgomg/blob/main/gulpfile.js","png"],["play.d2lang.com/","d2","https://play.d2lang.com/assets/icons/d2-logo.svg","https://play.d2lang.com/","svg"]];
+const realLogosStyle = "<style id=\"radar-real-logos-v1\">\nhtml body #home .lf-ecosystem a.lf-pill .lf-mark{display:none!important}\nhtml body #home .lf-ecosystem a.lf-pill .radar-brand-logo{display:block!important;width:24px!important;height:24px!important;min-width:0!important;flex:0 0 auto!important;object-fit:contain!important;object-position:center!important;border:0!important;border-radius:4px!important;background:transparent!important;box-shadow:none!important;filter:none!important}\nhtml body #home .lf-ecosystem a.lf-pill .radar-brand-logo[data-logo=\"seed\"]{width:48px!important;height:24px!important}\nhtml body #home .lf-ecosystem a.lf-pill .radar-brand-logo[hidden]{display:none!important}\n</style>";
+const realLogosScript = "<script id=\"radar-real-logos-script\">(()=>{function fix(img){if(img.dataset.logoRetried||!img.dataset.logoAsset){img.hidden=true;return;}img.dataset.logoRetried=\"1\";img.src=img.dataset.logoAsset;}document.addEventListener(\"error\",e=>{if(e.target.matches?.(\"img.radar-brand-logo\"))fix(e.target)},true);document.addEventListener(\"DOMContentLoaded\",()=>document.querySelectorAll(\"img.radar-brand-logo\").forEach(i=>{if(i.complete&&!i.naturalWidth&&!i.hidden)fix(i)}));})();</script>";
+function applyRealLogos(page){
+ const escapeAttr=s=>s.replace(/&/g,"&amp;").replace(/"/g,"&quot;");
+ return page.replace(/<section\b[^>]*\bclass="[^"]*\blf-ecosystem\b[^"]*"[^>]*>[\s\S]*?<\/section>/gi,section=>section.replace(/(<a\b[^>]*\bclass="[^"]*\blf-pill\b[^"]*"[^>]*>)([\s\S]*?)(<\/a>)/gi,(full,opening,inner,close)=>{
+   const href=opening.match(/\bhref="([^"]+)"/)?.[1]||"";
+   const key=href.replace(/^https?:\/\/(?:www\.)?/i,"");
+   const found=brandLogos.find(x=>key.startsWith(x[0]));
+   const existing=inner.match(/<img\b[^>]*\bclass="[^"]*\bradar-brand-logo\b[^"]*"[^>]*>/i)?.[0];
+   inner=inner.replace(/<span\b[^>]*\bclass="[^"]*\blf-mark\b[^"]*"[^>]*>[\s\S]*?<\/span>/gi,"").replace(/<img\b[^>]*\bclass="[^"]*\bradar-brand-logo\b[^"]*"[^>]*>/gi,"");
+   const img=found?'<img class="radar-brand-logo" data-logo="'+found[1]+'" src="/assets/brand-logos/'+found[1]+'.'+found[4]+'" data-logo-asset="'+escapeAttr(found[2])+'" data-logo-source="'+escapeAttr(found[3])+'" alt="" decoding="async" referrerpolicy="no-referrer">':(existing&&/data-logo-source="https:\/\//.test(existing)?existing:"");
+   return opening+img+inner+close;
+ })).replace(/<style id="radar-real-logos-v1">[\s\S]*?<\/style>\s*/g,"").replace(/<script id="radar-real-logos-script">[\s\S]*?<\/script>/g,"").replace(/<\/head>/i,realLogosStyle+"\n</head>").replace(/<\/body>/i,realLogosScript+"</body>");
+}
+function cacheBrandLogos(directory){
+ const {execFileSync}=require("node:child_process");
+ const target=path.join(directory,"assets","brand-logos");
+ fs.mkdirSync(target,{recursive:true});
+ for(const [,name,url,,ext] of brandLogos){
+   const file=path.join(target,name+"."+ext),tmp=file+".part";
+   if(fs.existsSync(file)&&fs.statSync(file).size>0)continue;
+   try{
+     execFileSync("curl",["-fsSL","--connect-timeout","4","--max-time","8",url,"-o",tmp],{stdio:"ignore"});
+     const b=fs.readFileSync(tmp);
+     const isImage=ext==="svg"?/<svg[\s>]/i.test(b.toString("utf8")):ext==="ico"?b.length>4&&b[0]===0&&b[1]===0&&b[2]===1&&b[3]===0:b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))||b[0]===255&&b[1]===216;
+     if(!isImage||b.length>2000000)throw Error("Invalid image");
+     fs.renameSync(tmp,file);
+     console.log("Brand logo cached: "+name);
+   }catch(e){console.warn("Brand logo not cached, use original URL or omit: "+name);}
+   finally{fs.rmSync(tmp,{force:true});}
+ }
+ fs.writeFileSync(path.join(target,"sources.json"),JSON.stringify(brandLogos.map(([match,brand,asset,source,format])=>({brand,asset,source,format,cached:fs.existsSync(path.join(target,brand+"."+format))})),null,2)+"\n");
+}
+
 function applyStableUI(page) {
-  return applySourceLinks(page.replace(/<style id="radar-stable-ui-v1">[\s\S]*?<\/style>\s*/g, "").replace(/<\/head>/i, stableStyle+"\n</head>")
+  return applyRealLogos(applySourceLinks(page.replace(/<style id="radar-stable-ui-v1">[\s\S]*?<\/style>\s*/g, "").replace(/<\/head>/i, stableStyle+"\n</head>")
     .replace(/<script id="radar-first-paint">[\s\S]*?<\/script>/g,"").replace(/<body\b[^>]*>/i,m=>m+firstPaint)
-    .replace(/<div class="scene(?: radar-stable-scene)?">(?=<div class="radar-bg-fallback")/g,'<div class="scene radar-stable-scene">'));
+    .replace(/<div class="scene(?: radar-stable-scene)?">(?=<div class="radar-bg-fallback")/g,'<div class="scene radar-stable-scene">')));
 }
 
 function applySectionTitles(page) {
@@ -63,6 +99,7 @@ function applySectionTitles(page) {
 }
 
 function installSectionTitles(directory) {
+  cacheBrandLogos(directory);
   const archive = path.join(directory, "archive");
   const files = [path.join(directory, "index.html"), ...fs.readdirSync(archive)
     .filter(file => file.endsWith(".html")).map(file => path.join(archive, file))];
