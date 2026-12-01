@@ -1,0 +1,50 @@
+name: Prepare Dec 1 release preview
+on:
+  push:
+    branches: [release/2026-12-01-draft]
+    paths:
+      - 'scripts/prepare-dec01-preview.cjs'
+      - 'source/dec01-edition.json'
+      - '.github/workflows/prepare-dec01-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prepare-dec01-preview
+  cancel-in-progress: true
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/2026-12-01-draft
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install media tools and browser
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          npm install --prefix /tmp/radar-dec01 playwright
+          cd /tmp/radar-dec01
+          npx playwright install --with-deps chromium
+      - name: Build and verify preview
+        run: |
+          NODE_PATH=/tmp/radar-dec01/node_modules node scripts/prepare-dec01-preview.cjs
+      - name: Collect media and browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dec01-preview-evidence
+          path: release-evidence/
+          if-no-files-found: warn
+      - name: Commit only validated preview files to release branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/index.html site/archive/2026-11-30.html site/assets/2026-12-01 site/assets/daily-motion/2026-12-01* source/dec01-final.html release-evidence/verification.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Build Dec 1 preview with technical evidence (not production)"
+          git push origin HEAD:release/2026-12-01-draft
