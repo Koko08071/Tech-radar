@@ -30,8 +30,9 @@
       "who": "企业协作与 Agent 团队",
       "try": "预览开放后检查 Agent 修改前后的可追溯性。",
       "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "match": "quick.*(docs|sheets|slides)|docs|spreadsheet",
-      "credit": "Amazon 官方产品界面"
+      "match": "AWS Quick|slide headline|spreadsheet forecast|document comment|quick.*(docs|sheets|slides)",
+      "credit": "AWS 产品演示截帧 · GeekWire",
+      "mediaUrl": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
     },
     {
       "slug": "applered",
@@ -108,12 +109,12 @@
       "setup": "svg"
     },
     {
-      "slug": "trends",
-      "name": "Google Trends",
-      "url": "https://trends.google.com/trends/explore?q=robotics,AI%20agent",
-      "tag": "搜索热度对比",
-      "desc": "比较两个关键词随时间变化的相对搜索热度，不将指数误当销量。",
-      "setup": "trends"
+      "slug": "caniuse",
+      "name": "Can I use",
+      "url": "https://caniuse.com/?search=webp",
+      "tag": "Web 特性兼容性查询",
+      "desc": "搜索 WebP，比较浏览器版本支持情况，为网页素材与降级方案选型。",
+      "setup": "caniuse"
     }
   ],
   "insights": [
