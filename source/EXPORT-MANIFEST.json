@@ -1,5 +1,5 @@
 {
-  "deployment": "dpl_8aPjuBBjzr28PYXB1pY9aptta79m",
+  "deployment": "dpl_6JdL1rNzSiN4ipt8wW69jd5zujJN",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
@@ -30,12 +30,22 @@
     "editorial_diagrams_http": 200,
     "background_source": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/",
     "limitations": [
-      "HTTP checks via authenticated Vercel fetch; local public DNS unavailable.",
-      "Browser viewport and actual video currentTime tests not completed.",
-      "Four news entries use clearly labeled editorial diagrams; exact external image availability and model match not fully verified.",
+      "Current UI release verified via HTTP and HTML source; actual browser viewport and interaction tests not completed.",
+      "Background and image references retained; individual asset HTTP checks not repeated for this UI release.",
+      "Prior output inventory retained as restoration input, not a new deployment output inventory.",
       "README GIF refresh not yet verified."
     ],
-    "inventory_type": "Vercel deployment source file tree; uid is provider file identifier, not a claimed SHA256 checksum"
+    "inventory_type": "Vercel deployment source file tree; uid is provider file identifier, not a claimed SHA256 checksum",
+    "english_section_titles": [
+      "Tool Directory",
+      "Innovation Briefs",
+      "Technology Analysis",
+      "Product Frameworks",
+      "Edition Archive"
+    ],
+    "archive_default_visible": 6,
+    "archive_total": 14,
+    "compact_spacing_css_present": true
   },
   "deployment_files": [
     {
@@ -447,5 +457,33 @@
     "totalFiles": 101,
     "returnedFiles": 101,
     "truncated": false
-  }
+  },
+  "output_inventory_reference_deployment": "dpl_8aPjuBBjzr28PYXB1pY9aptta79m",
+  "current_deployment_source_files": [
+    {
+      "path": "src/archive-layout-build.js",
+      "uid": "cf4a7d2bc61918873318b230025e269b12a0f0e2"
+    },
+    {
+      "path": "src/archive-layout.css",
+      "uid": "562d86ff341344ec38dcd8b53836aecb68170df7"
+    },
+    {
+      "path": "src/section-titles.js",
+      "uid": "debfcab4325f5033ab4ab301ea015eda67729d0f"
+    },
+    {
+      "path": "src/src/index.html",
+      "uid": "01de70e7d0d915e0e5eb5c5ae402c243f0fb0a66"
+    },
+    {
+      "path": "src/ui-refresh-build.js",
+      "uid": "e63e0c0ab4a2ab9409511e76baafc2065504a2d7"
+    },
+    {
+      "path": "src/vercel.json",
+      "uid": "222e2122ab309e4be77f8a6290c8f67dc9973a8f"
+    }
+  ],
+  "inventory_type": "Prior deployment output inventory retained for restore; current deployment source files separately listed."
 }
