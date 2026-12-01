@@ -60,5 +60,5 @@ for (const page of pages) {
   }
 }
 for (const rel of resources) restore(rel);
-console.log("Built December 1 edition, " + (pages.length - 1) + " archives, and daily videos.");
+console.log("Built December 1 edition, " + (pages.length - 1) + " archives, and fixed November 27 background.");
 
