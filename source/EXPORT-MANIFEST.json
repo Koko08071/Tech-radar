@@ -1,5 +1,5 @@
 {
-  "deployment": "dpl_DJnv3r1kxsLLJDj7ntj9ynamsJbq",
+  "deployment": "dpl_29dojqFvs8gYpFWPxKnysPnEG6wW",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
@@ -30,9 +30,13 @@
         "type": "product",
         "source": "https://github.com/xiaomi-research/xiaomi-lens-0",
         "asset": "https://raw.githubusercontent.com/xiaomi-research/xiaomi-lens-0/main/docs/assets/samples/showcase_all_domains.gif",
-        "local": "/assets/2026-12-02/lens.gif",
+        "local": "/assets/2026-12-02/lens-display-v2.webp",
         "alt": "Xiaomi-Lens-0 recorded outputs",
-        "verification": "image file signature and source alt; visual review pending"
+        "verification": "decoded and re-encoded as WebP; source identity recorded; visual review pending",
+        "originalLocal": "/assets/2026-12-02/lens.gif",
+        "width": 1800,
+        "height": 1066,
+        "recovered": false
       },
       {
         "key": "obvious",
@@ -51,27 +55,39 @@
         "type": "product",
         "source": "https://recpix.app/",
         "asset": "https://recpix.app/assets/hero/final1.jpg",
-        "local": "/assets/2026-12-02/recpix.jpg",
+        "local": "/assets/2026-12-02/recpix-display-v2.webp",
         "alt": "A RecPix video zooming in on a menu",
-        "verification": "image file signature and source alt; visual review pending"
+        "verification": "decoded and re-encoded as WebP; source identity recorded; visual review pending",
+        "originalLocal": "/assets/2026-12-02/recpix.jpg",
+        "width": 1800,
+        "height": 1012,
+        "recovered": false
       },
       {
         "key": "voicecursor",
         "type": "product",
         "source": "https://voicecursor.ai/action-mode",
         "asset": "https://voicecursor.ai/_next/image?url=%2Fimages%2Faction-mode%2Fhero.webp&w=3840&q=75",
-        "local": "/assets/2026-12-02/voicecursor.jpg",
+        "local": "/assets/2026-12-02/voicecursor-display-v2.webp",
         "alt": "Action Mode&#x27;s Task Workspace on a Mac desktop, showing tasks waiting for approval, in progress, and completed.",
-        "verification": "image file signature and source alt; visual review pending"
+        "verification": "decoded and re-encoded as WebP; source identity recorded; visual review pending",
+        "originalLocal": "/assets/2026-12-02/voicecursor.jpg",
+        "width": 1800,
+        "height": 1013,
+        "recovered": false
       },
       {
         "key": "wim-ex",
         "type": "product",
         "source": "https://www.finanzwire.com/press-release/wirobotics-etr-wirobotics-unveils-wim-ex-wearable-robots-for-long-treks-and-demanding-work-dRUKVMr2G06",
         "asset": "https://mmx.prnewswire.com/media/MS2045426/WIM-EX.jpg?id=OA3107758",
-        "local": "/assets/2026-12-02/wim-ex.jpg",
+        "local": "/assets/2026-12-02/wim-ex-display-v2.webp",
         "alt": "WIRoboticsâ€™ new WIM EX wearable robot",
-        "verification": "image file signature and source alt; visual review pending"
+        "verification": "decoded and re-encoded as WebP; source identity recorded; visual review pending",
+        "originalLocal": "/assets/2026-12-02/wim-ex.jpg",
+        "width": 400,
+        "height": 300,
+        "recovered": false
       },
       {
         "key": "voicecursor",
@@ -92,9 +108,13 @@
         "type": "product",
         "source": "https://hexby.ai/docs/product-tour/",
         "asset": "https://hexby.ai/shots/all-components.png?v=4",
-        "local": "/assets/2026-12-02/hexby.png",
+        "local": "/assets/2026-12-02/hexby-display-v2.webp",
         "alt": "Replay pages and reusable components grouped by page in Hexby All Components.",
-        "verification": "image file signature and source alt; visual review pending"
+        "verification": "decoded and re-encoded as WebP; source identity recorded; visual review pending",
+        "originalLocal": "/assets/2026-12-02/hexby.png",
+        "width": 1440,
+        "height": 860,
+        "recovered": false
       },
       {
         "key": "hexby",
@@ -115,27 +135,74 @@
         "type": "product",
         "source": "https://docs.trae.cn/ide_personal-assistant?lang=zh",
         "asset": "https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/f5cd1485db3b4f328599afe28a1b54d9~tplv-goo7wpa0wc-topic.png",
-        "local": "/assets/2026-12-02/trae.png",
+        "local": "/assets/2026-12-02/trae-display-v2.webp",
         "alt": "TRAE",
-        "verification": "image file signature and source alt; visual review pending"
+        "verification": "decoded and re-encoded as WebP; source identity recorded; visual review pending",
+        "originalLocal": "/assets/2026-12-02/trae.png",
+        "width": 1400,
+        "height": 1400,
+        "recovered": false
       },
       {
         "key": "pocket",
         "type": "product",
         "source": "https://ppaiagent.com/news/2568",
         "asset": "https://ppaiagent.com/uploads/news/2568/a6c4475194f9.webp",
-        "local": "/assets/2026-12-02/pocket.webp",
+        "local": "/assets/2026-12-02/pocket-display-v2.webp",
         "alt": "Pocket AI 终端正面与背面外观，正面是熊猫表盘",
-        "verification": "image file signature and source alt; visual review pending"
+        "verification": "decoded and re-encoded as WebP; source identity recorded; visual review pending",
+        "originalLocal": "/assets/2026-12-02/pocket.webp",
+        "width": 876,
+        "height": 858,
+        "recovered": false
       }
     ],
     "media_count": 7,
     "limitations": [
-      "Product image files checked by signature and source alt; independent browser visual review not completed.",
-      "Obvious has no reliable matching image; text-only card.",
-      "Historical output inventory retained as restoration input, not a newly verified output file tree.",
-      "README GIF refresh not yet verified."
-    ]
+      "All 7 current product/tool pictures decoded and normalized to WebP; production URLs checked. Independent browser screenshot and visual content review not completed.",
+      "Obvious remains text-only; WIM EX source is 400 × 300; Lens animated demonstration uses a still first frame in the card, original GIF remains available.",
+      "Known AI-marked LED card image removed from Nov 30 edition; full historical image-content audit not completed.",
+      "README GIF refresh not verified."
+    ],
+    "editorial_media_v2": true,
+    "media_http_checks": [
+      {
+        "key": "lens",
+        "status": 200,
+        "mime": "image/webp"
+      },
+      {
+        "key": "recpix",
+        "status": 200,
+        "mime": "image/webp"
+      },
+      {
+        "key": "voicecursor",
+        "status": 200,
+        "mime": "image/webp"
+      },
+      {
+        "key": "wim-ex",
+        "status": 200,
+        "mime": "image/webp"
+      },
+      {
+        "key": "hexby",
+        "status": 200,
+        "mime": "image/webp"
+      },
+      {
+        "key": "trae",
+        "status": 200,
+        "mime": "image/webp"
+      },
+      {
+        "key": "pocket",
+        "status": 200,
+        "mime": "image/webp"
+      }
+    ],
+    "archive_2026_11_30_ai_marked_image_removed": true
   },
   "deployment_files": [
     {
@@ -551,16 +618,20 @@
   "output_inventory_reference_deployment": "dpl_8aPjuBBjzr28PYXB1pY9aptta79m",
   "current_deployment_source_files": [
     {
-      "path": "src/dec02-data.json",
-      "uid": "48891d58d60890d247d618c8b5498294f1ea32d8"
+      "path": "src/dec02-media-build.js",
+      "uid": "e2c87a4942dceafa2fc85806f31e64a44b0fa4e1"
     },
     {
-      "path": "src/dec02-release-build.js",
-      "uid": "ebccd7a89460eba389f6e5e5a55899f20039b649"
+      "path": "src/editorial-media.js",
+      "uid": "258c3eefe1968456e36fc23c350bbedb0e191d56"
     },
     {
-      "path": "src/src/archive/2026-12-01.html",
-      "uid": "bd43684b86ab2fa2d5174b341e1381d5839031a2"
+      "path": "src/package.json",
+      "uid": "304086a3fc5d57f86510d3f623e13ad22840ffaa"
+    },
+    {
+      "path": "src/src/archive/2026-11-30.html",
+      "uid": "1215c99129e7156fa860c79ae5bfef938b9c3a75"
     },
     {
       "path": "src/src/daily-background.js",
@@ -568,11 +639,11 @@
     },
     {
       "path": "src/src/index.html",
-      "uid": "966e6256c7f8221c6393fcc5db4ebb324720f75a"
+      "uid": "14f6670288dab05881f6942344d7e60a52ecd68a"
     },
     {
       "path": "src/vercel.json",
-      "uid": "f7c90e923b68f5e7f2c2a30956ca2de18370c445"
+      "uid": "a77dad5d9ddb343a915bf99f0fa3ff8d3ff87b66"
     }
   ],
   "inventory_type": "Prior deployment output inventory retained for restore; current deployment source files separately listed."
