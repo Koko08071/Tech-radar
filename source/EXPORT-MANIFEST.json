@@ -1,124 +1,141 @@
 {
-  "deployment": "dpl_B6SmWynv2wLrfehMifh32RKUJEZW",
+  "deployment": "dpl_DJnv3r1kxsLLJDj7ntj9ynamsJbq",
   "target": "production",
   "state": "READY",
   "url": "https://tech-radar-daily.vercel.app/",
-  "issue": "2026-12-01",
+  "issue": "2026-12-02",
   "output": {
     "homepage": "/index.html",
-    "archive": "/archive/2026-11-30.html",
-    "image_sources": "/assets/2026-12-01/sources.json",
+    "archive": "/archive/2026-12-01.html",
+    "image_sources": "/assets/2026-12-02/sources.json",
     "background_video": "/assets/2026-11-27-background-robotics.mp4",
     "background_poster": "/assets/2026-11-27-background-robotics.jpg"
   },
   "verification": {
     "production_ready": true,
     "authenticated_http_homepage": 200,
-    "homepage_matches_github_main_after_line_ending_normalization": true,
     "news": 6,
     "overseas": 3,
     "china": 3,
     "tools": 2,
     "insights": 3,
-    "lesson": "Hick-Hyman Law",
-    "archive_2026_11_30": 200,
-    "archive_2026_11_27": 200,
-    "background_video_http": 200,
-    "background_poster_http": 200,
-    "background_js_http": 200,
-    "lesson_svg_http": 200,
-    "editorial_diagrams_http": 200,
-    "background_source": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/",
-    "limitations": [
-      "Production HTML and generated logo cache manifest checked; browser visual rendering and every individual logo appearance not independently verified.",
-      "Prior output inventory retained as restoration input, not a new deployment output inventory.",
-      "README GIF refresh not yet verified.",
-      "Production HTML and CSS selectors verified over HTTP; actual browser visual rendering has not been independently inspected."
-    ],
-    "inventory_type": "Vercel deployment source file tree; uid is provider file identifier, not a claimed SHA256 checksum",
-    "english_section_titles": [
-      "Tool Directory",
-      "Innovation Briefs",
-      "Technology Analysis",
-      "Product Frameworks",
-      "Edition Archive"
-    ],
+    "lesson": "Error Prevention · GitHub branch protection",
+    "archive_2026_12_01": 200,
     "archive_default_visible": 6,
-    "archive_total": 14,
-    "compact_spacing_css_present": true,
-    "authenticated_http_background_script": 200,
-    "stable_background_scene": true,
-    "shared_poster_video_scrim": true,
-    "decoded_frame_reveal": true,
-    "early_theme_restore": true,
-    "text_only_case_single_column": true,
-    "compact_source_link_row": true,
-    "real_brand_logo_sources": [
+    "archive_total": 15,
+    "distinct_date_time_component": true,
+    "media_sources": [
       {
-        "brand": "mistral",
-        "asset": "https://avatars.githubusercontent.com/u/132372032?s=200&v=4",
-        "source": "https://github.com/mistralai",
-        "format": "png",
-        "cached": true
+        "key": "lens",
+        "type": "product",
+        "source": "https://github.com/xiaomi-research/xiaomi-lens-0",
+        "asset": "https://raw.githubusercontent.com/xiaomi-research/xiaomi-lens-0/main/docs/assets/samples/showcase_all_domains.gif",
+        "local": "/assets/2026-12-02/lens.gif",
+        "alt": "Xiaomi-Lens-0 recorded outputs",
+        "verification": "image file signature and source alt; visual review pending"
       },
       {
-        "brand": "ibm-granite",
-        "asset": "https://avatars.githubusercontent.com/u/167822367?s=200&v=4",
-        "source": "https://github.com/ibm-granite",
-        "format": "png",
-        "cached": true
+        "key": "obvious",
+        "type": "product",
+        "status": "no reliable matched image; text-only layout"
       },
       {
-        "brand": "aws",
-        "asset": "https://avatars.githubusercontent.com/u/2232217?s=200&v=4",
-        "source": "https://github.com/aws",
-        "format": "png",
-        "cached": true
+        "key": "obvious",
+        "type": "brand favicon",
+        "source": "https://www.obvious.ai/",
+        "asset": "https://www.obvious.ai/favicon.ico?favicon.1tofr5xzhm0gk.ico",
+        "local": "/assets/2026-12-02/obvious-logo.ico"
       },
       {
-        "brand": "seed",
-        "asset": "https://avatars.githubusercontent.com/u/202897071?s=200&v=4",
-        "source": "https://github.com/ByteDance-Seed",
-        "format": "png",
-        "cached": true
+        "key": "recpix",
+        "type": "product",
+        "source": "https://recpix.app/",
+        "asset": "https://recpix.app/assets/hero/final1.jpg",
+        "local": "/assets/2026-12-02/recpix.jpg",
+        "alt": "A RecPix video zooming in on a menu",
+        "verification": "image file signature and source alt; visual review pending"
       },
       {
-        "brand": "qwen",
-        "asset": "https://avatars.githubusercontent.com/u/141221163?s=200&v=4",
-        "source": "https://github.com/QwenLM",
-        "format": "png",
-        "cached": true
+        "key": "voicecursor",
+        "type": "product",
+        "source": "https://voicecursor.ai/action-mode",
+        "asset": "https://voicecursor.ai/_next/image?url=%2Fimages%2Faction-mode%2Fhero.webp&w=3840&q=75",
+        "local": "/assets/2026-12-02/voicecursor.jpg",
+        "alt": "Action Mode&#x27;s Task Workspace on a Mac desktop, showing tasks waiting for approval, in progress, and completed.",
+        "verification": "image file signature and source alt; visual review pending"
       },
       {
-        "brand": "xiaomi",
-        "asset": "https://www.mi.com/favicon.ico",
+        "key": "wim-ex",
+        "type": "product",
+        "source": "https://www.finanzwire.com/press-release/wirobotics-etr-wirobotics-unveils-wim-ex-wearable-robots-for-long-treks-and-demanding-work-dRUKVMr2G06",
+        "asset": "https://mmx.prnewswire.com/media/MS2045426/WIM-EX.jpg?id=OA3107758",
+        "local": "/assets/2026-12-02/wim-ex.jpg",
+        "alt": "WIRoboticsâ€™ new WIM EX wearable robot",
+        "verification": "image file signature and source alt; visual review pending"
+      },
+      {
+        "key": "voicecursor",
+        "type": "brand favicon",
+        "source": "https://voicecursor.ai/",
+        "asset": "https://voicecursor.ai/icons/favicon.ico",
+        "local": "/assets/2026-12-02/voicecursor-logo.png"
+      },
+      {
+        "key": "recpix",
+        "type": "brand favicon",
+        "source": "https://recpix.app/",
+        "asset": "https://recpix.app/icon.png?icon.3109dbdx042rr.png",
+        "local": "/assets/2026-12-02/recpix-logo.png"
+      },
+      {
+        "key": "hexby",
+        "type": "product",
+        "source": "https://hexby.ai/docs/product-tour/",
+        "asset": "https://hexby.ai/shots/all-components.png?v=4",
+        "local": "/assets/2026-12-02/hexby.png",
+        "alt": "Replay pages and reusable components grouped by page in Hexby All Components.",
+        "verification": "image file signature and source alt; visual review pending"
+      },
+      {
+        "key": "hexby",
+        "type": "brand favicon",
+        "source": "https://hexby.ai/",
+        "asset": "https://hexby.ai/shortcut-icon.png",
+        "local": "/assets/2026-12-02/hexby-logo.png"
+      },
+      {
+        "key": "lens",
+        "type": "brand favicon",
         "source": "https://www.mi.com/",
-        "format": "ico",
-        "cached": true
+        "asset": "https://i02.appmifile.com/i18n/scm/favicon.ico",
+        "local": "/assets/2026-12-02/lens-logo.png"
       },
       {
-        "brand": "svgomg",
-        "asset": "https://jakearchibald.github.io/svgomg/imgs/icon.png",
-        "source": "https://github.com/jakearchibald/svgomg/blob/main/gulpfile.js",
-        "format": "png",
-        "cached": true
+        "key": "trae",
+        "type": "product",
+        "source": "https://docs.trae.cn/ide_personal-assistant?lang=zh",
+        "asset": "https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/f5cd1485db3b4f328599afe28a1b54d9~tplv-goo7wpa0wc-topic.png",
+        "local": "/assets/2026-12-02/trae.png",
+        "alt": "TRAE",
+        "verification": "image file signature and source alt; visual review pending"
       },
       {
-        "brand": "d2",
-        "asset": "https://play.d2lang.com/assets/icons/d2-logo.svg",
-        "source": "https://play.d2lang.com/",
-        "format": "svg",
-        "cached": true
+        "key": "pocket",
+        "type": "product",
+        "source": "https://ppaiagent.com/news/2568",
+        "asset": "https://ppaiagent.com/uploads/news/2568/a6c4475194f9.webp",
+        "local": "/assets/2026-12-02/pocket.webp",
+        "alt": "Pocket AI 终端正面与背面外观，正面是熊猫表盘",
+        "verification": "image file signature and source alt; visual review pending"
       }
     ],
-    "brand_logo_count": 8,
-    "old_letter_placeholders": 0,
-    "distinct_date_time_component": true,
-    "calendar_click_preserved": true,
-    "clock_date_time_hierarchical_typography": true,
-    "clock_live_indicator": true,
-    "clock_dark_light_modes": true,
-    "clock_mobile_responsive": true
+    "media_count": 7,
+    "limitations": [
+      "Product image files checked by signature and source alt; independent browser visual review not completed.",
+      "Obvious has no reliable matching image; text-only card.",
+      "Historical output inventory retained as restoration input, not a newly verified output file tree.",
+      "README GIF refresh not yet verified."
+    ]
   },
   "deployment_files": [
     {
@@ -534,16 +551,16 @@
   "output_inventory_reference_deployment": "dpl_8aPjuBBjzr28PYXB1pY9aptta79m",
   "current_deployment_source_files": [
     {
-      "path": "src/archive-layout-build.js",
-      "uid": "cf4a7d2bc61918873318b230025e269b12a0f0e2"
+      "path": "src/dec02-data.json",
+      "uid": "48891d58d60890d247d618c8b5498294f1ea32d8"
     },
     {
-      "path": "src/archive-layout.css",
-      "uid": "562d86ff341344ec38dcd8b53836aecb68170df7"
+      "path": "src/dec02-release-build.js",
+      "uid": "ebccd7a89460eba389f6e5e5a55899f20039b649"
     },
     {
-      "path": "src/section-titles.js",
-      "uid": "318250e3607d579358d3eead68a1dbe1c2c8287a"
+      "path": "src/src/archive/2026-12-01.html",
+      "uid": "bd43684b86ab2fa2d5174b341e1381d5839031a2"
     },
     {
       "path": "src/src/daily-background.js",
@@ -551,15 +568,11 @@
     },
     {
       "path": "src/src/index.html",
-      "uid": "bd43684b86ab2fa2d5174b341e1381d5839031a2"
-    },
-    {
-      "path": "src/ui-refresh-build.js",
-      "uid": "e63e0c0ab4a2ab9409511e76baafc2065504a2d7"
+      "uid": "966e6256c7f8221c6393fcc5db4ebb324720f75a"
     },
     {
       "path": "src/vercel.json",
-      "uid": "222e2122ab309e4be77f8a6290c8f67dc9973a8f"
+      "uid": "f7c90e923b68f5e7f2c2a30956ca2de18370c445"
     }
   ],
   "inventory_type": "Prior deployment output inventory retained for restore; current deployment source files separately listed."
