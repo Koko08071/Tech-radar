@@ -20,6 +20,17 @@ html body #home :is(#radar,#try) .image-fallback-card>:is(.body,.issue24-try-cop
 html body #home :is(#radar,#try) .image-fallback-card>.editorial-visual{display:none!important}
 html body img.radar-brand-logo[hidden],html body img[data-editorial-broken]{display:none!important}
 @media(max-width:900px){html body #home #radar #products .product.cover-story{grid-template-columns:minmax(0,1fr)!important;padding:10px!important;gap:0!important}}
+
+/* Match legacy selector specificity and keep the featured card in the filter flow. */
+html body #home #radar #products .product>.visual,html body #home #try .issue24-try-card>.issue24-try-img,html body #home #try .try-card>.try-visual{display:none!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;width:100%!important;border-radius:14px!important;align-self:center!important}
+html body #home #radar #products .product>.visual.editorial-visual[data-radar-media="ready"],html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual[data-radar-media="ready"],html body #home #try .try-card>.try-visual.editorial-visual[data-radar-media="ready"]{display:block!important}
+html body #home #radar #products .product>.visual.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main,html body #home #try .try-card>.try-visual.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;object-fit:contain!important;visibility:visible!important;padding:16px 16px 30px!important;display:block!important}
+html body #home #radar #products .product>.visual.editorial-visual::before,html body #home #radar #products .product>.visual.editorial-visual::after,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual::before,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual::after{display:none!important;content:none!important}
+html body #home #radar #products .product:not(.cover-story){grid-template-columns:minmax(0,1fr)!important}
+html body #home #radar #products .product.image-fallback-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;gap:0!important}
+html body #home #radar #products .product[hidden]{display:none!important}
+@media(min-width:901px){html body #home #radar #products{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}html body #home #try .issue24-try-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}}
+@media(max-width:900px){html body #home #radar #products,html body #home #try .issue24-try-grid{grid-template-columns:minmax(0,1fr)!important}}
 `+'\n</style>';
 const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
  const selector='#radar #products .product .visual,#try .issue24-try-img,#try .try-visual';
@@ -45,7 +56,7 @@ const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
   }
   next();
  }
- function scan(){document.querySelectorAll(selector).forEach(bind);document.querySelectorAll('#home #radar #products .product').forEach(c=>{if(!c.querySelector('.visual'))c.classList.add('image-fallback-card')});document.querySelectorAll('img:not(.editorial-visual-main)').forEach(i=>{if(i.complete&&i.getAttribute('src')&&!i.naturalWidth&&!i.classList.contains('radar-brand-logo')){i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}})}
+ function scan(){const cards=[...document.querySelectorAll('#radar #products .product')];cards.forEach((c,i)=>c.classList.toggle('cover-story',i===0));document.querySelectorAll(selector).forEach(bind);document.querySelectorAll('#home #radar #products .product').forEach(c=>{if(!c.querySelector('.visual'))c.classList.add('image-fallback-card')});document.querySelectorAll('img:not(.editorial-visual-main)').forEach(i=>{if(i.complete&&i.getAttribute('src')&&!i.naturalWidth&&!i.classList.contains('radar-brand-logo')){i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}})}
  document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&!i.closest(selector)){if(i.classList.contains('radar-brand-logo')&&i.dataset.logoAsset&&!i.dataset.logoRetried)return;i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}},true);
  scan();new MutationObserver(scan).observe(document.getElementById('home')||document.body,{childList:true,subtree:true});
 }.toString()+')();</script>';
