@@ -10,7 +10,7 @@ function valid(file){if(!fs.existsSync(file)||!fs.statSync(file).size)return fal
 async function restore(file){if(valid(file))return;fs.mkdirSync(path.dirname(file),{recursive:true});const tmp=file+".partial";for(const url of [base+file.slice(4),raw+file.slice(4),external[file]].filter(Boolean)){try{await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0",url,"-o",tmp]);fs.renameSync(tmp,file);if(valid(file))return;fs.rmSync(file,{force:true})}catch{fs.rmSync(tmp,{force:true})}}if(/\.(html|css|js|mp4)$/i.test(file))throw Error("Required resource unavailable: "+file);console.warn("Optional resource unavailable: "+file)}
 
 async function obviousCover(){
- const dest="src/assets/2026-12-02/obvious-autobuild.png",manifest="src/assets/2026-12-02/sources.json";
+ const dest="src/assets/2026-12-02/obvious-autobuild-ui.png",manifest="src/assets/2026-12-02/sources.json";
  const sources=["https://hunted.space/dashboard/obvious","https://www.hunted.space/dashboard/obvious","https://www.producthunt.com/products/obvious","https://www.stephanmiller.com/obvious-autobuild-review-green-tests-broken-feature/"];
  const decode=s=>s.replace(/&amp;/g,"&").replace(/&#39;/g,"'").replace(/&quot;/g,'"');
  let selected=null;
@@ -21,8 +21,8 @@ async function obviousCover(){
   const candidates=[];
   for(const match of html.matchAll(/<img\b[^>]*>/gi)){
    const t=match[0],attr=n=>decode(t.match(new RegExp("\\s"+n+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]||"");
-   const alt=attr("alt");if(!/Obvious (?:screenshot (?:[2-9]|10)\b|AutoBuild)/i.test(alt)||/video preview|logo|avatar|icon/i.test(alt))continue;
-   const ss=attr("srcset").split(",").map(x=>x.trim().split(/\s+/)[0]).filter(Boolean);for(const url of [...ss.reverse(),attr("data-src"),attr("src")].filter(Boolean)){try{let u=new URL(url,page);if(u.protocol==="https:")candidates.push({url:u.href,alt})}catch{}}
+   const alt=attr("alt");if(!/Obvious (?:screenshot (?:[2-9]|10)\b|AutoBuild)/i.test(alt)||/video preview|logo|avatar|icon|review:|header|merged its own PR in minutes/i.test(alt))continue;
+   const ss=attr("srcset").split(",").map(x=>x.trim().split(/\s+/)[0]).filter(Boolean);for(const url of [...ss.reverse(),attr("data-src"),attr("src")].filter(Boolean)){try{let u=new URL(url,page);if(u.protocol==="https:"&&!/header|featured|og-image/i.test(u.pathname))candidates.push({url:u.href,alt})}catch{}}
   }
   for(const candidate of candidates){try{
    const tmp=dest+".partial";fs.mkdirSync(path.dirname(dest),{recursive:true});
