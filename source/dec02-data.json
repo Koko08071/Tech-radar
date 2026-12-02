@@ -1,0 +1,169 @@
+{
+  "news": [
+    {
+      "key": "hexby",
+      "name": "Hexby · 直接在代码库中设计",
+      "short": "Hexby",
+      "region": "海外",
+      "category": "AI / Agent · 产品设计",
+      "date": "12 月 1 日 Product Hunt 上新",
+      "heat": "10–11 月已有早期版本，12 月 1 日社区发布",
+      "desc": "把已有前端项目变成可视化设计工作区，直接检查页面与组件、调整布局与样式、探索多个方案，再把变更交给 AI 编码 Agent 与团队审阅。",
+      "why": "将设计对象从独立的静态稿变为运行中的真实产品。用组件、真实内容和代码评审约束设计，减少设计交付与实现脱节。",
+      "who": "产品经理、设计师、前端工程师、AI 编程团队。",
+      "cost": "以官网当前套餐和安装要求为准。",
+      "try": "打开官网，导入非敏感测试项目，尝试可视化调整后审阅代码差异。",
+      "url": "https://hexby.ai/",
+      "official": "https://hexby.ai/docs/product-tour/",
+      "evidence": "https://hunted.space/dashboard/hexby-ai",
+      "imagePages": [
+        "https://hexby.ai/docs/product-tour/",
+        "https://hexby.ai/"
+      ],
+      "altPattern": "Hexby|Explore with Hexby|Visual Review",
+      "brandPage": "https://hexby.ai/"
+    },
+    {
+      "key": "wim-ex",
+      "name": "WIRobotics WIM EX · 可穿戴助行机器人",
+      "short": "WIM EX",
+      "region": "海外",
+      "category": "机器人 / 硬件 · 可穿戴助行",
+      "date": "12 月 1 日公开预告",
+      "heat": "企业新闻稿；计划 2027 年下半年韩美上市",
+      "desc": "WIM EX 面向徒步和长距离移动，EX PRO 面向专业作业；EX 约 1.7 kg，助力扭矩约 8 N·m，支持最高约 10 km/h 步行速度。可换电池与设备端记录让它不必始终依赖手机。",
+      "why": "从日常短时助行拓展到户外长时场景，围绕重量、助力、换电和离线使用重新定义产品，而非只堆电机参数。",
+      "who": "户外运动、穿戴机器人及人机工效团队。",
+      "cost": "价格未公布；尚未正式上市。",
+      "try": "查看企业发布稿；预计 CES 2027 展示实物。",
+      "url": "https://www.prnewswire.com/news-releases/wirobotics-unveils-wim-ex-wearable-robots-for-long-treks-and-demanding-work-302953684.html",
+      "official": "https://usa.wirobotics.com/",
+      "imagePages": [
+        "https://www.prnewswire.com/news-releases/wirobotics-unveils-wim-ex-wearable-robots-for-long-treks-and-demanding-work-302953684.html",
+        "https://www.finanzwire.com/press-release/wirobotics-etr-wirobotics-unveils-wim-ex-wearable-robots-for-long-treks-and-demanding-work-dRUKVMr2G06"
+      ],
+      "altPattern": "WIM EX|WIM_EX",
+      "brandPage": "https://usa.wirobotics.com/"
+    },
+    {
+      "key": "obvious",
+      "name": "Obvious AutoBuild · 自定义软件工厂",
+      "short": "Obvious",
+      "region": "海外",
+      "category": "AI / Agent · 软件工程",
+      "date": "12 月 1 日 Product Hunt 上新",
+      "heat": "社区发布；官网已有 11 月产品资料",
+      "desc": "把规划、编码、测试与审阅组织为可配置的软件生产流程，由不同 Agent 按团队标准协同推进任务，团队可以跟踪变更和结果。",
+      "why": "创新点是将团队的工程规则与交付流程变成可重复的 Agent 工作流，而不是把单轮代码生成包装成完整交付。",
+      "who": "工程管理者、创业团队、技术产品经理。",
+      "cost": "官网套餐为准；不把试用额度当长期免费。",
+      "try": "查看官方产品介绍，先用低风险测试仓库验证审阅与回退。",
+      "url": "https://www.obvious.ai/",
+      "official": "https://www.obvious.ai/llm-info",
+      "evidence": "https://www.hunted.space/dashboard/obvious",
+      "imagePages": [
+        "https://www.obvious.ai/"
+      ],
+      "altPattern": "AutoBuild|pull request|software factory|Obvious workspace",
+      "brandPage": "https://www.obvious.ai/"
+    },
+    {
+      "key": "trae",
+      "name": "TRAE 宝 2.0 · 随身开发助理",
+      "short": "TRAE 宝",
+      "region": "中国",
+      "category": "AI / Agent · 跨设备开发",
+      "date": "11 月 30 日升级 · 灰度中",
+      "heat": "官方帮助中心及 11 月 30 日报道",
+      "desc": "手机端可交办和跟进任务，云端电脑执行耗时工作并回传结果；本地设备关机不影响已交给云端的任务，但依赖本地环境的任务仍需设备在线。",
+      "why": "把交互入口与执行环境分离，形成跨设备连续体验。产品验收需覆盖任务状态、授权边界、失败重试及云端产物取回。",
+      "who": "开发者、软件产品经理、远程项目团队。",
+      "cost": "灰度开放范围和费用以官方账号页面为准。",
+      "try": "从官方文档确认权限及移动端接入方式。",
+      "url": "https://docs.trae.cn/ide_personal-assistant?lang=zh",
+      "official": "https://docs.trae.cn/ide_get-started-with-trae-mobile",
+      "evidence": "https://m.ithome.com/html/1034569.htm",
+      "imagePages": [
+        "https://docs.trae.cn/ide_personal-assistant?lang=zh",
+        "https://www.ithome.com/1/034/557.htm"
+      ],
+      "altPattern": "TRAE|云端|手机|助理",
+      "brandPage": "https://www.trae.cn/"
+    },
+    {
+      "key": "pocket",
+      "name": "豆小宝 Pocket AI · 青少年随身终端",
+      "short": "Pocket AI",
+      "region": "中国",
+      "category": "智能生活 · AI 硬件",
+      "date": "11 月 30 日亮相 / 12 月 1 日报道",
+      "heat": "发布会报道；众筹阶段",
+      "desc": "介于儿童手表与手机之间的设备，可腕戴、挂脖或手持，配实体 AI 键及可抽拉旋转的 500 万像素摄像头，支持语音、视觉交互和通讯。",
+      "why": "将 AI 感知入口嵌入随身形态，用实体键降低唤起成本、用可转镜头切换观察方向。儿童场景需要同时验证隐私、监护和内容安全。",
+      "who": "儿童智能硬件、可穿戴设备、视觉交互产品团队。",
+      "cost": "报道零售价 999 元、众筹价 799 元；预计 2027 年 1 月中旬发货。",
+      "try": "查看报道与众筹信息；尚未验证实际量产交付。",
+      "url": "https://www.ithome.com/1/035/078.htm",
+      "official": "https://www.itsdw.cn/news/55230.html",
+      "imagePages": [
+        "https://www.ithome.com/1/035/078.htm",
+        "https://tech.ifeng.com/c/8yVGgca9B8k",
+        "https://ppaiagent.com/news/2568"
+      ],
+      "altPattern": "豆小宝|Pocket AI|PANDAER",
+      "brandPage": ""
+    },
+    {
+      "key": "lens",
+      "name": "Xiaomi-Lens-0 · 像素级视觉定位",
+      "short": "Xiaomi Lens-0",
+      "region": "中国",
+      "category": "AI / Agent · 视觉感知",
+      "date": "11 月 28 日新增微调支持",
+      "heat": "10 月 19 日已开源权重；12 月 1 日社区重新关注",
+      "desc": "基于 Qwen3.5-4B 的多模态模型，将文本回答与目标区域的像素级掩码关联；新增全参数微调与 LoRA 支持，适用于目标定位、分割及具身指代。",
+      "why": "不仅让 AI 说出答案，还让它指出答案对应的位置。视觉证据可以成为机器人指令、数据标注与人机确认的交互层。",
+      "who": "计算机视觉、数据采集、具身智能团队。",
+      "cost": "开放权重及训练代码；运行硬件成本自理。",
+      "try": "打开在线 Demo 或 GitHub 微调指南，测试复杂场景中指代定位。",
+      "url": "https://github.com/xiaomi-research/xiaomi-lens-0",
+      "official": "https://xiaomi-research.github.io/xiaomi-lens-0/",
+      "evidence": "https://huggingface.co/spaces/SeerRay-Lab/xiaomi-lens-0",
+      "imagePages": [],
+      "directImage": "https://raw.githubusercontent.com/xiaomi-research/xiaomi-lens-0/main/docs/assets/samples/showcase_all_domains.gif",
+      "altPattern": "Xiaomi-Lens-0 recorded outputs",
+      "brandPage": "https://www.mi.com/"
+    }
+  ],
+  "tools": [
+    {
+      "key": "recpix",
+      "name": "RecPix",
+      "short": "RecPix",
+      "headline": "让 Agent 录制产品教程",
+      "desc": "12 月 1 日 Product Hunt 上新。Mac 端录屏工具可由 AI Agent 控制浏览器操作、旁白与字幕，再编辑缩放和布局。适合制作软件功能演示和上手教程。先用测试账号，检查隐私信息和操作路径；Windows 客户端未确认。",
+      "url": "https://recpix.app/",
+      "official": "https://hunted.space/dashboard/recpix",
+      "imagePages": [
+        "https://recpix.app/"
+      ],
+      "altPattern": "RecPix|recording|tutorial|editor",
+      "brandPage": "https://recpix.app/"
+    },
+    {
+      "key": "voicecursor",
+      "name": "Voice Cursor",
+      "short": "Voice Cursor",
+      "headline": "从语音输入扩展到任务交办",
+      "desc": "11 月 29 日 Product Hunt 上新。支持将口语整理成文本、语音修改选中内容，并通过 Action Mode 向已连接应用交办任务。先测试草稿与确认流程，不把发送邮件等外部动作默认交给自动执行；提供免费选项，平台支持以下载页为准。",
+      "url": "https://voicecursor.ai/",
+      "official": "https://www.producthunt.com/products/voice-cursor",
+      "imagePages": [
+        "https://voicecursor.ai/action-mode",
+        "https://voicecursor.ai/"
+      ],
+      "altPattern": "Voice Cursor|Action Mode|dictation",
+      "brandPage": "https://voicecursor.ai/"
+    }
+  ]
+}
