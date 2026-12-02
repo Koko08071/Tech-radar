@@ -8,4 +8,40 @@ const snapshot=path.resolve("../site");fs.mkdirSync("src/archive",{recursive:tru
 if(fs.existsSync(snapshot))fs.cpSync(snapshot,"src",{recursive:true});
 function valid(file){if(!fs.existsSync(file)||!fs.statSync(file).size)return false;if(/\.(webp|jpe?g|png|gif|ico|svg)$/i.test(file)){const b=fs.readFileSync(file).subarray(0,80);return b[0]===255&&b[1]===216||b[0]===137&&b[1]===80||b.toString("ascii",0,4)==="RIFF"&&b.toString("ascii",8,12)==="WEBP"||b.toString("ascii",0,3)==="GIF"||b[0]===0&&b[1]===0&&b[2]===1||/^\s*(?:<\?xml|<svg)/i.test(b.toString())}return true}
 async function restore(file){if(valid(file))return;fs.mkdirSync(path.dirname(file),{recursive:true});const tmp=file+".partial";for(const url of [base+file.slice(4),raw+file.slice(4),external[file]].filter(Boolean)){try{await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0",url,"-o",tmp]);fs.renameSync(tmp,file);if(valid(file))return;fs.rmSync(file,{force:true})}catch{fs.rmSync(tmp,{force:true})}}if(/\.(html|css|js|mp4)$/i.test(file))throw Error("Required resource unavailable: "+file);console.warn("Optional resource unavailable: "+file)}
-(async()=>{let cursor=0;await Promise.all(Array.from({length:12},async()=>{while(cursor<files.length)await restore(files[cursor++])}));for(const file of ["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)]){const text=fs.readFileSync(file,"utf8");fs.writeFileSync(file,applyMedia(text))}console.log("EDITORIAL_V3_BUILD_OK: homepage + archive, real image fallback enabled");})().catch(e=>{console.error(e);process.exitCode=1});
+
+async function obviousCover(){
+ const dest="src/assets/2026-12-02/obvious-autobuild.png",manifest="src/assets/2026-12-02/sources.json";
+ const sources=["https://hunted.space/dashboard/obvious","https://www.hunted.space/dashboard/obvious","https://www.producthunt.com/products/obvious","https://www.stephanmiller.com/obvious-autobuild-review-green-tests-broken-feature/"];
+ const decode=s=>s.replace(/&amp;/g,"&").replace(/&#39;/g,"'").replace(/&quot;/g,'"');
+ let selected=null;
+ const old=base+dest.slice(4);
+ try{if(!valid(dest)){fs.mkdirSync(path.dirname(dest),{recursive:true});await run("curl",["-fsSL","--max-time","12",old,"-o",dest]);}if(valid(dest)){const prev=JSON.parse(fs.readFileSync(manifest,"utf8")).find(x=>x.key==="obvious"&&x.type==="product"&&x.asset);if(prev)selected={asset:prev.asset,source:prev.source,alt:prev.alt,credit:prev.credit};}}catch{}
+ if(!selected)for(const page of sources){try{
+  const {stdout:html}=await run("curl",["-fsSL","--max-time","25","-A","Mozilla/5.0",page],{maxBuffer:12*1024*1024});
+  const candidates=[];
+  for(const match of html.matchAll(/<img\b[^>]*>/gi)){
+   const t=match[0],attr=n=>decode(t.match(new RegExp("\\s"+n+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]||"");
+   const alt=attr("alt");if(!/Obvious (?:screenshot (?:[2-9]|10)\b|AutoBuild)/i.test(alt)||/video preview|logo|avatar|icon/i.test(alt))continue;
+   const ss=attr("srcset").split(",").map(x=>x.trim().split(/\s+/)[0]).filter(Boolean);for(const url of [...ss.reverse(),attr("data-src"),attr("src")].filter(Boolean)){try{let u=new URL(url,page);if(u.protocol==="https:")candidates.push({url:u.href,alt})}catch{}}
+  }
+  for(const candidate of candidates){try{
+   const tmp=dest+".partial";fs.mkdirSync(path.dirname(dest),{recursive:true});
+   await run("curl",["-fsSL","--max-time","18","-A","Mozilla/5.0","-e",page,candidate.url,"-o",tmp]);
+   const bytes=fs.readFileSync(tmp);if(bytes.length<12000)continue;
+   let ext=bytes[0]===255&&bytes[1]===216?"jpg":bytes[0]===137&&bytes[1]===80?"png":bytes.toString("ascii",0,4)==="RIFF"&&bytes.toString("ascii",8,12)==="WEBP"?"webp":null;if(!ext)continue;
+   // Use extension matching actual bytes; no synthetic or unrelated cover.
+   const target=dest.replace(/\.png$/,"."+ext);fs.renameSync(tmp,target);
+   selected={asset:candidate.url,source:page,alt:candidate.alt,local:"/"+target.slice(4),credit:page.includes("stephanmiller")?"图源：Stephan Miller · AutoBuild 实际使用截图":"图源：Obvious 官方发布素材 · Product Hunt"};break;
+  }catch{}}
+  if(selected)break;
+ }catch{}}
+ if(!selected)throw Error("Obvious: no matching product screenshot could be retrieved; production remains unchanged");
+ selected.local=selected.local||"/"+dest.slice(4);
+ const file="src/index.html",html=fs.readFileSync(file,"utf8");
+ fs.writeFileSync(file,html.replace(/const items=(\[[\s\S]*?\]);const esc=/,(all,json)=>{const data=JSON.parse(json),x=data.find(v=>v.key==="obvious");Object.assign(x,{image:selected.local,imageSource:selected.asset,alt:selected.alt,credit:selected.credit||"图源：Obvious 官方发布素材 · Product Hunt"});return "const items="+JSON.stringify(data)+";const esc="}));
+ let entries=[];try{entries=JSON.parse(fs.readFileSync(manifest,"utf8"))}catch{}
+ entries=entries.filter(x=>!(x.key==="obvious"&&x.type==="product"));entries.push({key:"obvious",type:"product",...selected,verification:"downloaded matching gallery/usage screenshot; checked image header"});
+ fs.writeFileSync(manifest,JSON.stringify(entries,null,2));console.log("OBVIOUS_COVER_OK "+JSON.stringify(selected));
+}
+
+(async()=>{let cursor=0;await Promise.all(Array.from({length:12},async()=>{while(cursor<files.length)await restore(files[cursor++])}));await obviousCover();for(const file of ["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)]){const text=fs.readFileSync(file,"utf8");fs.writeFileSync(file,applyMedia(text))}console.log("EDITORIAL_V3_BUILD_OK: homepage + archive, real image fallback enabled");})().catch(e=>{console.error(e);process.exitCode=1});
