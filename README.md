@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.01
+## 最新刊期 · 2026.12.02
 
-- Mistral Clipstral：多模态向量检索模型。
-- IBM Granite Docling V2：文档理解模型。
-- AWS Quick Docs / Sheets / Slides：面向人与智能体协作的办公工具。
-- 字节跳动 Seed Audio 1.5：音频创作模型。
-- 阿里 Qwen-Audio-3.1-Live：全双工实时语音模型。
-- 米家冰箱巨能装 Pro 508L 系列：预售产品。
+- Hexby：在真实前端代码库中可视化设计。
+- WIRobotics WIM EX：面向长距离移动的可穿戴助行机器人预告。
+- Obvious AutoBuild：可配置的 Agent 软件生产流程。
+- TRAE 宝 2.0：移动端交办与云端执行。
+- 豆小宝 Pocket AI：青少年随身 AI 终端，众筹阶段。
+- Xiaomi-Lens-0：像素级视觉定位模型新增微调能力（11 月 28 日更新）。
 
-工具实验室：SVGOMG、D2 Playground。产品研习：希克定律与 Google 搜索首页。
+工具：RecPix、Voice Cursor。产品研习：错误预防原则与 GitHub 分支保护。
 
 首页固定复用 11 月 27 日的工业机器人背景视频（Freek Wolsink / Pexels），不再按日期轮换；启用减少动态效果或节省流量时显示同源静态封面。历史归档保留各自刊期背景。
 
