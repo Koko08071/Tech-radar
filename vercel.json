@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "node source/dec01-final-build.js",
+  "buildCommand": "node source/editorial-build.js",
   "outputDirectory": "source/src",
   "installCommand": null
 }
