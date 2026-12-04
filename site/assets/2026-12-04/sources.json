@@ -1,0 +1,86 @@
+{
+  "edition": "2026-12-04",
+  "published_at": "2026-12-04",
+  "items": [
+    {
+      "key": "muse-charm",
+      "name": "Meta Muse Charm · 专属 AI Agent 随身设备",
+      "source": "https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/",
+      "official": "https://www.meta.com/muse-charm/",
+      "images": [
+        "https://www.meta.com/muse-charm/",
+        "https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/"
+      ],
+      "altPattern": "Muse Charm with Muse on its display|Muse Charm screen"
+    },
+    {
+      "key": "oak-4-lite",
+      "name": "Luxonis OAK 4 Lite · 端侧 AI 深度相机",
+      "source": "https://discuss.luxonis.com/d/7104-introducing-oak-4-lite-and-oak-4-lite-tof",
+      "official": "https://shop.luxonis.com/products/oak-4-lite",
+      "images": [
+        "https://shop.luxonis.com/products/oak-4-lite",
+        "https://shop.luxonis.com/products/oak-4-lite.js"
+      ],
+      "altPattern": "OAK 4 Lite|OAK-4-LITE"
+    },
+    {
+      "key": "minimax-m4",
+      "name": "MiniMax M4 · 原生多模态旗舰模型",
+      "source": "https://www.minimax.io/blog/m4",
+      "official": "https://platform.minimax.io/docs/pricing/overview",
+      "images": [
+        "https://www.minimax.io/blog/m4",
+        "https://www.minimax.io/"
+      ],
+      "altPattern": "MiniMax M4|M4 model|2.74 trillion"
+    },
+    {
+      "key": "visionpsy2",
+      "name": "QVAC VisionPsy2 · 手机端视觉语言模型",
+      "source": "https://qvac.tether.io/blog/on-device-vision-ai-visionpsy2",
+      "official": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "images": [
+        "https://qvac.tether.io/blog/on-device-vision-ai-visionpsy2",
+        "https://huggingface.co/blog/qvac/visionpsy2-blog"
+      ],
+      "altPattern": "VisionPsy2.*phone|VisionPsy2.*69\\.30|Bar chart: VisionPsy2-850M"
+    },
+    {
+      "key": "medgemma2",
+      "name": "Google MedGemma 2 · 医疗工作流开放模型",
+      "source": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "official": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
+      "images": [
+        "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"
+      ],
+      "altPattern": "Diagram of MedGemma 2|MedGemma 2 at a glance"
+    },
+    {
+      "key": "sov-omni",
+      "name": "Salesforce SOV-Omni-1-Mini · 语音推理模型",
+      "source": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "official": "https://huggingface.co/Salesforce",
+      "images": [
+        "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
+      ],
+      "altPattern": "SOV-Omni-1-Mini|Salesforce.*speech"
+    }
+  ],
+  "tools": [
+    {
+      "key": "pillowfort",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+    },
+    {
+      "key": "retell",
+      "source": "https://www.retellai.com/simulation-testing-suite"
+    },
+    {
+      "key": "paddleocr",
+      "source": "https://www.paddleocr.ai/main/en/version3.x/algorithm/PaddleOCR-VL/PaddleOCR-VL-1.8.html"
+    }
+  ],
+  "image_policy": "Only official product screenshots, product photos, or technical diagrams; if no verifiable source is found, render a text-only card."
+}
