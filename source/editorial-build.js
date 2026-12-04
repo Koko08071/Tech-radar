@@ -91,4 +91,65 @@ async function fetchDailyBackground(){
   console.warn("DAILY_BACKGROUND_FALLBACK_KEEP_PREVIOUS "+JSON.stringify({videoOk,posterOk}));
  }
 }
-(async()=>{let cursor=0;await Promise.all(Array.from({length:12},async()=>{while(cursor<files.length)await restore(files[cursor++])}));await fetchDailyCovers();await fetchDailyBackground();for(const file of ["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)]){const text=fs.readFileSync(file,"utf8");fs.writeFileSync(file,applyMedia(text))}console.log("EDITORIAL_V3_BUILD_OK: homepage + archive, real image fallback enabled");})().catch(e=>{console.error(e);process.exitCode=1});
+
+/* Enrich ecosystem pills before marquee clones them. Download genuine website icons to local assets. */
+async function enrichEcosystem(){
+ const targets=["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)];
+ const brands=[
+  [/visionpsy|qvac\.tether/i,"qvac","https://qvac.tether.io/","tether.io"],
+  [/meta muse|meta\.com/i,"meta","https://www.meta.com/","meta.com"],
+  [/oak 4|luxonis/i,"luxonis","https://www.luxonis.com/","luxonis.com"],
+  [/minimax/i,"minimax","https://www.minimax.io/","minimax.io"],
+  [/medgemma/i,"google-research","https://research.google/","google.com"],
+  [/sov-omni|salesforce/i,"salesforce","https://www.salesforce.com/","salesforce.com"],
+  [/pillowfort|labs\.google/i,"google-labs","https://labs.google.com/","labs.google.com"],
+  [/retell/i,"retell","https://www.retellai.com/","retellai.com"],
+  [/paddleocr/i,"paddleocr","https://www.paddleocr.ai/","paddleocr.ai"]
+ ];
+ const pill=/<a\b[^>]*class=["'][^"']*\blf-pill\b[^"']*["'][^>]*>[\s\S]*?<\/a>/gi;
+ const used=new Map(),pages=targets.map(file=>({file,html:fs.readFileSync(file,"utf8")}));
+ for(const {html} of pages)for(const match of html.matchAll(pill)){
+  if(/<img\b/i.test(match[0]))continue;
+  const b=brands.find(x=>x[0].test(match[0]));if(b)used.set(b[1],b);
+ }
+ const dir="src/assets/brand-logos";fs.mkdirSync(dir,{recursive:true});
+ const attr=(tag,n)=>tag.match(new RegExp("\\s"+n+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]?.replace(/&amp;/g,"&")||"";
+ const resolved=new Map();
+ await Promise.all([...used.values()].map(async([pattern,key,site,domain])=>{
+  const candidates=[];
+  for(const ext of ["png","svg","ico","webp","jpg"]){const file=dir+"/eco-"+key+"."+ext;if(valid(file)){resolved.set(key,"/"+file.slice(4));return}}
+  try{
+   const {stdout:html}=await run("curl",["-fsSL","--max-time","8","-A","Mozilla/5.0",site],{maxBuffer:5*1024*1024});
+   for(const tag of html.matchAll(/<link\b[^>]*>/gi)){const rel=attr(tag[0],"rel"),href=attr(tag[0],"href");if(/(?:^|\s)(?:icon|apple-touch-icon)(?:\s|$)/i.test(rel)&&href){try{const u=new URL(href,site);if(u.protocol==="https:")candidates.push(u.href)}catch{}}}
+  }catch{}
+  candidates.push(new URL("/favicon.ico",site).href,"https://www.google.com/s2/favicons?domain="+encodeURIComponent(domain)+"&sz=64");
+  for(const url of [...new Set(candidates)].slice(0,6)){
+   const tmp=dir+"/eco-"+key+".partial";
+   try{
+    await run("curl",["-fsSL","--max-time","8","-A","Mozilla/5.0",url,"-o",tmp]);
+    const bytes=fs.readFileSync(tmp),head=bytes.toString("utf8",0,200);
+    let ext=bytes[0]===137&&bytes[1]===80?"png":bytes[0]===255&&bytes[1]===216?"jpg":bytes[0]===0&&bytes[1]===0&&bytes[2]===1&&bytes[3]===0?"ico":bytes.toString("ascii",0,4)==="RIFF"&&bytes.toString("ascii",8,12)==="WEBP"?"webp":/^\s*(?:<\?xml[^>]*>\s*)?<svg[\s>]/i.test(head)?"svg":null;
+    if(!ext||bytes.length<100||bytes.length>1000000)continue;
+    // Avoid the generic 16px favicon service placeholder.
+    if(url.includes("google.com/s2/")&&ext==="png"&&bytes.readUInt32BE(16)<=16)continue;
+    const file=dir+"/eco-"+key+"."+ext;fs.renameSync(tmp,file);resolved.set(key,"/"+file.slice(4));console.log("ECOSYSTEM_ICON_OK",key,url);break;
+   }catch{}finally{fs.rmSync(tmp,{force:true})}
+  }
+  if(!resolved.has(key))console.warn("ECOSYSTEM_ICON_UNAVAILABLE",key);
+ }));
+ for(const {file,html} of pages){
+  let h=html.replace(pill,tag=>{
+   if(/<img\b/i.test(tag))return tag;
+   const brand=brands.find(x=>x[0].test(tag));if(!brand)return tag;
+   const asset=resolved.get(brand[1]);
+   const src=asset||"https://www.google.com/s2/favicons?domain="+encodeURIComponent(brand[3])+"&amp;sz=64";
+   return tag.replace(/^(<a\b[^>]*>)/i,'$1<img class="radar-brand-logo" src="'+src+'" alt="" aria-hidden="true" decoding="async" onerror="this.hidden=true">');
+  });
+  h=h.replace(/(<h[234]\b[^>]*>\s*)今日理论\s*[·：:—–-]?\s*/gi,"$1").replace(/(<h[234]\b[^>]*>\s*)产品经理\s*(?=实践启示|实践|启示)/gi,"$1");
+  h=h.replace(/<style id="radar-ecosystem-polish">[\s\S]*?<\/style>/g,"");
+  const style='<style id="radar-ecosystem-polish">html body #home .lf-ecosystem a.lf-pill{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;white-space:nowrap!important}html body #home .lf-ecosystem a.lf-pill .radar-brand-logo{width:22px!important;height:22px!important;flex:0 0 22px!important;object-fit:contain!important;display:block!important;border-radius:4px!important;background:rgba(255,255,255,.92)!important;padding:2px!important}html body #home .lf-ecosystem a.lf-pill .radar-brand-logo[hidden]{display:none!important}</style>';
+  fs.writeFileSync(file,h.replace(/<\/head>/i,style+"</head>"));
+ }
+}
+
+(async()=>{let cursor=0;await Promise.all(Array.from({length:12},async()=>{while(cursor<files.length)await restore(files[cursor++])}));await fetchDailyCovers();await fetchDailyBackground();await enrichEcosystem();for(const file of ["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)]){const text=fs.readFileSync(file,"utf8");fs.writeFileSync(file,applyMedia(text))}console.log("EDITORIAL_V3_BUILD_OK: homepage + archive, real image fallback enabled");})().catch(e=>{console.error(e);process.exitCode=1});
