@@ -734,5 +734,11 @@
       }
     ],
     "image_policy": "Only official product screenshots, product photos, or technical diagrams; if no verifiable source is found, render a text-only card."
+  },
+  "daily_background": {
+    "video": "/assets/2026-12-04-background-robotics.mp4",
+    "poster": "/assets/2026-12-04-background-robotics.jpg",
+    "source": "https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386532/",
+    "credit": "Usman Abdulrasheed Gambo / Pexels"
   }
 }
