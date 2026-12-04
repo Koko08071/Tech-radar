@@ -66,4 +66,29 @@ async function fetchDailyCovers(){
  fs.writeFileSync(index,html);
  fs.writeFileSync("src/assets/2026-12-04/image-sources.json",JSON.stringify(manifest,null,2));
 }
-(async()=>{let cursor=0;await Promise.all(Array.from({length:12},async()=>{while(cursor<files.length)await restore(files[cursor++])}));await fetchDailyCovers();for(const file of ["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)]){const text=fs.readFileSync(file,"utf8");fs.writeFileSync(file,applyMedia(text))}console.log("EDITORIAL_V3_BUILD_OK: homepage + archive, real image fallback enabled");})().catch(e=>{console.error(e);process.exitCode=1});
+async function fetchDailyBackground(){
+ const page="https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386532/";
+ const video="src/assets/2026-12-04-background-robotics.mp4",poster="src/assets/2026-12-04-background-robotics.jpg";
+ const videoTmp=video+".partial",posterTmp=poster+".partial";
+ let videoOk=false,posterOk=false;
+ try{
+  fs.mkdirSync(path.dirname(video),{recursive:true});
+  await run("curl",["-fLsS","--retry","1","--max-time","70","-A","Mozilla/5.0","-e",page,"https://www.pexels.com/download/video/32386532/","-o",videoTmp]);
+  const bytes=fs.readFileSync(videoTmp);
+  if(bytes.length>300000&&bytes.toString("ascii",4,8)==="ftyp"){fs.renameSync(videoTmp,video);videoOk=true}else fs.rmSync(videoTmp,{force:true});
+ }catch{fs.rmSync(videoTmp,{force:true})}
+ try{
+  await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0","-e",page,"https://images.pexels.com/videos/32386532/pexels-photo-32386532.jpeg?auto=compress&dpr=1&h=750&w=1260","-o",posterTmp]);
+  const bytes=fs.readFileSync(posterTmp);
+  if(bytes.length>12000&&bytes[0]===255&&bytes[1]===216){fs.renameSync(posterTmp,poster);posterOk=true}else fs.rmSync(posterTmp,{force:true});
+ }catch{fs.rmSync(posterTmp,{force:true})}
+ if(videoOk&&posterOk){
+  const js="src/daily-background.js";if(fs.existsSync(js)){let s=fs.readFileSync(js,"utf8").replace("/assets/2026-11-27-background-robotics.mp4","/assets/2026-12-04-background-robotics.mp4").replace("/assets/2026-11-27-background-robotics.jpg","/assets/2026-12-04-background-robotics.jpg").replace("https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/","https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386532/").replace("背景影像 · 工业机器人 · Freek Wolsink / Pexels","背景影像 · 高科技工厂机械臂 · Usman Abdulrasheed Gambo / Pexels");fs.writeFileSync(js,s)}
+  const index="src/index.html";let h=fs.readFileSync(index,"utf8").replace("/assets/2026-11-27-background-robotics.jpg","/assets/2026-12-04-background-robotics.jpg");fs.writeFileSync(index,h);
+  console.log("DAILY_BACKGROUND_OK "+video+" "+fs.statSync(video).size+" bytes");
+ }else{
+  fs.rmSync(video,{force:true});fs.rmSync(poster,{force:true});
+  console.warn("DAILY_BACKGROUND_FALLBACK_KEEP_PREVIOUS "+JSON.stringify({videoOk,posterOk}));
+ }
+}
+(async()=>{let cursor=0;await Promise.all(Array.from({length:12},async()=>{while(cursor<files.length)await restore(files[cursor++])}));await fetchDailyCovers();await fetchDailyBackground();for(const file of ["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)]){const text=fs.readFileSync(file,"utf8");fs.writeFileSync(file,applyMedia(text))}console.log("EDITORIAL_V3_BUILD_OK: homepage + archive, real image fallback enabled");})().catch(e=>{console.error(e);process.exitCode=1});
