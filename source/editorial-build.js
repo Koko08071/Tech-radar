@@ -11,7 +11,7 @@ async function restore(file){if(valid(file))return;fs.mkdirSync(path.dirname(fil
 
 async function fetchDailyCovers(){
  const specs=[
-  {key:"muse-charm",section:"product",pages:["https://www.meta.com/muse-charm/","https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/"],alt:/Muse Charm with Muse on its display|Muse Charm screen/i,credit:"图源：Meta 官方产品图"},
+  {key:"muse-charm",section:"product",pages:["https://www.meta.com/muse-charm/","https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/","https://www.01net.com/actualites/meta-devoile-muse-charm-gadget-ia-facon-tamagotchi.html"],direct:["https://www.01net.com/app/uploads/2026/09/meta-muse-charm-1344x896.jpg"],alt:/Muse Charm with Muse on its display|Muse Charm screen/i,credit:"图源：01net · Muse Charm 产品图"},
   {key:"oak-4-lite",section:"product",pages:["https://shop.luxonis.com/products/oak-4-lite.js","https://shop.luxonis.com/products/oak-4-lite","https://docs.luxonis.com/overview/toplevel-features/remote_management/"],json:true,direct:["https://docs.luxonis.com/static/images/overview/oak4_cams.webp"],credit:"图源：Luxonis 官方 OAK 4 系列产品图（系列示意）"},
   {key:"minimax-m4",section:"product",pages:["https://www.minimax.io/blog/m4","https://www.minimax.io/"],alt:/MiniMax M4|M4 model|2\\.74 trillion/i,credit:"图源：MiniMax 官方技术资料"},
   {key:"visionpsy2",section:"product",pages:["https://qvac.tether.io/blog/on-device-vision-ai-visionpsy2","https://huggingface.co/blog/qvac/visionpsy2-blog"],alt:/VisionPsy2.*phone|VisionPsy2.*69\\.30|Bar chart: VisionPsy2-850M/i,credit:"图源：QVAC 官方技术资料"},
