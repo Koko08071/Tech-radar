@@ -34,7 +34,7 @@
         "https://www.minimax.io/blog/m4",
         "https://www.minimax.io/"
       ],
-      "altPattern": "MiniMax M4|M4 model|2.74 trillion"
+      "altPattern": "M4 building a graphical desktop browser from scratch"
     },
     {
       "key": "visionpsy2",
@@ -45,7 +45,7 @@
         "https://qvac.tether.io/blog/on-device-vision-ai-visionpsy2",
         "https://huggingface.co/blog/qvac/visionpsy2-blog"
       ],
-      "altPattern": "VisionPsy2.*phone|VisionPsy2.*69\\.30|Bar chart: VisionPsy2-850M"
+      "altPattern": "Bar chart: VisionPsy2-850M averages 69.30 over 26 multimodal benchmarks"
     },
     {
       "key": "medgemma2",
