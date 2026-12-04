@@ -31,6 +31,22 @@ html body #home #radar #products .product.image-fallback-card{grid-template-colu
 html body #home #radar #products .product[hidden]{display:none!important}
 @media(min-width:901px){html body #home #radar #products{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}html body #home #try .issue24-try-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}}
 @media(max-width:900px){html body #home #radar #products,html body #home #try .issue24-try-grid{grid-template-columns:minmax(0,1fr)!important}}
+
+/* Keep odd-card grids balanced, without changing content or image treatment. */
+@media(min-width:1100px){
+ html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important}
+ html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card{display:flex!important;flex-direction:column!important;min-width:0!important;height:100%!important;grid-column:auto!important;gap:0!important}
+ html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child) .issue24-try-copy{flex:1 1 auto!important;min-width:0!important}
+}
+@media(min-width:901px) and (max-width:1099px){
+ html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card:last-child{grid-column:1/-1!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:center!important}
+ html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card:last-child.image-fallback-card{grid-template-columns:minmax(0,1fr)!important}
+}
+@media(min-width:901px){
+ html body #home #radar #products:has(>.product.cover-story:not([hidden]))>.product:not(.cover-story):nth-child(even of .product:not([hidden])):nth-last-child(1 of .product:not([hidden])){grid-column:1/-1!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:center!important;gap:18px!important;padding:16px!important}
+ html body #home #radar #products:has(>.product.cover-story:not([hidden]))>.product.image-fallback-card:nth-child(even of .product:not([hidden])):nth-last-child(1 of .product:not([hidden])){grid-template-columns:minmax(0,1fr)!important}
+}
+html body #home #try .issue24-try-copy h3,html body #home #radar .product .body h3{overflow-wrap:anywhere}
 `+'\n</style>';
 const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
  const selector='#radar #products .product .visual,#try .issue24-try-img,#try .try-visual';
