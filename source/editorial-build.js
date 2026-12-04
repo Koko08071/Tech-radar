@@ -58,7 +58,7 @@ async function fetchDailyCovers(){
   else{manifest.push({key:spec.key,missing:true});console.warn("DAILY_COVER_MISSING "+spec.key)}
  }
  const index="src/index.html";let html=fs.readFileSync(index,"utf8");
- html=html.replace(/const items=(\[[\s\S]*?\]);const esc=/,(all,json)=>{const data=JSON.parse(json);for(const c of manifest.filter(x=>!x.missing&&specs.find(s=>s.key===x.key)?.section==="product")){const item=data.find(x=>x.key===c.key);if(item)Object.assign(item,{image:c.path,imageSource:c.source,alt:c.alt,credit:c.credit,backups:[]})}return "const items="+JSON.stringify(data)+";const esc="});
+ const start=html.indexOf("const items="),end=html.indexOf(";const esc=",start);if(start<0||end<0)throw Error("items block missing");const data=JSON.parse(html.slice(start+12,end));for(const c of manifest.filter(x=>!x.missing&&specs.find(s=>s.key===x.key)?.section==="product")){const item=data.find(x=>x.key===c.key);if(item)Object.assign(item,{image:c.path,imageSource:c.source,alt:c.alt,credit:c.credit,backups:[]})}html=html.slice(0,start)+"const items="+JSON.stringify(data)+";const esc="+html.slice(end+11);
  for(const c of manifest.filter(x=>!x.missing&&specs.find(s=>s.key===x.key)?.section==="tool")){
   const re=new RegExp('(<img\\s+data-tool-image="'+c.key+'"\\s+src=")[^"]*(" alt=")[^"]*(")','i');
   html=html.replace(re,(_,a,b,z)=>a+c.path+b+String(c.alt).replace(/&/g,"&amp;").replace(/"/g,"&quot;")+z);
