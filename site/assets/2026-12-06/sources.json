@@ -1,0 +1,94 @@
+{
+  "edition": "2026-12-06",
+  "published_at": "2026-12-06",
+  "items": [
+    {
+      "key": "far-1",
+      "name": "Amazon FAR-1 · 机器人原生全模态基础模型",
+      "source": "https://far.amazon/blog/far-1-base/",
+      "official": "https://far.amazon/FAR_1_tech_report.pdf",
+      "images": [
+        "https://far.amazon/blog/far-1-base/",
+        "https://far.amazon/FAR_1_tech_report.pdf"
+      ],
+      "altPattern": "FAR-1|robot|world model|multimodal"
+    },
+    {
+      "key": "xiaomi-u1",
+      "name": "Xiaomi Robotics U1 · 具身多视角生成模型",
+      "source": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+      "official": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1",
+      "images": [
+        "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+        "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1"
+      ],
+      "altPattern": "Xiaomi Robotics U1|multi-view|robot|scene generation"
+    },
+    {
+      "key": "galbot-robopser",
+      "name": "Galbot RoboPSer · 灵巧手动态转笔研究",
+      "source": "https://arxiv.org/abs/2611.41908",
+      "official": "https://www.galbot.com/news/",
+      "images": [
+        "https://www.galbot.com/news/",
+        "https://robopser.pages.dev/",
+        "https://arxiv.org/abs/2611.41908"
+      ],
+      "altPattern": "RoboPSer|pen spinning|robotic hand|Galbot"
+    },
+    {
+      "key": "qwen4",
+      "name": "Qwen4-35B-A3B · 百万上下文多模态模型",
+      "source": "https://huggingface.co/blog/qwen4",
+      "official": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "images": [
+        "https://huggingface.co/blog/qwen4",
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      "altPattern": "Qwen4|Qwen 4|model architecture|multimodal"
+    },
+    {
+      "key": "google-commitment",
+      "name": "Google Commitment Tuning · 无推理链标注训练",
+      "source": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "images": [
+        "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+      ],
+      "altPattern": "Commitment tuning|cold-start|reasoning models|Google Research"
+    },
+    {
+      "key": "pebble-index",
+      "name": "Pebble Index 01 · 按键式 AI 语音戒指",
+      "source": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "official": "https://repebble.com/products/pebble-index-01",
+      "images": [
+        "https://repebble.com/products/pebble-index-01",
+        "https://developer.repebble.com/index-01/",
+        "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+      ],
+      "altPattern": "Index 01|Pebble ring|wearing a.*ring|smart ring"
+    }
+  ],
+  "tools": [
+    {
+      "key": "douyin-cli",
+      "source": "https://developer.open-douyin.com/forum/synthesize/post/6b11b48ad8bbe09fad62690b"
+    },
+    {
+      "key": "comfy-agent",
+      "source": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop"
+    },
+    {
+      "key": "datasette-agent",
+      "source": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    }
+  ],
+  "image_policy": "仅使用官方产品图、实拍图、真实界面截图或技术图；无法验证来源时显示文字卡片，不使用 AI 生成图片。",
+  "background": {
+    "video": "/assets/2026-12-06-background-robotics.mp4",
+    "poster": "/assets/2026-12-06-background-robotics.jpg",
+    "source": "https://www.pexels.com/video/advanced-robotics-in-automated-factory-32386590/",
+    "credit": "Usman Abdulrasheed Gambo / Pexels",
+    "license": "Pexels free-to-use stock video"
+  }
+}
