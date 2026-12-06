@@ -19,7 +19,7 @@ async function fetchDailyCovers(){
   {key:"pebble-index",section:"product",pages:["https://repebble.com/products/pebble-index-01","https://developer.repebble.com/index-01/","https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"],alt:/Index 01|Pebble ring|wearing a.*ring|smart ring/i,credit:"图源：Pebble 官方产品图"},
   {key:"douyin-cli",section:"tool",pages:["https://developer.open-douyin.com/forum/synthesize/post/6b11b48ad8bbe09fad62690b","https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md"],alt:/Douyin|抖音|CLI|Agent/i,credit:"图源：抖音开放平台"},
   {key:"comfy-agent",section:"tool",pages:["https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop","https://www.comfy.org/agent"],alt:/Comfy Agent|ComfyUI|workflow|desktop/i,credit:"图源：Comfy 官方博客"},
-  {key:"datasette-agent",section:"tool",pages:["https://datasette.io/blog/2026/datasette-agent/","https://feeds.simonwillison.net/2026/Dec/5/datasette-agent/","https://agent.datasette.io/"],alt:/Datasette Agent|SQLite|chart|data/i,credit:"图源：Datasette / Simon Willison"}
+  {key:"datasette-agent",section:"tool",pages:["https://datasette.io/blog/2026/datasette-agent/","https://simonwillison.net/2026/Dec/5/datasette-agent/","https://agent.datasette.io/"],alt:/Datasette Agent|SQLite|chart|data/i,credit:"图源：Datasette / Simon Willison"}
  ];
  const decode=s=>String(s||"").replace(/&amp;/g,"&").replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/&#x2F;/g,"/");
  const attr=(tag,n)=>decode(tag.match(new RegExp("\\s"+n+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]||"");
