@@ -100,7 +100,7 @@ async function enrichEcosystem(){
  const brands=[
   [/far-1|amazon far/i,"amazon","https://www.amazon.com/","amazon.com"],
   [/xiaomi robotics|robotics-u1/i,"xiaomi","https://robotics.xiaomi.com/","xiaomi.com"],
-  [/galbot|robopser/i,"galbot","https://www.galbot.com/","galbot.com"],
+  [/galbot|robopser/i,"galbot","https://www.galbot.com/","galbot.com","https://oss-cn-beijing.galbot.com/online/portal/img/about2.png"],
   [/qwen4|qwen/i,"qwen","https://qwen.ai/","qwen.ai"],
   [/pebble|index 01/i,"pebble","https://repebble.com/","repebble.com"],
   [/commitment tuning|google research/i,"google-research","https://research.google/","google.com"],
@@ -126,8 +126,8 @@ async function enrichEcosystem(){
  const dir="src/assets/brand-logos";fs.mkdirSync(dir,{recursive:true});
  const attr=(tag,n)=>tag.match(new RegExp("\\s"+n+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]?.replace(/&amp;/g,"&")||"";
  const resolved=new Map();
- await Promise.all([...used.values()].map(async([pattern,key,site,domain])=>{
-  const candidates=[];
+ await Promise.all([...used.values()].map(async([pattern,key,site,domain,direct])=>{
+  const candidates=direct?[direct]:[];
   for(const ext of ["png","svg","ico","webp","jpg"]){const file=dir+"/eco-"+key+"."+ext;if(valid(file)){resolved.set(key,"/"+file.slice(4));return}}
   try{
    const {stdout:html}=await run("curl",["-fsSL","--max-time","8","-A","Mozilla/5.0",site],{maxBuffer:5*1024*1024});
