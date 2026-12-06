@@ -11,15 +11,15 @@ async function restore(file){if(valid(file))return;fs.mkdirSync(path.dirname(fil
 
 async function fetchDailyCovers(){
  const specs=[
-  {key:"muse-charm",section:"product",pages:["https://www.meta.com/muse-charm/","https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/","https://www.01net.com/actualites/meta-devoile-muse-charm-gadget-ia-facon-tamagotchi.html"],direct:["https://www.01net.com/app/uploads/2026/09/meta-muse-charm-1344x896.jpg"],alt:/Muse Charm with Muse on its display|Muse Charm screen/i,credit:"图源：01net · Muse Charm 产品图"},
-  {key:"oak-4-lite",section:"product",pages:["https://shop.luxonis.com/products/oak-4-lite.js","https://shop.luxonis.com/products/oak-4-lite","https://docs.luxonis.com/overview/toplevel-features/remote_management/"],json:true,direct:["https://docs.luxonis.com/static/images/overview/oak4_cams.webp"],credit:"图源：Luxonis 官方 OAK 4 系列产品图（系列示意）"},
-  {key:"minimax-m4",section:"product",pages:["https://www.minimax.io/blog/m4","https://www.minimax.io/"],alt:/M4 throughput on Huawei 950DT vs NVIDIA GB300|Model Pricing \\(USD\\)/i,credit:"图源：MiniMax 官方技术资料"},
-  {key:"visionpsy2",section:"product",pages:["https://qvac.tether.io/blog/on-device-vision-ai-visionpsy2","https://huggingface.co/blog/qvac/visionpsy2-blog"],alt:/Figure 1: Model size vs. overall score across 26 vision-language benchmarks|Figure 2: Average score over 26 multimodal benchmarks|Bar chart: VisionPsy2-850M averages 69\\.30/i,credit:"图源：QVAC 官方技术资料"},
-  {key:"medgemma2",section:"product",pages:["https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"],alt:/Diagram of MedGemma 2|MedGemma 2 at a glance/i,credit:"图源：Google Research 官方技术图"},
-  {key:"sov-omni",section:"product",pages:["https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"],alt:/SOV-Omni-1-Mini|Salesforce.*speech/i,credit:"图源：Salesforce 官方模型资料"},
-  {key:"pillowfort",section:"tool",pages:["https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/","https://labs.google.com/pillowfort/about"],alt:/Pillowfort|game creation canvas/i,credit:"图源：Google Labs 官方界面"},
-  {key:"retell",section:"tool",pages:["https://www.retellai.com/simulation-testing-suite"],alt:/simulation testing|voice agent|test suite/i,credit:"图源：Retell AI 官方界面"},
-  {key:"paddleocr",section:"tool",pages:["https://www.paddleocr.ai/main/en/version3.x/algorithm/PaddleOCR-VL/PaddleOCR-VL-1.8.html","https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"],alt:/Layout analysis with PP-DocLayoutV4|PaddleOCR-VL-1\\.8 Architecture/i,credit:"图源：PaddleOCR 官方技术图"}
+  {key:"far-1",section:"product",pages:["https://far.amazon/blog/far-1-base/","https://far.amazon/FAR_1_tech_report.pdf"],alt:/FAR-1|robot|world model|multimodal/i,credit:"图源：Amazon FAR 官方技术报告"},
+  {key:"xiaomi-u1",section:"product",pages:["https://robotics.xiaomi.com/xiaomi-robotics-u1.html","https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1"],alt:/Xiaomi Robotics U1|multi-view|robot|scene generation/i,credit:"图源：Xiaomi Robotics 官方项目"},
+  {key:"galbot-robopser",section:"product",pages:["https://www.galbot.com/news/","https://robopser.pages.dev/","https://arxiv.org/abs/2611.41908"],alt:/RoboPSer|pen spinning|robotic hand|Galbot/i,credit:"图源：Galbot 项目资料 / RoboPSer 论文"},
+  {key:"qwen4",section:"product",pages:["https://huggingface.co/blog/qwen4","https://huggingface.co/Qwen/Qwen4-35B-A3B"],alt:/Qwen4|Qwen 4|model architecture|multimodal/i,credit:"图源：Qwen 团队 / Hugging Face"},
+  {key:"google-commitment",section:"product",pages:["https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"],alt:/Commitment tuning|cold-start|reasoning models|Google Research/i,credit:"图源：Google Research"},
+  {key:"pebble-index",section:"product",pages:["https://repebble.com/products/pebble-index-01","https://developer.repebble.com/index-01/","https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"],alt:/Index 01|Pebble ring|wearing a.*ring|smart ring/i,credit:"图源：Pebble 官方产品图"},
+  {key:"douyin-cli",section:"tool",pages:["https://developer.open-douyin.com/forum/synthesize/post/6b11b48ad8bbe09fad62690b","https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md"],alt:/Douyin|抖音|CLI|Agent/i,credit:"图源：抖音开放平台"},
+  {key:"comfy-agent",section:"tool",pages:["https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop","https://www.comfy.org/agent"],alt:/Comfy Agent|ComfyUI|workflow|desktop/i,credit:"图源：Comfy 官方博客"},
+  {key:"datasette-agent",section:"tool",pages:["https://datasette.io/blog/2026/datasette-agent/","https://feeds.simonwillison.net/2026/Dec/5/datasette-agent/","https://agent.datasette.io/"],alt:/Datasette Agent|SQLite|chart|data/i,credit:"图源：Datasette / Simon Willison"}
  ];
  const decode=s=>String(s||"").replace(/&amp;/g,"&").replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/&#x2F;/g,"/");
  const attr=(tag,n)=>decode(tag.match(new RegExp("\\s"+n+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]||"");
@@ -43,11 +43,11 @@ async function fetchDailyCovers(){
     candidates.sort((a,b)=>b.score-a.score);
     for(const candidate of candidates){
      try{
-      const tmp="src/assets/2026-12-04/"+spec.key+".partial";fs.mkdirSync(path.dirname(tmp),{recursive:true});
+      const tmp="src/assets/2026-12-06/"+spec.key+".partial";fs.mkdirSync(path.dirname(tmp),{recursive:true});
       await run("curl",["-fsSL","--max-time","24","-A","Mozilla/5.0","-e",page,candidate.url,"-o",tmp]);
       const bytes=fs.readFileSync(tmp);if(bytes.length<9000)continue;
       const ext=imageExt(bytes);if(!ext)continue;
-      const target="src/assets/2026-12-04/"+spec.key+"."+ext;fs.renameSync(tmp,target);
+      const target="src/assets/2026-12-06/"+spec.key+"."+ext;fs.renameSync(tmp,target);
       chosen={path:"/"+target.slice(4),source:candidate.url,page,alt:candidate.alt||spec.key,credit:spec.credit,bytes:bytes.length};break;
      }catch{}
     }
@@ -64,27 +64,27 @@ async function fetchDailyCovers(){
   html=html.replace(re,(_,a,b,z)=>a+c.path+b+String(c.alt).replace(/&/g,"&amp;").replace(/"/g,"&quot;")+z);
  }
  fs.writeFileSync(index,html);
- fs.writeFileSync("src/assets/2026-12-04/image-sources.json",JSON.stringify(manifest,null,2));
+ fs.writeFileSync("src/assets/2026-12-06/image-sources.json",JSON.stringify(manifest,null,2));
 }
 async function fetchDailyBackground(){
- const page="https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386532/";
- const video="src/assets/2026-12-04-background-robotics.mp4",poster="src/assets/2026-12-04-background-robotics.jpg";
+ const page="https://www.pexels.com/video/advanced-robotics-in-automated-factory-32386590/";
+ const video="src/assets/2026-12-06-background-robotics.mp4",poster="src/assets/2026-12-06-background-robotics.jpg";
  const videoTmp=video+".partial",posterTmp=poster+".partial";
  let videoOk=false,posterOk=false;
  try{
   fs.mkdirSync(path.dirname(video),{recursive:true});
-  await run("curl",["-fLsS","--retry","1","--max-time","70","-A","Mozilla/5.0","-e",page,"https://www.pexels.com/download/video/32386532/","-o",videoTmp]);
+  await run("curl",["-fLsS","--retry","1","--max-time","70","-A","Mozilla/5.0","-e",page,"https://www.pexels.com/download/video/32386590/","-o",videoTmp]);
   const bytes=fs.readFileSync(videoTmp);
   if(bytes.length>300000&&bytes.toString("ascii",4,8)==="ftyp"){fs.renameSync(videoTmp,video);videoOk=true}else fs.rmSync(videoTmp,{force:true});
  }catch{fs.rmSync(videoTmp,{force:true})}
  try{
-  await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0","-e",page,"https://images.pexels.com/videos/32386532/pexels-photo-32386532.jpeg?auto=compress&dpr=1&h=750&w=1260","-o",posterTmp]);
+  await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0","-e",page,"https://images.pexels.com/videos/32386590/pexels-photo-32386590.jpeg?auto=compress&dpr=1&h=750&w=1260","-o",posterTmp]);
   const bytes=fs.readFileSync(posterTmp);
   if(bytes.length>12000&&bytes[0]===255&&bytes[1]===216){fs.renameSync(posterTmp,poster);posterOk=true}else fs.rmSync(posterTmp,{force:true});
  }catch{fs.rmSync(posterTmp,{force:true})}
  if(videoOk&&posterOk){
-  const js="src/daily-background.js";if(fs.existsSync(js)){let s=fs.readFileSync(js,"utf8").replace("/assets/2026-11-27-background-robotics.mp4","/assets/2026-12-04-background-robotics.mp4").replace("/assets/2026-11-27-background-robotics.jpg","/assets/2026-12-04-background-robotics.jpg").replace("https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/","https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386532/").replace("背景影像 · 工业机器人 · Freek Wolsink / Pexels","背景影像 · 高科技工厂机械臂 · Usman Abdulrasheed Gambo / Pexels");fs.writeFileSync(js,s)}
-  const index="src/index.html";let h=fs.readFileSync(index,"utf8").replace("/assets/2026-11-27-background-robotics.jpg","/assets/2026-12-04-background-robotics.jpg");fs.writeFileSync(index,h);
+  const js="src/daily-background.js";if(fs.existsSync(js)){let s=fs.readFileSync(js,"utf8").replace("/assets/2026-11-27-background-robotics.mp4","/assets/2026-12-06-background-robotics.mp4").replace("/assets/2026-12-04-background-robotics.mp4","/assets/2026-12-06-background-robotics.mp4").replace("/assets/2026-11-27-background-robotics.jpg","/assets/2026-12-06-background-robotics.jpg").replace("/assets/2026-12-04-background-robotics.jpg","/assets/2026-12-06-background-robotics.jpg").replace("https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/","https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386590/").replace("背景影像 · 工业机器人 · Freek Wolsink / Pexels","背景影像 · 高科技工厂机械臂 · Usman Abdulrasheed Gambo / Pexels");fs.writeFileSync(js,s)}
+  const index="src/index.html";let h=fs.readFileSync(index,"utf8").replace("/assets/2026-11-27-background-robotics.jpg","/assets/2026-12-06-background-robotics.jpg");fs.writeFileSync(index,h);
   console.log("DAILY_BACKGROUND_OK "+video+" "+fs.statSync(video).size+" bytes");
  }else{
   fs.rmSync(video,{force:true});fs.rmSync(poster,{force:true});
@@ -96,13 +96,22 @@ async function fetchDailyBackground(){
 async function enrichEcosystem(){
  const targets=["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)];
  const brands=[
-  [/visionpsy|qvac\.tether/i,"qvac","https://qvac.tether.io/","tether.io"],
-  [/meta muse|meta\.com/i,"meta","https://www.meta.com/","meta.com"],
+  [/far-1|amazon far/i,"amazon","https://www.amazon.com/","amazon.com"],
+  [/xiaomi robotics|robotics-u1/i,"xiaomi","https://robotics.xiaomi.com/","xiaomi.com"],
+  [/galbot|robopser/i,"galbot","https://www.galbot.com/","galbot.com"],
+  [/qwen4|qwen/i,"qwen","https://qwen.ai/","qwen.ai"],
+  [/pebble|index 01/i,"pebble","https://repebble.com/","repebble.com"],
+  [/commitment tuning|google research/i,"google-research","https://research.google/","google.com"],
+  [/douyin/i,"douyin","https://developer.open-douyin.com/","open-douyin.com"],
+  [/comfy agent|comfyui/i,"comfy","https://www.comfy.org/","comfy.org"],
+  [/datasette/i,"datasette","https://datasette.io/","datasette.io"],
+  [/visionpsy|qvac\\.tether/i,"qvac","https://qvac.tether.io/","tether.io"],
+  [/meta muse|meta\\.com/i,"meta","https://www.meta.com/","meta.com"],
   [/oak 4|luxonis/i,"luxonis","https://www.luxonis.com/","luxonis.com"],
   [/minimax/i,"minimax","https://www.minimax.io/","minimax.io"],
   [/medgemma/i,"google-research","https://research.google/","google.com"],
   [/sov-omni|salesforce/i,"salesforce","https://www.salesforce.com/","salesforce.com"],
-  [/pillowfort|labs\.google/i,"google-labs","https://labs.google.com/","labs.google.com"],
+  [/pillowfort|labs\\.google/i,"google-labs","https://labs.google.com/","labs.google.com"],
   [/retell/i,"retell","https://www.retellai.com/","retellai.com"],
   [/paddleocr/i,"paddleocr","https://www.paddleocr.ai/","paddleocr.ai"]
  ];
