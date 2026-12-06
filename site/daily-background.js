@@ -3,9 +3,9 @@
   if (!video || location.pathname.startsWith("/archive/")) return;
   const scene = video.parentElement;
   const credit = document.getElementById("daily-scenery-credit");
-  const videoSrc = "/assets/2026-12-04-background-robotics.mp4";
-  const posterSrc = "/assets/2026-12-04-background-robotics.jpg";
-  const creditUrl = "https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386532/";
+  const videoSrc = "/assets/2026-12-06-background-robotics.mp4";
+  const posterSrc = "/assets/2026-12-06-background-robotics.jpg";
+  const creditUrl = "https://www.pexels.com/video/advanced-robotics-in-automated-factory-32386590/";
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const mobile = matchMedia("(max-width: 768px)");
   const motion = new URLSearchParams(location.search).get("motion");
@@ -22,7 +22,7 @@
   function sync() {
     video.poster = posterSrc;
     document.documentElement.style.setProperty("--daily-scenery-photo", 'url("' + posterSrc + '")');
-    if (credit) { credit.href = creditUrl; credit.textContent = "背景影像 · 高科技工厂机械臂 · Usman Abdulrasheed Gambo / Pexels"; }
+    if (credit) { credit.href = creditUrl; credit.textContent = "背景影像 · 自动化工厂机器人 · Usman Abdulrasheed Gambo / Pexels"; }
     if (!allowed()) { video.pause(); showPoster(); return; }
     if (document.hidden) { video.pause(); return; }
     if (video.getAttribute("src") !== videoSrc) { showPoster(); video.src = videoSrc; video.load(); }
