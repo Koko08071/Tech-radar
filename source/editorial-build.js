@@ -100,7 +100,7 @@ async function enrichEcosystem(){
  const brands=[
   [/far-1|amazon far/i,"amazon","https://www.amazon.com/","amazon.com"],
   [/xiaomi robotics|robotics-u1/i,"xiaomi","https://robotics.xiaomi.com/","xiaomi.com"],
-  [/galbot|robopser/i,"galbot","https://www.galbot.com/","galbot.com","https://oss-cn-beijing.galbot.com/online/portal/img/about2.png"],
+  [/galbot|robopser/i,"galbot-official","https://www.galbot.com/","galbot.com","https://oss-cn-beijing.galbot.com/online/portal/img/about2.png"],
   [/qwen4|qwen/i,"qwen","https://qwen.ai/","qwen.ai"],
   [/pebble|index 01/i,"pebble","https://repebble.com/","repebble.com"],
   [/commitment tuning|google research/i,"google-research","https://research.google/","google.com"],
