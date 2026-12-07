@@ -79,24 +79,23 @@
       "key": "haru",
       "section": "tool",
       "images": [
-        "https://github.com/higurashi-ai/Haru",
-        "https://www.higurashi.ai/haru122b/"
+        "https://github.com/higurashi-ai/Haru"
       ],
       "direct": [
         "https://raw.githubusercontent.com/higurashi-ai/Haru/main/assets/architecture.svg"
       ],
       "altPattern": "Haru|full-duplex|speech|architecture",
-      "image_credit": "图源：Haru 官方仓库架构图"
+      "image_credit": "图源：Haru 官方架构图"
     },
     {
       "key": "amazon-ergo",
       "section": "tool",
       "images": [
-        "https://www.aboutamazon.com/amazon-ergo?hideHeaderFooter=true&iframe=true",
-        "https://aws.amazon.com/products/ergo/"
+        "https://aws.amazon.com/products/ergo/",
+        "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
       ],
       "altPattern": "Amazon Ergo|Ergo|software engineering|agentic",
-      "image_credit": "图源：Amazon 官方技术介绍"
+      "image_credit": "图源：AWS 官方产品页"
     },
     {
       "key": "douyin-cli",
