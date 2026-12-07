@@ -168,15 +168,24 @@
   },
   "framework_images": [
     {
-      "local": "/assets/2026-12-07/two-burner-stove.webp",
-      "small": "/assets/2026-12-07/two-burner-stove-900.webp",
-      "page": "https://commons.wikimedia.org/wiki/File:Gas_Stove_(two_burners).jpg",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Gas_Stove_%28two_burners%29.jpg",
-      "photographer": "K.Venkataramana",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "changes": "裁切、缩放并转为 WebP",
-      "image_alt": "从斜上方看到并排的两个炉头，前沿两枚黑色旋钮也分列左右。"
+      "local": "/assets/2026-12-07/Old-style-kitchen-stove.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Old-style-kitchen-stove.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Old-style-kitchen-stove.jpg",
+      "author": "G5dvdyeh",
+      "license": "Free Art License 1.3",
+      "license_url": "https://artlibre.org/licence/lal/en/",
+      "changes": "原图未改动",
+      "image_alt": "四个炉头分布在四角，四枚旋钮在下方排成一条直线。"
+    },
+    {
+      "local": "/assets/2026-12-07/Stove-square.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stove-square.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Stove-square.jpg",
+      "author": "G5dvdyeh",
+      "license": "Free Art License 1.3",
+      "license_url": "https://artlibre.org/licence/lal/en/",
+      "changes": "原图未改动",
+      "image_alt": "四个炉头组成方阵，右下方四枚旋钮也组成一个小方阵。"
     },
     {
       "local": "/assets/2026-12-07/datavideo-hs4000.webp",

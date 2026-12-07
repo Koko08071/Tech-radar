@@ -294,6 +294,34 @@ html body #home #radar .news-toolbar{margin-bottom:14px!important}
 
 const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
  const selector='#radar #products .product .visual,#try .issue24-try-img,#try .try-visual';
+ const frameworkImages='#academy :is(.framework-photo, .mapping-comparison) img';
+ const observedFrameworkImages=new WeakSet();
+ function observeFrameworkImage(img){
+  if(observedFrameworkImages.has(img))return;
+  const figure=img.closest('figure');
+  if(!figure)return;
+  observedFrameworkImages.add(img);
+  const ready=()=>{
+   delete img.dataset.editorialBroken;
+   delete img.dataset.radarMediaFailed;
+   figure.dataset.figureState='ready';
+  };
+  const failed=()=>{
+   if(img.getAttribute('srcset')&&img.getAttribute('src')&&img.currentSrc!==img.src){
+    figure.dataset.figureState='pending';
+    img.removeAttribute('srcset');
+    return;
+   }
+   figure.dataset.figureState='failed';
+  };
+  img.addEventListener('load',ready);
+  img.addEventListener('error',failed);
+  figure.dataset.figureState='pending';
+  // A deferred image can report zero width before the browser selects a resource.
+  if(img.complete&&img.currentSrc){
+   if(img.naturalWidth)ready();else failed();
+  }else if(!img.getAttribute('src')&&!img.getAttribute('srcset'))failed();
+ }
  const seen=new WeakSet(); let items=[];try{items=JSON.parse(document.getElementById('editorial-media-data')?.textContent||'[]')}catch{}
  const metadata=new Map(items.map(x=>[x.image,x]));
  const valid=v=>{try{const u=new URL(v,location.href);return ['http:','https:'].includes(u.protocol)?u.href:null}catch{return null}};
@@ -322,8 +350,11 @@ const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
   }
   next();
  }
- function scan(){const cards=[...document.querySelectorAll('#radar #products .product')];cards.forEach((c,i)=>c.classList.toggle('cover-story',i===0));document.querySelectorAll(selector).forEach(bind);document.querySelectorAll('#home #radar #products .product').forEach(c=>{if(!c.querySelector('.visual'))c.classList.add('image-fallback-card')});document.querySelectorAll('#home #try .issue24-try-card').forEach(c=>{if(!c.querySelector('.issue24-try-img'))c.classList.add('image-fallback-card')});document.querySelectorAll('img:not(.editorial-visual-main)').forEach(i=>{if(i.complete&&i.getAttribute('src')&&!i.naturalWidth&&!i.classList.contains('radar-brand-logo')){i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}})}
- document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&!i.closest(selector)){if(i.classList.contains('radar-brand-logo')&&i.dataset.logoAsset&&!i.dataset.logoRetried)return;i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}},true);
+ function scan(){const cards=[...document.querySelectorAll('#radar #products .product')];cards.forEach((c,i)=>c.classList.toggle('cover-story',i===0));document.querySelectorAll(selector).forEach(bind);document.querySelectorAll('#home #radar #products .product').forEach(c=>{if(!c.querySelector('.visual'))c.classList.add('image-fallback-card')});document.querySelectorAll('#home #try .issue24-try-card').forEach(c=>{if(!c.querySelector('.issue24-try-img'))c.classList.add('image-fallback-card')});document.querySelectorAll('img:not(.editorial-visual-main)').forEach(i=>{
+  if(i.matches(frameworkImages)){observeFrameworkImage(i);return}
+  if(i.complete&&i.getAttribute('src')&&!i.naturalWidth&&!i.classList.contains('radar-brand-logo')){i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}
+ })}
+ document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&!i.matches(frameworkImages)&&!i.closest(selector)){if(i.classList.contains('radar-brand-logo')&&i.dataset.logoAsset&&!i.dataset.logoRetried)return;i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}},true);
  scan();new MutationObserver(scan).observe(document.getElementById('home')||document.body,{childList:true,subtree:true});
 }.toString()+')();</script>';
 function applyMedia(h){
