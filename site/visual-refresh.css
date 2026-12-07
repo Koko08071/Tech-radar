@@ -132,3 +132,6 @@ html body.light #home #radar .news-filter{background:#fff;color:#334155}
 html body.light #home #radar .news-filter[aria-pressed="true"]{background:#e8f5f3;color:#176b68}
 html body.light #home #archive .archive-more>summary{background:#fff;color:#334155}
 html body.light #home #archive .archive-item small{color:#64748b}
+
+html body #home #insight .insight-media.image-failed{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eaf0f6,#dce6ef)}
+html body #home #insight .insight-media.image-failed::after{content:"真实图片暂不可用 · 查看原始来源";color:#526b80;font-size:12px;font-weight:600}
