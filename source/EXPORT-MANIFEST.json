@@ -742,14 +742,14 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_xdyuwDrmQWEQ7tVGL37jj64PWQTW",
-    "deployment_url": "https://tech-radar-daily-1155gg0th-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_GUdNUuqSJ1ta6FiRLRiWLhxTXaDq",
+    "deployment_url": "https://tech-radar-daily-6q3mm7lfu-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-07",
-    "git_main_commit": "bf626034f11e3e58c77054d16216cca71407b17b",
-    "created_at": "2026-12-07T11:37:32.618Z",
+    "git_main_commit": "016cbc816afc516fccb9241cef57378f8e515d73",
+    "created_at": "2026-12-07T11:50:50.872Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
@@ -770,67 +770,26 @@
       "product_images": 6,
       "tool_images": 3,
       "analysis_images": 3,
-      "framework_photos": {
-        "count": 2,
-        "viewport_tests": [
-          {
-            "viewport": 1440,
-            "theme": "dark",
-            "rendered_width": [
-              745,
-              745
-            ]
-          },
-          {
-            "viewport": 1440,
-            "theme": "light",
-            "rendered_width": [
-              745,
-              745
-            ]
-          },
-          {
-            "viewport": 768,
-            "theme": "dark",
-            "rendered_width": [
-              702,
-              702
-            ]
-          },
-          {
-            "viewport": 768,
-            "theme": "light",
-            "rendered_width": [
-              702,
-              702
-            ]
-          },
-          {
-            "viewport": 390,
-            "theme": "dark",
-            "rendered_width": [
-              324,
-              324
-            ]
-          },
-          {
-            "viewport": 390,
-            "theme": "light",
-            "rendered_width": [
-              324,
-              324
-            ]
-          }
+      "framework_images": {
+        "theory_diagrams": 2,
+        "case_photographs": 1,
+        "diagram_source": "G5dvdyeh / Wikimedia Commons",
+        "desktop_diagram_width": 457,
+        "mobile_diagram_width": 324,
+        "tested_viewport_widths": [
+          1920,
+          768,
+          390
         ],
-        "full_size": [
-          [
-            1800,
-            1279
-          ],
-          [
-            1800,
-            1431
-          ]
+        "case_loading_tests": [
+          "1920-retry",
+          "1920-normal",
+          "1920-permanent",
+          "1920-delayed",
+          "390-delayed",
+          "390-permanent",
+          "390-normal",
+          "390-retry"
         ]
       }
     },
