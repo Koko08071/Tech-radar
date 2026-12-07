@@ -218,6 +218,64 @@ html body #home #academy .lesson-evidence figcaption{
 
 `+'\n</style>';
 
+
+/* Final card geometry: two real-image tools plus one honest text-only tool. */
+@media(min-width:901px){
+ html body #home #try .issue24-try-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:22px!important;align-items:stretch!important
+ }
+ html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child){
+  grid-template-columns:repeat(2,minmax(0,1fr))!important
+ }
+ html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card{
+  grid-column:1/-1!important;display:flex!important;flex-direction:row!important
+ }
+ html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card>.issue24-try-copy{
+  width:100%!important;max-width:none!important;padding:24px 28px!important
+ }
+}
+html body #home #try .issue24-try-card>.issue24-try-img{
+ aspect-ratio:16/9!important;background:#e9eff6!important
+}
+html body #home #try .issue24-try-img.editorial-visual .editorial-visual-main{
+ width:100%!important;height:100%!important;object-fit:contain!important;
+ padding:14px!important;background:#e9eff6!important
+}
+html body #home #radar #products>.product>.visual{
+ background:#e9eff6!important
+}
+html body #home #radar #products>.product>.visual img.editorial-visual-main{
+ width:100%!important;height:100%!important;object-fit:contain!important;
+ background:#e9eff6!important
+}
+html body #home #radar #products>.product.cover-story>.visual{
+ min-height:360px!important;background:#e9eff6!important
+}
+html body #home #radar #products>.product.cover-story>.visual img.editorial-visual-main{
+ padding:24px!important;object-fit:contain!important
+}
+html body #home #radar #products>.product.image-fallback-card>.visual,
+html body #home #radar #products>.product>.visual.image-failed,
+html body #home #radar #products>.product>.visual:has(>img[hidden]){
+ display:none!important
+}
+html body #home #radar #products>.product.image-fallback-card{
+ grid-column:1/-1!important;display:flex!important;flex-direction:column!important;
+ grid-template-columns:minmax(0,1fr)!important;grid-template-areas:none!important
+}
+html body #home #radar #products>.product.image-fallback-card>.body{
+ width:100%!important;grid-area:auto!important;grid-column:1/-1!important;
+ padding:clamp(22px,3vw,38px)!important
+}
+html body #home #radar #products .visual-fallback{display:none!important}
+@media(max-width:900px){
+ html body #home #try .issue24-try-grid{grid-template-columns:minmax(0,1fr)!important}
+ html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card{grid-column:auto!important}
+ html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card>.issue24-try-copy{padding:20px!important}
+ html body #home #radar #products>.product.cover-story>.visual{min-height:0!important;aspect-ratio:16/9!important}
+}
+
 const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
  const selector='#radar #products .product .visual,#try .issue24-try-img,#try .try-visual';
  const seen=new WeakSet(); let items=[];try{items=JSON.parse(document.getElementById('editorial-media-data')?.textContent||'[]')}catch{}
