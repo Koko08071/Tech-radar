@@ -1,7 +1,7 @@
 {
   "edition": "2026-12-07",
   "published_at": "2026-12-07",
-  "image_policy": "只使用官方产品图、真实媒体实拍、真实软件界面或官方技术图；未找到可验证素材时隐藏媒体区域，改为文字卡片，不生成或使用 AI 图片充当产品图。",
+  "image_policy": "只使用官方产品图、真实媒体实拍、真实软件界面或官方技术图；没有可用实拍图时，使用人工绘制且明确标注“示意图”的技术图解，不伪装成产品实拍或官方界面；不生成或使用 AI 图片充当产品图。",
   "background": {
     "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
     "video": "/assets/2026-12-07-background-robotics.mp4",
@@ -17,7 +17,10 @@
         "https://www.ithome.com/1/037/919.htm"
       ],
       "altPattern": "TENKU|PICO 5|mini PC|pocket computer",
-      "image_credit": "图源：TENKU 官方产品图"
+      "image_credit": "图源：TENKU 官方产品页实拍",
+      "direct": [
+        "https://static.wixstatic.com/media/cfeefb_45a96795afd5400e9934f1e7b3838f0e~mv2.jpg/v1/fill/w_980%2Ch_663%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/cfeefb_45a96795afd5400e9934f1e7b3838f0e~mv2.jpg"
+      ]
     },
     {
       "key": "d-robotics-sunrise7",
@@ -27,7 +30,7 @@
         "https://www.stcn.com/article/detail/4369171.html"
       ],
       "altPattern": "地瓜机器人|DDC 2026|旭日 7|芯片",
-      "image_credit": "图源：IT之家 DDC 2026 报道配图"
+      "image_credit": "自制参数示意图 · 依据 DDC 2026 公开路线图整理（非芯片实拍）"
     },
     {
       "key": "meta-muse-charm",
@@ -37,7 +40,11 @@
         "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
       ],
       "altPattern": "Muse Charm|Meta Muse|pocket AI|2-inch OLED",
-      "image_credit": "图源：Meta 官方产品图"
+      "image_credit": "图源：Notebookcheck / Wired 产品实拍",
+      "direct": [
+        "https://www.notebookcheck.nl/fileadmin/Notebooks/News/_nc5/Screenshot-2026-09-24-102833-1.png",
+        "https://media.es.wired.com/photos/6ab5524643ed8a63ca5b0f0e/16%3A9/w_1280%2Cc_limit/Muse%20Charm%20Meta%20ok.jpg?mbid=social_retweet"
+      ]
     },
     {
       "key": "agility-digit-asylon",
@@ -60,7 +67,7 @@
         "https://deepmind.google/models/gemini/"
       ],
       "altPattern": "Gemini 4 Live|Live Translate|real-time audio|voice model",
-      "image_credit": "图源：Google 官方技术介绍"
+      "image_credit": "自制交互流程示意图 · 依据 Google 官方发布资料整理（非产品截图）"
     },
     {
       "key": "formal-papers",
@@ -71,7 +78,7 @@
         "https://www.ithome.com/1/037/898.htm"
       ],
       "altPattern": "Formal Papers|Lean 4|Google DeepMind|formalization",
-      "image_credit": "图源：Google DeepMind 官方 GitHub 仓库"
+      "image_credit": "自制流程示意图 · 依据 Google DeepMind 官方 GitHub 项目整理（非仓库截图）"
     }
   ],
   "tools": [
@@ -95,13 +102,13 @@
         "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
       ],
       "altPattern": "Amazon Ergo|Ergo|software engineering|agentic",
-      "image_credit": "图源：AWS 官方产品页"
+      "image_credit": "自制模型结构示意图 · 依据 AWS 官方模型资料整理（非产品界面截图）"
     },
     {
       "key": "douyin-cli",
       "section": "tool",
       "textOnly": true,
-      "reason": "官方 CLI 公告与安装指南以文字说明为主，未取得可验证的真实操作界面截图。"
+      "reason": "官方 CLI 公告与安装指南以文字说明为主，使用人工绘制的流程示意图替代未经核实的界面截图。"
     }
   ]
 }

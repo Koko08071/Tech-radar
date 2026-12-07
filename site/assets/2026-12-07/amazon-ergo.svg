@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Amazon Ergo模型参数与MoE结构示意</title><desc id="desc">根据AWS官方资料整理的模型参数和混合专家结构示意图，非官方产品界面截图。</desc>
+<rect width="1200" height="675" rx="28" fill="#f3f6fa"/><path d="M0 0h1200v12H0z" fill="#e28b37"/>
+<text x="64" y="82" fill="#172b3d" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="2">AMAZON ERGO · 1.0</text>
+<text x="64" y="132" fill="#172b3d" font-family="Arial,Microsoft YaHei,sans-serif" font-size="42" font-weight="700">为 Agentic 软件工程而设计</text>
+<g transform="translate(64 176)">
+<g><rect width="240" height="116" rx="18" fill="#fff" stroke="#d8e1e9" stroke-width="2"/><text x="24" y="55" fill="#172b3d" font-family="Arial,sans-serif" font-size="38" font-weight="700">1.1T</text><text x="24" y="88" fill="#6b7c8d" font-family="Arial,Microsoft YaHei,sans-serif" font-size="17">总参数量</text></g>
+<g transform="translate(260 0)"><rect width="240" height="116" rx="18" fill="#fff" stroke="#d8e1e9" stroke-width="2"/><text x="24" y="55" fill="#246c8d" font-family="Arial,sans-serif" font-size="38" font-weight="700">55B</text><text x="24" y="88" fill="#6b7c8d" font-family="Arial,Microsoft YaHei,sans-serif" font-size="17">每 token 激活参数</text></g>
+<g transform="translate(520 0)"><rect width="240" height="116" rx="18" fill="#fff" stroke="#d8e1e9" stroke-width="2"/><text x="24" y="55" fill="#246c8d" font-family="Arial,sans-serif" font-size="38" font-weight="700">1M</text><text x="24" y="88" fill="#6b7c8d" font-family="Arial,Microsoft YaHei,sans-serif" font-size="17">上下文窗口 · tokens</text></g>
+<g transform="translate(780 0)"><rect width="240" height="116" rx="18" fill="#fff" stroke="#d8e1e9" stroke-width="2"/><text x="24" y="55" fill="#d27b2e" font-family="Arial,sans-serif" font-size="38" font-weight="700">400+</text><text x="24" y="88" fill="#6b7c8d" font-family="Arial,Microsoft YaHei,sans-serif" font-size="17">输出 tokens / 秒</text></g>
+</g>
+<text x="64" y="370" fill="#172b3d" font-family="Arial,Microsoft YaHei,sans-serif" font-size="23" font-weight="700">MoE · 混合专家工作方式</text>
+<g transform="translate(64 400)">
+<rect width="210" height="130" rx="18" fill="#fff" stroke="#cdd8e2" stroke-width="2"/><text x="105" y="58" text-anchor="middle" fill="#172b3d" font-family="Arial,sans-serif" font-size="22" font-weight="700">输入 Token</text><text x="105" y="91" text-anchor="middle" fill="#758798" font-family="Arial,Microsoft YaHei,sans-serif" font-size="16">代码 / 任务上下文</text>
+<path d="M222 65h54" stroke="#6b8da8" stroke-width="4" stroke-linecap="round"/><path d="M265 54l13 11-13 11" fill="none" stroke="#6b8da8" stroke-width="4"/>
+<rect x="290" width="210" height="130" rx="18" fill="#e9f1f8" stroke="#9cb4c9" stroke-width="2"/><text x="395" y="58" text-anchor="middle" fill="#245d85" font-family="Arial,sans-serif" font-size="22" font-weight="700">Router</text><text x="395" y="91" text-anchor="middle" fill="#58748c" font-family="Arial,Microsoft YaHei,sans-serif" font-size="16">选择激活专家</text>
+<path d="M512 65h54" stroke="#6b8da8" stroke-width="4" stroke-linecap="round"/><path d="M555 54l13 11-13 11" fill="none" stroke="#6b8da8" stroke-width="4"/>
+<g transform="translate(580 0)"><rect width="390" height="130" rx="18" fill="#fff" stroke="#cdd8e2" stroke-width="2"/><g fill="#eaf3f8" stroke="#83a8c2" stroke-width="2"><rect x="20" y="20" width="104" height="36" rx="8"/><rect x="143" y="20" width="104" height="36" rx="8"/><rect x="266" y="20" width="104" height="36" rx="8"/><rect x="20" y="72" width="104" height="36" rx="8"/><rect x="143" y="72" width="104" height="36" rx="8"/><rect x="266" y="72" width="104" height="36" rx="8"/></g><g fill="#245d85" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle"><text x="72" y="44">Expert 01</text><text x="195" y="44">Expert 02</text><text x="318" y="44">Expert 03</text><text x="72" y="96">Expert 04</text><text x="195" y="96">Expert 05</text><text x="318" y="96">Expert 06</text></g><path d="M72 56v16m123-16v16m123-16v16" stroke="#e28b37" stroke-width="4" stroke-linecap="round"/></g>
+</g>
+<text x="64" y="598" fill="#667b8d" font-family="Arial,Microsoft YaHei,sans-serif" font-size="17">模型卡说明：文本输入 / 文本输出；Turbo 模式在有限预览中可达 2,200 tokens/s。</text>
+<text x="1136" y="628" text-anchor="end" fill="#91a0ae" font-family="Arial,sans-serif" font-size="13">EDITORIAL VECTOR · NOT AN AWS UI SCREENSHOT</text>
+</svg>

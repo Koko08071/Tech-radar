@@ -25,6 +25,7 @@ async function fetchDailyCovers(){
   if(bytes[0]===137&&bytes[1]===80)return "png";
   if(bytes.toString("ascii",0,4)==="RIFF"&&bytes.toString("ascii",8,12)==="WEBP")return "webp";
   if(bytes.toString("ascii",0,3)==="GIF")return "gif";
+  if(bytes.toString("ascii",4,12).includes("avif")||bytes.toString("ascii",4,12).includes("avis"))return "avif";
   if(/^\s*(?:<\?xml[^>]*>\s*)?<svg[\s>]/i.test(bytes.toString("utf8",0,400)))return "svg";
   return null;
  };
@@ -32,7 +33,9 @@ async function fetchDailyCovers(){
  const dir="src/assets/"+edition;fs.mkdirSync(dir,{recursive:true});
  for(const spec of specs){
   let chosen=null;
-  for(const page of spec.pages||[]){
+  const localName=fs.readdirSync(dir).filter(name=>name.startsWith(spec.key+".")&&valid(path.join(dir,name))).sort()[0];
+  if(localName){const file=path.join(dir,localName);chosen={path:"/"+file.slice(4),source:(spec.direct||[])[0]||(spec.pages||[])[0]||"",page:(spec.pages||[])[0]||"",alt:spec.key,credit:spec.credit,bytes:fs.statSync(file).size,local:true};}
+  for(const page of (chosen?[]:(spec.pages||[]))){
    try{
     const {stdout:source}=await run("curl",["-fsSL","--max-time","28","-A","Mozilla/5.0",page],{maxBuffer:18*1024*1024});
     const normalized=source.replace(/\\u0026/g,"&").replace(/\\\//g,"/");
@@ -64,7 +67,11 @@ async function fetchDailyCovers(){
    }catch{}
   }
   if(chosen){manifest.push({key:spec.key,section:spec.section,...chosen});console.log("DAILY_COVER_OK "+spec.key+" "+chosen.path+" "+chosen.bytes)}
-  else{manifest.push({key:spec.key,section:spec.section,missing:true});console.warn("DAILY_COVER_MISSING "+spec.key)}
+  else{
+   const remote=(spec.direct||[]).find(url=>/^https:\/\//.test(url));
+   if(remote){manifest.push({key:spec.key,section:spec.section,path:remote,source:remote,page:(spec.pages||[])[0]||"",alt:spec.key,credit:spec.credit,remote:true});console.warn("DAILY_COVER_REMOTE_FALLBACK "+spec.key)}
+   else{manifest.push({key:spec.key,section:spec.section,missing:true});console.warn("DAILY_COVER_MISSING "+spec.key)}
+  }
  }
  const index="src/index.html";let html=fs.readFileSync(index,"utf8");
  const startItems=html.indexOf("const items="),endItems=html.indexOf(";const esc=",startItems);
@@ -73,7 +80,7 @@ async function fetchDailyCovers(){
  for(const spec of specs.filter(x=>x.section==="product")){
   const result=manifest.find(x=>x.key===spec.key),item=data.find(x=>x.key===spec.key);
   if(!item)continue;
-  if(result&&!result.missing)Object.assign(item,{image:result.path,imageSource:result.source,alt:result.alt,credit:result.credit,backups:[]});
+  if(result&&!result.missing)Object.assign(item,{image:result.path,imageSource:result.source,alt:result.alt,credit:result.credit,backups:(spec.backups||(spec.direct||[]).filter(url=>url!==result.path)).slice(0,2)});
   else Object.assign(item,{image:"",imageSource:"",credit:"",backups:[]});
  }
  html=html.slice(0,startItems)+"const items="+JSON.stringify(data)+";const esc="+html.slice(endItems+11);
@@ -81,7 +88,9 @@ async function fetchDailyCovers(){
   const result=manifest.find(x=>x.key===spec.key);
   if(result&&!result.missing){
    const re=new RegExp('(<img\\s+data-tool-image="'+spec.key+'"\\s+src=")[^"]*("\\s+alt=")[^"]*(")','i');
-   html=html.replace(re,(_,a,b,c)=>a+result.path+b+String(result.alt).replace(/&/g,"&amp;").replace(/"/g,"&quot;")+c);
+   const alt=String(result.alt).replace(/&/g,"&amp;").replace(/"/g,"&quot;");
+   const backup=(spec.backups||(spec.direct||[]).filter(url=>url!==result.path)).slice(0,2).join("|").replace(/&/g,"&amp;").replace(/"/g,"&quot;");
+   html=html.replace(re,(_,a,b,c)=>a+result.path+b+alt+c+' data-radar-backup="'+backup+'"');
   }else{
    const re=new RegExp('<a\\b[^>]*class="issue24-try-img"[^>]*>\\s*<img\\b[^>]*data-tool-image="'+spec.key+'"[^>]*>\\s*</a>','i');
    html=html.replace(re,"");
