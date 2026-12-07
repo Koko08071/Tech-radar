@@ -1,0 +1,107 @@
+{
+  "edition": "2026-12-07",
+  "published_at": "2026-12-07",
+  "image_policy": "只使用官方产品图、真实媒体实拍、真实软件界面或官方技术图；未找到可验证素材时隐藏媒体区域，改为文字卡片，不生成或使用 AI 图片充当产品图。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-07-background-robotics.mp4",
+    "poster": "/assets/2026-12-07-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "tenku-pico5",
+      "section": "product",
+      "images": [
+        "https://www.tenku-pc.com/tenku-pico5",
+        "https://www.ithome.com/1/037/919.htm"
+      ],
+      "altPattern": "TENKU|PICO 5|mini PC|pocket computer",
+      "image_credit": "图源：TENKU 官方产品图"
+    },
+    {
+      "key": "d-robotics-sunrise7",
+      "section": "product",
+      "images": [
+        "https://www.ithome.com/1/037/903.htm",
+        "https://www.stcn.com/article/detail/4369171.html"
+      ],
+      "altPattern": "地瓜机器人|DDC 2026|旭日 7|芯片",
+      "image_credit": "图源：IT之家 DDC 2026 报道配图"
+    },
+    {
+      "key": "meta-muse-charm",
+      "section": "product",
+      "images": [
+        "https://www.meta.com/muse-charm/",
+        "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+      ],
+      "altPattern": "Muse Charm|Meta Muse|pocket AI|2-inch OLED",
+      "image_credit": "图源：Meta 官方产品图"
+    },
+    {
+      "key": "agility-digit-asylon",
+      "section": "product",
+      "images": [
+        "https://www.agilityrobotics.com/content/asylon-robotics-wins-multi-million-dollar-u-s-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections",
+        "https://www.agilityrobotics.com/"
+      ],
+      "direct": [
+        "https://cdn.prod.website-files.com/68d6ca150ffa11fdc25d7575/698c88da0a3bf08e257409ea_80ed2951470859371c4f50dec21751bd_digit-profile.jpg"
+      ],
+      "altPattern": "Digit|Agility|humanoid|robot",
+      "image_credit": "图源：Agility Robotics 官方产品图"
+    },
+    {
+      "key": "gemini-4-live",
+      "section": "product",
+      "images": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "https://deepmind.google/models/gemini/"
+      ],
+      "altPattern": "Gemini 4 Live|Live Translate|real-time audio|voice model",
+      "image_credit": "图源：Google 官方技术介绍"
+    },
+    {
+      "key": "formal-papers",
+      "section": "product",
+      "images": [
+        "https://github.com/google-deepmind/formal-papers",
+        "https://github.com/google-deepmind/formal-papers-2026",
+        "https://www.ithome.com/1/037/898.htm"
+      ],
+      "altPattern": "Formal Papers|Lean 4|Google DeepMind|formalization",
+      "image_credit": "图源：Google DeepMind 官方 GitHub 仓库"
+    }
+  ],
+  "tools": [
+    {
+      "key": "haru",
+      "section": "tool",
+      "images": [
+        "https://github.com/higurashi-ai/Haru"
+      ],
+      "direct": [
+        "https://raw.githubusercontent.com/higurashi-ai/Haru/main/assets/architecture.svg"
+      ],
+      "altPattern": "Haru|full-duplex|speech|architecture",
+      "image_credit": "图源：Haru 官方架构图"
+    },
+    {
+      "key": "amazon-ergo",
+      "section": "tool",
+      "images": [
+        "https://aws.amazon.com/products/ergo/",
+        "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+      ],
+      "altPattern": "Amazon Ergo|Ergo|software engineering|agentic",
+      "image_credit": "图源：AWS 官方产品页"
+    },
+    {
+      "key": "douyin-cli",
+      "section": "tool",
+      "textOnly": true,
+      "reason": "官方 CLI 公告与安装指南以文字说明为主，未取得可验证的真实操作界面截图。"
+    }
+  ]
+}
