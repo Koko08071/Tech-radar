@@ -742,15 +742,20 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_AdTqQy3cdAfBPnwJr4gXxBUWRB3p",
-    "deployment_url": "https://tech-radar-daily-jfdhkbxp7-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_BRGPnE64NHK36wjXB7ifuyLMRu7k",
+    "deployment_url": "https://tech-radar-daily-4yntdybuz-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-07",
-    "git_main_commit": "87bdb69dacd3829d18add90aaac9715723a7f084",
-    "created_at": "2026-12-07T06:51:35.571Z",
-    "build": {
+    "git_main_commit": "95a9d19a0262c5d2a2b9e11adb1f15cbd2182274",
+    "created_at": "2026-12-07T07:01:40.590Z",
+    "deployment_build": {
+      "root_directory": "src",
+      "command": "node source/editorial-build.js",
+      "output_directory": "source/src"
+    },
+    "project_defaults": {
       "root_directory": null,
       "command": "node source/editorial-build.js",
       "output_directory": "source/src"
@@ -772,13 +777,13 @@
       ]
     },
     "source_files": [
-      "site/index.html",
-      "site/daily-background.js",
-      "site/archive/2026-12-06.html",
-      "site/assets/2026-12-07/sources.json",
-      "source/editorial-build.js",
-      "source/editorial-media.js",
-      "vercel.json"
+      "src/site/index.html",
+      "src/site/daily-background.js",
+      "src/site/archive/2026-12-06.html",
+      "src/site/assets/2026-12-07/sources.json",
+      "src/source/editorial-build.js",
+      "src/source/editorial-media.js",
+      "src/vercel.json"
     ]
   }
 }
