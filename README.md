@@ -14,18 +14,18 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.06
+## 最新刊期 · 2026.12.07
 
-- Amazon FAR-1：62B 机器人原生全模态基础模型，统一文本、图像、深度、分割与机器人动作。
-- Xiaomi Robotics U1：34B 具身多视角生成模型，开放模型权重与训练、推理代码。
-- Galbot RoboPSer：灵巧手动态手内操作研究，覆盖十种转笔任务与持续真机操作评估。
-- Qwen4-35B-A3B：多模态 MoE 开放模型，支持百万 token 上下文。
-- Google Commitment Tuning：探索不依赖人工推理链标注的后训练方法。
-- Pebble Index 01：按键式 AI 语音戒指；本期引用 12 月 5 日实测报道，产品并非本周新发布。
+- TENKU PICO 5：5.5 英寸触控口袋电脑，Core i3-N300、16GB LPDDR5 与 512GB SSD，12 月 7 日开启预订。
+- 地瓜机器人旭日 7：DDC 2026 披露 7M / 7H / 7P 三档规划，算力分别为 16 / 50 / 100 TOPS，计划 2027 年上半年推出。
+- Meta Muse Charm：299 美元的随身 AI Agent 设备，配备 2 英寸 OLED、5G 与前后双摄。
+- Agility Digit × Asylon：Digit 人形机器人接入 DroneIQ，与无人机和四足机器人协同开展飞机检查。
+- Google Gemini 4 Live：首段音频延迟降低 3 倍以上，Live Translate 覆盖 70 多种语言。
+- Google DeepMind Formal Papers：一个 PaperLib 共享库与 42 个年代仓库，提供 Lean 4 论文形式化项目；形式化差异不等于原论文错误。
 
-工具：抖音开放 CLI、Comfy Agent Desktop、Datasette Agent。产品研习：渐进式披露（Progressive Disclosure）。
+工具：Haru 全双工语音模型、Amazon Ergo Agentic 软件工程模型、抖音开放 CLI。产品研习：自然映射（Natural Mapping）。
 
-首页采用真实科技主题动态背景，12 月 6 日刊更新为自动化工厂机器人影像（Usman Abdulrasheed Gambo / Pexels）；启用减少动态效果或节省流量时显示同源静态封面。历史归档保留各自刊期背景。
+首页采用真实科技主题动态背景，12 月 7 日刊更新为实验室机器人机械臂影像（Usman Abdulrasheed Gambo / Pexels）；启用减少动态效果或节省流量时显示同源静态封面。历史归档保留各自刊期背景。
 
 ## 日报选品与配图
 
@@ -72,17 +72,18 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html             # 2026-12-01 首页快照
-│   ├── archive/               # 11 月 17 日–12 月 4 日历史日报
+│   ├── index.html             # 最新日报首页（2026-12-07）
+│   ├── archive/               # 11 月 17 日–12 月 6 日历史日报
 │   ├── calendar-lunar.js
 │   └── *.css / *.js
 ├── source/
-│   ├── dec01-final.html       # 当期生产页面源码
-│   ├── dec01-final-build.js   # 当期构建入口
-│   ├── daily-background.js    # 固定11月27日背景视频
+│   ├── editorial-build.js    # 每日媒体抓取与生产构建入口
+│   ├── editorial-media.js    # 图片布局、图源标注与文字卡回退
+│   ├── daily-background.js    # 当前刊期背景视频与静态封面
 │   ├── EXPORT-MANIFEST.json   # 当前 production deployment 核验清单
 │   ├── vercel.json
 │   └── 历史刊期及构建脚本
+│   └── vercel.json
 └── vercel.json
 ```
 
@@ -107,7 +108,9 @@ python -m http.server 8000 --directory site
 
 ## Vercel 部署
 
-正式网站：[tech-radar-daily.vercel.app](https://tech-radar-daily.vercel.app/)。生产项目使用独立的 Vercel 构建入口；本仓库保留静态快照、每日源码和构建脚本。不要直接将根目录静态配置切换为生产项目的唯一构建来源，以免覆盖历史发布流程。
+正式网站：[tech-radar-daily.vercel.app](https://tech-radar-daily.vercel.app/)。生产构建从仓库根目录运行 `node source/editorial-build.js`，输出目录为 `source/src`。构建会读取 `site/index.html` 与 `site/assets/YYYY-MM-DD/sources.json`，抓取并核验当期真实图片与背景媒体，再生成生产页面。没有可验证素材时隐藏媒体区域，使用完整文字卡片；不以 AI 生成图或无关图片填充空位。
+
+每次日更、UI 微调和功能修复都同步 GitHub `main`，并以正式域名的 Production 部署和页面内容核验作为完成标准。
 
 ## 源码恢复说明
 
