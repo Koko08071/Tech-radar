@@ -33,7 +33,7 @@ async function fetchDailyCovers(){
  const dir="src/assets/"+edition;fs.mkdirSync(dir,{recursive:true});
  for(const spec of specs){
   let chosen=null;
-  const localName=fs.readdirSync(dir).filter(name=>name.startsWith(spec.key+".")&&valid(path.join(dir,name))).sort()[0];
+  const localName=spec.preferDirect?null:fs.readdirSync(dir).filter(name=>name.startsWith(spec.key+".")&&valid(path.join(dir,name))).sort()[0];
   if(localName){const file=path.join(dir,localName);chosen={path:"/"+file.slice(4),source:(spec.direct||[])[0]||(spec.pages||[])[0]||"",page:(spec.pages||[])[0]||"",alt:spec.altText||spec.key,credit:spec.credit,bytes:fs.statSync(file).size,local:true};}
   for(const page of (chosen?[]:(spec.pages||[]))){
    try{
@@ -216,4 +216,4 @@ async function enrichEcosystem(){
  }
 }
 
-(async()=>{let cursor=0;await Promise.all(Array.from({length:12},async()=>{while(cursor<files.length)await restore(files[cursor++])}));await fetchDailyCovers();await fetchDailyBackground();await enrichEcosystem();for(const file of ["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)]){const text=fs.readFileSync(file,"utf8");fs.writeFileSync(file,applyMedia(text))}console.log("EDITORIAL_V3_BUILD_OK: homepage + archive, real image fallback enabled");})().catch(e=>{console.error(e);process.exitCode=1});
+(async()=>{let cursor=0;await Promise.all(Array.from({length:12},async()=>{while(cursor<files.length)await restore(files[cursor++])}));await fetchDailyCovers();await fetchDailyBackground();await enrichEcosystem();for(const file of ["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)]){const text=fs.readFileSync(file,"utf8");fs.writeFileSync(file,applyMedia(text))}require("./archive-layout-build")("src");console.log("EDITORIAL_V3_BUILD_OK: homepage + archive, verified-source images enabled");})().catch(e=>{console.error(e);process.exitCode=1});
