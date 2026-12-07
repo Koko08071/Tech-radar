@@ -274,6 +274,17 @@ html body #home #radar #products .visual-fallback{display:none!important}
  html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card>.issue24-try-copy{padding:20px!important}
  html body #home #radar #products>.product.cover-story>.visual{min-height:0!important;aspect-ratio:16/9!important}
 }
+/* Text-only editorial stories stay in the two-column feed; no empty image slot or oversized blank row. */
+html body #home #radar #products>.product.image-fallback-card:not(.cover-story){
+ grid-column:auto!important;display:flex!important;flex-direction:column!important;
+ min-height:0!important;height:auto!important;align-self:stretch!important
+}
+html body #home #radar #products>.product.image-fallback-card:not(.cover-story)>.body{
+ width:100%!important;padding:22px 23px 24px!important
+}
+html body #home #radar .section-head{margin-bottom:14px!important}
+html body #home #radar .news-toolbar{margin-bottom:14px!important}
+
 `+'\n</style>';
 
 
