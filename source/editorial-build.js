@@ -9,115 +9,64 @@ if(fs.existsSync(snapshot))fs.cpSync(snapshot,"src",{recursive:true});
 function valid(file){if(!fs.existsSync(file)||!fs.statSync(file).size)return false;if(/\.(webp|jpe?g|png|gif|ico|svg)$/i.test(file)){const b=fs.readFileSync(file).subarray(0,80);return b[0]===255&&b[1]===216||b[0]===137&&b[1]===80||b.toString("ascii",0,4)==="RIFF"&&b.toString("ascii",8,12)==="WEBP"||b.toString("ascii",0,3)==="GIF"||b[0]===0&&b[1]===0&&b[2]===1||/^\s*(?:<\?xml|<svg)/i.test(b.toString())}return true}
 async function restore(file){if(valid(file))return;fs.mkdirSync(path.dirname(file),{recursive:true});const tmp=file+".partial";for(const url of [raw+file.slice(4),base+file.slice(4),external[file]].filter(Boolean)){try{await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0",url,"-o",tmp]);fs.renameSync(tmp,file);if(valid(file))return;fs.rmSync(file,{force:true})}catch{fs.rmSync(tmp,{force:true})}}if(/\.(html|css|js|mp4)$/i.test(file))throw Error("Required resource unavailable: "+file);console.warn("Optional resource unavailable: "+file)}
 
-async function fetchDailyCovers(){
- const manifestPath="src/assets/2026-12-07/sources.json";
- if(!fs.existsSync(manifestPath))throw Error("Daily source manifest missing: "+manifestPath);
- const editionData=JSON.parse(fs.readFileSync(manifestPath,"utf8"));
- const edition=editionData.edition||"2026-12-07";
- const specs=[
-  ...(editionData.items||[]).map(x=>({...x,section:"product",pages:x.images||[],altText:x.image_alt||x.key,alt:new RegExp(x.altPattern||x.key,"i"),credit:x.image_credit||x.credit||"图源："+x.key})),
-  ...(editionData.tools||[]).filter(x=>!x.textOnly).map(x=>({...x,section:"tool",pages:x.images||[],altText:x.image_alt||x.key,alt:new RegExp(x.altPattern||x.key,"i"),credit:x.image_credit||x.credit||"图源："+x.key}))
- ];
- const decode=s=>String(s||"").replace(/&amp;/g,"&").replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/&#x2F;/g,"/");
- const attr=(tag,n)=>decode(tag.match(new RegExp("\\s"+n+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]||"");
- const imageExt=bytes=>{
-  if(bytes[0]===255&&bytes[1]===216)return "jpg";
-  if(bytes[0]===137&&bytes[1]===80)return "png";
-  if(bytes.toString("ascii",0,4)==="RIFF"&&bytes.toString("ascii",8,12)==="WEBP")return "webp";
-  if(bytes.toString("ascii",0,3)==="GIF")return "gif";
-  if(bytes.toString("ascii",4,12).includes("avif")||bytes.toString("ascii",4,12).includes("avis"))return "avif";
-  if(/^\s*(?:<\?xml[^>]*>\s*)?<svg[\s>]/i.test(bytes.toString("utf8",0,400)))return "svg";
-  return null;
- };
- const manifest=[];
- const dir="src/assets/"+edition;fs.mkdirSync(dir,{recursive:true});
- for(const spec of specs){
-  let chosen=null;
-  const localName=spec.preferDirect?null:fs.readdirSync(dir).filter(name=>name.startsWith(spec.key+".")&&valid(path.join(dir,name))).sort()[0];
-  if(localName){const file=path.join(dir,localName);chosen={path:"/"+file.slice(4),source:(spec.direct||[])[0]||(spec.pages||[])[0]||"",page:(spec.pages||[])[0]||"",alt:spec.altText||spec.key,credit:spec.credit,bytes:fs.statSync(file).size,local:true};}
-  for(const page of (chosen?[]:(spec.pages||[]))){
-   try{
-    const {stdout:source}=await run("curl",["-fsSL","--max-time","28","-A","Mozilla/5.0",page],{maxBuffer:18*1024*1024});
-    const normalized=source.replace(/\\u0026/g,"&").replace(/\\\//g,"/");
-    let candidates=(spec.direct||[]).map(url=>({url,alt:spec.altText||spec.key,score:30}));
-    for(const tag of normalized.matchAll(/<img\b[^>]*>/gi)){
-     const t=tag[0],alt=attr(t,"alt");
-     const urls=[...attr(t,"srcset").split(",").map(v=>v.trim().split(/\s+/)[0]).reverse(),attr(t,"data-srcset").split(",").map(v=>v.trim().split(/\s+/)[0]).pop(),attr(t,"data-src"),attr(t,"data-lazy-src"),attr(t,"data-original"),attr(t,"src")].filter(Boolean);
-     for(const raw of urls){try{const u=new URL(raw,page);if(u.protocol==="https:"&&!/favicon|logo|avatar|sprite|badge|placeholder|icon/i.test(u.pathname))candidates.push({url:u.href,alt,score:spec.alt&&spec.alt.test(alt)?12:1})}catch{}}
-    }
-    for(const tag of normalized.matchAll(/<meta\b[^>]*>/gi)){
-     const t=tag[0],property=attr(t,"property")||attr(t,"name");
-     if(/^(og:image|twitter:image|og:image:secure_url)$/i.test(property)){try{const u=new URL(attr(t,"content"),page);if(u.protocol==="https:")candidates.push({url:u.href,alt:spec.key,score:4})}catch{}}
-    }
-    for(const match of normalized.matchAll(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+[^)]*)?\)/g)){
-     try{const u=new URL(match[2],page);if(u.protocol==="https:")candidates.push({url:u.href,alt:decode(match[1]),score:spec.alt&&spec.alt.test(match[1])?13:2})}catch{}
-    }
-    const unique=[...new Map(candidates.map(x=>[x.url,x])).values()].sort((a,b)=>b.score-a.score);
-    for(const candidate of unique){
-     const tmp=dir+"/"+spec.key+".partial";
-     try{
-      await run("curl",["-fsSL","--max-time","24","-A","Mozilla/5.0","-e",page,candidate.url,"-o",tmp]);
-      const bytes=fs.readFileSync(tmp),ext=imageExt(bytes);
-      if(!ext||bytes.length<(ext==="svg"?1500:4000)||bytes.length>18*1024*1024)continue;
-      const target=dir+"/"+spec.key+"."+ext;fs.renameSync(tmp,target);
-      chosen={path:"/"+target.slice(4),source:candidate.url,page,alt:candidate.alt||spec.key,credit:spec.credit,bytes:bytes.length};break;
-     }catch{}finally{fs.rmSync(tmp,{force:true})}
-    }
-    if(chosen)break;
-   }catch{}
-  }
-  if(chosen){manifest.push({key:spec.key,section:spec.section,...chosen});console.log("DAILY_COVER_OK "+spec.key+" "+chosen.path+" "+chosen.bytes)}
-  else{
-   const remote=(spec.direct||[]).find(url=>/^https:\/\//.test(url));
-   if(remote){manifest.push({key:spec.key,section:spec.section,path:remote,source:remote,page:(spec.pages||[])[0]||"",alt:spec.altText||spec.key,credit:spec.credit,remote:true});console.warn("DAILY_COVER_REMOTE_FALLBACK "+spec.key)}
-   else{manifest.push({key:spec.key,section:spec.section,missing:true});console.warn("DAILY_COVER_MISSING "+spec.key)}
-  }
- }
- const index="src/index.html";let html=fs.readFileSync(index,"utf8");
- const startItems=html.indexOf("const items="),endItems=html.indexOf(";const esc=",startItems);
- if(startItems<0||endItems<0)throw Error("items block missing");
- const data=JSON.parse(html.slice(startItems+12,endItems));
- for(const spec of specs.filter(x=>x.section==="product")){
-  const result=manifest.find(x=>x.key===spec.key),item=data.find(x=>x.key===spec.key);
-  if(!item)continue;
-  if(result&&!result.missing)Object.assign(item,{image:result.path,imageSource:result.source,alt:result.alt,credit:result.credit,backups:(spec.backups||(spec.direct||[]).filter(url=>url!==result.path)).slice(0,2)});
-  else Object.assign(item,{image:"",imageSource:"",credit:"",backups:[]});
- }
- html=html.slice(0,startItems)+"const items="+JSON.stringify(data)+";const esc="+html.slice(endItems+11);
- for(const spec of specs.filter(x=>x.section==="tool")){
-  const result=manifest.find(x=>x.key===spec.key);
-  if(result&&!result.missing){
-   const re=new RegExp('(<img\\s+data-tool-image="'+spec.key+'"\\s+src=")[^"]*("\\s+alt=")[^"]*(")','i');
-   const alt=String(result.alt).replace(/&/g,"&amp;").replace(/"/g,"&quot;");
-   const backup=(spec.backups||(spec.direct||[]).filter(url=>url!==result.path)).slice(0,2).join("|").replace(/&/g,"&amp;").replace(/"/g,"&quot;");
-   html=html.replace(re,(_,a,b,c)=>a+result.path+b+alt+c+' data-radar-backup="'+backup+'"');
-  }else{
-   const re=new RegExp('<a\\b[^>]*class="issue24-try-img"[^>]*>\\s*<img\\b[^>]*data-tool-image="'+spec.key+'"[^>]*>\\s*</a>','i');
-   html=html.replace(re,"");
-  }
- }
- fs.writeFileSync(index,html);
- fs.writeFileSync(dir+"/image-sources.json",JSON.stringify(manifest,null,2));
- console.log("DAILY_MEDIA_MANIFEST_WRITTEN "+edition+" "+manifest.filter(x=>!x.missing).length+"/"+manifest.length);
+function readCurrentEdition() {
+  const html = fs.readFileSync("src/index.html", "utf8");
+  const date = html.match(/<title>[^<]*?(\d{4}\.\d{2}\.\d{2})[^<]*<\/title>/i)?.[1];
+  if (!date) throw Error("Homepage title is missing its edition date");
+  const edition = date.replaceAll(".", "-");
+  const file = `src/assets/${edition}/sources.json`;
+  const data = JSON.parse(fs.readFileSync(file, "utf8"));
+  if (data.edition !== edition) throw Error("Edition mismatch in " + file);
+  return {html, data};
 }
-async function fetchDailyBackground(){
- const manifestPath="src/assets/2026-12-07/sources.json";
- if(!fs.existsSync(manifestPath))throw Error("Daily background manifest missing");
- const data=JSON.parse(fs.readFileSync(manifestPath,"utf8"));
- const edition=data.edition||"2026-12-07",bg=data.background||{};
+
+function verifyDailyCovers({html, data}) {
+  const productData = html.match(/const items=(\[[\s\S]*?\]);const esc=/);
+  if (!productData) throw Error("Homepage product data missing");
+  const products = JSON.parse(productData[1]);
+  const tools = [...html.matchAll(/<article\b[^>]* data-tool-key="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)]
+    .map(([, key, body]) => ({key, image: body.match(/<img\b[^>]*\bsrc="([^"]+)"/)?.[1]}));
+  const imageSources = [];
+  for (const [section, cards, sources] of [
+    ["product", products, data.items], ["tool", tools, data.tools]
+  ]) {
+    const byKey = new Map(sources.map(source => [source.key, source]));
+    if (cards.length !== sources.length || new Set(cards.map(card => card.key)).size !== cards.length)
+      throw Error("Homepage and source manifest disagree on " + section + " cards");
+    for (const {key, image} of cards) {
+      const source = byKey.get(key);
+      const prefix = `/assets/${data.edition}/`;
+      if (!source || !image?.startsWith(prefix) || image !== source.local ||
+          !/^[\w.-]+\.(?:webp|png|jpe?g|gif|svg)$/i.test(image.slice(prefix.length)))
+        throw Error("Missing matching edition image for " + key);
+      const file = "src" + image;
+      const page = source.page || source.images?.[0];
+      if (!valid(file) || !source.image_alt || !source.image_credit || !/^https?:\/\//.test(page || ""))
+        throw Error("Missing image, description or credit for " + key);
+      imageSources.push({key, section, path: image, source: source.original || source.direct?.[0] || page,
+        page, alt: source.image_alt, credit: source.image_credit, bytes: fs.statSync(file).size, local: true});
+    }
+  }
+  fs.writeFileSync(`src/assets/${data.edition}/image-sources.json`, JSON.stringify(imageSources, null, 2));
+  console.log("DAILY_MEDIA_VERIFIED", data.edition, imageSources.length);
+}
+
+async function fetchDailyBackground(data){
+ const edition=data.edition,bg=data.background||{};
  const id=(bg.source||"").match(/(\d+)\/?$/)?.[1];
  if(!id)throw Error("Pexels video id missing from background source");
  const video="src/assets/"+edition+"-background-robotics.mp4";
  const poster="src/assets/"+edition+"-background-robotics.jpg";
  const videoTmp=video+".partial",posterTmp=poster+".partial";
- let videoOk=false,posterOk=false;
- try{
+ let videoOk=fs.existsSync(video) && fs.statSync(video).size>300000 && fs.readFileSync(video).toString("ascii",4,8)==="ftyp";
+ let posterOk=valid(poster) && fs.statSync(poster).size>12000;
+ if(!videoOk)try{
   fs.mkdirSync(path.dirname(video),{recursive:true});
   await run("curl",["-fLsS","--retry","1","--max-time","70","-A","Mozilla/5.0","-e",bg.source,"https://www.pexels.com/download/video/"+id+"/","-o",videoTmp]);
   const bytes=fs.readFileSync(videoTmp);
   if(bytes.length>300000&&bytes.toString("ascii",4,8)==="ftyp"){fs.renameSync(videoTmp,video);videoOk=true}else fs.rmSync(videoTmp,{force:true});
  }catch{fs.rmSync(videoTmp,{force:true})}
- try{
+ if(!posterOk)try{
   await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0","-e",bg.source,"https://images.pexels.com/videos/"+id+"/pexels-photo-"+id+".jpeg?auto=compress&dpr=1&h=750&w=1260","-o",posterTmp]);
   const bytes=fs.readFileSync(posterTmp);
   if(bytes.length>12000&&bytes[0]===255&&bytes[1]===216){fs.renameSync(posterTmp,poster);posterOk=true}else fs.rmSync(posterTmp,{force:true});
@@ -216,4 +165,4 @@ async function enrichEcosystem(){
  }
 }
 
-(async()=>{let cursor=0;await Promise.all(Array.from({length:12},async()=>{while(cursor<files.length)await restore(files[cursor++])}));await fetchDailyCovers();await fetchDailyBackground();await enrichEcosystem();for(const file of ["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)]){const text=fs.readFileSync(file,"utf8");fs.writeFileSync(file,applyMedia(text))}require("./archive-layout-build")("src");console.log("EDITORIAL_V3_BUILD_OK: homepage + archive, verified-source images enabled");})().catch(e=>{console.error(e);process.exitCode=1});
+(async()=>{let cursor=0;await Promise.all(Array.from({length:12},async()=>{while(cursor<files.length)await restore(files[cursor++])}));const current=readCurrentEdition();verifyDailyCovers(current);await fetchDailyBackground(current.data);await enrichEcosystem();for(const file of ["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)]){const text=fs.readFileSync(file,"utf8");fs.writeFileSync(file,applyMedia(text))}require("./archive-layout-build")("src");console.log("EDITORIAL_V3_BUILD_OK: homepage + archive, verified-source images enabled");})().catch(e=>{console.error(e);process.exitCode=1});

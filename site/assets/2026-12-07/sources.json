@@ -1,7 +1,7 @@
 {
   "edition": "2026-12-07",
   "published_at": "2026-12-07",
-  "image_policy": "产品图仅使用官方产品实拍、真实媒体实拍、真实软件界面或官方技术图；没有可用实拍图时，仅使用人工绘制并明确标注“示意图”的技术图解；不生成、不使用 AI 图片充当产品图。",
+  "image_policy": "每条新品和工具都配对应的产品实拍、官方图表、演示截帧或真实界面、文档截图，标注图源并随刊期保存。",
   "background": {
     "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
     "video": "/assets/2026-12-07-background-robotics.mp4",
@@ -13,20 +13,18 @@
       "key": "tenku-pico5",
       "section": "product",
       "images": [
-        "https://www.tenku-pc.com/tenku-pico5",
-        "https://www.ithome.com/1/037/919.htm"
+        "https://www.ithome.com/1/037/919.htm",
+        "https://www.tenku-pc.com/tenku-pico5"
       ],
       "altPattern": "TENKU|PICO 5|mini PC|pocket computer",
-      "image_credit": "图源：TENKU 官方产品页 · PICO-5_02 实物图",
+      "image_credit": "图源：IT之家 · TENKU PICO 5 产品图",
       "direct": [
-        "https://static.wixstatic.com/media/cfeefb_0587627781c5407fb4f364af15b52ee7~mv2.jpg/v1/fill/w_980%2Ch_572%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/cfeefb_0587627781c5407fb4f364af15b52ee7~mv2.jpg",
-        "https://static.wixstatic.com/media/cfeefb_d09aa379050d49efbea02cef4248d4b8~mv2.jpg/v1/fill/w_980%2Ch_468%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/cfeefb_d09aa379050d49efbea02cef4248d4b8~mv2.jpg"
+        "https://img.ithome.com/newsuploadfiles/2026/12/93867bc6-683a-458e-a7fa-1fc7bee11220.jpg"
       ],
-      "image_alt": "TENKU PICO 5 5.5 英寸口袋 Windows PC 实物照片",
-      "preferDirect": true,
-      "backups": [
-        "https://static.wixstatic.com/media/cfeefb_d09aa379050d49efbea02cef4248d4b8~mv2.jpg/v1/fill/w_980%2Ch_468%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/cfeefb_d09aa379050d49efbea02cef4248d4b8~mv2.jpg"
-      ]
+      "image_alt": "TENKU PICO 5 的两种摆放角度，可见触控屏、机身接口和散热孔",
+      "local": "/assets/2026-12-07/pico5-product-views.webp",
+      "page": "https://www.ithome.com/1/037/919.htm",
+      "original": "https://img.ithome.com/newsuploadfiles/2026/12/93867bc6-683a-458e-a7fa-1fc7bee11220.jpg"
     },
     {
       "key": "d-robotics-sunrise7",
@@ -36,41 +34,49 @@
         "https://hackathon.d-robotics.cc/training/1/"
       ],
       "altPattern": "地瓜机器人|DDC 2026|旭日 7|芯片",
-      "image_credit": "图源：地瓜机器人开发者社区 · DDC2026 官方大会图",
-      "image_alt": "地瓜机器人 DDC2026 开发者大会官方活动图",
+      "image_credit": "图源：地瓜机器人 · DDC 2026 大会海报",
+      "image_alt": "公布旭日 7 系列规划的 DDC 2026 开发者大会官方海报",
       "direct": [
         "https://static.d-robotics.cc/brand/9bb32a475dec429e8ead354ef9cb927e"
       ],
-      "preferDirect": true
+      "local": "/assets/2026-12-07/ddc-2026-event.webp",
+      "page": "https://developer.d-robotics.cc/",
+      "original": "https://static.d-robotics.cc/brand/9bb32a475dec429e8ead354ef9cb927e"
     },
     {
       "key": "meta-muse-charm",
       "section": "product",
       "images": [
+        "https://media.es.wired.com/photos/6ab5524643ed8a63ca5b0f0e/16%3A9/w_1280%2Cc_limit/Muse%20Charm%20Meta%20ok.jpg",
         "https://www.meta.com/muse-charm/",
         "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
       ],
       "altPattern": "Muse Charm|Meta Muse|pocket AI|2-inch OLED",
-      "image_credit": "图源：Notebookcheck / Wired 产品实拍",
+      "image_credit": "图源：WIRED en Español · Muse Charm 产品图",
       "direct": [
-        "https://media.es.wired.com/photos/6ab5524643ed8a63ca5b0f0e/16%3A9/w_1280%2Cc_limit/Muse%20Charm%20Meta%20ok.jpg?mbid=social_retweet",
-        "https://www.notebookcheck.nl/fileadmin/Notebooks/News/_nc5/Screenshot-2026-09-24-102833-1.png"
+        "https://media.es.wired.com/photos/6ab5524643ed8a63ca5b0f0e/16%3A9/w_1280%2Cc_limit/Muse%20Charm%20Meta%20ok.jpg?mbid=social_retweet"
       ],
-      "image_alt": "Meta Muse Charm AI 随身设备实物照片"
+      "image_alt": "Meta Muse Charm 机身正面及其屏幕上的数字形象",
+      "local": "/assets/2026-12-07/muse-charm-front.webp",
+      "page": "https://media.es.wired.com/photos/6ab5524643ed8a63ca5b0f0e/16%3A9/w_1280%2Cc_limit/Muse%20Charm%20Meta%20ok.jpg",
+      "original": "https://media.es.wired.com/photos/6ab5524643ed8a63ca5b0f0e/16%3A9/w_1280%2Cc_limit/Muse%20Charm%20Meta%20ok.jpg?mbid=social_retweet"
     },
     {
       "key": "agility-digit-asylon",
       "section": "product",
       "images": [
-        "https://www.agilityrobotics.com/content/asylon-robotics-wins-multi-million-dollar-u-s-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections",
-        "https://www.agilityrobotics.com/"
+        "https://www.agilityrobotics.com/",
+        "https://www.agilityrobotics.com/content/asylon-robotics-wins-multi-million-dollar-u-s-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections"
       ],
       "direct": [
         "https://cdn.prod.website-files.com/68d6ca150ffa11fdc25d7575/698c88da0a3bf08e257409ea_80ed2951470859371c4f50dec21751bd_digit-profile.jpg"
       ],
       "altPattern": "Digit|Agility|humanoid|robot",
-      "image_credit": "图源：Agility Robotics 官方产品图",
-      "image_alt": "Agility Robotics Digit 人形机器人官方产品实拍"
+      "image_credit": "图源：Agility Robotics · Digit 官方产品图",
+      "image_alt": "Agility Robotics 的 Digit 人形机器人全身正面照",
+      "local": "/assets/2026-12-07/digit-front.webp",
+      "page": "https://www.agilityrobotics.com/",
+      "original": "https://cdn.prod.website-files.com/68d6ca150ffa11fdc25d7575/698c88da0a3bf08e257409ea_80ed2951470859371c4f50dec21751bd_digit-profile.jpg"
     },
     {
       "key": "gemini-4-live",
@@ -80,28 +86,31 @@
         "https://deepmind.google/models/gemini/"
       ],
       "altPattern": "Gemini 4 Live|Live Translate|real-time audio|voice model",
-      "image_credit": "图源：Google 官方博客 · Gemini 4 Live 发布配图",
-      "image_alt": "Google Gemini 4 Live 官方博客发布配图",
+      "image_credit": "图源：Google · Gemini 4 Live 视频演示截帧",
+      "image_alt": "Gemini 4 Live 官方演示画面，摄像头对准笔记本并显示实时字幕",
       "direct": [
-        "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__li.width-1300.format-webp.webp"
+        "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/video_6328_wagtailvideo-030exwxq.width-1400.format-webp.webp"
       ],
-      "preferDirect": true
+      "local": "/assets/2026-12-07/gemini4-live-demo.webp",
+      "page": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "original": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/video_6328_wagtailvideo-030exwxq.width-1400.format-webp.webp"
     },
     {
       "key": "formal-papers",
       "section": "product",
       "images": [
+        "https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Algebra/AffineMonoid/Basic.lean",
         "https://github.com/google-deepmind/formal-papers",
         "https://github.com/google-deepmind/formal-papers-2026",
         "https://www.ithome.com/1/037/898.htm"
       ],
       "altPattern": "Formal Papers|Lean 4|Google DeepMind|formalization",
-      "image_credit": "图源：Google DeepMind GitHub · Formal Papers 2026 项目页",
-      "image_alt": "Google DeepMind Formal Papers 2026 GitHub 项目预览",
-      "direct": [
-        "https://opengraph.githubassets.com/1/google-deepmind/formal-papers-2026"
-      ],
-      "preferDirect": true
+      "image_credit": "图源：Google DeepMind · GitHub 源代码截图",
+      "image_alt": "GitHub 中 PaperLib 的 Basic.lean 源码及其引用的 Mathlib 模块",
+      "direct": [],
+      "local": "/assets/2026-12-07/paperlib-lean-code.webp",
+      "page": "https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Algebra/AffineMonoid/Basic.lean",
+      "capture": "GitHub 官方仓库代码文件截图，裁取实际文件的导入声明与说明。"
     }
   ],
   "tools": [
@@ -109,31 +118,52 @@
       "key": "haru",
       "section": "tool",
       "images": [
-        "https://github.com/higurashi-ai/Haru"
+        "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview"
       ],
       "direct": [
-        "https://raw.githubusercontent.com/higurashi-ai/Haru/main/assets/architecture.svg"
+        "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview/resolve/d5106456ea615b454cf92e5624d4d160932dd62e/assets/architecture.svg"
       ],
-      "altPattern": "Haru|full-duplex|speech|architecture",
-      "image_credit": "图源：Haru 官方架构图",
-      "image_alt": "Haru 全双工语音对话模型官方架构图"
+      "image_credit": "图源：Higurashi AI · Haru 官方模型卡架构图",
+      "image_alt": "Haru 每 133 毫秒处理一帧用户语音，同时预测下一帧文本与语音的架构图",
+      "media_type": "官方架构图，截取动态图的完整一帧",
+      "local": "/assets/2026-12-07/haru-model-architecture.webp"
     },
     {
       "key": "amazon-ergo",
       "section": "tool",
       "images": [
-        "https://aws.amazon.com/products/ergo/",
-        "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+        "https://aws.amazon.com/products/ergo/"
       ],
-      "altPattern": "Amazon Ergo|Ergo|software engineering|agentic",
-      "image_credit": "自制模型结构示意图（人工绘制，非 AI 生成）· 依据 AWS 官方模型资料整理",
-      "image_alt": "Amazon Ergo 混合专家模型参数与路由结构示意图"
+      "direct": [
+        "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/images/26-QUICK-AIIDP-Web-NA-Image-Benchmark-en-US-1200x900-FINAL.42f3b96dfd862616baa3421401b6ba6c526c4f59.png"
+      ],
+      "image_credit": "图源：AWS · Amazon Ergo 官方评测结果",
+      "image_alt": "AWS 发布的 Amazon Ergo 编码评测结果图，分别标出美国和全球开放权重模型的排名",
+      "media_type": "官方产品页原图",
+      "local": "/assets/2026-12-07/ergo-aws-benchmarks.webp"
     },
     {
       "key": "douyin-cli",
       "section": "tool",
-      "textOnly": true,
-      "reason": "官方公告与安装指南以文字和命令示例为主，未提供可核验的产品界面截图；不使用非官方示意图或生成图片，仅保留文字说明与官方链接。"
+      "images": [
+        "https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md"
+      ],
+      "direct": [
+        "https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md"
+      ],
+      "image_credit": "图源：抖音开放平台 · 安装指南截图",
+      "image_alt": "抖音开放 CLI 官方安装指南节选，展示支持的平台及 macOS 和 Linux 安装命令",
+      "media_type": "官方 Markdown 原文的浏览器预览截图",
+      "local": "/assets/2026-12-07/douyin-installation-guide.webp"
     }
-  ]
+  ],
+  "insight_images": {
+    "tenku-handheld": {
+      "local": "/assets/2026-12-07/pico5-handheld.webp",
+      "page": "https://www.tenku-pc.com/tenku-pico5",
+      "image_alt": "双手操作 TENKU PICO 5 的触控屏",
+      "image_credit": "图源：TENKU · PICO 5 手持操作图",
+      "original": "https://static.wixstatic.com/media/cfeefb_d09aa379050d49efbea02cef4248d4b8~mv2.jpg"
+    }
+  }
 }

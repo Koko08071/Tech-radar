@@ -99,16 +99,15 @@ python -m http.server 8000 --directory site
 
 ## 每日发布与核验
 
-- **06:00（北京时间）**：每日新品研究、页面制作、归档、构建与 Vercel Production 发布。
-- **07:00 / 09:00（北京时间）**：独立核验当天刊期、图片、归档与正式域名；若主任务漏发或内容不完整，自动补发。
+- 每天北京时间 **06:00** 启动一次日更。先核对正式站刊期，再完成选题、归档、配图和发布。同一天已有刊期时只做核验。
 - 只有 Production 部署为 READY、正式域名 HTTP 200、当天内容和关键图片可访问，才算发布成功。
 - **每次更新（含日更、UI 微调、功能修复）均同步 GitHub `main`**：首页快照、实际生产源码、构建脚本、配置、部署清单和 README；不得只更新 Vercel。
 - 首页视觉或交互改版后，GitHub Actions 自动录制正式站 7 秒循环动图（优先 1440 × 810、12 fps，按 25 MB 上限自适应编码），更新 `docs/homepage-preview.gif` 并同步 README；不再用静态截图代替动态背景。
-- 自动任务由 ChatGPT 自动化执行，不是本仓库内的 GitHub Actions 定时爬虫；不发送邮件。
+- 定时任务由 Codex 执行。GitHub Actions 负责更新首页预览动图。
 
 ## Vercel 部署
 
-正式网站：[tech-radar-daily.vercel.app](https://tech-radar-daily.vercel.app/)。生产构建从仓库根目录运行 `node source/editorial-build.js`，输出目录为 `source/src`。构建会读取 `site/index.html` 与 `site/assets/YYYY-MM-DD/sources.json`，抓取并核验当期真实图片与背景媒体，再生成生产页面。没有可验证素材时隐藏媒体区域，使用完整文字卡片；不以 AI 生成图或无关图片填充空位。
+从仓库根目录运行 `node source/editorial-build.js`，输出位于 `source/src`。构建从首页标题读取刊期，逐条核对新品、工具及其在 `site/assets/YYYY-MM-DD/sources.json` 声明的站内图片和来源。缺图或缺来源会中止构建。Vercel 项目单独发布，并在[正式站](https://tech-radar-daily.vercel.app/)复核。
 
 每次日更、UI 微调和功能修复都同步 GitHub `main`，并以正式域名的 Production 部署和页面内容核验作为完成标准。
 
@@ -131,4 +130,4 @@ python -m http.server 8000 --directory site
 
 ### 图片质量门禁
 
-所有产品与工具主图使用真实来源、完整清晰主体图与同源模糊衬底。构建阶段实际解码、转 WebP、记录尺寸及来源并验证线上图片路径；图片失败自动回退单列。禁止 AI 合成图冒充真实产品。`source/editorial-media.js` 为通用样式与运行时容错，`source/dec02-media-build.js` 记录本期图片质量修复。
+新品和工具采用真实产品照片、官方图表、演示截帧或真实文档截图。每条来源记录包含图片站内路径、出处、图注和替代文本。发布时在桌面和手机宽度下检查实际显示的图片、分类切换和归档展开。
