@@ -287,7 +287,7 @@ const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
    const isComfy=toolKey==='comfy-agent'||/Comfy Agent/i.test(titleRaw);
    const isDatasette=toolKey==='datasette-agent'||/Datasette Agent/i.test(titleRaw);
    const isFar=/FAR-1/i.test(titleRaw);
-   const title=isFar?'FAR-1':isDouyin?'抖音开放 CLI':isComfy?'Comfy Agent':isDatasette?'Datasette Agent':titleRaw.replace(/^\\d+\\s*[·.．-]\\s*/,'').split(' · ')[0];
+   const title=isFar?'FAR-1':isDouyin?'抖音开放 CLI':isComfy?'Comfy Agent':isDatasette?'Datasette Agent':titleRaw.replace(/^[0-9]+[ ·.．-]+/,'').split(' · ')[0];
    const meta=card?.querySelector('.body .kind,.issue24-try-copy>strong')?.textContent?.trim()||'TECH RADAR';
    const brandMatch=isDouyin?/douyin/i:isComfy?/comfy/i:isDatasette?/datasette/i:isFar?/amazon/i:/pebble|xiaomi|galbot|qwen|google/i.test(title)?new RegExp(title.split(/[ ·]/)[0],'i'):/./;
    const pill=[...document.querySelectorAll('.lf-ecosystem .lf-pill')].find(p=>brandMatch.test(p.textContent||''));
