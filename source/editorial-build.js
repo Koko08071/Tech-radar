@@ -137,7 +137,7 @@ async function enrichEcosystem(){
  const targets=["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)];
  const brands=[
   [/tenku|pico 5/i,"tenku","https://www.tenku-pc.com/","tenku-pc.com"],
-  [/地瓜机器人|d-robotics|旭日 7/i,"d-robotics","https://www.d-robotics.ai/","d-robotics.ai"],
+  [/地瓜机器人|d-robotics|旭日 7/i,"d-robotics","https://d-robotics.cc/home","d-robotics.cc"],
   [/agility robotics|digit/i,"agility","https://www.agilityrobotics.com/","agilityrobotics.com"],
   [/google deepmind|formal papers/i,"google-deepmind","https://deepmind.google/","deepmind.google"],
   [/gemini 4|google gemini/i,"google","https://blog.google/","google.com"],
