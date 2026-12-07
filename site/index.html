@@ -1590,7 +1590,7 @@ html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.c
 }
 </style>
 <style id="radar-issue02-media">html body #home #radar #products .product:has(>.visual.image-failed){grid-template-columns:minmax(0,1fr)!important}html body #home #radar #products .product>.visual.image-failed{display:none!important}html body #home #radar #products .product .visual::before{display:none!important}html body #home #radar #products .product .visual{background:#e9eef4!important}html body #home #try .issue24-try-card.issue-media-pending{grid-template-columns:minmax(0,1fr)!important;min-height:0!important}html body #home #try .issue24-try-card.issue-media-pending .issue24-try-copy{grid-column:1/-1!important}html body #academy .lesson-evidence svg{width:100%;height:auto;display:block;border-radius:8px}html body #home #radar #products .product .body>.source{display:inline-flex!important;width:auto!important;align-self:flex-start!important} </style>
-<link rel="stylesheet" href="/visual-refresh.css?v=20261207-1"><style id="radar-editorial-media-v3">
+<link rel="stylesheet" href="/visual-refresh.css?v=20261207-photos"><style id="radar-editorial-media-v3">
 
 html body #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){position:relative!important;isolation:isolate!important;overflow:hidden!important;box-sizing:border-box!important;display:none!important;width:100%!important;min-width:0!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;padding:0!important;border-radius:14px!important;border:0!important;background:#172433!important;align-self:start!important;margin:0!important}
 html body.light #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){background:#dce7f1!important}
@@ -1782,9 +1782,13 @@ html body #home #academy .framework-kicker{
  font-weight:800!important;letter-spacing:.13em!important
 }
 html body #home #academy .lesson-scenario{
- display:grid!important;grid-template-columns:minmax(118px,190px) minmax(0,1fr)!important;
+ display:grid!important;grid-template-columns:auto minmax(0,1fr)!important;
  gap:24px!important;align-items:start!important;margin:24px 0 0!important;
  padding:24px 0!important;border-top:1px solid rgba(210,225,248,.15)!important
+}
+@media(min-width:761px){
+ html body #home #academy .lesson-scenario:has(>figure){grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)!important}
+ html body #home #academy .lesson-scenario:has(>figure) .scene-kicker{grid-column:1/-1}
 }
 html body #home #academy .lesson-scenario .scene-kicker{
  display:inline-flex!important;align-items:center!important;justify-content:center!important;
@@ -1916,9 +1920,30 @@ html body #home #radar .news-toolbar{margin-bottom:14px!important}
 <div class="insight-copy"><h3>便携计算产品的竞争力取决于持续工作体验</h3><p>TENKU PICO 5 把 Windows 计算、触控屏与多种接口放进约 430g 的设备。它的产品边界由散热、续航、接口供电和长时间操作舒适度共同决定；对现场设备而言，这些指标比单纯缩小体积更能说明实际价值。</p><div class="insight-data-strip"><span>约 430g</span><span>Windows</span><span>触控屏</span></div><div class="insight-sources"><a class="source" href="https://www.tenku-pc.com/tenku-pico5" target="_blank" rel="noopener noreferrer">TENKU PICO 5 官方页面 ↗</a></div></div>
 </article>
 </div></section><section class="section" id="academy"><div class="section-head"><div><h2 lang="en">Product Frameworks</h2></div></div><article class="panel issue24-lesson issue27-lesson academy-story">
-<div class="lesson-pair"><div class="lesson-copy"><span class="framework-kicker">CORE PRINCIPLE · DON NORMAN</span><h3>自然映射 · Natural Mapping</h3><p>自然映射是指控制器的位置、方向或排列方式，与被控制对象及其结果之间建立直观对应关系。映射越贴近用户对空间和动作的预期，用户越少依赖记忆、标签和说明书。</p><p>Don Norman 在《The Design of Everyday Things》中用炉灶控制器说明这一原则：当旋钮的相对位置与炉灶火眼的排列一致时，用户更容易判断每个旋钮控制哪一个火眼；若旋钮排成一条直线，用户就必须反复试错或查标签。</p><ul class="lesson-checkpoints"><li><strong>空间对应</strong> 控制器布局与被控制对象的相对位置一致。</li><li><strong>方向对应</strong> 旋钮、滑块的操作方向与效果变化方向一致。</li><li><strong>邻近关系</strong> 控制器尽量靠近被控制对象，减少位置转换与记忆负担。</li></ul><a class="source" href="https://www.nngroup.com/books/design-everyday-things-revised/" target="_blank" rel="noopener noreferrer">Don Norman · The Design of Everyday Things ↗</a> <a class="source" href="https://designftw.mit.edu/lectures/learnability/index.html" target="_blank" rel="noopener noreferrer">MIT · Learnability & Mapping ↗</a></div>
-<figure class="lesson-evidence"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" aria-label="自然映射示意图：炉灶火眼与同位置旋钮一一对应"><rect width="760" height="390" rx="14" fill="#f1f5f9"/><g font-family="Arial,Microsoft YaHei,sans-serif" fill="#14283e"><text x="32" y="42" font-size="23" font-weight="700">NATURAL MAPPING</text><text x="32" y="68" font-size="14">Controls mirror the position of the objects they affect</text><text x="195" y="112" text-anchor="middle" font-size="16" font-weight="700">被控制对象 · 炉灶</text><text x="565" y="112" text-anchor="middle" font-size="16" font-weight="700">控制器 · 旋钮</text></g><rect x="52" y="132" width="286" height="206" rx="16" fill="#d9e2eb" stroke="#9aabbc" stroke-width="2"/><g fill="#26384a" stroke="#52677b" stroke-width="5"><circle cx="133" cy="195" r="42"/><circle cx="257" cy="195" r="42"/><circle cx="133" cy="276" r="42"/><circle cx="257" cy="276" r="42"/></g><g fill="#a9b8c7"><circle cx="133" cy="195" r="21"/><circle cx="257" cy="195" r="21"/><circle cx="133" cy="276" r="21"/><circle cx="257" cy="276" r="21"/></g><rect x="424" y="132" width="286" height="206" rx="16" fill="#e6edf4" stroke="#9aabbc" stroke-width="2"/><g fill="#fff" stroke="#63798f" stroke-width="3"><circle cx="505" cy="195" r="25"/><circle cx="629" cy="195" r="25"/><circle cx="505" cy="276" r="25"/><circle cx="629" cy="276" r="25"/></g><g stroke="#496b8b" stroke-width="5" stroke-linecap="round"><path d="M505 195v-14M629 195v-14M505 276v-14M629 276v-14"/></g><g fill="none" stroke="#37a4a0" stroke-width="2.5" stroke-dasharray="5 5"><path d="M175 195H463"/><path d="M299 195H587"/><path d="M175 276H463"/><path d="M299 276H587"/></g><text x="380" y="183" text-anchor="middle" fill="#286e71" font-family="Arial,Microsoft YaHei,sans-serif" font-size="12" font-weight="700">空间对应</text><text x="380" y="264" text-anchor="middle" fill="#286e71" font-family="Arial,Microsoft YaHei,sans-serif" font-size="12" font-weight="700">一一映射</text><text x="32" y="370" fill="#43596d" font-family="Arial,Microsoft YaHei,sans-serif" font-size="13">控制器的空间排列与目标对象一致，减少查找、记忆和误操作。</text></svg><figcaption>炉灶旋钮与火眼按相同空间关系排列：用户不必先记住“哪个旋钮对应哪个火眼”。</figcaption></figure></div>
-<div class="lesson-scenario"><span class="scene-kicker">硬件交互应用</span><figure class="scenario-visual"><img src="/assets/2026-12-07/multi-camera-control.svg" alt="六路相机预览与实体选择键按空间顺序对应的示意图" loading="lazy" decoding="async"><figcaption>自制交互示意图 · 具体编号按真实相机机位定义</figcaption></figure><div class="scenario-copy"><h3>多摄像头设备的控制布局</h3><p>当设备包含多路方向不同的摄像头时，可让屏幕上的预览位置、实体选择键和状态指示保持同一空间关系。例如，左侧选择键对应左侧视角，顶部选择键对应上方视角；切换后立即显示当前通道名称与实时画面。若受结构限制无法做到空间一致，就用清晰的方向标签和实时预览补足。</p><p><strong>验证方法：</strong>让首次使用者在不看说明书的情况下完成指定视角切换，记录选择耗时、误选次数和纠错次数。</p></div></div>
+<div class="framework-example">
+  <div class="framework-intro"><span class="framework-kicker">CORE PRINCIPLE · DON NORMAN</span><h3>自然映射 · Natural Mapping</h3><p>自然映射是指控制器的位置、方向或排列方式，与被控制对象及其结果之间建立直观对应关系。映射越贴近用户对空间和动作的预期，用户越少依赖记忆、标签和说明书。</p></div>
+  <figure class="framework-photo">
+  <a class="photo-link" href="/assets/2026-12-07/two-burner-stove.webp" target="_blank" rel="noopener" aria-label="查看双眼燃气灶大图（新窗口）">
+    <img src="/assets/2026-12-07/two-burner-stove.webp" srcset="/assets/2026-12-07/two-burner-stove-900.webp 900w, /assets/2026-12-07/two-burner-stove.webp 1800w" sizes="(max-width: 900px) 100vw, (max-width: 1268px) 64vw, 760px" width="1800" height="1279" alt="从斜上方看到并排的两个炉头，前沿两枚黑色旋钮也分列左右。" loading="lazy" decoding="async">
+    <span class="photo-expand" aria-hidden="true">查看大图 ↗</span>
+  </a>
+  <figcaption>从灶台正面看，左旋钮控制左炉头，右旋钮控制右炉头。<small>摄影 <a href="https://commons.wikimedia.org/wiki/File:Gas_Stove_(two_burners).jpg" target="_blank" rel="noopener noreferrer">K.Venkataramana</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · 已裁切</small></figcaption>
+</figure>
+  <div class="framework-detail"><p>Don Norman 在《The Design of Everyday Things》中用炉灶说明这个原理。两个炉头左右并排，旋钮也按左右排列，人就能按位置选对炉头。如果四个炉头排成方阵，四枚旋钮却排成一条直线，就要看标记才能分清前后。</p><ul class="lesson-checkpoints"><li><strong>空间对应</strong> 控制器布局与被控制对象的相对位置一致。</li><li><strong>方向对应</strong> 旋钮、滑块的操作方向与效果变化方向一致。</li><li><strong>邻近关系</strong> 控制器尽量靠近被控制对象，减少位置转换与记忆负担。</li></ul>
+    <div class="framework-reading"><a class="source" href="https://www.nngroup.com/books/design-everyday-things-revised/" target="_blank" rel="noopener noreferrer">Don Norman · The Design of Everyday Things ↗</a> <a class="source" href="https://designftw.mit.edu/lectures/learnability/index.html" target="_blank" rel="noopener noreferrer">MIT · Learnability & Mapping ↗</a></div>
+  </div>
+</div>
+<div class="framework-example">
+  <div class="framework-intro"><span class="framework-kicker">硬件交互应用</span><h3>多摄像头设备的控制布局</h3><p>看这台 Datavideo HS-4000 导播台。操作员可以在屏幕上同时看到多个输入画面，再用屏幕下方的实体键选择通道。两排选台键的通道编号顺序一致。</p></div>
+  <figure class="framework-photo">
+  <a class="photo-link" href="/assets/2026-12-07/datavideo-hs4000.webp" target="_blank" rel="noopener" aria-label="查看Datavideo HS-4000 导播台大图（新窗口）">
+    <img src="/assets/2026-12-07/datavideo-hs4000.webp" srcset="/assets/2026-12-07/datavideo-hs4000-900.webp 900w, /assets/2026-12-07/datavideo-hs4000.webp 1800w" sizes="(max-width: 900px) 100vw, (max-width: 1268px) 64vw, 760px" width="1800" height="1431" alt="Datavideo 导播台上方显示多个输入画面，下方两排选台键中分别有一枚亮起红灯和绿灯。" loading="lazy" decoding="async">
+    <span class="photo-expand" aria-hidden="true">查看大图 ↗</span>
+  </a>
+  <figcaption>看屏幕，再看按键：绿框和绿键对应预览中的 3 号输入，红框和红键对应正在播出的 5 号输入。<small>摄影 <a href="https://commons.wikimedia.org/wiki/File:Datavideo_HS-4000_Portable_Video_Switcher_20250726112238.jpg" target="_blank" rel="noopener noreferrer">TurnOnTheNight</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · 已裁切</small></figcaption>
+</figure>
+  <div class="framework-detail"><p>设计多方向摄像头时，可以把这种对应关系延伸到机位：左侧选择键切到左侧视角，上方选择键切到上方视角。按键的位置说明要切去哪一路，实时预览让操作者确认切换结果。</p><p><strong>验证方法</strong>　请首次使用设备的人切到指定视角，记录选择耗时、误选次数和纠错次数。</p></div>
+</div>
 <div class="lesson-practice"><h3>实践启示</h3><p>硬件交互评审时，先画出被控制对象与控制器的相对位置，再检查空间、方向和顺序是否一一对应。无法自然映射的功能，需要用明确的意符（标签、图标或屏幕提示）降低理解成本。</p><p><strong>一句话总结：</strong>让控制器与它控制的对象建立直观对应，用户就少做一次脑内翻译。</p></div></article></section><section data-archive-layout class="section" id="archive"><div class="section-head"><div><h2 lang="en">Edition Archive</h2></div><p>按日期回看已发布的完整刊期</p></div><div class="archive-grid">
 <a class="panel archive-item" href="/archive/2026-12-06.html"><span class="archive-date"><time datetime="2026-12-06">2026.12.06</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月6日</strong><small>6 款精选 · 机器人基础模型与 AI 穿戴</small></a>
 <a class="panel archive-item" href="/archive/2026-12-04.html"><span class="archive-date"><time datetime="2026-12-04">2026.12.04</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月4日</strong><small>6 款精选 · 用户控制与自由</small></a>

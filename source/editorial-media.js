@@ -190,9 +190,13 @@ html body #home #academy .framework-kicker{
  font-weight:800!important;letter-spacing:.13em!important
 }
 html body #home #academy .lesson-scenario{
- display:grid!important;grid-template-columns:minmax(118px,190px) minmax(0,1fr)!important;
+ display:grid!important;grid-template-columns:auto minmax(0,1fr)!important;
  gap:24px!important;align-items:start!important;margin:24px 0 0!important;
  padding:24px 0!important;border-top:1px solid rgba(210,225,248,.15)!important
+}
+@media(min-width:761px){
+ html body #home #academy .lesson-scenario:has(>figure){grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)!important}
+ html body #home #academy .lesson-scenario:has(>figure) .scene-kicker{grid-column:1/-1}
 }
 html body #home #academy .lesson-scenario .scene-kicker{
  display:inline-flex!important;align-items:center!important;justify-content:center!important;

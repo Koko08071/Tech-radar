@@ -135,3 +135,41 @@ html body.light #home #archive .archive-item small{color:#64748b}
 
 html body #home #insight .insight-media.image-failed{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eaf0f6,#dce6ef)}
 html body #home #insight .insight-media.image-failed::after{content:"真实图片暂不可用 · 查看原始来源";color:#526b80;font-size:12px;font-weight:600}
+
+/* Published photographs in Product Frameworks. */
+#academy .framework-example {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  grid-template-areas: "intro photo" "detail photo";
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  gap: 14px clamp(20px, 2.5vw, 36px);
+  padding-block: 28px;
+}
+#academy .framework-example:first-child { padding-top: 0; }
+#academy .framework-example + .framework-example { border-top: 1px solid var(--line); }
+#academy .framework-intro { grid-area: intro; }
+#academy .framework-detail { grid-area: detail; }
+#academy .framework-example p { margin: 0 0 12px; line-height: 1.75; }
+#academy .framework-example p:last-child { margin-bottom: 0; }
+#academy .framework-reading { display: grid; justify-items: start; gap: 8px; }
+#academy .framework-reading .source { margin: 0; }
+#academy .framework-photo { grid-area: photo; min-width: 0; margin: 0; }
+#academy .photo-link { position: relative; display: block; cursor: zoom-in; border-radius: 10px; }
+#academy .photo-link:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+#academy .photo-link img { display: block; width: 100%; height: auto; border-radius: inherit; }
+#academy .photo-expand {
+  position: absolute; right: 10px; bottom: 10px; padding: 4px 10px;
+  color: white; background: #14202de8; border-radius: 5px; font-size: 13px; font-weight: 600;
+}
+#academy .framework-photo figcaption { margin-top: 10px; color: var(--ink); font-size: 15px; line-height: 1.55; }
+#academy .framework-photo small { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; }
+#academy .framework-photo small a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 900px) {
+  #academy .framework-example {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "intro" "photo" "detail";
+    grid-template-rows: auto;
+    gap: 18px;
+  }
+}

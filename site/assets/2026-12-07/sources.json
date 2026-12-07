@@ -165,5 +165,29 @@
       "image_credit": "图源：TENKU · PICO 5 手持操作图",
       "original": "https://static.wixstatic.com/media/cfeefb_d09aa379050d49efbea02cef4248d4b8~mv2.jpg"
     }
-  }
+  },
+  "framework_images": [
+    {
+      "local": "/assets/2026-12-07/two-burner-stove.webp",
+      "small": "/assets/2026-12-07/two-burner-stove-900.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Gas_Stove_(two_burners).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Gas_Stove_%28two_burners%29.jpg",
+      "photographer": "K.Venkataramana",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "裁切、缩放并转为 WebP",
+      "image_alt": "从斜上方看到并排的两个炉头，前沿两枚黑色旋钮也分列左右。"
+    },
+    {
+      "local": "/assets/2026-12-07/datavideo-hs4000.webp",
+      "small": "/assets/2026-12-07/datavideo-hs4000-900.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Datavideo_HS-4000_Portable_Video_Switcher_20250726112238.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Datavideo_HS-4000_Portable_Video_Switcher_20250726112238.jpg",
+      "photographer": "TurnOnTheNight",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "裁切、缩放并转为 WebP",
+      "image_alt": "Datavideo 导播台上方显示多个输入画面，下方两排选台键中分别有一枚亮起红灯和绿灯。"
+    }
+  ]
 }
