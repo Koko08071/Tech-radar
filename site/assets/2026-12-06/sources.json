@@ -66,7 +66,9 @@
         "https://developer.repebble.com/index-01/",
         "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
       ],
-      "altPattern": "Index 01|Pebble ring|wearing a.*ring|smart ring"
+      "altPattern": "Index 01|Pebble ring|wearing a.*ring|smart ring",
+      "image_asset": "https://repebble.com/index01-carousel/Silver_34_Iso_small.jpg",
+      "image_credit": "Pebble 官方 Index 01 银色款产品图"
     }
   ],
   "tools": [
@@ -83,7 +85,7 @@
       "source": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
     }
   ],
-  "image_policy": "仅使用官方产品图、实拍图、真实界面截图或技术图；无法验证来源时显示文字卡片，不使用 AI 生成图片。",
+  "image_policy": "仅使用官方产品图、实拍图、真实界面截图或技术图；无法验证图片时使用明确标注的内容示意卡，不使用 AI 生成图片。",
   "background": {
     "video": "/assets/2026-12-06-background-robotics.mp4",
     "poster": "/assets/2026-12-06-background-robotics.jpg",
