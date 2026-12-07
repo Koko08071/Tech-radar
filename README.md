@@ -72,19 +72,19 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html             # 最新日报首页（2026-12-07）
-│   ├── archive/               # 11 月 17 日–12 月 6 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-07）
+│   ├── archive/                # 11 月 17 日–12 月 6 日历史日报
+│   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
+│   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js
 │   └── *.css / *.js
 ├── source/
-│   ├── editorial-build.js    # 每日媒体抓取与生产构建入口
-│   ├── editorial-media.js    # 图片布局、图源标注与文字卡回退
-│   ├── daily-background.js    # 当前刊期背景视频与静态封面
-│   ├── EXPORT-MANIFEST.json   # 当前 production deployment 核验清单
-│   ├── vercel.json
+│   ├── editorial-build.js      # 每日媒体抓取与生产构建入口
+│   ├── editorial-media.js      # 图片布局、图源标注与文字卡回退
+│   ├── EXPORT-MANIFEST.json    # Production deployment 核验清单
+│   ├── vercel.json             # source 目录作为根目录时的构建配置
 │   └── 历史刊期及构建脚本
-│   └── vercel.json
-└── vercel.json
+└── vercel.json                 # 仓库根目录生产构建配置
 ```
 
 ## 本地浏览
