@@ -216,7 +216,6 @@ html body #home #academy .lesson-evidence figcaption{
  html body #home #academy .lesson-evidence svg{min-height:0!important}
 }
 
-`+'\n</style>';
 
 
 /* Final card geometry: two real-image tools plus one honest text-only tool. */
@@ -275,6 +274,8 @@ html body #home #radar #products .visual-fallback{display:none!important}
  html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card>.issue24-try-copy{padding:20px!important}
  html body #home #radar #products>.product.cover-story>.visual{min-height:0!important;aspect-ratio:16/9!important}
 }
+`+'\n</style>';
+
 
 const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
  const selector='#radar #products .product .visual,#try .issue24-try-img,#try .try-visual';
