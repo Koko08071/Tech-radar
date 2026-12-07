@@ -742,14 +742,14 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_48WXbPvzaz42F6xcKFuDeMfnz4oD",
-    "deployment_url": "https://tech-radar-daily-1u99qcwj7-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_xdyuwDrmQWEQ7tVGL37jj64PWQTW",
+    "deployment_url": "https://tech-radar-daily-1155gg0th-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-07",
-    "git_main_commit": "b2c7741e815f6a79f9cce79637a117131698ffc3",
-    "created_at": "2026-12-07T11:08:51.567Z",
+    "git_main_commit": "bf626034f11e3e58c77054d16216cca71407b17b",
+    "created_at": "2026-12-07T11:37:32.618Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
@@ -769,7 +769,70 @@
       "archive_links_http_200": 18,
       "product_images": 6,
       "tool_images": 3,
-      "analysis_images": 3
+      "analysis_images": 3,
+      "framework_photos": {
+        "count": 2,
+        "viewport_tests": [
+          {
+            "viewport": 1440,
+            "theme": "dark",
+            "rendered_width": [
+              745,
+              745
+            ]
+          },
+          {
+            "viewport": 1440,
+            "theme": "light",
+            "rendered_width": [
+              745,
+              745
+            ]
+          },
+          {
+            "viewport": 768,
+            "theme": "dark",
+            "rendered_width": [
+              702,
+              702
+            ]
+          },
+          {
+            "viewport": 768,
+            "theme": "light",
+            "rendered_width": [
+              702,
+              702
+            ]
+          },
+          {
+            "viewport": 390,
+            "theme": "dark",
+            "rendered_width": [
+              324,
+              324
+            ]
+          },
+          {
+            "viewport": 390,
+            "theme": "light",
+            "rendered_width": [
+              324,
+              324
+            ]
+          }
+        ],
+        "full_size": [
+          [
+            1800,
+            1279
+          ],
+          [
+            1800,
+            1431
+          ]
+        ]
+      }
     },
     "sources_manifest": "/assets/2026-12-07/sources.json",
     "compiled_image_manifest": "/assets/2026-12-07/image-sources.json",
