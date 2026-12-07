@@ -10,95 +10,139 @@ function valid(file){if(!fs.existsSync(file)||!fs.statSync(file).size)return fal
 async function restore(file){if(valid(file))return;fs.mkdirSync(path.dirname(file),{recursive:true});const tmp=file+".partial";for(const url of [base+file.slice(4),raw+file.slice(4),external[file]].filter(Boolean)){try{await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0",url,"-o",tmp]);fs.renameSync(tmp,file);if(valid(file))return;fs.rmSync(file,{force:true})}catch{fs.rmSync(tmp,{force:true})}}if(/\.(html|css|js|mp4)$/i.test(file))throw Error("Required resource unavailable: "+file);console.warn("Optional resource unavailable: "+file)}
 
 async function fetchDailyCovers(){
+ const manifestPath="src/assets/2026-12-07/sources.json";
+ if(!fs.existsSync(manifestPath))throw Error("Daily source manifest missing: "+manifestPath);
+ const editionData=JSON.parse(fs.readFileSync(manifestPath,"utf8"));
+ const edition=editionData.edition||"2026-12-07";
  const specs=[
-  {key:"far-1",section:"product",pages:["https://far.amazon/blog/far-1-base/","https://far.amazon/FAR_1_tech_report.pdf"],alt:/FAR-1|robot|world model|multimodal/i,credit:"图源：Amazon FAR 官方技术报告"},
-  {key:"xiaomi-u1",section:"product",pages:["https://robotics.xiaomi.com/xiaomi-robotics-u1.html","https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1"],alt:/Xiaomi Robotics U1|multi-view|robot|scene generation/i,credit:"图源：Xiaomi Robotics 官方项目"},
-  {key:"galbot-robopser",section:"product",pages:["https://www.galbot.com/news/","https://robopser.pages.dev/","https://arxiv.org/abs/2611.41908"],alt:/RoboPSer|pen spinning|robotic hand|Galbot/i,credit:"图源：Galbot 项目资料 / RoboPSer 论文"},
-  {key:"qwen4",section:"product",pages:["https://huggingface.co/blog/qwen4","https://huggingface.co/Qwen/Qwen4-35B-A3B"],alt:/Qwen4|Qwen 4|model architecture|multimodal/i,credit:"图源：Qwen 团队 / Hugging Face"},
-  {key:"google-commitment",section:"product",pages:["https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"],alt:/Commitment tuning|cold-start|reasoning models|Google Research/i,credit:"图源：Google Research"},
-  {key:"pebble-index",section:"product",pages:["https://repebble.com/products/pebble-index-01","https://developer.repebble.com/index-01/","https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"],direct:["https://repebble.com/index01-carousel/Silver_34_Iso_small.jpg"],alt:/Index 01|Pebble ring|wearing a.*ring|smart ring/i,credit:"图源：Pebble 官方产品图"},
-  {key:"douyin-cli",section:"tool",pages:["https://developer.open-douyin.com/forum/synthesize/post/6b11b48ad8bbe09fad62690b","https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md"],alt:/Douyin|抖音|CLI|Agent/i,credit:"图源：抖音开放平台"},
-  {key:"comfy-agent",section:"tool",pages:["https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop","https://www.comfy.org/agent"],alt:/Comfy Agent|ComfyUI|workflow|desktop/i,credit:"图源：Comfy 官方博客"},
-  {key:"datasette-agent",section:"tool",pages:["https://datasette.io/blog/2026/datasette-agent/","https://simonwillison.net/2026/Dec/5/datasette-agent/","https://agent.datasette.io/"],alt:/Datasette Agent|SQLite|chart|data/i,credit:"图源：Datasette / Simon Willison"}
+  ...(editionData.items||[]).map(x=>({...x,section:"product",pages:x.images||[],alt:new RegExp(x.altPattern||x.key,"i"),credit:x.image_credit||x.credit||"图源："+x.key})),
+  ...(editionData.tools||[]).filter(x=>!x.textOnly).map(x=>({...x,section:"tool",pages:x.images||[],alt:new RegExp(x.altPattern||x.key,"i"),credit:x.image_credit||x.credit||"图源："+x.key}))
  ];
  const decode=s=>String(s||"").replace(/&amp;/g,"&").replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/&#x2F;/g,"/");
  const attr=(tag,n)=>decode(tag.match(new RegExp("\\s"+n+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]||"");
- const imageExt=bytes=>bytes[0]===255&&bytes[1]===216?"jpg":bytes[0]===137&&bytes[1]===80?"png":bytes.toString("ascii",0,4)==="RIFF"&&bytes.toString("ascii",8,12)==="WEBP"?"webp":bytes.toString("ascii",0,3)==="GIF"?"gif":null;
+ const imageExt=bytes=>{
+  if(bytes[0]===255&&bytes[1]===216)return "jpg";
+  if(bytes[0]===137&&bytes[1]===80)return "png";
+  if(bytes.toString("ascii",0,4)==="RIFF"&&bytes.toString("ascii",8,12)==="WEBP")return "webp";
+  if(bytes.toString("ascii",0,3)==="GIF")return "gif";
+  if(/^\s*(?:<\?xml[^>]*>\s*)?<svg[\s>]/i.test(bytes.toString("utf8",0,400)))return "svg";
+  return null;
+ };
  const manifest=[];
+ const dir="src/assets/"+edition;fs.mkdirSync(dir,{recursive:true});
  for(const spec of specs){
   let chosen=null;
-  for(const page of spec.pages){
+  for(const page of spec.pages||[]){
    try{
-    const {stdout:html}=await run("curl",["-fsSL","--max-time","28","-A","Mozilla/5.0",page],{maxBuffer:18*1024*1024});
-    let candidates=(spec.direct||[]).map(url=>({url,alt:spec.key,score:8}));
-    if(spec.json){try{const obj=JSON.parse(html);for(const u of obj.images||[])candidates.push({url:u,alt:obj.title||spec.key,score:5})}catch{}}
-    else{
-     const normalized=html.replace(/\\u0026/g,"&").replace(/\\\//g,"/");
-     for(const tag of normalized.matchAll(/<img\b[^>]*>/gi)){
-      const t=tag[0],alt=attr(t,"alt"),urls=[...attr(t,"srcset").split(",").map(v=>v.trim().split(/\s+/)[0]).reverse(),attr(t,"data-src"),attr(t,"data-lazy-src"),attr(t,"src")].filter(Boolean);
-      for(const raw of urls){try{const u=new URL(raw,page);if(u.protocol==="https:"&&!/favicon|logo|avatar|sprite|badge|placeholder|icon/i.test(u.pathname))candidates.push({url:u.href,alt,score:spec.alt&&spec.alt.test(alt)?10:1})}catch{}}
-     }
-     for(const tag of normalized.matchAll(/<meta\b[^>]*>/gi)){const t=tag[0],property=attr(t,"property")||attr(t,"name");if(/^(og:image|twitter:image)$/i.test(property)){try{const u=new URL(attr(t,"content"),page);if(u.protocol==="https:")candidates.push({url:u.href,alt:spec.key,score:3})}catch{}}}
+    const {stdout:source}=await run("curl",["-fsSL","--max-time","28","-A","Mozilla/5.0",page],{maxBuffer:18*1024*1024});
+    const normalized=source.replace(/\\u0026/g,"&").replace(/\\\//g,"/");
+    let candidates=(spec.direct||[]).map(url=>({url,alt:spec.key,score:30}));
+    for(const tag of normalized.matchAll(/<img\b[^>]*>/gi)){
+     const t=tag[0],alt=attr(t,"alt");
+     const urls=[...attr(t,"srcset").split(",").map(v=>v.trim().split(/\s+/)[0]).reverse(),attr(t,"data-srcset").split(",").map(v=>v.trim().split(/\s+/)[0]).pop(),attr(t,"data-src"),attr(t,"data-lazy-src"),attr(t,"data-original"),attr(t,"src")].filter(Boolean);
+     for(const raw of urls){try{const u=new URL(raw,page);if(u.protocol==="https:"&&!/favicon|logo|avatar|sprite|badge|placeholder|icon/i.test(u.pathname))candidates.push({url:u.href,alt,score:spec.alt&&spec.alt.test(alt)?12:1})}catch{}}
     }
-    candidates.sort((a,b)=>b.score-a.score);
-    for(const candidate of candidates){
+    for(const tag of normalized.matchAll(/<meta\b[^>]*>/gi)){
+     const t=tag[0],property=attr(t,"property")||attr(t,"name");
+     if(/^(og:image|twitter:image|og:image:secure_url)$/i.test(property)){try{const u=new URL(attr(t,"content"),page);if(u.protocol==="https:")candidates.push({url:u.href,alt:spec.key,score:4})}catch{}}
+    }
+    for(const match of normalized.matchAll(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+[^)]*)?\)/g)){
+     try{const u=new URL(match[2],page);if(u.protocol==="https:")candidates.push({url:u.href,alt:decode(match[1]),score:spec.alt&&spec.alt.test(match[1])?13:2})}catch{}
+    }
+    const unique=[...new Map(candidates.map(x=>[x.url,x])).values()].sort((a,b)=>b.score-a.score);
+    for(const candidate of unique){
+     const tmp=dir+"/"+spec.key+".partial";
      try{
-      const tmp="src/assets/2026-12-06/"+spec.key+".partial";fs.mkdirSync(path.dirname(tmp),{recursive:true});
       await run("curl",["-fsSL","--max-time","24","-A","Mozilla/5.0","-e",page,candidate.url,"-o",tmp]);
-      const bytes=fs.readFileSync(tmp);if(bytes.length<9000)continue;
-      const ext=imageExt(bytes);if(!ext)continue;
-      const target="src/assets/2026-12-06/"+spec.key+"."+ext;fs.renameSync(tmp,target);
+      const bytes=fs.readFileSync(tmp),ext=imageExt(bytes);
+      if(!ext||bytes.length<(ext==="svg"?1500:4000)||bytes.length>18*1024*1024)continue;
+      const target=dir+"/"+spec.key+"."+ext;fs.renameSync(tmp,target);
       chosen={path:"/"+target.slice(4),source:candidate.url,page,alt:candidate.alt||spec.key,credit:spec.credit,bytes:bytes.length};break;
-     }catch{}
+     }catch{}finally{fs.rmSync(tmp,{force:true})}
     }
     if(chosen)break;
    }catch{}
   }
-  if(chosen){manifest.push({key:spec.key,...chosen});console.log("DAILY_COVER_OK "+spec.key+" "+chosen.path+" "+chosen.bytes)}
-  else{manifest.push({key:spec.key,missing:true});console.warn("DAILY_COVER_MISSING "+spec.key)}
+  if(chosen){manifest.push({key:spec.key,section:spec.section,...chosen});console.log("DAILY_COVER_OK "+spec.key+" "+chosen.path+" "+chosen.bytes)}
+  else{manifest.push({key:spec.key,section:spec.section,missing:true});console.warn("DAILY_COVER_MISSING "+spec.key)}
  }
  const index="src/index.html";let html=fs.readFileSync(index,"utf8");
- const start=html.indexOf("const items="),end=html.indexOf(";const esc=",start);if(start<0||end<0)throw Error("items block missing");const data=JSON.parse(html.slice(start+12,end));for(const c of manifest.filter(x=>!x.missing&&specs.find(s=>s.key===x.key)?.section==="product")){const item=data.find(x=>x.key===c.key);if(item)Object.assign(item,{image:c.path,imageSource:c.source,alt:c.alt,credit:c.credit,backups:[]})}html=html.slice(0,start)+"const items="+JSON.stringify(data)+";const esc="+html.slice(end+11);
- for(const c of manifest.filter(x=>!x.missing&&specs.find(s=>s.key===x.key)?.section==="tool")){
-  const re=new RegExp('(<img\\s+data-tool-image="'+c.key+'"\\s+src=")[^"]*(" alt=")[^"]*(")','i');
-  html=html.replace(re,(_,a,b,z)=>a+c.path+b+String(c.alt).replace(/&/g,"&amp;").replace(/"/g,"&quot;")+z);
+ const startItems=html.indexOf("const items="),endItems=html.indexOf(";const esc=",startItems);
+ if(startItems<0||endItems<0)throw Error("items block missing");
+ const data=JSON.parse(html.slice(startItems+12,endItems));
+ for(const spec of specs.filter(x=>x.section==="product")){
+  const result=manifest.find(x=>x.key===spec.key),item=data.find(x=>x.key===spec.key);
+  if(!item)continue;
+  if(result&&!result.missing)Object.assign(item,{image:result.path,imageSource:result.source,alt:result.alt,credit:result.credit,backups:[]});
+  else Object.assign(item,{image:"",imageSource:"",credit:"",backups:[]});
+ }
+ html=html.slice(0,startItems)+"const items="+JSON.stringify(data)+";const esc="+html.slice(endItems+11);
+ for(const spec of specs.filter(x=>x.section==="tool")){
+  const result=manifest.find(x=>x.key===spec.key);
+  if(result&&!result.missing){
+   const re=new RegExp('(<img\\s+data-tool-image="'+spec.key+'"\\s+src=")[^"]*("\\s+alt=")[^"]*(")','i');
+   html=html.replace(re,(_,a,b,c)=>a+result.path+b+String(result.alt).replace(/&/g,"&amp;").replace(/"/g,"&quot;")+c);
+  }else{
+   const re=new RegExp('<a\\b[^>]*class="issue24-try-img"[^>]*>\\s*<img\\b[^>]*data-tool-image="'+spec.key+'"[^>]*>\\s*</a>','i');
+   html=html.replace(re,"");
+  }
  }
  fs.writeFileSync(index,html);
- fs.writeFileSync("src/assets/2026-12-06/image-sources.json",JSON.stringify(manifest,null,2));
+ fs.writeFileSync(dir+"/image-sources.json",JSON.stringify(manifest,null,2));
+ console.log("DAILY_MEDIA_MANIFEST_WRITTEN "+edition+" "+manifest.filter(x=>!x.missing).length+"/"+manifest.length);
 }
 async function fetchDailyBackground(){
- const page="https://www.pexels.com/video/advanced-robotics-in-automated-factory-32386590/";
- const video="src/assets/2026-12-06-background-robotics.mp4",poster="src/assets/2026-12-06-background-robotics.jpg";
+ const manifestPath="src/assets/2026-12-07/sources.json";
+ if(!fs.existsSync(manifestPath))throw Error("Daily background manifest missing");
+ const data=JSON.parse(fs.readFileSync(manifestPath,"utf8"));
+ const edition=data.edition||"2026-12-07",bg=data.background||{};
+ const id=(bg.source||"").match(/(\d+)\/?$/)?.[1];
+ if(!id)throw Error("Pexels video id missing from background source");
+ const video="src/assets/"+edition+"-background-robotics.mp4";
+ const poster="src/assets/"+edition+"-background-robotics.jpg";
  const videoTmp=video+".partial",posterTmp=poster+".partial";
  let videoOk=false,posterOk=false;
  try{
   fs.mkdirSync(path.dirname(video),{recursive:true});
-  await run("curl",["-fLsS","--retry","1","--max-time","70","-A","Mozilla/5.0","-e",page,"https://www.pexels.com/download/video/32386590/","-o",videoTmp]);
+  await run("curl",["-fLsS","--retry","1","--max-time","70","-A","Mozilla/5.0","-e",bg.source,"https://www.pexels.com/download/video/"+id+"/","-o",videoTmp]);
   const bytes=fs.readFileSync(videoTmp);
   if(bytes.length>300000&&bytes.toString("ascii",4,8)==="ftyp"){fs.renameSync(videoTmp,video);videoOk=true}else fs.rmSync(videoTmp,{force:true});
  }catch{fs.rmSync(videoTmp,{force:true})}
  try{
-  await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0","-e",page,"https://images.pexels.com/videos/32386590/pexels-photo-32386590.jpeg?auto=compress&dpr=1&h=750&w=1260","-o",posterTmp]);
+  await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0","-e",bg.source,"https://images.pexels.com/videos/"+id+"/pexels-photo-"+id+".jpeg?auto=compress&dpr=1&h=750&w=1260","-o",posterTmp]);
   const bytes=fs.readFileSync(posterTmp);
   if(bytes.length>12000&&bytes[0]===255&&bytes[1]===216){fs.renameSync(posterTmp,poster);posterOk=true}else fs.rmSync(posterTmp,{force:true});
  }catch{fs.rmSync(posterTmp,{force:true})}
+ const js="src/daily-background.js";
+ const patch=(videoSrc,posterSrc,creditUrl,creditText)=>{
+  if(!fs.existsSync(js))return;
+  let s=fs.readFileSync(js,"utf8");
+  s=s.replace(/const videoSrc = "[^"]+";/,'const videoSrc = "'+videoSrc+'";');
+  s=s.replace(/const posterSrc = "[^"]+";/,'const posterSrc = "'+posterSrc+'";');
+  s=s.replace(/const creditUrl = "[^"]+";/,'const creditUrl = "'+creditUrl+'";');
+  s=s.replace(/credit\.textContent = "[^"]+";/,'credit.textContent = '+JSON.stringify("背景影像 · "+creditText)+';');
+  fs.writeFileSync(js,s);
+ };
  if(videoOk&&posterOk){
-  const js="src/daily-background.js";if(fs.existsSync(js)){let s=fs.readFileSync(js,"utf8").replace("/assets/2026-11-27-background-robotics.mp4","/assets/2026-12-06-background-robotics.mp4").replace("/assets/2026-12-04-background-robotics.mp4","/assets/2026-12-06-background-robotics.mp4").replace("/assets/2026-11-27-background-robotics.jpg","/assets/2026-12-06-background-robotics.jpg").replace("/assets/2026-12-04-background-robotics.jpg","/assets/2026-12-06-background-robotics.jpg").replace("https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/","https://www.pexels.com/video/advanced-robotics-in-automated-factory-32386590/").replace("https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386532/","https://www.pexels.com/video/advanced-robotics-in-automated-factory-32386590/").replace("背景影像 · 工业机器人 · Freek Wolsink / Pexels","背景影像 · 自动化工厂机器人 · Usman Abdulrasheed Gambo / Pexels").replace("背景影像 · 高科技工厂机械臂 · Usman Abdulrasheed Gambo / Pexels","背景影像 · 自动化工厂机器人 · Usman Abdulrasheed Gambo / Pexels");fs.writeFileSync(js,s)}
-  const index="src/index.html";let h=fs.readFileSync(index,"utf8").replace("/assets/2026-11-27-background-robotics.jpg","/assets/2026-12-06-background-robotics.jpg");fs.writeFileSync(index,h);
+  patch(bg.video,bg.poster,bg.source,bg.credit||"Pexels");
   console.log("DAILY_BACKGROUND_OK "+video+" "+fs.statSync(video).size+" bytes");
  }else{
   fs.rmSync(video,{force:true});fs.rmSync(poster,{force:true});
-  const js="src/daily-background.js";if(fs.existsSync(js)){let s=fs.readFileSync(js,"utf8").replace("/assets/2026-12-06-background-robotics.mp4","/assets/2026-12-04-background-robotics.mp4").replace("/assets/2026-12-06-background-robotics.jpg","/assets/2026-12-04-background-robotics.jpg").replace("https://www.pexels.com/video/advanced-robotics-in-automated-factory-32386590/","https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386532/").replace("背景影像 · 自动化工厂机器人 · Usman Abdulrasheed Gambo / Pexels","背景影像 · 高科技工厂机械臂 · Usman Abdulrasheed Gambo / Pexels");fs.writeFileSync(js,s)}
-  const index="src/index.html";if(fs.existsSync(index)){let h=fs.readFileSync(index,"utf8").replace("/assets/2026-12-06-background-robotics.jpg","/assets/2026-12-04-background-robotics.jpg");fs.writeFileSync(index,h)}
+  patch("/assets/2026-12-04-background-robotics.mp4","/assets/2026-12-04-background-robotics.jpg","https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386532/","高科技工厂机械臂 · Usman Abdulrasheed Gambo / Pexels");
   console.warn("DAILY_BACKGROUND_FALLBACK_KEEP_PREVIOUS "+JSON.stringify({videoOk,posterOk}));
  }
 }
-
 /* Enrich ecosystem pills before marquee clones them. Download genuine website icons to local assets. */
 async function enrichEcosystem(){
  const targets=["src/index.html",...fs.readdirSync("src/archive").filter(x=>x.endsWith(".html")).map(x=>"src/archive/"+x)];
  const brands=[
-  [/far-1|amazon far/i,"amazon","https://www.amazon.com/","amazon.com"],
+  [/tenku|pico 5/i,"tenku","https://www.tenku-pc.com/","tenku-pc.com"],
+  [/地瓜机器人|d-robotics|旭日 7/i,"d-robotics","https://www.d-robotics.ai/","d-robotics.ai"],
+  [/agility robotics|digit/i,"agility","https://www.agilityrobotics.com/","agilityrobotics.com"],
+  [/google deepmind|formal papers/i,"google-deepmind","https://deepmind.google/","deepmind.google"],
+  [/gemini 4|google gemini/i,"google","https://blog.google/","google.com"],
+  [/amazon ergo|far-1|amazon far/i,"amazon","https://aws.amazon.com/products/ergo/","amazon.com"],
+  [/haru/i,"higurashi","https://github.com/higurashi-ai/Haru","github.com"],
   [/xiaomi robotics|robotics-u1/i,"xiaomi","https://robotics.xiaomi.com/","xiaomi.com"],
   [/galbot|robopser/i,"galbot-official","https://www.galbot.com/","galbot.com","https://oss-cn-beijing.galbot.com/online/portal/img/about2.png"],
   [/qwen4|qwen/i,"qwen","https://qwen.ai/","qwen.ai"],
