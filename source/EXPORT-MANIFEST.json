@@ -740,5 +740,45 @@
     "poster": "/assets/2026-12-04-background-robotics.jpg",
     "source": "https://www.pexels.com/video/industrial-robot-arm-in-high-tech-factory-32386532/",
     "credit": "Usman Abdulrasheed Gambo / Pexels"
+  },
+  "current_production_deployment": {
+    "deployment_id": "dpl_AdTqQy3cdAfBPnwJr4gXxBUWRB3p",
+    "deployment_url": "https://tech-radar-daily-jfdhkbxp7-1161013527-4155.vercel.app",
+    "production_alias": "https://tech-radar-daily.vercel.app",
+    "target": "production",
+    "state": "READY",
+    "published_edition": "2026-12-07",
+    "git_main_commit": "87bdb69dacd3829d18add90aaac9715723a7f084",
+    "created_at": "2026-12-07T06:51:35.571Z",
+    "build": {
+      "root_directory": null,
+      "command": "node source/editorial-build.js",
+      "output_directory": "source/src"
+    },
+    "media": {
+      "verified_product_and_tool_images": 8,
+      "background_video": "/assets/2026-12-07-background-robotics.mp4",
+      "background_video_bytes": 25671945,
+      "ecosystem_icons": [
+        "tenku",
+        "d-robotics",
+        "meta",
+        "agility",
+        "google",
+        "google-deepmind",
+        "amazon",
+        "douyin",
+        "higurashi"
+      ]
+    },
+    "source_files": [
+      "site/index.html",
+      "site/daily-background.js",
+      "site/archive/2026-12-06.html",
+      "site/assets/2026-12-07/sources.json",
+      "source/editorial-build.js",
+      "source/editorial-media.js",
+      "vercel.json"
+    ]
   }
 }
