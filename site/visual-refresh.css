@@ -55,9 +55,9 @@ html body #home #radar #products .product .visual.image-failed{display:flex!impo
 html body #home #radar #products .product .visual.image-failed::after{content:"原始来源可查看 · 图片暂不可用";color:#526b80;font-size:13px;font-weight:600}
 html body #home #insight .insights{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important;gap:18px!important}
 html body #home #insight .insight{display:flex!important;flex-direction:column;min-width:0;height:auto!important;overflow:hidden;border-radius:16px;background:var(--vr-panel)}
-html body #home #insight .insight-media{display:grid;grid-template-columns:1fr;gap:2px;aspect-ratio:16/9;margin:0;overflow:hidden;background:#edf2f7}
+html body #home #insight .insight-media{display:block;position:relative;aspect-ratio:16/9;margin:0;overflow:hidden;background:#edf2f7}
 html body #home #insight .insight-media-split{grid-template-columns:repeat(2,minmax(0,1fr))}
-html body #home #insight .insight-media img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:cover;background:#edf2f7}
+html body #home #insight .insight-media img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:cover;background:#edf2f7}\nhtml body #home #insight .insight-media figcaption{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:5px 8px;border-radius:6px;background:rgba(10,20,32,.78);color:#eef4f8;font-size:10px;line-height:1.35}\nhtml body #home #insight .insight-data-strip{display:flex;flex-wrap:wrap;gap:7px;margin:-2px 0 14px}\nhtml body #home #insight .insight-data-strip span{padding:6px 9px;border:1px solid rgba(125,190,190,.26);border-radius:999px;background:rgba(65,130,130,.12);color:#bce7e1;font-size:11px;font-weight:700}
 html body #home #insight .insight-media-split img:first-child{border-right:1px solid rgba(20,35,50,.12)}
 html body #home #insight .insight-copy{display:flex;flex:1 1 auto;flex-direction:column;align-items:flex-start;padding:19px 20px 21px}
 html body #home #insight .insight h3{margin:0 0 10px;font-size:19px;line-height:1.4}
