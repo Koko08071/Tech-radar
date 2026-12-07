@@ -112,3 +112,23 @@ html body #home #try .issue24-try-img.image-failed{background:linear-gradient(13
  html body #home #radar #products .product .body{padding:18px!important}
  html body #home #radar #products .product h3{font-size:19px}
 }
+/* Light theme counterpart: keep the same layout while restoring readable contrast. */
+html body.light #home{--vr-line:rgba(51,65,85,.15);--vr-panel:rgba(255,255,255,.94);--vr-muted:#64748b}
+html body.light #home #try .issue24-try-copy h3,
+html body.light #home #radar #products .product h3,
+html body.light #home #insight .insight h3,
+html body.light #home #archive .archive-item strong,
+html body.light #home #academy .scenario-copy h3{color:#172b3d}
+html body.light #home #try .issue24-try-copy p,
+html body.light #home #radar #products .product .desc,
+html body.light #home #radar #products .product .why p,
+html body.light #home #insight .insight p,
+html body.light #home #academy .scenario-copy p{color:#475569}
+html body.light #home #try .issue24-try-copy>strong{color:#276a91}
+html body.light #home #radar #products .product .facts strong{color:#334155}
+html body.light #home #radar #products .product .facts small{color:#64748b}
+html body.light #home #radar #products .product .why{background:rgba(44,126,128,.07)}
+html body.light #home #radar .news-filter{background:#fff;color:#334155}
+html body.light #home #radar .news-filter[aria-pressed="true"]{background:#e8f5f3;color:#176b68}
+html body.light #home #archive .archive-more>summary{background:#fff;color:#334155}
+html body.light #home #archive .archive-item small{color:#64748b}

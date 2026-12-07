@@ -15,8 +15,8 @@ async function fetchDailyCovers(){
  const editionData=JSON.parse(fs.readFileSync(manifestPath,"utf8"));
  const edition=editionData.edition||"2026-12-07";
  const specs=[
-  ...(editionData.items||[]).map(x=>({...x,section:"product",pages:x.images||[],alt:new RegExp(x.altPattern||x.key,"i"),credit:x.image_credit||x.credit||"图源："+x.key})),
-  ...(editionData.tools||[]).filter(x=>!x.textOnly).map(x=>({...x,section:"tool",pages:x.images||[],alt:new RegExp(x.altPattern||x.key,"i"),credit:x.image_credit||x.credit||"图源："+x.key}))
+  ...(editionData.items||[]).map(x=>({...x,section:"product",pages:x.images||[],altText:x.image_alt||x.key,alt:new RegExp(x.altPattern||x.key,"i"),credit:x.image_credit||x.credit||"图源："+x.key})),
+  ...(editionData.tools||[]).filter(x=>!x.textOnly).map(x=>({...x,section:"tool",pages:x.images||[],altText:x.image_alt||x.key,alt:new RegExp(x.altPattern||x.key,"i"),credit:x.image_credit||x.credit||"图源："+x.key}))
  ];
  const decode=s=>String(s||"").replace(/&amp;/g,"&").replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/&#x2F;/g,"/");
  const attr=(tag,n)=>decode(tag.match(new RegExp("\\s"+n+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]||"");
@@ -34,12 +34,12 @@ async function fetchDailyCovers(){
  for(const spec of specs){
   let chosen=null;
   const localName=fs.readdirSync(dir).filter(name=>name.startsWith(spec.key+".")&&valid(path.join(dir,name))).sort()[0];
-  if(localName){const file=path.join(dir,localName);chosen={path:"/"+file.slice(4),source:(spec.direct||[])[0]||(spec.pages||[])[0]||"",page:(spec.pages||[])[0]||"",alt:spec.key,credit:spec.credit,bytes:fs.statSync(file).size,local:true};}
+  if(localName){const file=path.join(dir,localName);chosen={path:"/"+file.slice(4),source:(spec.direct||[])[0]||(spec.pages||[])[0]||"",page:(spec.pages||[])[0]||"",alt:spec.altText||spec.key,credit:spec.credit,bytes:fs.statSync(file).size,local:true};}
   for(const page of (chosen?[]:(spec.pages||[]))){
    try{
     const {stdout:source}=await run("curl",["-fsSL","--max-time","28","-A","Mozilla/5.0",page],{maxBuffer:18*1024*1024});
     const normalized=source.replace(/\\u0026/g,"&").replace(/\\\//g,"/");
-    let candidates=(spec.direct||[]).map(url=>({url,alt:spec.key,score:30}));
+    let candidates=(spec.direct||[]).map(url=>({url,alt:spec.altText||spec.key,score:30}));
     for(const tag of normalized.matchAll(/<img\b[^>]*>/gi)){
      const t=tag[0],alt=attr(t,"alt");
      const urls=[...attr(t,"srcset").split(",").map(v=>v.trim().split(/\s+/)[0]).reverse(),attr(t,"data-srcset").split(",").map(v=>v.trim().split(/\s+/)[0]).pop(),attr(t,"data-src"),attr(t,"data-lazy-src"),attr(t,"data-original"),attr(t,"src")].filter(Boolean);
@@ -69,7 +69,7 @@ async function fetchDailyCovers(){
   if(chosen){manifest.push({key:spec.key,section:spec.section,...chosen});console.log("DAILY_COVER_OK "+spec.key+" "+chosen.path+" "+chosen.bytes)}
   else{
    const remote=(spec.direct||[]).find(url=>/^https:\/\//.test(url));
-   if(remote){manifest.push({key:spec.key,section:spec.section,path:remote,source:remote,page:(spec.pages||[])[0]||"",alt:spec.key,credit:spec.credit,remote:true});console.warn("DAILY_COVER_REMOTE_FALLBACK "+spec.key)}
+   if(remote){manifest.push({key:spec.key,section:spec.section,path:remote,source:remote,page:(spec.pages||[])[0]||"",alt:spec.altText||spec.key,credit:spec.credit,remote:true});console.warn("DAILY_COVER_REMOTE_FALLBACK "+spec.key)}
    else{manifest.push({key:spec.key,section:spec.section,missing:true});console.warn("DAILY_COVER_MISSING "+spec.key)}
   }
  }
