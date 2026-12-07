@@ -742,48 +742,41 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_BRGPnE64NHK36wjXB7ifuyLMRu7k",
-    "deployment_url": "https://tech-radar-daily-4yntdybuz-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_48WXbPvzaz42F6xcKFuDeMfnz4oD",
+    "deployment_url": "https://tech-radar-daily-1u99qcwj7-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-07",
-    "git_main_commit": "95a9d19a0262c5d2a2b9e11adb1f15cbd2182274",
-    "created_at": "2026-12-07T07:01:40.590Z",
+    "git_main_commit": "b2c7741e815f6a79f9cce79637a117131698ffc3",
+    "created_at": "2026-12-07T11:08:51.567Z",
     "deployment_build": {
-      "root_directory": "src",
       "command": "node source/editorial-build.js",
-      "output_directory": "source/src"
+      "output_directory": "source/src",
+      "method": "Vercel Build Output API v3, prebuilt"
     },
     "project_defaults": {
-      "root_directory": null,
-      "command": "node source/editorial-build.js",
-      "output_directory": "source/src"
+      "root_directory": "source",
+      "command": "node editorial-build.js",
+      "output_directory": "src"
     },
+    "verification": {
+      "homepage_http": 200,
+      "desktop_width": 1440,
+      "mobile_width": 390,
+      "default_archive_visible": 6,
+      "expanded_archive_visible": 18,
+      "archive_links_http_200": 18,
+      "product_images": 6,
+      "tool_images": 3,
+      "analysis_images": 3
+    },
+    "sources_manifest": "/assets/2026-12-07/sources.json",
+    "compiled_image_manifest": "/assets/2026-12-07/image-sources.json",
     "media": {
-      "verified_product_and_tool_images": 8,
+      "verified_product_and_tool_images": 9,
       "background_video": "/assets/2026-12-07-background-robotics.mp4",
-      "background_video_bytes": 25671945,
-      "ecosystem_icons": [
-        "tenku",
-        "d-robotics",
-        "meta",
-        "agility",
-        "google",
-        "google-deepmind",
-        "amazon",
-        "douyin",
-        "higurashi"
-      ]
-    },
-    "source_files": [
-      "src/site/index.html",
-      "src/site/daily-background.js",
-      "src/site/archive/2026-12-06.html",
-      "src/site/assets/2026-12-07/sources.json",
-      "src/source/editorial-build.js",
-      "src/source/editorial-media.js",
-      "src/vercel.json"
-    ]
+      "background_video_bytes": 25671945
+    }
   }
 }
