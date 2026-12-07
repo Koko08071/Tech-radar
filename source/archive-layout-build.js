@@ -5,7 +5,7 @@ const styles = fs.readFileSync(path.join(__dirname, "archive-layout.css"), "utf8
 const recentArchiveCount = 6;
 
 function addArchiveDisclosure(section) {
-  const older = /<details class="archive-more">[\s\S]*?<div class="archive-grid">([\s\S]*?)<\/div>\s*<\/details>/;
+  const older = /<details\b(?=[^>]*\bclass="[^"]*\barchive-more\b[^"]*")[^>]*>[\s\S]*?<div class="archive-grid">([\s\S]*?)<\/div>\s*<\/details>/i;
   const previousCards = section.match(older)?.[1] ?? "";
   const grid = /(<div class="archive-grid">)([\s\S]*?)(<\/div>)/;
   return section.replace(older, "").replace(grid, (original, opening, cards, closing) => {
