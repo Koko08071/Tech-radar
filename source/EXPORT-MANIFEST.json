@@ -742,18 +742,20 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_3p4d5HsPURzQ5Hj8CtWWhhEudqKE",
-    "deployment_url": "https://tech-radar-daily-1bjs8r5h9-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_73Ri1tQS19MZeE75y69UPq7akp1y",
+    "deployment_url": "https://tech-radar-daily-e7o6bz8pn-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-08",
-    "git_main_commit": "7e4a3c72c1bcce76f18d20d45c3888ce887b65ba",
-    "created_at": "2026-12-08T02:15:15.563000Z",
+    "git_main_commit": "edc3f4112112341791ab7d0fa4f893983d116f03",
+    "created_at": "2026-12-08T02:29:18.580Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
-      "method": "Vercel Build Output API v3, prebuilt"
+      "method": "Vercel Build Output API v3, prebuilt",
+      "base_deployment_id": "dpl_3p4d5HsPURzQ5Hj8CtWWhhEudqKE",
+      "updated_files": ["visual-refresh.css"]
     },
     "project_defaults": {
       "root_directory": "source",
@@ -771,6 +773,7 @@
       "tool_images": 3,
       "analysis_images": 3,
       "framework_images": 2,
+      "framework_gutters_px": {"1920": 33, "1024": 33, "768": 33, "390": 19, "320": 19},
       "previous_edition_archive": "/archive/2026-12-07.html"
     },
     "sources_manifest": "/assets/2026-12-08/sources.json",
