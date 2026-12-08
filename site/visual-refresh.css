@@ -139,8 +139,6 @@ html body #home #insight .insight-media.image-failed::after{content:"真实图�
 /* Product Frameworks uses paired source diagrams above the application example. */
 #academy .mapping-lesson {
   width: 100%;
-  max-width: 950px;
-  margin: 0 auto;
   padding-bottom: clamp(22px, 3vw, 38px);
 }
 #academy .mapping-intro p,
