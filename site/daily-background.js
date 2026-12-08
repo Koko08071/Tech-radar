@@ -3,8 +3,8 @@
   if (!video || location.pathname.startsWith("/archive/")) return;
   const scene = video.parentElement;
   const credit = document.getElementById("daily-scenery-credit");
-  const videoSrc = "/assets/2026-12-07-background-robotics.mp4";
-  const posterSrc = "/assets/2026-12-07-background-robotics.jpg";
+  const videoSrc = "/assets/2026-12-08-background-robotics.mp4";
+  const posterSrc = "/assets/2026-12-08-background-robotics.jpg";
   const creditUrl = "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/";
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const mobile = matchMedia("(max-width: 768px)");

@@ -1,0 +1,126 @@
+{
+  "edition": "2026-12-08",
+  "published_at": "2026-12-08",
+  "image_policy": "每条新品和工具配经过核对的真实产品图、官方图表或真实界面与文档截图。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "arcade",
+      "local": "/assets/2026-12-08/arcade.webp",
+      "page": "https://github.com/SurvivalHacking/Galagone",
+      "image_credit": "图源：Survival Hacking · 横屏状态实拍",
+      "image_alt": "Galagone 桌面街机的屏幕处于横向，摇杆和按键留在固定底座上",
+      "original": "https://github.com/user-attachments/assets/ede6a36c-665c-4de4-b2dd-6083675b24f9",
+      "image_page": "https://github.com/SurvivalHacking/Galagone"
+    },
+    {
+      "key": "waves",
+      "local": "/assets/2026-12-08/waves.webp",
+      "page": "https://docs.waveshare.com/ESP32-S3-ePaper-1.69-ER2",
+      "image_credit": "图源：微雪 · 官方开发板产品图",
+      "image_alt": "微雪圆形彩色电子纸模块，屏上显示人物图案，上下两端露出固定孔",
+      "original": "https://docs.waveshare.com/assets/images/ESP32-S3-ePaper-1.69-ER2-1-ae359027b1e992254f46919b04242702.webp",
+      "image_page": "https://docs.waveshare.com/ESP32-S3-ePaper-1.69-ER2"
+    },
+    {
+      "key": "fitbit",
+      "local": "/assets/2026-12-08/fitbit.webp",
+      "page": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/",
+      "image_credit": "图源：Google · Fitbit Edge 佩戴实拍",
+      "image_alt": "运动者在户外佩戴 Fitbit Edge，手腕上的设备屏幕点亮",
+      "original": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_Active_Obsidian_Run_copy.width-1200.format-webp.webp",
+      "image_page": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/"
+    },
+    {
+      "key": "eye",
+      "local": "/assets/2026-12-08/eye.webp",
+      "page": "https://github.com/Santry1304/sao-eye-a3",
+      "image_credit": "图源：Santry · 作者的徽章实物照",
+      "image_alt": "带动画眼睛的小屏模块装在会议徽章上，圆形镜片位于显示屏前",
+      "original": "https://raw.githubusercontent.com/Santry1304/sao-eye-a3/main/docs/photos/sao-eye-a3-on-badge.jpg",
+      "image_page": "https://github.com/Santry1304/sao-eye-a3"
+    },
+    {
+      "key": "photos",
+      "local": "/assets/2026-12-08/photos.webp",
+      "page": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+      "image_credit": "图源：Google · 官方更换音乐演示截帧",
+      "image_alt": "Google 相册年度回顾的手机界面，下方列出了可选配乐",
+      "original": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/IN-LINE-BLOG-CHANGE-MUSIC.mp4",
+      "image_page": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/"
+    },
+    {
+      "key": "weact",
+      "local": "/assets/2026-12-08/weact.webp",
+      "page": "https://github.com/WeActStudio/WeActStudio.ESP32S31-A",
+      "image_credit": "图源：WeAct Studio · 官方板卡顶视设计图",
+      "image_alt": "WeAct 开发板顶视设计图，可见两侧排针及底部两个 USB-C 接口",
+      "original": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S31-A/main/Images/3D_ESP32S31-A_TOP_480.png",
+      "image_page": "https://github.com/WeActStudio/WeActStudio.ESP32S31-A"
+    }
+  ],
+  "tools": [
+    {
+      "key": "quick",
+      "local": "/assets/2026-12-08/quick.webp",
+      "page": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "image_credit": "图源：AWS · 使用分析仪表盘示例",
+      "image_alt": "Quick 使用分析看板中的聊天指标和活跃用户图表",
+      "original": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-2.png",
+      "image_page": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+    },
+    {
+      "key": "linux",
+      "local": "/assets/2026-12-08/linux.webp",
+      "page": "https://github.com/mxhm11cr/LinuxRunner",
+      "image_credit": "图源：LinuxRunner · 项目仓库桌面截图",
+      "image_alt": "LinuxRunner 运行 Debian Xfce 桌面，文件管理器和终端并列显示",
+      "original": "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/screenshots/v1.1.2/debian-xfce.jpg",
+      "image_page": "https://github.com/mxhm11cr/LinuxRunner"
+    },
+    {
+      "key": "fusion",
+      "local": "/assets/2026-12-08/fusion.webp",
+      "page": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "image_credit": "图源：GitHub · 官方工作流程图",
+      "image_alt": "GitHub 图解展示单模型、级联与评议三种处理方式",
+      "original": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
+      "image_page": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    }
+  ],
+  "analysis_image": {
+    "key": "arcade-vertical",
+    "local": "/assets/2026-12-08/arcade-vertical.webp",
+    "page": "https://github.com/SurvivalHacking/Galagone",
+    "image_credit": "图源：Survival Hacking · 竖屏实拍",
+    "image_alt": "竖屏街机实物",
+    "original": "https://github.com/user-attachments/assets/d145118b-3411-4d34-826c-7b162aaed6db",
+    "image_page": "https://github.com/SurvivalHacking/Galagone"
+  },
+  "framework": {
+    "title": "渐进披露",
+    "sources": [
+      "https://www.nngroup.com/articles/progressive-disclosure/",
+      "https://design-system.service.gov.uk/components/details/"
+    ],
+    "images": [
+      {
+        "local": "/assets/2026-12-08/gov-closed.webp",
+        "source": "https://design-system.service.gov.uk/components/details/default/",
+        "credit": "Government Digital Service · GOV.UK 官方组件浏览器截图",
+        "license": "OGL v3.0"
+      },
+      {
+        "local": "/assets/2026-12-08/gov-open.webp",
+        "source": "https://design-system.service.gov.uk/components/details/default/",
+        "credit": "Government Digital Service · GOV.UK 官方组件浏览器截图",
+        "license": "OGL v3.0"
+      }
+    ]
+  }
+}

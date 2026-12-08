@@ -14,18 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.07
+## 最新刊期 · 2026.12.08
 
-- TENKU PICO 5：5.5 英寸触控口袋电脑，Core i3-N300、16GB LPDDR5 与 512GB SSD，12 月 7 日开启预订。
-- 地瓜机器人旭日 7：DDC 2026 披露 7M / 7H / 7P 三档规划，算力分别为 16 / 50 / 100 TOPS，计划 2027 年上半年推出。
-- Meta Muse Charm：299 美元的随身 AI Agent 设备，配备 2 英寸 OLED、5G 与前后双摄。
-- Agility Digit × Asylon：Digit 人形机器人接入 DroneIQ，与无人机和四足机器人协同开展飞机检查。
-- Google Gemini 4 Live：首段音频延迟降低 3 倍以上，Live Translate 覆盖 70 多种语言。
-- Google DeepMind Formal Papers：一个 PaperLib 共享库与 42 个年代仓库，提供 Lean 4 论文形式化项目；形式化差异不等于原论文错误。
+- Galagone · 屏幕会跟着游戏转向的桌面街机。
+- 微雪圆形电子纸开发板 · 给状态显示留一块常驻屏。
+- Fitbit Edge · 跑步和游泳时，把暂停交给侧键。
+- SAO Eye A3 · 两颗按键让会议徽章有了表情。
+- Google Photos Recap · 年度回顾可以换照片、换音乐。
+- WeAct ESP32S31-A · 把烧录和外设接到不同 USB 口。
 
-工具：Haru 全双工语音模型、Amazon Ergo Agentic 软件工程模型、抖音开放 CLI。产品研习：自然映射（Natural Mapping）。
-
-首页采用真实科技主题动态背景，12 月 7 日刊更新为实验室机器人机械臂影像（Usman Abdulrasheed Gambo / Pexels）；启用减少动态效果或节省流量时显示同源静态封面。历史归档保留各自刊期背景。
+工具包括 AWS Quick 使用分析、LinuxRunner 和 GitHub Copilot Fusion。产品研习采用 GOV.UK 的真实交互示例讲解渐进披露。
 
 ## 日报选品与配图
 
@@ -72,8 +70,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-07）
-│   ├── archive/                # 11 月 17 日–12 月 6 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-08）
+│   ├── archive/                # 11 月 17 日–12 月 7 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

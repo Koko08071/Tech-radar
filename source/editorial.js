@@ -17,7 +17,7 @@
   cards.forEach(function(card,i){
    card.classList.add(i===0?"cover-story":"feed-story");
    const text=(card.querySelector(".kind")?.textContent||"")+" "+(card.querySelector("h3")?.textContent||"");
-   card.dataset.topics=patterns.filter(a=>a[1].test(text)).map(a=>a[0]).join(" ");
+   card.dataset.topics=products.hasAttribute("data-edition-topics") ? card.dataset.newsCategory : patterns.filter(a=>a[1].test(text)).map(a=>a[0]).join(" ");
    const main=card.querySelector(".body"),meta=card.querySelector(".meta"),facts=card.querySelector(".facts"),extra=card.querySelector(".extra-info"),source=card.querySelector(".source");
    if(i===0){
     const marker=document.createElement("span");marker.className="cover-kicker";marker.textContent="COVER STORY  /  本期焦点";
