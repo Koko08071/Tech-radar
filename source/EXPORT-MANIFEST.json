@@ -742,14 +742,14 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_GUdNUuqSJ1ta6FiRLRiWLhxTXaDq",
-    "deployment_url": "https://tech-radar-daily-6q3mm7lfu-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_3p4d5HsPURzQ5Hj8CtWWhhEudqKE",
+    "deployment_url": "https://tech-radar-daily-1bjs8r5h9-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
-    "published_edition": "2026-12-07",
-    "git_main_commit": "016cbc816afc516fccb9241cef57378f8e515d73",
-    "created_at": "2026-12-07T11:50:50.872Z",
+    "published_edition": "2026-12-08",
+    "git_main_commit": "7e4a3c72c1bcce76f18d20d45c3888ce887b65ba",
+    "created_at": "2026-12-08T02:15:15.563000Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
@@ -765,39 +765,19 @@
       "desktop_width": 1440,
       "mobile_width": 390,
       "default_archive_visible": 6,
-      "expanded_archive_visible": 18,
-      "archive_links_http_200": 18,
+      "expanded_archive_visible": 19,
+      "archive_links_http_200": 19,
       "product_images": 6,
       "tool_images": 3,
       "analysis_images": 3,
-      "framework_images": {
-        "theory_diagrams": 2,
-        "case_photographs": 1,
-        "diagram_source": "G5dvdyeh / Wikimedia Commons",
-        "desktop_diagram_width": 457,
-        "mobile_diagram_width": 324,
-        "tested_viewport_widths": [
-          1920,
-          768,
-          390
-        ],
-        "case_loading_tests": [
-          "1920-retry",
-          "1920-normal",
-          "1920-permanent",
-          "1920-delayed",
-          "390-delayed",
-          "390-permanent",
-          "390-normal",
-          "390-retry"
-        ]
-      }
+      "framework_images": 2,
+      "previous_edition_archive": "/archive/2026-12-07.html"
     },
-    "sources_manifest": "/assets/2026-12-07/sources.json",
-    "compiled_image_manifest": "/assets/2026-12-07/image-sources.json",
+    "sources_manifest": "/assets/2026-12-08/sources.json",
+    "compiled_image_manifest": "/assets/2026-12-08/image-sources.json",
     "media": {
       "verified_product_and_tool_images": 9,
-      "background_video": "/assets/2026-12-07-background-robotics.mp4",
+      "background_video": "/assets/2026-12-08-background-robotics.mp4",
       "background_video_bytes": 25671945
     }
   }
