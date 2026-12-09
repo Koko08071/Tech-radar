@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_9iRFpLf2cBK7YL6bPELfD8oKJiT7",
-    "deployment_url": "https://tech-radar-daily-i9beiuztr-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_A6S3Kwu8gUV5bWUruLc7StEg9V2q",
+    "deployment_url": "https://tech-radar-daily-6du1gpowc-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-09",
-    "git_main_commit": "9be4a3dc870996a7ff795e77f83d0dd3b38a0478",
-    "created_at": "2026-12-09T05:43:48.329Z",
+    "git_main_commit": "c66da30e5f1336b46f1a7aacb0115b957efb6575",
+    "created_at": "2026-12-09T08:52:01.639Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_5GbYpA3aNMz3xvptpmpJkhpEFgUC"
+      "base_deployment_id": "dpl_9iRFpLf2cBK7YL6bPELfD8oKJiT7"
     },
     "project_defaults": {
       "root_directory": "source",
@@ -785,22 +785,22 @@
       "photo_tail_uses_original": true,
       "framework_desktop_image_sizes": [
         [
-          193,
-          400
+          201,
+          416
         ],
         [
-          404,
-          400
+          421,
+          416
         ]
       ],
       "framework_mobile_image_sizes": [
         [
-          142,
-          294
+          162,
+          336
         ],
         [
-          299,
-          296
+          330,
+          326
         ]
       ],
       "tool_columns_desktop": 3,
@@ -842,7 +842,10 @@
         894,
         663
       ],
-      "action_figure_source_links_checked": true
+      "action_figure_source_links_checked": true,
+      "framework_shared_reading_area": true,
+      "framework_reading_width_at_1920_px": 1114,
+      "framework_light_heading_contrast": 12.91
     },
     "sources_manifest": "/assets/2026-12-09/sources.json",
     "compiled_image_manifest": "/assets/2026-12-09/image-sources.json",
