@@ -170,81 +170,141 @@ html body #home #insight .insight-media.image-failed::after{content:"真实图�
   border-radius: 6px;
 }
 
-/* Keep each action screenshot beside its explanation, including in the single-column layout. */
-#academy .mapping-lesson:has(.mapping-comparison--actions) {
-  padding-bottom: 0;
+/* The action lesson pairs a reading column with two source-linked plates. */
+#academy .mapping-lesson--actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  grid-template-areas: "intro examples" "practice examples";
+  grid-template-rows: auto 1fr;
+  gap: 0 clamp(18px, 1.7vw, 32px);
+  align-items: start;
+  padding: 0;
+  --action-paper: #111d2a;
+  --reading-inset: clamp(18px, 2vw, 36px);
+}
+body.light #academy .mapping-lesson--actions { --action-paper: #f5f9fc; }
+#academy .action-intro,
+#academy .action-practice {
+  min-width: 0;
+  background: var(--action-paper);
+}
+#academy .action-intro {
+  grid-area: intro;
+  padding: var(--reading-inset) var(--reading-inset) 0;
+  border-radius: 14px 14px 0 0;
+}
+#academy .action-practice {
+  grid-area: practice;
+  padding: 22px var(--reading-inset) var(--reading-inset);
+  border-radius: 0 0 14px 14px;
+}
+#home #academy .academy-story .mapping-lesson--actions .mapping-intro p {
+  font-size: clamp(17px, 1.17vw, 20px) !important;
+}
+#academy .action-intro h3,
+#academy .action-practice h4 {
+  color: var(--ink);
+  text-wrap: balance;
+}
+#academy .academy-story .action-intro h3 {
+  font-size: clamp(26px, 2.15vw, 36px) !important;
+  line-height: 1.28 !important;
+}
+#academy .action-practice h4 {
+  margin: 0 0 10px;
+  font-size: clamp(20px, 1.5vw, 24px);
+  line-height: 1.4;
+}
+#academy .action-practice p + p { margin-top: 12px; }
+#academy .action-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  margin-top: 14px;
+}
+#academy .action-sources .source,
+#academy .mapping-comparison--actions figcaption .source {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin: 0;
 }
 #academy .mapping-comparison.mapping-comparison--actions {
+  grid-area: examples;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
-  align-items: center;
-  gap: 20px clamp(24px, 3vw, 48px);
-  margin: 20px 0 24px;
-  padding-block: 18px;
-  border-block: 1px solid var(--line);
+  grid-template-columns: minmax(0, .60fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(14px, 1.2vw, 20px);
+  margin: 0;
+  container-type: inline-size;
 }
 #academy .mapping-comparison--actions .mapping-diagram {
-  display: flex;
-  align-items: center;
-  gap: clamp(14px, 2vw, 28px);
+  display: grid;
+  justify-items: start;
+  align-content: start;
+  gap: 14px;
+  padding: clamp(14px, 1.3vw, 22px);
+  background: var(--action-paper);
+  border-radius: 14px;
 }
 #academy .mapping-comparison--actions .diagram-link {
-  flex: 0 0 auto;
-  max-width: min(44%, 15rem);
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  justify-self: center;
 }
 #academy .mapping-comparison--actions .diagram-link img {
-  max-height: 17rem;
+  width: auto;
+  max-height: min(25rem, 57cqi);
+  border-radius: 6px;
 }
 #academy .mapping-comparison--actions figcaption {
-  flex: 1 1 0%;
-  min-width: 0;
   margin: 0;
+  text-align: left;
 }
 #academy .mapping-comparison--actions figcaption strong {
   display: block;
-  line-height: 1.45;
+  line-height: 1.4;
 }
-#academy .mapping-comparison--actions figcaption p { margin: 6px 0; }
-#academy .mapping-comparison--actions figcaption .source { margin: 0; }
-@media (min-width: 601px) and (max-width: 960px) {
+#academy .mapping-comparison--actions figcaption p {
+  margin: 6px 0 4px;
+  line-height: 1.6;
+}
+@media (max-width: 1120px) {
+  #academy .mapping-lesson--actions {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "intro" "examples" "practice";
+    grid-template-rows: auto;
+    row-gap: 16px;
+  }
+  #academy .action-intro,
+  #academy .action-practice { padding: var(--reading-inset); border-radius: 14px; }
   #academy .mapping-comparison.mapping-comparison--actions {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: start;
+    grid-template-columns: minmax(0, .78fr) minmax(0, 1fr);
   }
-  #academy .mapping-comparison--actions .mapping-diagram {
-    display: grid;
-    gap: 12px;
-  }
-  #academy .mapping-comparison--actions .diagram-link {
-    display: grid;
-    height: 13rem;
-    max-width: 100%;
-    width: fit-content;
-    align-items: end;
-  }
-  #academy .mapping-comparison--actions .diagram-link img { max-height: 13rem; }
+  #academy .mapping-comparison--actions .diagram-link img { max-height: min(24rem, 50cqi); }
 }
-@media (max-width: 600px) {
+@media (max-width: 520px) {
   #academy .mapping-comparison.mapping-comparison--actions {
     gap: 16px;
-    margin: 16px 0 20px;
-    padding-block: 14px;
+    grid-template-columns: minmax(0, 1fr);
   }
-  #academy .mapping-comparison--actions .mapping-diagram {
-    display: grid;
-    grid-template-columns: minmax(0, min(37%, 10rem)) minmax(0, 1fr);
-    gap: 14px;
-  }
-  #academy .mapping-comparison--actions .diagram-link {
-    width: fit-content;
-    max-width: 100%;
-    justify-self: center;
-  }
-  #academy .mapping-comparison--actions .diagram-link img { max-height: 12.5rem; }
+  #academy .mapping-comparison--actions .mapping-diagram { padding: 18px; gap: 12px; }
+  #academy .mapping-comparison--actions .diagram-link img { max-height: 18.5rem; }
+  #academy .action-sources .source,
+  #academy .mapping-comparison--actions figcaption .source { min-height: 44px; }
 }
-#academy .mapping-comparison--actions .mapping-diagram[data-figure-state="failed"] figcaption {
-  grid-column: 1 / -1;
+@media (min-width: 360px) and (max-width: 520px) {
+  #academy .mapping-comparison--actions .mapping-diagram:first-child {
+    grid-template-columns: minmax(0, min(43%, 9rem)) minmax(0, 1fr);
+    align-items: center;
+    column-gap: 18px;
+  }
+  #academy .mapping-comparison--actions .mapping-diagram[data-figure-state="failed"] figcaption {
+    grid-column: 1 / -1;
+  }
 }
+
 #academy .mapping-diagram figcaption a,
 #academy .diagram-credit { font-size: 15px; }
 #academy .diagram-credit { margin: 12px 0 20px; color: var(--muted); }

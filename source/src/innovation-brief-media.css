@@ -94,9 +94,76 @@ html body #home :is(#radar #products > .product > .visual, #try :is(.issue24-try
   overflow-wrap: anywhere;
 }
 
-@media (min-width: 1360px) {
-  html body #home #radar #products > article.product:not(.cover-story) > .visual.editorial-visual {
-    max-height: 340px !important;
+/* Supporting stories have a short, separate source line below the complete image. */
+html body #home #radar #products > article.product:not(.cover-story) > .visual.editorial-visual[data-radar-media="ready"] {
+  --brief-photo-inset: clamp(6px, .55vw, 9px);
+  --brief-credit-stop: rgb(8 15 21 / 62%) calc(100% - 27px);
+  grid-template-rows: minmax(0, 1fr) minmax(30px, max-content);
+  aspect-ratio: 7 / 5 !important;
+  max-height: 360px !important;
+
+  > :is(.credit, .radar-media-credit) {
+    margin: 6px 12px !important;
+  }
+}
+
+/* A stacked card can keep its wide text measure without stretching the image mat. */
+@media (min-width: 1260px) and (max-width: 1639px) {
+  html body #home #radar #products > article.product:not(.cover-story):is(:has(~ .product:not([hidden])), :nth-child(even of .product:not(.cover-story, [hidden]))) {
+    > .visual.editorial-visual[data-radar-media="ready"] {
+      max-width: 525px !important;
+      max-height: none !important;
+      border: 0 !important;
+      border-radius: 10px !important;
+      margin: 8px auto 0 !important;
+    }
+
+    > .body {
+      display: block !important;
+      padding: 16px 22px 18px !important;
+    }
+  }
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+  html body #home #radar #products.products > article.product:not(.cover-story) > .visual.editorial-visual[data-radar-media="ready"] {
+    max-width: min(90%, 635px) !important;
+    max-height: none !important;
+    border: 0 !important;
+    border-radius: 10px !important;
+    margin: 12px auto 0 !important;
+  }
+}
+
+/* A paired desktop story leads with the product and its introduction side by side.
+   The design note, specifications and sources then use the full measure of the card. */
+@media (min-width: 1640px) {
+  html body #home #radar #products.products > article.product:not(.cover-story, [hidden], .image-fallback-card):has(> .visual[data-radar-media="ready"]):is(:has(~ .product:not([hidden])), :nth-child(even of .product:not(.cover-story, [hidden]))) {
+    display: flow-root !important;
+    padding: 18px !important;
+
+    > .visual.editorial-visual {
+      float: left;
+      width: 64% !important;
+      aspect-ratio: 1.4 !important;
+      max-height: none !important;
+      margin: 0 22px 16px 0 !important;
+      border: 0 !important;
+      border-radius: 10px !important;
+    }
+
+    > .body {
+      display: block !important;
+      padding: 0 !important;
+    }
+
+    > .body > :is(h3, .desc) {
+      display: flow-root;
+    }
+
+    > .body > .why {
+      clear: both;
+    }
   }
 }
 
