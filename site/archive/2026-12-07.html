@@ -1594,7 +1594,7 @@ html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.c
 
 @media (min-width: 1360px) {
  html body main#home.wrap, html body header.top .wrap.nav {
-  width: min(90%, 1720px) !important;
+  width: min(calc(100% - clamp(48px, 6vw, 112px)), 1900px) !important;
   max-width: none !important;
   margin-inline: auto;
  }
@@ -1633,7 +1633,7 @@ html body #home #radar #products.products > article.product[hidden]{display:none
 
 /* Keep odd-card grids balanced, without changing content or image treatment. */
 @media(min-width:1100px){
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important}
+ html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child):not(:has(>.issue24-try-card>.issue24-try-copy:only-child)){grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important}
  html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card{display:flex!important;flex-direction:column!important;min-width:0!important;height:100%!important;grid-column:auto!important;gap:0!important}
  html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child) .issue24-try-copy{flex:1 1 auto!important;min-width:0!important}
 }
@@ -1816,10 +1816,7 @@ html body #home #academy .lesson-evidence figcaption{
   grid-template-columns:repeat(2,minmax(0,1fr))!important;
   gap:22px!important;align-items:stretch!important
  }
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child){
-  grid-template-columns:repeat(2,minmax(0,1fr))!important
- }
- html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card{
+ html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card:has(>.issue24-try-copy:only-child){
   grid-column:1/-1!important;display:flex!important;flex-direction:row!important
  }
  html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card>.issue24-try-copy{

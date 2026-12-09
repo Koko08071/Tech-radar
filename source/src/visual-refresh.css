@@ -18,8 +18,8 @@ html body #home #try .issue24-try-img img{display:block!important;position:absol
 html body #home #try .issue24-try-copy{display:flex!important;flex:1 1 auto;flex-direction:column;gap:10px;padding:20px 21px 22px!important}
 html body #home #try .issue24-try-copy h3{margin:0;font-size:20px;line-height:1.32}
 html body #home #try .issue24-try-copy>strong{color:#a9d7f4;font-size:14px;line-height:1.5}
-html body #home #try .issue24-try-copy p{margin:0;color:#d0d9e3;font-size:13px;line-height:1.72}
-html body #home #try .issue24-try-copy .source{display:inline-flex;width:max-content;max-width:100%;margin:2px 8px 0 0}
+html body #home #try .issue24-try-card .issue24-try-copy p{margin:0;color:#d0d9e3;font-size:15px!important;line-height:1.7!important}
+html body #home #try .issue24-try-card .issue24-try-copy .source{display:inline-flex;width:max-content;max-width:100%;margin:2px 8px 0 0;font-size:13px!important}
 html body #home #try .cli-flow-visual{display:flex;flex-direction:column;gap:0;margin:0;overflow:hidden;background:#f3f6fa}
 html body #home #try .cli-flow-visual img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;padding:0}
 html body #home #try .cli-flow-visual figcaption{padding:0 16px 10px;color:#61778b;font-size:11px}
@@ -36,18 +36,19 @@ html body #home #radar #products .product.cover-story .visual{height:100%!import
 html body #home #radar #products .product .visual img{display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-width:none!important;object-fit:contain!important;padding:12px;box-sizing:border-box}
 html body #home #radar #products .product .credit{position:absolute;left:12px;bottom:10px;max-width:calc(100% - 24px);padding:5px 8px;border-radius:6px;background:rgba(10,20,32,.76);color:#e8eef5;font-size:10px;line-height:1.35}
 html body #home #radar #products .product .body{display:flex!important;flex-direction:column;min-width:0;padding:21px 22px 23px!important}
-html body #home #radar #products .product .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--vr-muted);font-size:11px}
+html body #home #radar #products .product .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--vr-muted);font-size:12px}
 html body #home #radar #products .product h3{margin:11px 0 10px;font-size:21px;line-height:1.34}
-html body #home #radar #products .product .desc,
-html body #home #radar #products .product .why p{color:#d0d9e3;font-size:13px;line-height:1.72}
-html body #home #radar #products .product .desc{margin:0 0 12px}
+html body #home #radar #products article.product .body .desc,
+html body #home #radar #products article.product .body .why p{font-size:15px!important;line-height:1.72!important}
+html body #home #radar #products .product .desc{margin:0 0 12px;color:#d0d9e3}
 html body #home #radar #products .product .why{margin:0 0 12px;padding:12px 14px;border-left:2px solid rgba(120,190,190,.65);border-radius:0 9px 9px 0;background:rgba(116,172,183,.08)}
-html body #home #radar #products .product .why b{color:#a9d7d3;font-size:12px}
-html body #home #radar #products .product .why p{margin:5px 0 0}
+html body #home #radar #products .product .why b{display:block;color:#a9d7d3;font-size:14px;line-height:1.5}
+html body #home #radar #products .product .why p{margin:5px 0 0;color:#d0d9e3}
 html body #home #radar #products .product .facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important;margin:0 0 13px}
 html body #home #radar #products .product .facts>div{min-width:0;padding:10px 12px;border:1px solid var(--vr-line);border-radius:10px;background:rgba(255,255,255,.025)}
-html body #home #radar #products .product .facts small{display:block;margin:0 0 5px;color:#92a6b9;font-size:10px}
-html body #home #radar #products .product .facts strong{display:block;color:#e3ebf3;font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+html body #home #radar #products .product .facts small{display:block;margin:0 0 5px;color:#92a6b9;font-size:12px;font-weight:600;line-height:1.5}
+html body #home #radar #products .product .facts strong{display:block;color:#e3ebf3;overflow-wrap:anywhere}
+html body #home #radar #products article.product .body .facts strong{font-size:14px!important;line-height:1.6!important}
 html body #home #radar #products .product .source{display:inline-flex;width:max-content;max-width:100%;margin:3px 10px 0 0}
 html body #home #radar #products .product .visual.image-failed{display:flex!important;align-items:center;justify-content:center;min-height:190px!important;background:linear-gradient(135deg,#eaf0f6,#dce6ef)!important}
 html body #home #radar #products .product .visual.image-failed::after{content:"原始来源可查看 · 图片暂不可用";color:#526b80;font-size:13px;font-weight:600}
@@ -107,6 +108,11 @@ html body #home #try .issue24-try-img.image-failed{background:linear-gradient(13
  html body #home #radar .news-toolbar{align-items:flex-start;flex-direction:column}
  html body #home #radar #products .product .body{padding:18px!important}
  html body #home #radar #products .product h3{font-size:19px}
+ html body #home #radar #products article.product .body .why p{font-size:16px!important}
+ html body #home #radar #products article.product .body .facts{gap:10px!important}
+}
+@media(max-width:360px){
+ html body #home #radar #products article.product .body .facts{grid-template-columns:minmax(0,1fr)!important}
 }
 /* Light theme counterpart: keep the same layout while restoring readable contrast. */
 html body.light #home{--vr-line:rgba(51,65,85,.15);--vr-panel:rgba(255,255,255,.94);--vr-muted:#64748b}
@@ -138,7 +144,11 @@ html body #home #insight .insight-media.image-failed::after{content:"真实图�
   padding-bottom: clamp(22px, 3vw, 38px);
 }
 #academy .mapping-intro p,
-#academy .mapping-notes p { margin: 0; line-height: 1.75; }
+#academy .mapping-notes p { margin: 0; max-width: 72em; line-height: 1.75; }
+/* Archived editions set a smaller mobile font with an important rule on panel paragraphs. */
+#home #academy .academy-story :is(.mapping-intro, .mapping-notes, .mapping-diagram figcaption, .framework-example) p {
+  font-size: 17px !important;
+}
 #academy .mapping-comparison {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -147,6 +157,9 @@ html body #home #insight .insight-media.image-failed::after{content:"真实图�
   margin: 24px 0 16px;
 }
 #academy .mapping-diagram { min-width: 0; margin: 0; }
+#academy .mapping-diagram figcaption { margin-top: 10px; line-height: 1.55; }
+#academy .mapping-diagram figcaption strong { color: var(--ink); font-size: 19px; }
+#academy .mapping-diagram figcaption p { margin: 3px 0; }
 #academy .diagram-link { display: block; cursor: zoom-in; }
 #academy .diagram-link img {
   display: block;
@@ -159,12 +172,7 @@ html body #home #insight .insight-media.image-failed::after{content:"真实图�
 
 /* Keep each action screenshot beside its explanation, including in the single-column layout. */
 #academy .mapping-lesson:has(.mapping-comparison--actions) {
-  max-width: 82rem;
-  margin-inline: auto;
   padding-bottom: 0;
-}
-#academy .mapping-lesson:has(.mapping-comparison--actions) .mapping-intro p {
-  max-width: 68em;
 }
 #academy .mapping-comparison.mapping-comparison--actions {
   display: grid;
@@ -188,8 +196,8 @@ html body #home #insight .insight-media.image-failed::after{content:"真实图�
   max-height: 17rem;
 }
 #academy .mapping-comparison--actions figcaption {
+  flex: 1 1 0%;
   min-width: 0;
-  max-width: 24em;
   margin: 0;
 }
 #academy .mapping-comparison--actions figcaption strong {
@@ -237,15 +245,13 @@ html body #home #insight .insight-media.image-failed::after{content:"真实图�
 #academy .mapping-comparison--actions .mapping-diagram[data-figure-state="failed"] figcaption {
   grid-column: 1 / -1;
 }
-#academy .mapping-diagram figcaption { margin-top: 10px; line-height: 1.55; }
-#academy .mapping-diagram figcaption strong { color: var(--ink); font-size: 18px; }
-#academy .mapping-diagram figcaption p { margin: 3px 0; }
 #academy .mapping-diagram figcaption a,
-#academy .diagram-credit { font-size: 14px; }
+#academy .diagram-credit { font-size: 15px; }
 #academy .diagram-credit { margin: 12px 0 20px; color: var(--muted); }
 #academy .mapping-diagram figcaption a,
 #academy .diagram-credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 #academy .mapping-notes .lesson-checkpoints { margin: 12px 0; }
+#academy .academy-story .mapping-notes .lesson-checkpoints li { font-size: 16px; }
 #academy figure[data-figure-state="failed"] .diagram-link { display: none; }
 #academy .diagram-link:focus-visible,
 #academy .photo-link:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
@@ -271,10 +277,10 @@ html body #home #insight .insight-media.image-failed::after{content:"真实图�
 #academy .framework-photo { grid-area: photo; min-width: 0; margin: 0; }
 #academy .photo-link { display: block; cursor: zoom-in; text-align: right; }
 #academy .photo-link img { display: block; width: 100%; height: auto; border-radius: 8px; aspect-ratio: 1800 / 1431; }
-#academy .photo-expand { display: inline-block; margin-top: 5px; color: var(--muted); font-size: 14px; }
+#academy .photo-expand { display: inline-block; margin-top: 5px; color: var(--muted); font-size: 15px; }
 #academy .framework-photo[data-figure-state="pending"] .photo-expand { visibility: hidden; }
-#academy .framework-photo figcaption { margin-top: 10px; color: var(--ink); font-size: 15px; line-height: 1.55; }
-#academy .framework-photo small { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; }
+#academy .framework-photo figcaption { margin-top: 10px; color: var(--ink); font-size: 16px; line-height: 1.55; }
+#academy .framework-photo small { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; }
 #academy .framework-photo small a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 #academy .photo-unavailable,
 #academy .framework-photo[data-figure-state="failed"] :is(.photo-link, .photo-caption) { display: none; }
