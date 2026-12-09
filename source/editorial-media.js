@@ -295,6 +295,14 @@ html body #home #radar .news-toolbar{margin-bottom:14px!important}
 const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
  const selector='#radar #products .product .visual,#try .issue24-try-img,#try .try-visual';
  const frameworkImages='#academy :is(.framework-photo, .mapping-comparison) img';
+ function retryEditionFigure(img){
+  if(!img.matches('#insight figure img, #academy figure img') || !img.hasAttribute('src'))return false;
+  const url=new URL(img.src);
+  if(url.origin!==location.origin || !/^\/assets\/\d{4}-\d{2}-\d{2}\//.test(url.pathname) || url.searchParams.has('radar-retry'))return false;
+  url.searchParams.set('radar-retry','1');
+  img.src=url.href;
+  return true;
+ }
  const observedFrameworkImages=new WeakSet();
  function observeFrameworkImage(img){
   if(observedFrameworkImages.has(img))return;
@@ -312,7 +320,7 @@ const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
     img.removeAttribute('srcset');
     return;
    }
-   figure.dataset.figureState='failed';
+   if(!retryEditionFigure(img))figure.dataset.figureState='failed';
   };
   img.addEventListener('load',ready);
   img.addEventListener('error',failed);
@@ -346,6 +354,8 @@ const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
    await img.decode();
    if(!img.naturalWidth)throw Error('Empty image');
    img.hidden=false;
+   delete img.dataset.radarMediaFailed;
+   delete img.dataset.editorialBroken;
    box.classList.remove('image-failed');
    box.style.setProperty('--editorial-image','url('+JSON.stringify(url)+')');
    state('ready');
@@ -379,7 +389,8 @@ const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
   if(i.matches(frameworkImages)){observeFrameworkImage(i);return}
   if(i.complete&&i.getAttribute('src')&&!i.naturalWidth&&!i.classList.contains('radar-brand-logo')){i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}
  })}
- document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&!i.matches(frameworkImages)&&!i.closest(selector)){if(i.classList.contains('radar-brand-logo')&&i.dataset.logoAsset&&!i.dataset.logoRetried)return;i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}},true);
+ document.addEventListener('load',e=>{const img=e.target;if(img.tagName==='IMG'&&img.matches('#insight figure img')){delete img.dataset.radarMediaFailed;delete img.dataset.editorialBroken}},true);
+ document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&!i.matches(frameworkImages)&&!i.closest(selector)){if(retryEditionFigure(i))return;if(i.classList.contains('radar-brand-logo')&&i.dataset.logoAsset&&!i.dataset.logoRetried)return;i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}},true);
  scan();new MutationObserver(scan).observe(document.getElementById('home')||document.body,{childList:true,subtree:true});
 }.toString()+')();</script>';
 function applyMedia(h){
