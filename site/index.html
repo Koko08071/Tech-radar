@@ -2411,14 +2411,39 @@ new MutationObserver(sync).observe(root,{childList:true,subtree:true,attributes:
   img.removeAttribute('onload');img.removeAttribute('onerror');img.removeAttribute('srcset');img.classList.add('editorial-visual-main');img.loading='eager';img.decoding='async';
   const bg=document.createElement('span');bg.className='editorial-visual-bg';bg.setAttribute('aria-hidden','true');box.prepend(bg);
   if(!box.querySelector('.credit,.try-credit,.radar-media-credit')&&box.closest('#try')){const credit=document.createElement('span');credit.className='radar-media-credit';credit.textContent='图源：'+(box.closest('.issue24-try-card')?.querySelector('h3')?.textContent||'产品官方')+' 官方界面';box.append(credit)}
-  let generation=0,idx=0;
-  async function next(){
-   const n=++generation;if(idx>=candidates.length){img.hidden=true;img.removeAttribute('src');state('failed');return}
-   const u=candidates[idx++],probe=new Image();probe.referrerPolicy='no-referrer';
-   try{await new Promise((res,rej)=>{const timer=setTimeout(()=>rej(Error('timeout')),8000);probe.onload=()=>{clearTimeout(timer);res()};probe.onerror=()=>{clearTimeout(timer);rej(Error('error'))};probe.src=u});if(probe.decode)await probe.decode();if(!probe.naturalWidth)throw Error('empty');if(n!==generation)return;img.src=u;if(img.decode)await img.decode();if(n!==generation)return;img.hidden=false;box.classList.remove('image-failed');box.style.setProperty('--editorial-image','url('+JSON.stringify(u)+')');state('ready')}
-   catch{if(n===generation)next()}
+  async function display(url){
+   if(img.src!==url)img.src=url;
+   await img.decode();
+   if(!img.naturalWidth)throw Error('Empty image');
+   img.hidden=false;
+   box.classList.remove('image-failed');
+   box.style.setProperty('--editorial-image','url('+JSON.stringify(url)+')');
+   state('ready');
   }
-  next();
+  async function load(){
+   for(const candidate of candidates){
+    const url=new URL(candidate);
+    if(url.origin===location.origin){
+     // Decode the existing request. Slow local media should stay on the card.
+     try{await display(url.href);return}catch{}
+     url.searchParams.set('radar-retry','1');
+     try{await display(url.href);return}catch{}
+    }else{
+     const probe=new Image();probe.referrerPolicy='no-referrer';
+     try{
+      await new Promise((resolve,reject)=>{
+       const timer=setTimeout(()=>reject(Error('Timed out')),8000);
+       probe.onload=()=>{clearTimeout(timer);resolve()};
+       probe.onerror=()=>{clearTimeout(timer);reject(Error('Image unavailable'))};
+       probe.src=candidate;
+      });
+      await display(candidate);return;
+     }catch{}
+    }
+   }
+   state('failed');
+  }
+  load();
  }
  function scan(){const cards=[...document.querySelectorAll('#radar #products .product')];cards.forEach((c,i)=>c.classList.toggle('cover-story',i===0));document.querySelectorAll(selector).forEach(bind);document.querySelectorAll('#home #radar #products .product').forEach(c=>{if(!c.querySelector('.visual'))c.classList.add('image-fallback-card')});document.querySelectorAll('#home #try .issue24-try-card').forEach(c=>{if(!c.querySelector('.issue24-try-img'))c.classList.add('image-fallback-card')});document.querySelectorAll('img:not(.editorial-visual-main)').forEach(i=>{
   if(i.matches(frameworkImages)){observeFrameworkImage(i);return}
