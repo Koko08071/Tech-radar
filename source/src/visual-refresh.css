@@ -30,11 +30,9 @@ html body #home #radar .news-filter[aria-pressed="true"]{border-color:rgba(130,2
 html body #home #radar #news-result{color:var(--vr-muted);font-size:12px}
 html body #home #radar #products{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important;gap:20px!important}
 html body #home #radar #products .product{display:flex!important;flex-direction:column!important;align-self:start!important;height:auto!important;min-height:0!important;overflow:hidden;border-radius:17px;background:var(--vr-panel)}
-html body #home #radar #products .product.cover-story,
-html body #home #radar #products .product:last-child{display:grid!important;grid-template-columns:minmax(0,42%) minmax(0,1fr)!important;grid-column:1/-1!important;align-items:stretch!important}
+html body #home #radar #products .product.cover-story{display:grid!important;grid-template-columns:minmax(0,42%) minmax(0,1fr)!important;grid-column:1/-1!important;align-items:stretch!important}
 html body #home #radar #products .product .visual{display:block!important;position:relative!important;width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:16/9!important;overflow:hidden;background:#edf2f7}
-html body #home #radar #products .product.cover-story .visual,
-html body #home #radar #products .product:last-child .visual{height:100%!important;min-height:280px!important;aspect-ratio:auto!important}
+html body #home #radar #products .product.cover-story .visual{height:100%!important;min-height:280px!important;aspect-ratio:auto!important}
 html body #home #radar #products .product .visual img{display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-width:none!important;object-fit:contain!important;padding:12px;box-sizing:border-box}
 html body #home #radar #products .product .credit{position:absolute;left:12px;bottom:10px;max-width:calc(100% - 24px);padding:5px 8px;border-radius:6px;background:rgba(10,20,32,.76);color:#e8eef5;font-size:10px;line-height:1.35}
 html body #home #radar #products .product .body{display:flex!important;flex-direction:column;min-width:0;padding:21px 22px 23px!important}
@@ -99,10 +97,8 @@ html body #home #try .issue24-try-img.image-failed{background:linear-gradient(13
  html body #home #radar #products,
  html body #home #insight .insights,
  html body #home #archive .archive-grid{grid-template-columns:minmax(0,1fr)!important}
- html body #home #radar #products .product.cover-story,
- html body #home #radar #products .product:last-child{grid-template-columns:minmax(0,1fr)!important}
- html body #home #radar #products .product.cover-story .visual,
- html body #home #radar #products .product:last-child .visual{min-height:0!important;height:auto!important;aspect-ratio:16/9!important}
+ html body #home #radar #products .product.cover-story{grid-template-columns:minmax(0,1fr)!important}
+ html body #home #radar #products .product.cover-story .visual{min-height:0!important;height:auto!important;aspect-ratio:16/9!important}
  html body #home #academy .lesson-pair,
  html body #home #academy .lesson-scenario{grid-template-columns:minmax(0,1fr)!important}
  html body #home #academy .lesson-scenario .scene-kicker{grid-column:auto}
@@ -152,7 +148,95 @@ html body #home #insight .insight-media.image-failed::after{content:"真实图�
 }
 #academy .mapping-diagram { min-width: 0; margin: 0; }
 #academy .diagram-link { display: block; cursor: zoom-in; }
-#academy .diagram-link img { display: block; width: 100%; height: auto; border-radius: 6px; }
+#academy .diagram-link img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 26rem;
+  border-radius: 6px;
+}
+
+/* Keep each action screenshot beside its explanation, including in the single-column layout. */
+#academy .mapping-lesson:has(.mapping-comparison--actions) {
+  max-width: 82rem;
+  margin-inline: auto;
+  padding-bottom: 0;
+}
+#academy .mapping-lesson:has(.mapping-comparison--actions) .mapping-intro p {
+  max-width: 68em;
+}
+#academy .mapping-comparison.mapping-comparison--actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  align-items: center;
+  gap: 20px clamp(24px, 3vw, 48px);
+  margin: 20px 0 24px;
+  padding-block: 18px;
+  border-block: 1px solid var(--line);
+}
+#academy .mapping-comparison--actions .mapping-diagram {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2vw, 28px);
+}
+#academy .mapping-comparison--actions .diagram-link {
+  flex: 0 0 auto;
+  max-width: min(44%, 15rem);
+}
+#academy .mapping-comparison--actions .diagram-link img {
+  max-height: 17rem;
+}
+#academy .mapping-comparison--actions figcaption {
+  min-width: 0;
+  max-width: 24em;
+  margin: 0;
+}
+#academy .mapping-comparison--actions figcaption strong {
+  display: block;
+  line-height: 1.45;
+}
+#academy .mapping-comparison--actions figcaption p { margin: 6px 0; }
+#academy .mapping-comparison--actions figcaption .source { margin: 0; }
+@media (min-width: 601px) and (max-width: 960px) {
+  #academy .mapping-comparison.mapping-comparison--actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+  #academy .mapping-comparison--actions .mapping-diagram {
+    display: grid;
+    gap: 12px;
+  }
+  #academy .mapping-comparison--actions .diagram-link {
+    display: grid;
+    height: 13rem;
+    max-width: 100%;
+    width: fit-content;
+    align-items: end;
+  }
+  #academy .mapping-comparison--actions .diagram-link img { max-height: 13rem; }
+}
+@media (max-width: 600px) {
+  #academy .mapping-comparison.mapping-comparison--actions {
+    gap: 16px;
+    margin: 16px 0 20px;
+    padding-block: 14px;
+  }
+  #academy .mapping-comparison--actions .mapping-diagram {
+    display: grid;
+    grid-template-columns: minmax(0, min(37%, 10rem)) minmax(0, 1fr);
+    gap: 14px;
+  }
+  #academy .mapping-comparison--actions .diagram-link {
+    width: fit-content;
+    max-width: 100%;
+    justify-self: center;
+  }
+  #academy .mapping-comparison--actions .diagram-link img { max-height: 12.5rem; }
+}
+#academy .mapping-comparison--actions .mapping-diagram[data-figure-state="failed"] figcaption {
+  grid-column: 1 / -1;
+}
 #academy .mapping-diagram figcaption { margin-top: 10px; line-height: 1.55; }
 #academy .mapping-diagram figcaption strong { color: var(--ink); font-size: 18px; }
 #academy .mapping-diagram figcaption p { margin: 3px 0; }

@@ -1,4 +1,4 @@
-/* The verified photo supplies the color field behind each Innovation Brief. */
+/* Both the surrounding mat and the soft extension below the picture use the original photo. */
 html body #home #radar #products {
   --brief-mat-start: #9baab4;
   --brief-mat-end: #243444;
@@ -13,8 +13,10 @@ html body.light #home #radar #products {
 
 html body #home #radar #products > article.product > .visual.editorial-visual[data-radar-media="ready"] {
   display: grid !important;
+  isolation: isolate;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-rows: minmax(0, 1fr) minmax(clamp(44px, 15%, 72px), max-content);
+  --brief-photo-inset: clamp(8px, 1vw, 16px);
   background: linear-gradient(135deg, var(--brief-mat-start), var(--brief-mat-end)) !important;
 }
 
@@ -30,22 +32,66 @@ html body #home #radar #products > article.product > .visual.editorial-visual[da
   grid-area: 1 / 1 / 2 / 2;
   background: transparent !important;
   object-fit: contain !important;
-  padding: 12px 12px 4px !important;
+  object-position: center bottom !important;
+  padding: var(--brief-photo-inset) var(--brief-photo-inset) 0 !important;
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 15px), transparent);
   filter: none !important;
+}
+
+/* Reflect the fitted image about its lower edge so the colors meet at the same x-coordinate. */
+html body #home #radar #products > article.product > .visual.editorial-visual[data-radar-media="ready"]::before {
+  content: "" !important;
+  display: block !important;
+  position: absolute;
+  grid-area: 1 / 1 / 2 / 2;
+  inset: 0;
+  padding: var(--brief-photo-inset) var(--brief-photo-inset) 0;
+  background: var(--editorial-image) center bottom / contain no-repeat content-box !important;
+  transform: scaleY(-1);
+  transform-origin: center bottom;
+  filter: blur(12px) !important;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* A transparent-to-shadow overlay keeps the credit readable across light and dark photographs. */
+html body #home #radar #products > article.product > .visual.editorial-visual[data-radar-media="ready"]::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute;
+  grid-area: 2 / 1 / 3 / 2;
+  inset: -12px 0 0;
+  background: linear-gradient(to bottom, transparent, rgb(8 15 21 / 16%) 36%, rgb(8 15 21 / 78%));
+  border: 0;
+  box-shadow: none;
+  pointer-events: none;
+  z-index: 2;
 }
 
 html body #home #radar #products > .product > .visual.editorial-visual > .credit {
   position: static !important;
-  grid-row: 2;
+  grid-area: 2 / 1 / 3 / 2;
   justify-self: start;
-  margin: 0 12px 8px !important;
-  max-width: calc(100% - 24px) !important;
-  padding: 4px 8px !important;
-  background: rgb(14 24 36 / 86%) !important;
+  align-self: end;
+  margin: 10px 16px !important;
+  max-width: calc(100% - 32px) !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
   color: #fff !important;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 85%);
+  z-index: 3 !important;
   font-size: 11px !important;
   line-height: 1.4 !important;
   overflow-wrap: anywhere;
+}
+
+@media (min-width: 1360px) {
+  html body #home #radar #products > article.product:not(.cover-story) > .visual.editorial-visual {
+    max-height: 340px !important;
+  }
 }
 
 @media (max-width: 900px) {

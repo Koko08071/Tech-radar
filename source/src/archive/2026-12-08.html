@@ -1413,6 +1413,13 @@ html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.c
 <style id="radar-issue02-media">html body #home #radar #products .product:has(>.visual.image-failed){grid-template-columns:minmax(0,1fr)!important}html body #home #radar #products .product>.visual.image-failed{display:none!important}html body #home #radar #products .product .visual::before{display:none!important}html body #home #radar #products .product .visual{background:#e9eef4!important}html body #home #try .issue24-try-card.issue-media-pending{grid-template-columns:minmax(0,1fr)!important;min-height:0!important}html body #home #try .issue24-try-card.issue-media-pending .issue24-try-copy{grid-column:1/-1!important}html body #academy .lesson-evidence svg{width:100%;height:auto;display:block;border-radius:8px}html body #home #radar #products .product .body>.source{display:inline-flex!important;width:auto!important;align-self:flex-start!important} </style>
 <link rel="stylesheet" href="/visual-refresh.css?v=20261207-mapping"><style id="radar-ecosystem-polish">html body #home .lf-ecosystem a.lf-pill{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;white-space:nowrap!important}html body #home .lf-ecosystem a.lf-pill .radar-brand-logo{width:22px!important;height:22px!important;flex:0 0 22px!important;object-fit:contain!important;display:block!important;border-radius:4px!important;background:rgba(255,255,255,.92)!important;padding:2px!important}html body #home .lf-ecosystem a.lf-pill .radar-brand-logo[hidden]{display:none!important}</style><style id="radar-editorial-media-v3">
 
+@media (min-width: 1360px) {
+ html body main#home.wrap, html body header.top .wrap.nav {
+  width: min(90%, 1720px) !important;
+  max-width: none !important;
+  margin-inline: auto;
+ }
+}
 html body #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){position:relative!important;isolation:isolate!important;overflow:hidden!important;box-sizing:border-box!important;display:none!important;width:100%!important;min-width:0!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;padding:0!important;border-radius:14px!important;border:0!important;background:#172433!important;align-self:start!important;margin:0!important}
 html body.light #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){background:#dce7f1!important}
 html body #home :is(#radar,#try) .editorial-visual[data-radar-media="ready"]{display:block!important}
@@ -1441,9 +1448,9 @@ html body #home #radar #products .product>.visual.editorial-visual[data-radar-me
 html body #home #radar #products .product>.visual.editorial-visual::before,html body #home #radar #products .product>.visual.editorial-visual::after,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual::before,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual::after{display:none!important;content:none!important}
 html body #home #radar #products .product:not(.cover-story){grid-template-columns:minmax(0,1fr)!important}
 html body #home #radar #products .product.image-fallback-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;gap:0!important}
-html body #home #radar #products .product[hidden]{display:none!important}
-@media(min-width:901px){html body #home #radar #products{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}html body #home #try .issue24-try-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}}
-@media(max-width:900px){html body #home #radar #products,html body #home #try .issue24-try-grid{grid-template-columns:minmax(0,1fr)!important}}
+html body #home #radar #products.products > article.product[hidden]{display:none!important}
+@media(min-width:901px){html body #home #try .issue24-try-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}}
+@media(max-width:900px){html body #home #try .issue24-try-grid{grid-template-columns:minmax(0,1fr)!important}}
 
 /* Keep odd-card grids balanced, without changing content or image treatment. */
 @media(min-width:1100px){
@@ -1454,10 +1461,6 @@ html body #home #radar #products .product[hidden]{display:none!important}
 @media(min-width:901px) and (max-width:1099px){
  html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card:last-child{grid-column:1/-1!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:center!important}
  html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card:last-child.image-fallback-card{grid-template-columns:minmax(0,1fr)!important}
-}
-@media(min-width:901px){
- html body #home #radar #products:has(>.product.cover-story:not([hidden]))>.product:not(.cover-story):nth-child(even of .product:not([hidden])):nth-last-child(1 of .product:not([hidden])){grid-column:1/-1!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:center!important;gap:18px!important;padding:16px!important}
- html body #home #radar #products:has(>.product.cover-story:not([hidden]))>.product.image-fallback-card:nth-child(even of .product:not([hidden])):nth-last-child(1 of .product:not([hidden])){grid-template-columns:minmax(0,1fr)!important}
 }
 html body #home #try .issue24-try-copy h3,html body #home #radar .product .body h3{overflow-wrap:anywhere}
 
@@ -1498,8 +1501,8 @@ html body #home #try .issue24-try-img.editorial-visual .editorial-visual-main{
 }
 
 /* The news feed uses one featured story, two-column supporting cards, and a balanced final card. */
-html body #home #radar #products{
- display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+html body #home #radar #products.products{
+ display:grid!important;grid-template-columns:minmax(0,1fr)!important;
  gap:20px!important;align-items:stretch!important
 }
 html body #home #radar #products>.product{
@@ -1544,26 +1547,19 @@ html body #home #radar #products>.product.cover-story>.visual img.editorial-visu
  padding:22px 20px 38px!important;object-fit:contain!important
 }
 @media(min-width:901px){
- html body #home #radar #products:has(>.product.cover-story:not([hidden]))>
- .product:not(.cover-story):nth-last-child(1 of .product:not([hidden])),
- html body #home #radar #products:not(:has(>.product.cover-story:not([hidden])))>
- .product:not([hidden]):nth-last-child(1 of .product:not([hidden])){
-  grid-column:1/-1!important;display:grid!important;
+ html body #home #radar #products.products{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ html body #home #radar #products > :nth-child(odd of .product:not(.cover-story, [hidden])):nth-last-child(1 of .product:not(.cover-story, [hidden])){grid-column:1/-1!important}
+ html body #home #radar #products > :nth-child(odd of .product:not(.cover-story, [hidden])):nth-last-child(1 of .product:not(.cover-story, [hidden])):not(.image-fallback-card){
+  display:grid!important;
   grid-template-columns:minmax(280px,40%) minmax(0,1fr)!important;
   grid-template-rows:minmax(0,1fr)!important;align-items:stretch!important
  }
- html body #home #radar #products>
- .product:not(.cover-story):nth-last-child(1 of .product:not([hidden]))>.visual,
- html body #home #radar #products:not(:has(>.product.cover-story:not([hidden])))>
- .product:not([hidden]):nth-last-child(1 of .product:not([hidden]))>.visual{
+ html body #home #radar #products > :nth-child(odd of .product:not(.cover-story, [hidden])):nth-last-child(1 of .product:not(.cover-story, [hidden])):not(.image-fallback-card)>.visual{
   grid-column:1!important;grid-row:1!important;width:100%!important;height:100%!important;
   min-height:300px!important;aspect-ratio:auto!important;border:0!important;
   border-right:1px solid rgba(221,238,255,.14)!important;border-bottom:0!important
  }
- html body #home #radar #products>
- .product:not(.cover-story):nth-last-child(1 of .product:not([hidden]))>.body,
- html body #home #radar #products:not(:has(>.product.cover-story:not([hidden])))>
- .product:not([hidden]):nth-last-child(1 of .product:not([hidden]))>.body{
+ html body #home #radar #products > :nth-child(odd of .product:not(.cover-story, [hidden])):nth-last-child(1 of .product:not(.cover-story, [hidden])):not(.image-fallback-card)>.body{
   grid-column:2!important;grid-row:1!important;align-self:center!important
  }
 }
@@ -1571,7 +1567,7 @@ html body #home #radar #products>.product.cover-story>.visual img.editorial-visu
 
 /* No verified source image means no invented visual: remove the media slot and let copy use the full card. */
 html body #home #radar #products>.product.image-fallback-card{
- display:flex!important;flex-direction:column!important;grid-column:1/-1!important;
+ display:flex!important;flex-direction:column!important;
  grid-template-columns:minmax(0,1fr)!important;grid-template-areas:none!important;
  min-height:0!important;height:auto!important
 }
@@ -1677,7 +1673,7 @@ html body #home #radar #products>.product>.visual:has(>img[hidden]){
  display:none!important
 }
 html body #home #radar #products>.product.image-fallback-card{
- grid-column:1/-1!important;display:flex!important;flex-direction:column!important;
+ display:flex!important;flex-direction:column!important;
  grid-template-columns:minmax(0,1fr)!important;grid-template-areas:none!important
 }
 html body #home #radar #products>.product.image-fallback-card>.body{
@@ -1693,7 +1689,7 @@ html body #home #radar #products .visual-fallback{display:none!important}
 }
 /* Text-only editorial stories stay in the two-column feed; no empty image slot or oversized blank row. */
 html body #home #radar #products>.product.image-fallback-card:not(.cover-story){
- grid-column:auto!important;display:flex!important;flex-direction:column!important;
+ display:flex!important;flex-direction:column!important;
  min-height:0!important;height:auto!important;align-self:stretch!important
 }
 html body #home #radar #products>.product.image-fallback-card:not(.cover-story)>.body{
