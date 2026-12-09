@@ -1,0 +1,67 @@
+/* The verified photo supplies the color field behind each Innovation Brief. */
+html body #home #radar #products {
+  --brief-mat-start: #9baab4;
+  --brief-mat-end: #243444;
+  --brief-photo-opacity: .66;
+}
+
+html body.light #home #radar #products {
+  --brief-mat-start: #eef1f3;
+  --brief-mat-end: #acbcc9;
+  --brief-photo-opacity: .52;
+}
+
+html body #home #radar #products > article.product > .visual.editorial-visual[data-radar-media="ready"] {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  background: linear-gradient(135deg, var(--brief-mat-start), var(--brief-mat-end)) !important;
+}
+
+html body #home #radar #products > .product > .visual > .editorial-visual-bg {
+  background: var(--editorial-image, none) center / cover no-repeat !important;
+  inset: -32px !important;
+  filter: blur(32px) saturate(1.08) !important;
+  opacity: var(--brief-photo-opacity) !important;
+}
+
+html body #home #radar #products > article.product > .visual.editorial-visual[data-radar-media="ready"] > img.editorial-visual-main {
+  position: absolute !important;
+  grid-area: 1 / 1 / 2 / 2;
+  background: transparent !important;
+  object-fit: contain !important;
+  padding: 12px 12px 4px !important;
+  filter: none !important;
+}
+
+html body #home #radar #products > .product > .visual.editorial-visual > .credit {
+  position: static !important;
+  grid-row: 2;
+  justify-self: start;
+  margin: 0 12px 8px !important;
+  max-width: calc(100% - 24px) !important;
+  padding: 4px 8px !important;
+  background: rgb(14 24 36 / 86%) !important;
+  color: #fff !important;
+  font-size: 11px !important;
+  line-height: 1.4 !important;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+  html body #home #radar #products.products {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  html body #home #radar #products > .product.cover-story:has(> .visual) {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  html body #home #radar #products > .product.cover-story > .visual.editorial-visual {
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 4 / 3 !important;
+    border-left: 0 !important;
+  }
+}

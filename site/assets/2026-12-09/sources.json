@@ -1,0 +1,145 @@
+{
+  "edition": "2026-12-09",
+  "published_at": "2026-12-09",
+  "image_policy": "使用官方图表、产品照片或实际界面，并在每张图旁标注图源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "glasses",
+      "local": "/assets/2026-12-09/glasses.webp",
+      "page": "https://www.ithome.com/1/038/995.htm",
+      "image_credit": "图源：小米智能生态 · 透明棕镜框佩戴照，IT之家刊载",
+      "image_alt": "小米 AI 眼镜 Pro 透明棕镜框的佩戴侧前视图，可见镜腿和镜片轮廓",
+      "original": "https://img.ithome.com/newsuploadfiles/2026/12/b8b59119-cd4d-498c-ac7b-75373fcb20c8.jpg?x-bce-process=image/format,f_auto",
+      "image_page": "https://www.ithome.com/1/038/995.htm"
+    },
+    {
+      "key": "tether",
+      "local": "/assets/2026-12-09/tether.webp",
+      "page": "https://www.ithome.com/1/038/946.htm",
+      "image_credit": "图源：IT之家 · HarmonyOS 真机设置截图",
+      "image_alt": "更多共享设置页面中出现“通过蓝牙共享网络”开关",
+      "original": "https://img.ithome.com/newsuploadfiles/2026/12/b165931f-71e8-4514-a10e-9b93835a5516.jpg?x-bce-process=image/format,f_auto",
+      "image_page": "https://www.ithome.com/1/038/946.htm"
+    },
+    {
+      "key": "repair",
+      "local": "/assets/2026-12-09/repair.webp",
+      "page": "https://support.apple.com/en-us/149047",
+      "image_credit": "图源：Apple 支持 · USB-C 妙控键盘产品图",
+      "image_alt": "白色 USB-C 妙控键盘的按键布局",
+      "original": "https://cdsassets.apple.com/content/services/pub/image?productid=PP729&size=800x800",
+      "image_page": "https://support.apple.com/en-us/docs/accessories/pp729"
+    },
+    {
+      "key": "hearing",
+      "local": "/assets/2026-12-09/hearing.webp",
+      "page": "https://apps.apple.com/cn/app/id6747363502",
+      "image_credit": "图源：Apple Newsroom · Hearing Buddy 实际界面",
+      "image_alt": "Hearing Buddy 显示三人谈话的实时字幕，多条发言按顺序排列",
+      "original": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/article/Apple-App-Store-Awards-2026-Hearing-Buddy_big.jpg.large.jpg",
+      "image_page": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/"
+    },
+    {
+      "key": "camera",
+      "local": "/assets/2026-12-09/camera.webp",
+      "page": "https://apps.apple.com/cn/app/id6737783441",
+      "image_credit": "图源：Apple Newsroom · 应用取景与相册界面",
+      "image_alt": "三台手机依次显示相机外观编辑、拍摄取景和照片列表",
+      "original": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/article/Apple-App-Store-Awards-2026-Not-Boring-Camera_big.jpg.large.jpg",
+      "image_page": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/"
+    }
+  ],
+  "tools": [
+    {
+      "key": "pendulum",
+      "local": "/assets/2026-12-09/pendulum.webp",
+      "page": "https://gsync-pendulum-port.pages.dev/",
+      "image_credit": "图源：IT之家 · 网页演示界面",
+      "image_alt": "网页钟摆演示底部的同步模式和目标帧率控件",
+      "original": "https://img.ithome.com/newsuploadfiles/2026/12/59f68910-d3d9-4ccb-baae-b59d7789d4f9.jpg",
+      "image_page": "https://www.ithome.com/1/038/987.htm"
+    },
+    {
+      "key": "umbriel",
+      "local": "/assets/2026-12-09/umbriel.webp",
+      "page": "https://github.com/noctalia-dev/umbriel/releases/tag/v1.0.0",
+      "image_credit": "图源：IT之家 · Umbriel 桌面界面",
+      "image_alt": "同一桌面上排列着多个终端窗口和应用坞",
+      "original": "https://img.ithome.com/newsuploadfiles/2026/12/7bba1d5c-97be-4577-bf39-c229ed6817ed.png",
+      "image_page": "https://www.ithome.com/1/038/973.htm"
+    },
+    {
+      "key": "mockup",
+      "local": "/assets/2026-12-09/mockup.webp",
+      "page": "https://getmockup.app/",
+      "image_credit": "图源：Apple Newsroom · Mockup 编辑画布",
+      "image_alt": "Mockup 在 iPad 上同时展示四张手机音乐界面草图",
+      "original": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/article/Apple-App-Store-Awards-2026-Mockup_big.jpg.large.jpg",
+      "image_page": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "lens",
+      "local": "/assets/2026-12-09/lens.webp",
+      "page": "https://www.ithome.com/1/038/995.htm",
+      "image_credit": "图源：小米智能生态 · 摄像头预热图，IT之家刊载",
+      "image_alt": "镜框上的低功耗环境感知摄像头特写",
+      "original": "https://img.ithome.com/newsuploadfiles/2026/12/19bf9380-4a0e-40e3-8681-be6782940b04.jpg",
+      "image_page": "https://www.ithome.com/1/038/995.htm"
+    },
+    {
+      "key": "tether",
+      "local": "/assets/2026-12-09/tether.webp",
+      "page": "https://www.ithome.com/1/038/946.htm",
+      "image_credit": "图源：IT之家 · 蓝牙共享设置实测",
+      "image_alt": "蓝牙共享开关及其所在设置页面",
+      "original": "https://img.ithome.com/newsuploadfiles/2026/12/b165931f-71e8-4514-a10e-9b93835a5516.jpg?x-bce-process=image/format,f_auto",
+      "image_page": "https://www.ithome.com/1/038/946.htm"
+    },
+    {
+      "key": "hearing",
+      "local": "/assets/2026-12-09/hearing.webp",
+      "page": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "image_credit": "图源：Apple Newsroom · 实时字幕界面",
+      "image_alt": "按发言顺序显示的实时字幕",
+      "original": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/article/Apple-App-Store-Awards-2026-Hearing-Buddy_big.jpg.large.jpg",
+      "image_page": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/"
+    }
+  ],
+  "framework": {
+    "title": "可逆操作",
+    "sources": [
+      "https://developer.apple.com/design/human-interface-guidelines/undo-and-redo",
+      "https://support.apple.com/zh-cn/104967",
+      "https://support.apple.com/zh-cn/124460",
+      "https://www.cs.umd.edu/users/ben/goldenrules.html"
+    ],
+    "images": [
+      {
+        "key": "delete",
+        "local": "/assets/2026-12-09/delete.webp",
+        "page": "https://support.apple.com/zh-cn/104967",
+        "image_credit": "图源：Apple 支持 · 删除确认界面",
+        "image_alt": "iPhone 照片删除确认",
+        "original": "https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/zh-cn/ios-26-iphone-16-pro-photos-delete-photos.png",
+        "image_page": "https://support.apple.com/zh-cn/104967"
+      },
+      {
+        "key": "select",
+        "local": "/assets/2026-12-09/select.webp",
+        "page": "https://support.apple.com/zh-cn/124460",
+        "image_credit": "图源：Apple 支持 · 最近删除相簿",
+        "image_alt": "最近删除相簿与恢复操作",
+        "original": "https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/zh-cn/ios-26-iphone-16-pro-photos-recover-permanently-deleted-photos.png",
+        "image_page": "https://support.apple.com/zh-cn/124460"
+      }
+    ]
+  }
+}

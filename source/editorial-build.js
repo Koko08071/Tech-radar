@@ -6,6 +6,7 @@ const external={"src/assets/2026-12-02/lens-display-v2.webp":"https://raw.github
 
 const snapshot=path.resolve("../site");fs.mkdirSync("src/archive",{recursive:true});
 if(fs.existsSync(snapshot))fs.cpSync(snapshot,"src",{recursive:true});
+else fs.copyFileSync("editorial.css","src/editorial.css");
 function valid(file){if(!fs.existsSync(file)||!fs.statSync(file).size)return false;if(/\.(webp|jpe?g|png|gif|ico|svg)$/i.test(file)){const b=fs.readFileSync(file).subarray(0,80);return b[0]===255&&b[1]===216||b[0]===137&&b[1]===80||b.toString("ascii",0,4)==="RIFF"&&b.toString("ascii",8,12)==="WEBP"||b.toString("ascii",0,3)==="GIF"||b[0]===0&&b[1]===0&&b[2]===1||/^\s*(?:<\?xml|<svg)/i.test(b.toString())}return true}
 async function restore(file){if(valid(file))return;fs.mkdirSync(path.dirname(file),{recursive:true});const tmp=file+".partial";for(const url of [raw+file.slice(4),base+file.slice(4),external[file]].filter(Boolean)){try{await run("curl",["-fsSL","--retry","1","--max-time","30","-A","Mozilla/5.0",url,"-o",tmp]);fs.renameSync(tmp,file);if(valid(file))return;fs.rmSync(file,{force:true})}catch{fs.rmSync(tmp,{force:true})}}if(/\.(html|css|js|mp4)$/i.test(file))throw Error("Required resource unavailable: "+file);console.warn("Optional resource unavailable: "+file)}
 
@@ -55,8 +56,10 @@ async function fetchDailyBackground(data){
  const edition=data.edition,bg=data.background||{};
  const id=(bg.source||"").match(/(\d+)\/?$/)?.[1];
  if(!id)throw Error("Pexels video id missing from background source");
- const video="src/assets/"+edition+"-background-robotics.mp4";
- const poster="src/assets/"+edition+"-background-robotics.jpg";
+ const backgroundStem = /^\/assets\/(\d{4}-\d{2}-\d{2}-background-robotics)\.mp4$/.exec(bg.video || "")?.[1];
+ const stem = backgroundStem && bg.poster === "/assets/"+backgroundStem+".jpg" ? backgroundStem : edition+"-background-robotics";
+ const video="src/assets/"+stem+".mp4";
+ const poster="src/assets/"+stem+".jpg";
  const videoTmp=video+".partial",posterTmp=poster+".partial";
  let videoOk=fs.existsSync(video) && fs.statSync(video).size>300000 && fs.readFileSync(video).toString("ascii",4,8)==="ftyp";
  let posterOk=valid(poster) && fs.statSync(poster).size>12000;

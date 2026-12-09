@@ -359,6 +359,10 @@ const runtime = '<script id="radar-editorial-media-runtime-v3">('+ function(){
 }.toString()+')();</script>';
 function applyMedia(h){
  h=h.replace(/<style id="radar-editorial-media-v[23]">[\s\S]*?<\/style>\s*/g,'').replace(/<script id="radar-editorial-media-runtime-v[23]">[\s\S]*?<\/script>/g,'').replace(/<script id="editorial-media-data"[^>]*>[\s\S]*?<\/script>/g,'');
+ // Older archives predate editorial.css, which imports the brief image styles.
+ if(!/<link\b[^>]*\bhref=["'][^"']*\/(?:editorial|innovation-brief-media)\.css(?:[?#][^"']*)?["']/i.test(h)){
+  h=h.replace(/<\/head>/i,'<link rel="stylesheet" href="/innovation-brief-media.css">\n</head>');
+ }
  let data=[];const m=h.match(/const items=(\[[\s\S]*?\]);const esc=/);if(m){try{data=JSON.parse(m[1]);h=h.replace(m[1],JSON.stringify(data))}catch{}}
  return h.replace(/<\/head>/i,css+'\n</head>').replace(/<\/body>/i,'<script id="editorial-media-data" type="application/json">'+JSON.stringify(data).replace(/</g,'\\u003c')+'</script>'+runtime+'</body>');
 }

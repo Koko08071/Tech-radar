@@ -14,16 +14,15 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.08
+## 最新刊期 · 2026.12.09
 
-- Galagone · 屏幕会跟着游戏转向的桌面街机。
-- 微雪圆形电子纸开发板 · 给状态显示留一块常驻屏。
-- Fitbit Edge · 跑步和游泳时，把暂停交给侧键。
-- SAO Eye A3 · 两颗按键让会议徽章有了表情。
-- Google Photos Recap · 年度回顾可以换照片、换音乐。
-- WeAct ESP32S31-A · 把烧录和外设接到不同 USB 口。
+- 小米 AI 眼镜 Pro · 从按键唤醒到持续感知。
+- HarmonyOS 7 · 用蓝牙给另一台设备共享网络。
+- Apple 自助维修 · USB-C 妙控配件可以单独换电池。
+- Hearing Buddy · 回看漏掉的那句话时，对话还可以继续。
+- (Not Boring) Camera · 按下实体键的一刻就拍照。
 
-工具包括 AWS Quick 使用分析、LinuxRunner 和 GitHub Copilot Fusion。产品研习采用 GOV.UK 的真实交互示例讲解渐进披露。
+工具包括 G-SYNC Pendulum 网页演示、Umbriel 1.0 和 Mockup。产品研习通过苹果照片的删除与恢复流程讲解可逆操作。
 
 ## 日报选品与配图
 
@@ -55,6 +54,7 @@ Tech Radar 定位为面向产品经理的创新产品研究日报，而非普通
 - 深色与浅色两套独立主题，太阳/月亮图标切换，支持响应式布局。
 - 导航左侧仅保留返回首页的品牌图标，五个栏目居中，日期和主题采用轻量图标控件，当前栏目随滚动高亮；首页统计数字不补前导零。
 - 统一英文栏目名：Tool Directory、Innovation Briefs、Technology Analysis、Product Frameworks、Edition Archive；正文保留中文。栏目间距采用紧凑排版，归档默认展示最近 6 期，点击 Show all issues 展开全部。
+- Innovation Briefs 图片四周随产品原图取色，柔化为渐变背景。前景保留原图比例，图注单独置于下方。
 - 历史日报按日期归档，日历可跳转历史刊期。
 - 首页不展示额外副标题，突出刊期和主标题。
 
@@ -70,8 +70,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-08）
-│   ├── archive/                # 11 月 17 日–12 月 7 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-09）
+│   ├── archive/                # 11 月 17 日–12 月 8 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

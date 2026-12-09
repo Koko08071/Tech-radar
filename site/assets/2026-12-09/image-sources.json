@@ -1,0 +1,90 @@
+[
+  {
+    "key": "glasses",
+    "section": "product",
+    "path": "/assets/2026-12-09/glasses.webp",
+    "source": "https://img.ithome.com/newsuploadfiles/2026/12/b8b59119-cd4d-498c-ac7b-75373fcb20c8.jpg?x-bce-process=image/format,f_auto",
+    "page": "https://www.ithome.com/1/038/995.htm",
+    "alt": "小米 AI 眼镜 Pro 透明棕镜框的佩戴侧前视图，可见镜腿和镜片轮廓",
+    "credit": "图源：小米智能生态 · 透明棕镜框佩戴照，IT之家刊载",
+    "bytes": 209660,
+    "local": true
+  },
+  {
+    "key": "tether",
+    "section": "product",
+    "path": "/assets/2026-12-09/tether.webp",
+    "source": "https://img.ithome.com/newsuploadfiles/2026/12/b165931f-71e8-4514-a10e-9b93835a5516.jpg?x-bce-process=image/format,f_auto",
+    "page": "https://www.ithome.com/1/038/946.htm",
+    "alt": "更多共享设置页面中出现“通过蓝牙共享网络”开关",
+    "credit": "图源：IT之家 · HarmonyOS 真机设置截图",
+    "bytes": 42968,
+    "local": true
+  },
+  {
+    "key": "repair",
+    "section": "product",
+    "path": "/assets/2026-12-09/repair.webp",
+    "source": "https://cdsassets.apple.com/content/services/pub/image?productid=PP729&size=800x800",
+    "page": "https://support.apple.com/en-us/149047",
+    "alt": "白色 USB-C 妙控键盘的按键布局",
+    "credit": "图源：Apple 支持 · USB-C 妙控键盘产品图",
+    "bytes": 46406,
+    "local": true
+  },
+  {
+    "key": "hearing",
+    "section": "product",
+    "path": "/assets/2026-12-09/hearing.webp",
+    "source": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/article/Apple-App-Store-Awards-2026-Hearing-Buddy_big.jpg.large.jpg",
+    "page": "https://apps.apple.com/cn/app/id6747363502",
+    "alt": "Hearing Buddy 显示三人谈话的实时字幕，多条发言按顺序排列",
+    "credit": "图源：Apple Newsroom · Hearing Buddy 实际界面",
+    "bytes": 30188,
+    "local": true
+  },
+  {
+    "key": "camera",
+    "section": "product",
+    "path": "/assets/2026-12-09/camera.webp",
+    "source": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/article/Apple-App-Store-Awards-2026-Not-Boring-Camera_big.jpg.large.jpg",
+    "page": "https://apps.apple.com/cn/app/id6737783441",
+    "alt": "三台手机依次显示相机外观编辑、拍摄取景和照片列表",
+    "credit": "图源：Apple Newsroom · 应用取景与相册界面",
+    "bytes": 74310,
+    "local": true
+  },
+  {
+    "key": "pendulum",
+    "section": "tool",
+    "path": "/assets/2026-12-09/pendulum.webp",
+    "source": "https://img.ithome.com/newsuploadfiles/2026/12/59f68910-d3d9-4ccb-baae-b59d7789d4f9.jpg",
+    "page": "https://gsync-pendulum-port.pages.dev/",
+    "alt": "网页钟摆演示底部的同步模式和目标帧率控件",
+    "credit": "图源：IT之家 · 网页演示界面",
+    "bytes": 58744,
+    "local": true
+  },
+  {
+    "key": "umbriel",
+    "section": "tool",
+    "path": "/assets/2026-12-09/umbriel.webp",
+    "source": "https://img.ithome.com/newsuploadfiles/2026/12/7bba1d5c-97be-4577-bf39-c229ed6817ed.png",
+    "page": "https://github.com/noctalia-dev/umbriel/releases/tag/v1.0.0",
+    "alt": "同一桌面上排列着多个终端窗口和应用坞",
+    "credit": "图源：IT之家 · Umbriel 桌面界面",
+    "bytes": 61746,
+    "local": true
+  },
+  {
+    "key": "mockup",
+    "section": "tool",
+    "path": "/assets/2026-12-09/mockup.webp",
+    "source": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/article/Apple-App-Store-Awards-2026-Mockup_big.jpg.large.jpg",
+    "page": "https://getmockup.app/",
+    "alt": "Mockup 在 iPad 上同时展示四张手机音乐界面草图",
+    "credit": "图源：Apple Newsroom · Mockup 编辑画布",
+    "bytes": 40692,
+    "local": true
+  }
+]
