@@ -742,20 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_73Ri1tQS19MZeE75y69UPq7akp1y",
-    "deployment_url": "https://tech-radar-daily-e7o6bz8pn-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_GzyrvFQZNV6daRmxiBSkVPUEVtVR",
+    "deployment_url": "https://tech-radar-daily-1cj45z8e5-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
-    "published_edition": "2026-12-08",
-    "git_main_commit": "edc3f4112112341791ab7d0fa4f893983d116f03",
-    "created_at": "2026-12-08T02:29:18.580Z",
+    "published_edition": "2026-12-09",
+    "git_main_commit": "6c0f54bcb1880c4439c9eb99680cdc67e668d0f7",
+    "created_at": "2026-12-09T03:38:46.530Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_3p4d5HsPURzQ5Hj8CtWWhhEudqKE",
-      "updated_files": ["visual-refresh.css"]
+      "base_deployment_id": "dpl_73Ri1tQS19MZeE75y69UPq7akp1y"
     },
     "project_defaults": {
       "root_directory": "source",
@@ -767,19 +766,24 @@
       "desktop_width": 1440,
       "mobile_width": 390,
       "default_archive_visible": 6,
-      "expanded_archive_visible": 19,
-      "archive_links_http_200": 19,
-      "product_images": 6,
+      "expanded_archive_visible": 20,
+      "archive_links_http_200": 20,
+      "product_images": 5,
       "tool_images": 3,
       "analysis_images": 3,
       "framework_images": 2,
-      "framework_gutters_px": {"1920": 33, "1024": 33, "768": 33, "390": 19, "320": 19},
-      "previous_edition_archive": "/archive/2026-12-07.html"
+      "verified_distinct_edition_image_files": 11,
+      "previous_edition_archive": "/archive/2026-12-08.html",
+      "innovation_briefs_gradient_checked": [
+        "dark",
+        "light"
+      ],
+      "category_filters_checked": true
     },
-    "sources_manifest": "/assets/2026-12-08/sources.json",
-    "compiled_image_manifest": "/assets/2026-12-08/image-sources.json",
+    "sources_manifest": "/assets/2026-12-09/sources.json",
+    "compiled_image_manifest": "/assets/2026-12-09/image-sources.json",
     "media": {
-      "verified_product_and_tool_images": 9,
+      "verified_product_and_tool_images": 8,
       "background_video": "/assets/2026-12-08-background-robotics.mp4",
       "background_video_bytes": 25671945
     }
