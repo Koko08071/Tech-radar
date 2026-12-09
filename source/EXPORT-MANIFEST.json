@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_5GbYpA3aNMz3xvptpmpJkhpEFgUC",
-    "deployment_url": "https://tech-radar-daily-qs3dnk1zo-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_9iRFpLf2cBK7YL6bPELfD8oKJiT7",
+    "deployment_url": "https://tech-radar-daily-i9beiuztr-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-09",
-    "git_main_commit": "4a5e766e2e9e894b2f0928853bfe27b4920220d9",
-    "created_at": "2026-12-09T05:24:34.260Z",
+    "git_main_commit": "9be4a3dc870996a7ff795e77f83d0dd3b38a0478",
+    "created_at": "2026-12-09T05:43:48.329Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_CGcfeda4vTgwMhSinakKJY6PjGE2"
+      "base_deployment_id": "dpl_5GbYpA3aNMz3xvptpmpJkhpEFgUC"
     },
     "project_defaults": {
       "root_directory": "source",
@@ -785,26 +785,24 @@
       "photo_tail_uses_original": true,
       "framework_desktop_image_sizes": [
         [
-          131,
-          272
+          193,
+          400
         ],
         [
-          240,
-          237
+          404,
+          400
         ]
       ],
       "framework_mobile_image_sizes": [
         [
-          97,
-          200
+          142,
+          294
         ],
         [
-          121,
-          120
+          299,
+          296
         ]
       ],
-      "framework_desktop_card_gutter_px": 33,
-      "framework_mobile_card_gutter_px": 19,
       "tool_columns_desktop": 3,
       "tool_columns_mobile": 1,
       "brief_fact_text_px": 14,
@@ -831,7 +829,20 @@
             43
           ]
         ]
-      }
+      },
+      "supporting_brief_desktop_image_px": [
+        529,
+        352
+      ],
+      "supporting_brief_desktop_frame_px": [
+        548,
+        391
+      ],
+      "supporting_brief_desktop_card_px": [
+        894,
+        663
+      ],
+      "action_figure_source_links_checked": true
     },
     "sources_manifest": "/assets/2026-12-09/sources.json",
     "compiled_image_manifest": "/assets/2026-12-09/image-sources.json",
