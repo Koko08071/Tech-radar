@@ -1,0 +1,90 @@
+[
+  {
+    "key": "kodak-roll",
+    "section": "product",
+    "path": "/assets/2026-12-10/kodak-roll.webp",
+    "source": "https://www.kodak.com/content/images/_1920x1280_crop_center-center_line/3443095/microfilm-roll.jpg",
+    "page": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+    "alt": "戴着白手套的工作人员展开一卷缩微胶片，片上排列着文档影像",
+    "credit": "图源：Kodak · 档案缩微胶片产品页",
+    "bytes": 47290,
+    "local": true
+  },
+  {
+    "key": "gemnote",
+    "section": "product",
+    "path": "/assets/2026-12-10/gemnote.webp",
+    "source": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Hero_Agentic_RAG_Four_Stage_Trace_2784x156.width-1300.png",
+    "page": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+    "alt": "Google 绘制的 Gemini Notebook 检索流程，多项来源汇入右侧的带引用回答",
+    "credit": "图源：Google · Notebook 检索与引用流程示意图",
+    "bytes": 28644,
+    "local": true
+  },
+  {
+    "key": "wa-scam",
+    "section": "product",
+    "path": "/assets/2026-12-10/wa-scam.webp",
+    "source": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg",
+    "page": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+    "alt": "一条索要背景调查费的消息下方，WhatsApp 显示风险提示、屏蔽和继续聊天两个选项",
+    "credit": "图源：Meta · WhatsApp 欺诈提醒界面示例",
+    "bytes": 62346,
+    "local": true
+  },
+  {
+    "key": "pi-suspend",
+    "section": "product",
+    "path": "/assets/2026-12-10/pi-suspend.webp",
+    "source": "https://www.raspberrypi.com/app/uploads/2026/11/Screenshot-2026-12-04-at-13.14.17-Large-1024x693.jpeg",
+    "page": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/",
+    "alt": "电源线与白色键盘之间接着带屏的 USB 电源表，屏幕显示供电读数",
+    "credit": "图源：Raspberry Pi · 挂起测试的 USB 电源表实拍",
+    "bytes": 37668,
+    "local": true
+  },
+  {
+    "key": "ada-depth",
+    "section": "product",
+    "path": "/assets/2026-12-10/ada-depth.webp",
+    "source": "https://cdn-shop.adafruit.com/640x480/6574-00.jpg",
+    "page": "https://learn.adafruit.com/adafruit-vl53l7cx-time-of-flight-distance-8x8-pixel-camera",
+    "alt": "带两个白色连接器的黑色 VL53L7CX 转接板，中间为光学测距模块",
+    "credit": "图源：Adafruit · VL53L7CX 转接板实拍",
+    "bytes": 78434,
+    "local": true
+  },
+  {
+    "key": "zed-theme",
+    "section": "tool",
+    "path": "/assets/2026-12-10/zed-theme.webp",
+    "source": "https://github.com/user-attachments/assets/a0b44935-1331-42bf-abd8-e881d186f564",
+    "page": "https://github.com/zed-industries/zed/releases/tag/v1.32.0",
+    "alt": "Zed 的主题列表在代码上方展开，指针正按住底部的 Compare 按钮",
+    "credit": "图源：Zed 项目贡献者 dinocosta · 主题选择器演示截帧，局部裁切",
+    "bytes": 48760,
+    "local": true
+  },
+  {
+    "key": "freecad-mass",
+    "section": "tool",
+    "path": "/assets/2026-12-10/freecad-mass.webp",
+    "source": "https://wiki.freecad.org/images/c/c5/MassProperties_relnotes_26.3.png",
+    "page": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+    "alt": "FreeCAD 显示带圆孔的三维零件，右侧面板列出质量、体积、表面积和重心",
+    "credit": "图源：FreeCAD 官方文档 · 26.3 质量属性示例",
+    "bytes": 62998,
+    "local": true
+  },
+  {
+    "key": "obs-vst3",
+    "section": "tool",
+    "path": "/assets/2026-12-10/obs-vst3.webp",
+    "source": "https://github.com/user-attachments/assets/15e14fe5-9040-4318-ace1-2b53c993de39",
+    "page": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0-beta1",
+    "alt": "OBS 的 VST3 滤镜设置窗口，前景打开 ValhallaSupermassive 插件的旋钮面板",
+    "credit": "图源：OBS 项目贡献者 pkviet · VST3 滤镜开发演示",
+    "bytes": 101602,
+    "local": true
+  }
+]

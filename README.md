@@ -14,15 +14,15 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.09
+## 最新刊期 · 2026.12.10
 
-- 小米 AI 眼镜 Pro · 从按键唤醒到持续感知。
-- HarmonyOS 7 · 用蓝牙给另一台设备共享网络。
-- Apple 自助维修 · USB-C 妙控配件可以单独换电池。
-- Hearing Buddy · 回看漏掉的那句话时，对话还可以继续。
-- (Not Boring) Camera · 按下实体键的一刻就拍照。
+- 柯达缩微胶片 · 给数字档案留一份离线底本。
+- Gemini Notebook · 只在选定的资料里找答案。
+- WhatsApp Scam Alert · 在陌生人催你付款时暂停对话。
+- Raspberry Pi 5 · 下次唤醒时接着原来的任务运行。
+- Adafruit VL53L7CX · 让交互装置看见物体从哪边靠近。
 
-工具包括 G-SYNC Pendulum 网页演示、Umbriel 1.0 和 Mockup。产品研习通过苹果照片的删除与恢复流程讲解可逆操作。
+工具包括 Zed 1.32、FreeCAD 26.3、OBS Studio 33.1 测试版。产品研习通过 Blender 的移动箭头和旋转圆弧讲解直接操纵。
 
 ## 日报选品与配图
 
@@ -71,8 +71,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-09）
-│   ├── archive/                # 11 月 17 日–12 月 8 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-10）
+│   ├── archive/                # 11 月 17 日–12 月 9 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

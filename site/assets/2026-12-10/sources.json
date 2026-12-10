@@ -1,0 +1,246 @@
+{
+  "edition": "2026-12-10",
+  "published_at": "2026-12-10",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "kodak-roll",
+      "local": "/assets/2026-12-10/kodak-roll.webp",
+      "page": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "image_page": "https://www.kodak.com/en/advanced-materials/product/microfilm/",
+      "original": "https://www.kodak.com/content/images/_1920x1280_crop_center-center_line/3443095/microfilm-roll.jpg",
+      "image_credit": "图源：Kodak · 档案缩微胶片产品页",
+      "image_alt": "戴着白手套的工作人员展开一卷缩微胶片，片上排列着文档影像"
+    },
+    {
+      "key": "gemnote",
+      "local": "/assets/2026-12-10/gemnote.webp",
+      "page": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "image_credit": "图源：Google · Notebook 检索与引用流程示意图",
+      "image_alt": "Google 绘制的 Gemini Notebook 检索流程，多项来源汇入右侧的带引用回答",
+      "original": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Hero_Agentic_RAG_Four_Stage_Trace_2784x156.width-1300.png",
+      "image_page": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+    },
+    {
+      "key": "wa-scam",
+      "local": "/assets/2026-12-10/wa-scam.webp",
+      "page": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+      "image_credit": "图源：Meta · WhatsApp 欺诈提醒界面示例",
+      "image_alt": "一条索要背景调查费的消息下方，WhatsApp 显示风险提示、屏蔽和继续聊天两个选项",
+      "original": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg",
+      "image_page": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
+    },
+    {
+      "key": "pi-suspend",
+      "local": "/assets/2026-12-10/pi-suspend.webp",
+      "page": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/",
+      "image_credit": "图源：Raspberry Pi · 挂起测试的 USB 电源表实拍",
+      "image_alt": "电源线与白色键盘之间接着带屏的 USB 电源表，屏幕显示供电读数",
+      "original": "https://www.raspberrypi.com/app/uploads/2026/11/Screenshot-2026-12-04-at-13.14.17-Large-1024x693.jpeg",
+      "image_page": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/"
+    },
+    {
+      "key": "ada-depth",
+      "local": "/assets/2026-12-10/ada-depth.webp",
+      "page": "https://learn.adafruit.com/adafruit-vl53l7cx-time-of-flight-distance-8x8-pixel-camera",
+      "image_credit": "图源：Adafruit · VL53L7CX 转接板实拍",
+      "image_alt": "带两个白色连接器的黑色 VL53L7CX 转接板，中间为光学测距模块",
+      "original": "https://cdn-shop.adafruit.com/640x480/6574-00.jpg",
+      "image_page": "https://learn.adafruit.com/adafruit-vl53l7cx-time-of-flight-distance-8x8-pixel-camera"
+    }
+  ],
+  "tools": [
+    {
+      "key": "zed-theme",
+      "local": "/assets/2026-12-10/zed-theme.webp",
+      "page": "https://github.com/zed-industries/zed/releases/tag/v1.32.0",
+      "image_credit": "图源：Zed 项目贡献者 dinocosta · 主题选择器演示截帧，局部裁切",
+      "image_alt": "Zed 的主题列表在代码上方展开，指针正按住底部的 Compare 按钮",
+      "original": "https://github.com/user-attachments/assets/a0b44935-1331-42bf-abd8-e881d186f564",
+      "image_page": "https://github.com/zed-industries/zed/pull/66930",
+      "capture": "公开功能演示约第 9.2 秒，裁取主题选择器及周围代码"
+    },
+    {
+      "key": "freecad-mass",
+      "local": "/assets/2026-12-10/freecad-mass.webp",
+      "page": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "image_credit": "图源：FreeCAD 官方文档 · 26.3 质量属性示例",
+      "image_alt": "FreeCAD 显示带圆孔的三维零件，右侧面板列出质量、体积、表面积和重心",
+      "original": "https://wiki.freecad.org/images/c/c5/MassProperties_relnotes_26.3.png",
+      "image_page": "https://wiki.freecad.org/Release_notes_26.3"
+    },
+    {
+      "key": "obs-vst3",
+      "local": "/assets/2026-12-10/obs-vst3.webp",
+      "page": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0-beta1",
+      "image_credit": "图源：OBS 项目贡献者 pkviet · VST3 滤镜开发演示",
+      "image_alt": "OBS 的 VST3 滤镜设置窗口，前景打开 ValhallaSupermassive 插件的旋钮面板",
+      "original": "https://github.com/user-attachments/assets/15e14fe5-9040-4318-ace1-2b53c993de39",
+      "image_page": "https://github.com/obsproject/obs-studio/pull/12752"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "kodak-strip",
+      "local": "/assets/2026-12-10/kodak-strip.webp",
+      "page": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "image_page": "https://www.kodak.com/en/advanced-materials/product/microfilm/",
+      "original": "https://www.kodak.com/content/images/_1120x1114_crop_center-center_61_line/microfilm-strip.png",
+      "image_credit": "图源：Kodak · 缩微胶片条带",
+      "image_alt": "一条弯曲的胶片上依次排着缩小的文档页面"
+    },
+    {
+      "key": "gemnote",
+      "local": "/assets/2026-12-10/gemnote.webp",
+      "page": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "image_credit": "图源：Google · Notebook 检索与引用流程示意图",
+      "image_alt": "Google 绘制的 Gemini Notebook 检索流程，多项来源汇入右侧的带引用回答",
+      "original": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Hero_Agentic_RAG_Four_Stage_Trace_2784x156.width-1300.png",
+      "image_page": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+    },
+    {
+      "key": "pi-suspend",
+      "local": "/assets/2026-12-10/pi-suspend.webp",
+      "page": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/",
+      "image_credit": "图源：Raspberry Pi · 挂起测试的 USB 电源表实拍",
+      "image_alt": "电源线与白色键盘之间接着带屏的 USB 电源表，屏幕显示供电读数",
+      "original": "https://www.raspberrypi.com/app/uploads/2026/11/Screenshot-2026-12-04-at-13.14.17-Large-1024x693.jpeg",
+      "image_page": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/"
+    }
+  ],
+  "framework": {
+    "title": "直接操纵",
+    "sources": [
+      "https://www.cs.umd.edu/~ben/papers/Shneiderman1983Direct.pdf",
+      "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/display/gizmo.html",
+      "https://docs.blender.org/manual/en/4.5/copyright.html"
+    ],
+    "images": [
+      {
+        "key": "blender-translate",
+        "local": "/assets/2026-12-10/blender-translate.png",
+        "page": "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/display/gizmo.html",
+        "image_page": "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/display/gizmo.html",
+        "original": "https://docs.blender.org/manual/en/4.5/_images/editors_3dview_display_gizmo_options-translate.png",
+        "image_credit": "Blender Documentation Team，《Blender 4.5 手册》，CC BY-SA 4.0，原图未经修改。",
+        "image_alt": "Blender 立方体上的移动操控器，红、绿、蓝三个箭头分别沿三个坐标轴伸出",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 240,
+        "height": 240
+      },
+      {
+        "key": "blender-rotate",
+        "local": "/assets/2026-12-10/blender-rotate.png",
+        "page": "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/display/gizmo.html",
+        "image_page": "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/display/gizmo.html",
+        "original": "https://docs.blender.org/manual/en/4.5/_images/editors_3dview_display_gizmo_options-rotate.png",
+        "image_credit": "Blender Documentation Team，《Blender 4.5 手册》，CC BY-SA 4.0，原图未经修改。",
+        "image_alt": "同一个立方体上的旋转操控器，三个彩色圆弧环绕物体中心",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 240,
+        "height": 240
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "pi-suspend",
+      "source": "https://www.raspberrypi.com/favicon.ico",
+      "local": "/assets/2026-12-10/logo-pi-suspend.png"
+    },
+    {
+      "key": "wa-scam",
+      "source": "https://about.fb.com/wp-content/uploads/2021/10/meta-favicon.png?fit=16%2C16",
+      "local": "/assets/2026-12-10/logo-wa-scam.png"
+    },
+    {
+      "key": "gemnote",
+      "source": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
+      "local": "/assets/2026-12-10/logo-gemnote.png"
+    },
+    {
+      "key": "obs-vst3",
+      "source": "https://obsproject.com/favicon-96x96.png",
+      "local": "/assets/2026-12-10/logo-obs-vst3.png"
+    },
+    {
+      "key": "freecad-mass",
+      "source": "https://www.freecad.org/favicon.ico",
+      "local": "/assets/2026-12-10/logo-freecad-mass.ico"
+    },
+    {
+      "key": "ada-depth",
+      "source": "https://www.adafruit.com/favicon.ico",
+      "local": "/assets/2026-12-10/logo-ada-depth.ico"
+    },
+    {
+      "key": "kodak-roll",
+      "source": "https://assets.kodak.com/favicon.ico",
+      "local": "/assets/2026-12-10/logo-kodak-roll.ico"
+    },
+    {
+      "key": "zed-theme",
+      "source": "https://zed.dev/favicon_black_64.png",
+      "local": "/assets/2026-12-10/logo-zed-theme.png"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "kodak-roll",
+      "primary_source": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "source_date": "2026-12-08",
+      "release_status": "制造计划已公布，预计 2027 年起供货。"
+    },
+    {
+      "key": "gemnote",
+      "primary_source": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "source_published_utc": "2026-12-09T23:00:00Z",
+      "release_status": "正在向订阅用户推送聊天升级，网页搜索开关面向所有用户。",
+      "unchanged_source_asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Hero_Agentic_RAG_Four_Stage_Trace_2784x156.width-1300.png"
+    },
+    {
+      "key": "wa-scam",
+      "primary_source": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+      "source_published_utc": "2026-12-08T05:00:30Z",
+      "release_status": "可选功能，分地区推出。",
+      "unchanged_source_asset": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg"
+    },
+    {
+      "key": "pi-suspend",
+      "primary_source": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/",
+      "source_published_utc": "2026-12-07T04:17:00Z",
+      "release_status": "指定板型和系统的公开预览。",
+      "unchanged_source_asset": "https://www.raspberrypi.com/app/uploads/2026/11/Screenshot-2026-12-04-at-13.14.17-Large-1024x693.jpeg"
+    },
+    {
+      "key": "ada-depth",
+      "primary_source": "https://learn.adafruit.com/adafruit-vl53l7cx-time-of-flight-distance-8x8-pixel-camera",
+      "source_published_utc": "2026-12-08T20:42:03Z",
+      "release_status": "在售模块。本周的可核实更新为厂商发布新使用指南。",
+      "unchanged_source_asset": "https://cdn-shop.adafruit.com/640x480/6574-00.jpg"
+    },
+    {
+      "key": "zed-theme",
+      "utc": "2026-12-09T16:06:59Z",
+      "page": "https://github.com/zed-industries/zed/releases/tag/v1.32.0"
+    },
+    {
+      "key": "freecad-mass",
+      "utc": "2026-12-03T15:07:52Z",
+      "page": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+    },
+    {
+      "key": "obs-vst3",
+      "utc": "2026-12-04T19:04:23Z",
+      "page": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0-beta1"
+    }
+  ]
+}
