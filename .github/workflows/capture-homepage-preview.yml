@@ -30,6 +30,9 @@ jobs:
         with:
           node-version: 22
 
+      - name: Verify production edition, illustrations and prior archive
+        run: node scripts/verify-published-edition.cjs
+
       - name: Install media tools
         run: |
           sudo apt-get update
