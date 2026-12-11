@@ -1,0 +1,101 @@
+[
+  {
+    "key": "cranksy",
+    "section": "product",
+    "path": "/assets/2026-12-11/cranksy.webp",
+    "source": "https://cranksy.ricobeck.de/media/cranksy-crank-demo.jpg",
+    "page": "https://cranksy.ricobeck.de/",
+    "alt": "一只手正在转动黄色 Playdate 的摇柄，屏幕上显示一条 Bluesky 帖子",
+    "credit": "图源：Rico Becker · Cranksy 官方实机演示封面",
+    "bytes": 36286,
+    "local": true
+  },
+  {
+    "key": "xiao-velxio",
+    "section": "product",
+    "path": "/assets/2026-12-11/xiao-velxio.webp",
+    "source": "https://www.seeedstudio.com/blog/wp-content/uploads/2026/12/07-velxio-distance-alarm-xiao-rp2040.png",
+    "page": "https://velxio.dev/example/xiao-distance-alarm",
+    "alt": "仿真画布上，XIAO 的接线连到距离输入、数码管和多段灯条",
+    "credit": "图源：Seeed Studio · Velxio 测距报警器仿真界面",
+    "bytes": 62402,
+    "local": true
+  },
+  {
+    "key": "search-visual",
+    "section": "product",
+    "path": "/assets/2026-12-11/search-visual.webp",
+    "source": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
+    "page": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "alt": "手机上方列出搭建姜饼屋的步骤，下方保留相机画面与语音控制",
+    "credit": "图源：Google · Search Live 姜饼屋对话示例",
+    "bytes": 52506,
+    "local": true
+  },
+  {
+    "key": "wago-home",
+    "section": "product",
+    "path": "/assets/2026-12-11/wago-home.webp",
+    "source": "https://www.home-assistant.io/images/blog/2026-12-wago/image2.webp",
+    "page": "https://www.home-assistant.io/blog/2026/12/10/wago-joins-works-with-home-assistant/",
+    "alt": "手持白色 WAGO 继电器模块，底部可见橙色接线拨杆",
+    "credit": "图源：Home Assistant · WAGO Home Relay 产品照片",
+    "bytes": 19606,
+    "local": true
+  },
+  {
+    "key": "somnosphere",
+    "section": "product",
+    "path": "/assets/2026-12-11/somnosphere.webp",
+    "source": "https://blog.arduino.cc/wp-content/uploads/2026/12/SomnoSphere-Header-1024x587.jpg",
+    "page": "https://blog.arduino.cc/2026/12/08/somnosphere-identifies-the-problems-preventing-good-sleep/",
+    "alt": "圆柱形灯罩发出暖光，床头柜旁能看到床铺",
+    "credit": "图源：Arduino 项目介绍 · SomnoSphere 床头灯原型",
+    "bytes": 32168,
+    "local": true
+  },
+  {
+    "key": "fitbit-air-swim",
+    "section": "product",
+    "path": "/assets/2026-12-11/fitbit-air-swim.webp",
+    "source": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/fitbitair_hero.width-1300.png",
+    "page": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
+    "alt": "佩戴 Fitbit Air 的运动者在户外拉伸，右侧并列展示四种腕带颜色",
+    "credit": "图源：Google · Fitbit Air 官方佩戴图与腕带款式",
+    "bytes": 88936,
+    "local": true
+  },
+  {
+    "key": "godot-android-sdk",
+    "section": "tool",
+    "path": "/assets/2026-12-11/godot-android-sdk.webp",
+    "source": "https://github.com/user-attachments/assets/46a496f5-4047-463e-9cb0-ba5f53a167a5",
+    "page": "https://godotengine.org/releases/4.8/#feature_android_sdk_manager",
+    "alt": "Godot 的 Android 导出预设前弹出 SDK 管理器，显示正在下载的平台工具与构建工具",
+    "credit": "图源：Godot 项目 · Android SDK 管理器开发演示约第 10 秒，裁切导出窗口",
+    "bytes": 47906,
+    "local": true
+  },
+  {
+    "key": "kdenlive-titles",
+    "section": "tool",
+    "path": "/assets/2026-12-11/kdenlive-titles.webp",
+    "source": "https://cdn.kde.org/promo/Announcements/Apps/26.12/kdenlive_styles.webm",
+    "page": "https://kde.org/announcements/gear/26.12.0/",
+    "alt": "Kdenlive 标题编辑器里的 FLEXIBLE 字样，中间一部分字母改用红色，其余文字保持白色",
+    "credit": "图源：KDE · Kdenlive 标题样式官方演示约第 13 秒，局部裁切",
+    "bytes": 52586,
+    "local": true
+  },
+  {
+    "key": "vscode-multi-diff",
+    "section": "tool",
+    "path": "/assets/2026-12-11/vscode-multi-diff.webp",
+    "source": "https://code.visualstudio.com/assets/updates/1_150/multi-diff-editor-cards.webp",
+    "page": "https://code.visualstudio.com/updates/v1_150",
+    "alt": "VS Code 多文件差异编辑器依次列出三个文件，以红绿底色显示删除和新增的行",
+    "credit": "图源：Microsoft · VS Code 1.150 官方多文件差异界面",
+    "bytes": 58108,
+    "local": true
+  }
+]

@@ -1,0 +1,273 @@
+{
+  "edition": "2026-12-11",
+  "published_at": "2026-12-11",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "cranksy",
+      "local": "/assets/2026-12-11/cranksy.webp",
+      "page": "https://cranksy.ricobeck.de/",
+      "image_page": "https://cranksy.ricobeck.de/",
+      "original": "https://cranksy.ricobeck.de/media/cranksy-crank-demo.jpg",
+      "image_credit": "图源：Rico Becker · Cranksy 官方实机演示封面",
+      "image_alt": "一只手正在转动黄色 Playdate 的摇柄，屏幕上显示一条 Bluesky 帖子"
+    },
+    {
+      "key": "xiao-velxio",
+      "local": "/assets/2026-12-11/xiao-velxio.webp",
+      "page": "https://velxio.dev/example/xiao-distance-alarm",
+      "image_credit": "图源：Seeed Studio · Velxio 测距报警器仿真界面",
+      "image_alt": "仿真画布上，XIAO 的接线连到距离输入、数码管和多段灯条",
+      "original": "https://www.seeedstudio.com/blog/wp-content/uploads/2026/12/07-velxio-distance-alarm-xiao-rp2040.png",
+      "image_page": "https://www.seeedstudio.com/blog/2026/12/10/velxio-xiao-grove-browser-projects/"
+    },
+    {
+      "key": "search-visual",
+      "local": "/assets/2026-12-11/search-visual.webp",
+      "page": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "image_credit": "图源：Google · Search Live 姜饼屋对话示例",
+      "image_alt": "手机上方列出搭建姜饼屋的步骤，下方保留相机画面与语音控制",
+      "original": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
+      "image_page": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+    },
+    {
+      "key": "wago-home",
+      "local": "/assets/2026-12-11/wago-home.webp",
+      "page": "https://www.home-assistant.io/blog/2026/12/10/wago-joins-works-with-home-assistant/",
+      "image_credit": "图源：Home Assistant · WAGO Home Relay 产品照片",
+      "image_alt": "手持白色 WAGO 继电器模块，底部可见橙色接线拨杆",
+      "original": "https://www.home-assistant.io/images/blog/2026-12-wago/image2.webp",
+      "image_page": "https://www.home-assistant.io/blog/2026/12/10/wago-joins-works-with-home-assistant/"
+    },
+    {
+      "key": "somnosphere",
+      "local": "/assets/2026-12-11/somnosphere.webp",
+      "page": "https://blog.arduino.cc/2026/12/08/somnosphere-identifies-the-problems-preventing-good-sleep/",
+      "image_credit": "图源：Arduino 项目介绍 · SomnoSphere 床头灯原型",
+      "image_alt": "圆柱形灯罩发出暖光，床头柜旁能看到床铺",
+      "original": "https://blog.arduino.cc/wp-content/uploads/2026/12/SomnoSphere-Header-1024x587.jpg",
+      "image_page": "https://blog.arduino.cc/2026/12/08/somnosphere-identifies-the-problems-preventing-good-sleep/"
+    },
+    {
+      "key": "fitbit-air-swim",
+      "local": "/assets/2026-12-11/fitbit-air-swim.webp",
+      "page": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
+      "image_credit": "图源：Google · Fitbit Air 官方佩戴图与腕带款式",
+      "image_alt": "佩戴 Fitbit Air 的运动者在户外拉伸，右侧并列展示四种腕带颜色",
+      "original": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/fitbitair_hero.width-1300.png",
+      "image_page": "https://blog.google/intl/en-au/products/devices-services/introducing-the-all-new-fitbit-air/"
+    }
+  ],
+  "tools": [
+    {
+      "key": "godot-android-sdk",
+      "local": "/assets/2026-12-11/godot-android-sdk.webp",
+      "page": "https://godotengine.org/releases/4.8/#feature_android_sdk_manager",
+      "image_credit": "图源：Godot 项目 · Android SDK 管理器开发演示约第 10 秒，裁切导出窗口",
+      "image_alt": "Godot 的 Android 导出预设前弹出 SDK 管理器，显示正在下载的平台工具与构建工具",
+      "original": "https://github.com/user-attachments/assets/46a496f5-4047-463e-9cb0-ba5f53a167a5",
+      "image_page": "https://github.com/godotengine/godot/pull/121849"
+    },
+    {
+      "key": "kdenlive-titles",
+      "local": "/assets/2026-12-11/kdenlive-titles.webp",
+      "page": "https://kde.org/announcements/gear/26.12.0/",
+      "image_credit": "图源：KDE · Kdenlive 标题样式官方演示约第 13 秒，局部裁切",
+      "image_alt": "Kdenlive 标题编辑器里的 FLEXIBLE 字样，中间一部分字母改用红色，其余文字保持白色",
+      "original": "https://cdn.kde.org/promo/Announcements/Apps/26.12/kdenlive_styles.webm",
+      "image_page": "https://cdn.kde.org/promo/Announcements/Apps/26.12/kdenlive_styles.webm"
+    },
+    {
+      "key": "vscode-multi-diff",
+      "local": "/assets/2026-12-11/vscode-multi-diff.webp",
+      "page": "https://code.visualstudio.com/updates/v1_150",
+      "image_credit": "图源：Microsoft · VS Code 1.150 官方多文件差异界面",
+      "image_alt": "VS Code 多文件差异编辑器依次列出三个文件，以红绿底色显示删除和新增的行",
+      "original": "https://code.visualstudio.com/assets/updates/1_150/multi-diff-editor-cards.webp",
+      "image_page": "https://code.visualstudio.com/updates/v1_150#_cards-in-the-multi-diff-editor"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "synthid-result",
+      "local": "/assets/2026-12-11/synthid-result.webp",
+      "page": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "image_page": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "original": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Crede.width-1200.format-webp.webp",
+      "image_credit": "图源：Google · SynthID Detector 官方界面",
+      "image_alt": "SynthID Detector 的结果页同时显示水印检出提示和内容凭证详情，凭证列出处理系统、编辑状态和时间"
+    },
+    {
+      "key": "xiao-velxio",
+      "local": "/assets/2026-12-11/xiao-velxio.webp",
+      "page": "https://velxio.dev/example/xiao-distance-alarm",
+      "image_credit": "图源：Seeed Studio · Velxio 测距报警器仿真界面",
+      "image_alt": "仿真画布上，XIAO 的接线连到距离输入、数码管和多段灯条",
+      "original": "https://www.seeedstudio.com/blog/wp-content/uploads/2026/12/07-velxio-distance-alarm-xiao-rp2040.png",
+      "image_page": "https://www.seeedstudio.com/blog/2026/12/10/velxio-xiao-grove-browser-projects/"
+    },
+    {
+      "key": "vscode-multi-diff",
+      "local": "/assets/2026-12-11/vscode-multi-diff.webp",
+      "page": "https://code.visualstudio.com/updates/v1_150",
+      "image_credit": "图源：Microsoft · VS Code 1.150 官方多文件差异界面",
+      "image_alt": "VS Code 多文件差异编辑器依次列出三个文件，以红绿底色显示删除和新增的行",
+      "original": "https://code.visualstudio.com/assets/updates/1_150/multi-diff-editor-cards.webp",
+      "image_page": "https://code.visualstudio.com/updates/v1_150#_cards-in-the-multi-diff-editor"
+    }
+  ],
+  "framework": {
+    "title": "错误恢复",
+    "sources": [
+      "https://www.nngroup.com/articles/ten-usability-heuristics/#toc-9-help-users-recognize-diagnose-and-recover-from-errors-9",
+      "https://design-system.service.gov.uk/components/error-summary/",
+      "https://design-system.service.gov.uk/components/error-message/",
+      "https://design-system.service.gov.uk/components/error-summary/linking-multiple-fields/index.html",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "govuk-date-summary",
+        "local": "/assets/2026-12-11/govuk-date-summary.png",
+        "page": "https://design-system.service.gov.uk/components/error-summary/",
+        "image_page": "https://design-system.service.gov.uk/components/error-summary/linking-multiple-fields/index.html",
+        "original": "https://design-system.service.gov.uk/components/error-summary/linking-multiple-fields/index.html",
+        "image_credit": "GOV.UK Design System，© Crown copyright。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "GOV.UK 示例页面顶部的红框，在 There is a problem 下方列出可点击的签发日期缺少年份提示",
+        "capture": "官方多字段错误摘要示例的初始状态，局部截图，保留原始文字与配色。",
+        "license": "Open Government Licence v3.0",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1000,
+        "height": 262
+      },
+      {
+        "key": "govuk-date-year",
+        "local": "/assets/2026-12-11/govuk-date-year.png",
+        "page": "https://design-system.service.gov.uk/components/error-summary/",
+        "image_page": "https://design-system.service.gov.uk/components/error-summary/linking-multiple-fields/index.html",
+        "original": "https://design-system.service.gov.uk/components/error-summary/linking-multiple-fields/index.html",
+        "image_credit": "GOV.UK Design System，© Crown copyright。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "护照签发日期输入区，日和月分别保留 5 和 12，空白的年份输入框获得黄色焦点边框",
+        "capture": "实际点击摘要链接后截取的字段区域，已核对浏览器焦点为 passport-issued-year。",
+        "license": "Open Government Licence v3.0",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1000,
+        "height": 352
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "cranksy",
+      "local": "/assets/2026-12-11/logo-cranksy.png",
+      "source": "https://ricobeck.de/favicon-512.png"
+    },
+    {
+      "key": "xiao-velxio",
+      "source": "https://velxio.dev/favicon-32x32.png",
+      "local": "/assets/2026-12-11/logo-xiao-velxio.png"
+    },
+    {
+      "key": "search-visual",
+      "source": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
+      "local": "/assets/2026-12-11/logo-search-visual.png"
+    },
+    {
+      "key": "wago-home",
+      "source": "https://www.wago.com/_ui/desktop/common/images/favicon-32x32.png",
+      "local": "/assets/2026-12-11/logo-wago-home.png"
+    },
+    {
+      "key": "somnosphere",
+      "source": "https://blog.arduino.cc/favicon.ico",
+      "local": "/assets/2026-12-11/logo-somnosphere.ico"
+    },
+    {
+      "key": "fitbit-air-swim",
+      "source": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
+      "local": "/assets/2026-12-11/logo-fitbit-air-swim.png"
+    },
+    {
+      "key": "godot-android-sdk",
+      "local": "/assets/2026-12-11/logo-godot-android-sdk.png",
+      "source": "https://godotengine.org/assets/favicon.png"
+    },
+    {
+      "key": "kdenlive-titles",
+      "local": "/assets/2026-12-11/logo-kdenlive-titles.svg",
+      "source": "https://apps.kde.org/app-icons/org.kde.kdenlive.svg"
+    },
+    {
+      "key": "vscode-multi-diff",
+      "local": "/assets/2026-12-11/logo-vscode-multi-diff.png",
+      "source": "https://code.visualstudio.com/assets/apple-touch-icon.png"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "cranksy",
+      "primary_source": "https://bsky.app/profile/ricobeck.bsky.social/post/3n46t7bk7es2q",
+      "source_published_utc": "2026-12-08T21:47:37.928Z",
+      "release_status": "开发者已公开实机演示，官网开放购买。"
+    },
+    {
+      "key": "xiao-velxio",
+      "primary_source": "https://www.seeedstudio.com/blog/2026/12/10/velxio-xiao-grove-browser-projects/",
+      "source_published_utc": "2026-12-10T06:01:50Z",
+      "release_status": "本周公开联合示例。仿真工具及开发板先前已存在。",
+      "unchanged_source_asset": "https://www.seeedstudio.com/blog/wp-content/uploads/2026/12/07-velxio-distance-alarm-xiao-rp2040.png"
+    },
+    {
+      "key": "search-visual",
+      "primary_source": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source_published_utc": "2026-12-10T17:00:00Z",
+      "release_status": "Google 已在 AI 模式支持的地区和语言提供可视回答。",
+      "unchanged_source_asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png"
+    },
+    {
+      "key": "wago-home",
+      "primary_source": "https://www.home-assistant.io/blog/2026/12/10/wago-joins-works-with-home-assistant/",
+      "source_published_utc": "2026-12-10T00:00:01Z",
+      "release_status": "本周新增 Works with Home Assistant 认证，非首次销售日期。",
+      "unchanged_source_asset": "https://www.home-assistant.io/images/blog/2026-12-wago/image2.webp"
+    },
+    {
+      "key": "somnosphere",
+      "primary_source": "https://blog.arduino.cc/2026/12/08/somnosphere-identifies-the-problems-preventing-good-sleep/",
+      "source_published_utc": "2026-12-08T14:58:31Z",
+      "release_status": "Arduino 发布参赛原型介绍；仅作居家数据观察。",
+      "unchanged_source_asset": "https://blog.arduino.cc/wp-content/uploads/2026/12/SomnoSphere-Header-1024x587.jpg"
+    },
+    {
+      "key": "fitbit-air-swim",
+      "primary_source": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
+      "source_published_utc": "2026-12-10T23:00:00Z",
+      "release_status": "Fitbit Air 既有硬件的软件更新，分批推出。",
+      "unchanged_source_asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/fitbitair_hero.width-1300.png"
+    },
+    {
+      "key": "godot-android-sdk",
+      "utc": "2026-12-10T19:16:23Z",
+      "page": "https://godotengine.org/releases/4.8/#feature_android_sdk_manager",
+      "timestamp_source": "https://api.github.com/repos/godotengine/godot/releases/tags/4.8-stable"
+    },
+    {
+      "key": "kdenlive-titles",
+      "utc": "2026-12-10T00:00:00Z",
+      "page": "https://kde.org/announcements/gear/26.12.0/",
+      "precision": "官方公告的发布日期"
+    },
+    {
+      "key": "vscode-multi-diff",
+      "utc": "2026-12-09T10:54:01Z",
+      "page": "https://code.visualstudio.com/updates/v1_150",
+      "timestamp_source": "https://api.github.com/repos/microsoft/vscode/releases/tags/1.150.0"
+    }
+  ]
+}

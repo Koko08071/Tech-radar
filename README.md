@@ -14,15 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.10
+## 最新刊期 · 2026.12.11
 
-- 柯达缩微胶片 · 给数字档案留一份离线底本。
-- Gemini Notebook · 只在选定的资料里找答案。
-- WhatsApp Scam Alert · 在陌生人催你付款时暂停对话。
-- Raspberry Pi 5 · 下次唤醒时接着原来的任务运行。
-- Adafruit VL53L7CX · 让交互装置看见物体从哪边靠近。
+- Cranksy · 摇动 Playdate，一次读一条动态。
+- XIAO × Velxio · 在买零件之前，先把测距报警器调通。
+- Search Live · 语音还在讲，步骤已经留在屏幕上。
+- WAGO Home · 同一个窗帘控制器，可以选 Wi-Fi 或 Thread。
+- SomnoSphere · 把夜里的房间变化和睡眠动静放到同一条时间线上。
+- Fitbit Air · 游泳训练也能留下心率记录。
 
-工具包括 Zed 1.32、FreeCAD 26.3、OBS Studio 33.1 测试版。产品研习通过 Blender 的移动箭头和旋转圆弧讲解直接操纵。
+工具包括 Godot 4.8、Kdenlive 26.12、Visual Studio Code 1.150。产品研习用 GOV.UK 的护照日期表单讲解错误恢复。
 
 ## 日报选品与配图
 
@@ -71,8 +72,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-10）
-│   ├── archive/                # 11 月 17 日–12 月 9 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-11）
+│   ├── archive/                # 11 月 17 日–12 月 10 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js
