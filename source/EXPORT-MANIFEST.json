@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_6jd13YvAaQoMwLcuL8k7T5Bp1tMn",
-    "deployment_url": "https://tech-radar-daily-d6p3pyoey-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_EjAPbLFyuiMBeQRbCr4reAWi6bdD",
+    "deployment_url": "https://tech-radar-daily-27jw4vyd9-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
-    "published_edition": "2026-12-10",
-    "git_main_commit": "55082c02fabbfdef08ae46c0eea3a4c7882fe099",
-    "created_at": "2026-12-10T02:25:23.307Z",
+    "published_edition": "2026-12-11",
+    "git_main_commit": "923779a1f613502f93ce7f4d512ae14d9035bbbb",
+    "created_at": "2026-12-11T02:15:36.800Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_A6S3Kwu8gUV5bWUruLc7StEg9V2q"
+      "base_deployment_id": "dpl_6jd13YvAaQoMwLcuL8k7T5Bp1tMn"
     },
     "project_defaults": {
       "root_directory": "source",
@@ -766,25 +766,26 @@
       "desktop_width": 1920,
       "mobile_width": 390,
       "default_archive_visible": 6,
-      "expanded_archive_visible": 21,
-      "archive_links_http_200": 21,
-      "product_images": 5,
+      "expanded_archive_visible": 22,
+      "archive_links_http_200": 22,
+      "product_images": 6,
       "tool_images": 3,
       "analysis_images": 3,
       "framework_images": 2,
-      "verified_distinct_edition_image_files": 11,
-      "previous_edition_archive": "/archive/2026-12-09.html",
+      "verified_distinct_edition_image_files": 12,
+      "previous_edition_archive": "/archive/2026-12-10.html",
       "previous_edition_http": 200,
       "category_filters_checked": true,
       "framework_full_size_links_checked": true,
       "framework_shared_reading_area": true,
       "framework_reading_width_at_1920_px": 1114,
-      "independent_production_check": "https://github.com/Koko08071/Tech-radar/actions/runs/48457158371"
+      "calendar_to_previous_edition_checked": true,
+      "production_check": "scripts/verify-published-edition.cjs"
     },
-    "sources_manifest": "/assets/2026-12-10/sources.json",
-    "compiled_image_manifest": "/assets/2026-12-10/image-sources.json",
+    "sources_manifest": "/assets/2026-12-11/sources.json",
+    "compiled_image_manifest": "/assets/2026-12-11/image-sources.json",
     "media": {
-      "verified_product_and_tool_images": 8,
+      "verified_product_and_tool_images": 9,
       "background_video": "/assets/2026-12-08-background-robotics.mp4",
       "background_video_bytes": 25671945
     }
