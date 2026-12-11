@@ -1,0 +1,89 @@
+/* Archived editions carry their original inline !important rules.
+   A shared cascade layer keeps their reading grid consistent across editions. */
+@layer edition-layout {
+  :root {
+    --edition-gutter: clamp(18px, 6vw, 96px);
+    --edition-width: min(1320px, calc(100% - 2 * var(--edition-gutter)));
+    --edition-gap: clamp(18px, 2vw, 32px);
+    --edition-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  main#home.wrap,
+  .content-shell > .wrap,
+  header.top > .nav {
+    box-sizing: border-box;
+    width: var(--edition-width) !important;
+    max-width: none !important;
+    padding-inline: 0 !important;
+    margin-inline: auto !important;
+  }
+
+  /* Allow the clock its intrinsic width while keeping the links centered when space permits. */
+  @media (min-width: 1240px) {
+    header.top > .nav:has(> .radar-nav-controls) {
+      grid-template-columns: minmax(max-content, 1fr) max-content minmax(max-content, 1fr) !important;
+    }
+  }
+
+  @media (min-width: 1101px) and (max-width: 1239px) {
+    header.top > .nav:has(> .radar-nav-controls) {
+      grid-template-columns: auto minmax(0, 1fr) !important;
+      grid-template-areas: "brand controls" "links links" !important;
+      height: auto !important;
+      min-height: 0 !important;
+      gap: 2px 12px !important;
+      padding-block: 7px 4px !important;
+    }
+  }
+
+  /* Earlier headers placed the clock and theme button directly in a flex row. */
+  @media (min-width: 681px) and (max-width: 1000px) {
+    header.top > .wrap.nav:has(> .clock) {
+      flex-wrap: wrap;
+      height: auto;
+      gap: 4px 12px;
+      padding-block: 8px;
+    }
+
+    header.top > .wrap.nav:has(> .clock) > .links {
+      order: 1;
+      flex-basis: 100%;
+      justify-content: center;
+    }
+
+    header.top > .wrap.nav > .clock {
+      margin-left: auto;
+    }
+  }
+
+  #try :is(.issue24-try-grid, .try-grid, .picks),
+  #radar #products,
+  #insight .insights {
+    grid-template-columns: var(--edition-columns) !important;
+    gap: var(--edition-gap) !important;
+  }
+
+  @media (min-width: 901px) {
+    /* An odd last illustrated tool gets the same image width as the pair above. */
+    #try .issue24-try-card:last-child:nth-child(odd):has(> .issue24-try-img):not(.image-fallback-card) {
+      display: grid !important;
+      grid-column: 1 / -1 !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      grid-template-rows: auto !important;
+      align-items: center !important;
+    }
+
+    #insight .insight:last-child:nth-child(odd):has(> .insight-media + .insight-copy) {
+      display: grid !important;
+      grid-column: 1 / -1;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: center;
+    }
+  }
+
+  @media (max-width: 900px) {
+    :root {
+      --edition-columns: minmax(0, 1fr);
+    }
+  }
+}

@@ -3,13 +3,6 @@ const supportingStory = '.product:not(.cover-story, [hidden])';
 const unpairedStory = `html body #home #radar #products > :nth-child(odd of ${supportingStory}):nth-last-child(1 of ${supportingStory})`;
 const css = '<style id="radar-editorial-media-v3">\n'+
 String.raw`
-@media (min-width: 1360px) {
- html body main#home.wrap, html body header.top .wrap.nav {
-  width: min(calc(100% - clamp(48px, 6vw, 112px)), 1900px) !important;
-  max-width: none !important;
-  margin-inline: auto;
- }
-}
 html body #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){position:relative!important;isolation:isolate!important;overflow:hidden!important;box-sizing:border-box!important;display:none!important;width:100%!important;min-width:0!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;padding:0!important;border-radius:14px!important;border:0!important;background:#172433!important;align-self:start!important;margin:0!important}
 html body.light #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){background:#dce7f1!important}
 html body #home :is(#radar,#try) .editorial-visual[data-radar-media="ready"]{display:block!important}
@@ -39,24 +32,11 @@ html body #home #radar #products .product>.visual.editorial-visual::before,html 
 html body #home #radar #products .product:not(.cover-story){grid-template-columns:minmax(0,1fr)!important}
 html body #home #radar #products .product.image-fallback-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;gap:0!important}
 html body #home #radar #products.products > article.product[hidden]{display:none!important}
-@media(min-width:901px){html body #home #try .issue24-try-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}}
-@media(max-width:900px){html body #home #try .issue24-try-grid{grid-template-columns:minmax(0,1fr)!important}}
-
-/* Keep odd-card grids balanced, without changing content or image treatment. */
-@media(min-width:1100px){
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child):not(:has(>.issue24-try-card>.issue24-try-copy:only-child)){grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important}
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card{display:flex!important;flex-direction:column!important;min-width:0!important;height:100%!important;grid-column:auto!important;gap:0!important}
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child) .issue24-try-copy{flex:1 1 auto!important;min-width:0!important}
-}
-@media(min-width:901px) and (max-width:1099px){
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card:last-child{grid-column:1/-1!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:center!important}
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card:last-child.image-fallback-card{grid-template-columns:minmax(0,1fr)!important}
-}
 html body #home #try .issue24-try-copy h3,html body #home #radar .product .body h3{overflow-wrap:anywhere}
 
 /* ===== Final editorial image system: consistent image slots, balanced cards ===== */
 html body #home #try .issue24-try-grid{
- display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
  gap:20px!important;align-items:stretch!important
 }
 html body #home #try .issue24-try-card{

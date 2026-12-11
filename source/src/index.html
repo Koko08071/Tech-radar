@@ -1413,13 +1413,6 @@ html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.c
 <style id="radar-issue02-media">html body #home #radar #products .product:has(>.visual.image-failed){grid-template-columns:minmax(0,1fr)!important}html body #home #radar #products .product>.visual.image-failed{display:none!important}html body #home #radar #products .product .visual::before{display:none!important}html body #home #radar #products .product .visual{background:#e9eef4!important}html body #home #try .issue24-try-card.issue-media-pending{grid-template-columns:minmax(0,1fr)!important;min-height:0!important}html body #home #try .issue24-try-card.issue-media-pending .issue24-try-copy{grid-column:1/-1!important}html body #academy .lesson-evidence svg{width:100%;height:auto;display:block;border-radius:8px}html body #home #radar #products .product .body>.source{display:inline-flex!important;width:auto!important;align-self:flex-start!important} </style>
 <link rel="stylesheet" href="/visual-refresh.css?v=20261209-reader"><style id="radar-ecosystem-polish">html body #home .lf-ecosystem a.lf-pill{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;white-space:nowrap!important}html body #home .lf-ecosystem a.lf-pill .radar-brand-logo{width:22px!important;height:22px!important;flex:0 0 22px!important;object-fit:contain!important;display:block!important;border-radius:4px!important;background:rgba(255,255,255,.92)!important;padding:2px!important}html body #home .lf-ecosystem a.lf-pill .radar-brand-logo[hidden]{display:none!important}</style><style id="radar-editorial-media-v3">
 
-@media (min-width: 1360px) {
- html body main#home.wrap, html body header.top .wrap.nav {
-  width: min(calc(100% - clamp(48px, 6vw, 112px)), 1900px) !important;
-  max-width: none !important;
-  margin-inline: auto;
- }
-}
 html body #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){position:relative!important;isolation:isolate!important;overflow:hidden!important;box-sizing:border-box!important;display:none!important;width:100%!important;min-width:0!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;padding:0!important;border-radius:14px!important;border:0!important;background:#172433!important;align-self:start!important;margin:0!important}
 html body.light #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){background:#dce7f1!important}
 html body #home :is(#radar,#try) .editorial-visual[data-radar-media="ready"]{display:block!important}
@@ -1449,24 +1442,11 @@ html body #home #radar #products .product>.visual.editorial-visual::before,html 
 html body #home #radar #products .product:not(.cover-story){grid-template-columns:minmax(0,1fr)!important}
 html body #home #radar #products .product.image-fallback-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;gap:0!important}
 html body #home #radar #products.products > article.product[hidden]{display:none!important}
-@media(min-width:901px){html body #home #try .issue24-try-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}}
-@media(max-width:900px){html body #home #try .issue24-try-grid{grid-template-columns:minmax(0,1fr)!important}}
-
-/* Keep odd-card grids balanced, without changing content or image treatment. */
-@media(min-width:1100px){
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child):not(:has(>.issue24-try-card>.issue24-try-copy:only-child)){grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important}
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card{display:flex!important;flex-direction:column!important;min-width:0!important;height:100%!important;grid-column:auto!important;gap:0!important}
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child) .issue24-try-copy{flex:1 1 auto!important;min-width:0!important}
-}
-@media(min-width:901px) and (max-width:1099px){
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card:last-child{grid-column:1/-1!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:center!important}
- html body #home #try .issue24-try-grid:has(>.issue24-try-card:nth-child(3):last-child)>.issue24-try-card:last-child.image-fallback-card{grid-template-columns:minmax(0,1fr)!important}
-}
 html body #home #try .issue24-try-copy h3,html body #home #radar .product .body h3{overflow-wrap:anywhere}
 
 /* ===== Final editorial image system: consistent image slots, balanced cards ===== */
 html body #home #try .issue24-try-grid{
- display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
  gap:20px!important;align-items:stretch!important
 }
 html body #home #try .issue24-try-card{
@@ -1876,7 +1856,7 @@ html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
   }
 }
 </style>
-</head><body><script id="radar-first-paint">(()=>{try{if(localStorage.getItem("radar-theme")==="light")document.body.classList.add("light");}catch(_){}const check=img=>{if(!(img instanceof HTMLImageElement)||!img.closest("#academy .lesson-evidence"))return;if(!img.getAttribute("src")||(img.complete&&!img.naturalWidth))img.setAttribute("data-radar-media-failed","");const fig=img.closest(".lesson-evidence"),pair=fig.closest(".lesson-pair");if(pair&&!fig.querySelector('img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe'))pair.setAttribute("data-radar-no-media","");};document.addEventListener("error",e=>{if(e.target instanceof HTMLImageElement){e.target.setAttribute("data-radar-media-failed","");check(e.target)}},true);document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll("#academy .lesson-evidence img").forEach(check));})();</script><div class="scene radar-stable-scene"><div class="radar-bg-fallback" aria-hidden="true"></div><video id="radar-background-video" class="radar-bg-video" muted loop playsinline preload="none" aria-hidden="true" poster="/assets/2026-11-27-background-robotics.jpg"></video></div><header class="top"><div class="wrap nav"><a class="brand" href="#home" aria-label="科技新品雷达 · 返回首页" title="返回首页"><b aria-hidden="true">✧</b></a><nav class="links"><a href="#try" lang="en">Tool Directory</a><a href="#radar" lang="en">Innovation Briefs</a><a href="#insight" lang="en">Technology Analysis</a><a href="#academy" lang="en">Product Frameworks</a><a href="#archive" lang="en">Edition Archive</a></nav><div class="radar-nav-controls"><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.12.11 · 周五</span><time id="time">10:00:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
+<link rel="stylesheet" href="/edition-layout.css"></head><body><script id="radar-first-paint">(()=>{try{if(localStorage.getItem("radar-theme")==="light")document.body.classList.add("light");}catch(_){}const check=img=>{if(!(img instanceof HTMLImageElement)||!img.closest("#academy .lesson-evidence"))return;if(!img.getAttribute("src")||(img.complete&&!img.naturalWidth))img.setAttribute("data-radar-media-failed","");const fig=img.closest(".lesson-evidence"),pair=fig.closest(".lesson-pair");if(pair&&!fig.querySelector('img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe'))pair.setAttribute("data-radar-no-media","");};document.addEventListener("error",e=>{if(e.target instanceof HTMLImageElement){e.target.setAttribute("data-radar-media-failed","");check(e.target)}},true);document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll("#academy .lesson-evidence img").forEach(check));})();</script><div class="scene radar-stable-scene"><div class="radar-bg-fallback" aria-hidden="true"></div><video id="radar-background-video" class="radar-bg-video" muted loop playsinline preload="none" aria-hidden="true" poster="/assets/2026-11-27-background-robotics.jpg"></video></div><header class="top"><div class="wrap nav"><a class="brand" href="#home" aria-label="科技新品雷达 · 返回首页" title="返回首页"><b aria-hidden="true">✧</b></a><nav class="links"><a href="#try" lang="en">Tool Directory</a><a href="#radar" lang="en">Innovation Briefs</a><a href="#insight" lang="en">Technology Analysis</a><a href="#academy" lang="en">Product Frameworks</a><a href="#archive" lang="en">Edition Archive</a></nav><div class="radar-nav-controls"><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.12.11 · 周五</span><time id="time">10:00:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
 <div aria-label="中国农历及国家节假日" class="china-calendar" hidden="" id="china-calendar" role="dialog">
 <div class="cal-top"><button aria-label="关闭日历" class="cal-close" id="cal-close" type="button">×</button></div>
 <div aria-label="日历查看方式" class="cal-tabs" role="tablist"><button aria-selected="true" class="cal-tab active" data-cal-view="month" role="tab" type="button">月历</button><button aria-selected="false" class="cal-tab" data-cal-view="schedule" role="tab" type="button">放假安排</button></div>

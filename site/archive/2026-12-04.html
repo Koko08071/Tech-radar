@@ -1327,6 +1327,125 @@ html body #home #try :is(.issue24-try-img,.try-visual){min-height:0!important}
 .lf-pill{background:rgba(255,255,255,.035)!important;border:1px solid rgba(185,204,230,.13)!important;box-shadow:none!important;border-radius:999px!important;color:var(--ink)!important}
 .lf-pill:hover{background:rgba(255,255,255,.075)!important;box-shadow:none!important;transform:none!important}
 </style>
+<style id="radar-stable-ui-v1">
+/* Stable background composite: identical scrim on poster and decoded video. */
+html body .scene.radar-stable-scene,html body.light.editorial-refresh .scene.radar-stable-scene{background:#07111f!important;filter:none!important;transform:none!important;overflow:hidden!important}
+html body .scene.radar-stable-scene .radar-bg-fallback,html body .scene.radar-stable-scene.radar-video-playing .radar-bg-fallback{position:absolute!important;inset:0!important;z-index:0!important;background:var(--daily-scenery-photo) center/cover no-repeat!important;filter:none!important;opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
+html body .scene.radar-stable-scene #radar-background-video.radar-bg-video{z-index:1!important;filter:none!important;transition:opacity .18s linear!important}
+html body:not(.light) .scene.radar-stable-scene::after,html body:not(.light) .scene.radar-stable-scene.radar-video-playing::after{content:""!important;position:absolute!important;inset:0!important;z-index:2!important;opacity:1!important;background:linear-gradient(90deg,rgba(4,13,27,.65),rgba(5,13,26,.39) 55%,rgba(5,12,24,.22)),linear-gradient(180deg,rgba(4,12,24,.16),rgba(4,12,24,.32))!important;animation:none!important;transition:none!important;pointer-events:none!important}
+html body.light .scene.radar-stable-scene::after,html body.light.editorial-refresh .scene.radar-stable-scene::after,html body.light .scene.radar-stable-scene.radar-video-playing::after,html body.light.editorial-refresh .scene.radar-stable-scene.radar-video-playing::after{content:""!important;position:absolute!important;inset:0!important;z-index:2!important;opacity:1!important;background:linear-gradient(90deg,rgba(12,30,47,.60),rgba(16,34,51,.35) 50%,rgba(20,40,57,.09) 100%)!important;animation:none!important;transition:none!important;pointer-events:none!important}
+@media(max-width:768px){html body:not(.light) .scene.radar-stable-scene::after,html body:not(.light) .scene.radar-stable-scene.radar-video-playing::after{background:linear-gradient(180deg,rgba(4,13,27,.65),rgba(4,13,27,.40))!important}html body.light .scene.radar-stable-scene::after,html body.light.editorial-refresh .scene.radar-stable-scene::after,html body.light .scene.radar-stable-scene.radar-video-playing::after,html body.light.editorial-refresh .scene.radar-stable-scene.radar-video-playing::after{background:linear-gradient(180deg,rgba(12,30,47,.62),rgba(14,32,50,.29))!important}}
+@media(prefers-reduced-motion:reduce){html body .scene.radar-stable-scene #radar-background-video.radar-bg-video{transition:none!important}}
+/* A text-only lesson is one column, not an empty half-width grid. */
+html body #academy .academy-story .lesson-pair:has(> .lesson-copy:only-child),html body #academy .academy-story .lesson-pair[data-radar-no-media]{grid-template-columns:minmax(0,1fr)!important;gap:0!important}
+html body #academy .academy-story .lesson-pair:has(> .lesson-evidence):not(:has(> .lesson-evidence :is(img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe))){grid-template-columns:minmax(0,1fr)!important;gap:0!important}
+html body #academy .academy-story .lesson-pair[data-radar-no-media]>.lesson-evidence,html body #academy .academy-story .lesson-pair>.lesson-evidence:not(:has(:is(img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe))){display:none!important}
+html body #academy .academy-story .lesson-pair[data-radar-no-media]>.lesson-copy,html body #academy .academy-story .lesson-pair>.lesson-copy:only-child{width:100%!important;max-width:none!important;min-width:0!important}
+</style>
+<style id="radar-source-links-v1">
+html body #radar .product .radar-source-links{display:flex!important;flex-flow:row wrap!important;align-items:center!important;justify-content:flex-start!important;align-self:stretch!important;gap:6px 20px!important;margin:12px 0 0!important;padding:0!important;width:100%!important;min-width:0!important}
+html body #radar .product .radar-source-links>a.source{display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;align-self:center!important;white-space:nowrap!important;width:auto!important;margin:0!important;padding:2px 0!important;line-height:1.5!important}
+@media(max-width:480px){html body #radar .product .radar-source-links{gap:6px 16px!important}}
+</style>
+<style id="radar-real-logos-v1">
+html body #home .lf-ecosystem a.lf-pill .lf-mark{display:none!important}
+html body #home .lf-ecosystem a.lf-pill .radar-brand-logo{display:block!important;width:24px!important;height:24px!important;min-width:0!important;flex:0 0 auto!important;object-fit:contain!important;object-position:center!important;border:0!important;border-radius:4px!important;background:transparent!important;box-shadow:none!important;filter:none!important}
+html body #home .lf-ecosystem a.lf-pill .radar-brand-logo[data-logo="seed"]{width:48px!important;height:24px!important}
+html body #home .lf-ecosystem a.lf-pill .radar-brand-logo[hidden]{display:none!important}
+</style>
+<style id="radar-clock-distinct-v1">
+/* Treat the live date/time as a utility control, not another section label. */
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock{
+  box-sizing:border-box!important;height:38px!important;min-height:38px!important;
+  padding:0 11px!important;gap:9px!important;
+  border:1px solid rgba(105,178,248,.38)!important;border-radius:11px!important;
+  background:linear-gradient(135deg,rgba(25,54,83,.91),rgba(9,24,43,.92))!important;
+  box-shadow:inset 0 1px 0 rgba(225,241,255,.11),0 4px 14px rgba(0,0,0,.16)!important;
+  color:#eaf4ff!important;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .clock-date{
+  display:inline-flex!important;align-items:center!important;
+  font-size:10px!important;font-weight:600!important;line-height:1!important;
+  letter-spacing:.025em!important;color:#a9c3df!important;white-space:nowrap!important;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time{
+  display:inline-flex!important;align-items:center!important;
+  width:auto!important;min-width:0!important;max-width:none!important;flex:0 0 auto!important;
+  padding-left:10px!important;border-left:1px solid rgba(150,190,230,.27)!important;
+  font-size:13px!important;font-weight:750!important;line-height:1!important;
+  letter-spacing:.015em!important;font-variant-numeric:tabular-nums!important;
+  color:#f3f8ff!important;text-shadow:none!important;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time::before{
+  content:'•';display:inline-block;margin-right:6px;color:#7dc8ff;font-size:12px;line-height:1;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .cal-caret{
+  margin-left:1px!important;color:#8ebbe9!important;opacity:.9!important;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock:hover{
+  border-color:rgba(125,195,255,.65)!important;
+  background:linear-gradient(135deg,rgba(31,66,101,.96),rgba(11,30,53,.96))!important;
+}
+html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock:focus-visible{
+  outline:2px solid rgba(125,195,255,.8)!important;outline-offset:2px!important;
+}
+html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock{
+  border-color:rgba(74,139,207,.30)!important;
+  background:linear-gradient(135deg,rgba(246,251,255,.98),rgba(222,238,253,.96))!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 3px 12px rgba(39,83,130,.10)!important;
+  color:#193d61!important;
+}
+html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .clock-date{color:#5c7693!important}
+html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time{
+  color:#193d61!important;border-left-color:rgba(74,139,207,.25)!important;
+}
+html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time::before{color:#398bd3!important}
+html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .cal-caret{color:#527da8!important}
+@media(max-width:768px){
+  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock{
+    height:34px!important;min-height:34px!important;padding:0 8px!important;gap:7px!important;
+  }
+  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .clock-date{font-size:9px!important}
+  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time{font-size:12px!important;padding-left:7px!important}
+  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time::before{font-size:10px!important;margin-right:4px!important}
+}
+</style>
+<style id="radar-issue02-media">html body #home #radar #products .product:has(>.visual.image-failed){grid-template-columns:minmax(0,1fr)!important}html body #home #radar #products .product>.visual.image-failed{display:none!important}html body #home #radar #products .product .visual::before{display:none!important}html body #home #radar #products .product .visual{background:#e9eef4!important}html body #home #try .issue24-try-card.issue-media-pending{grid-template-columns:minmax(0,1fr)!important;min-height:0!important}html body #home #try .issue24-try-card.issue-media-pending .issue24-try-copy{grid-column:1/-1!important}html body #academy .lesson-evidence svg{width:100%;height:auto;display:block;border-radius:8px}html body #home #radar #products .product .body>.source{display:inline-flex!important;width:auto!important;align-self:flex-start!important} </style>
+<style id="radar-editorial-media-v3">
+
+html body #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){position:relative!important;isolation:isolate!important;overflow:hidden!important;box-sizing:border-box!important;display:none!important;width:100%!important;min-width:0!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;padding:0!important;border-radius:14px!important;border:0!important;background:#172433!important;align-self:start!important;margin:0!important}
+html body.light #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){background:#dce7f1!important}
+html body #home :is(#radar,#try) .editorial-visual[data-radar-media="ready"]{display:block!important}
+html body #home :is(#radar,#try) .editorial-visual::before,html body #home :is(#radar,#try) .editorial-visual::after{content:none!important;display:none!important}
+html body #home :is(#radar,#try) .editorial-visual-bg{position:absolute!important;inset:-24px!important;display:block!important;background:var(--editorial-image) center/cover no-repeat!important;filter:blur(24px) brightness(.76) saturate(1.06)!important;transform:scale(1.08)!important;z-index:0!important;pointer-events:none!important}
+html body.light #home :is(#radar,#try) .editorial-visual-bg{filter:blur(24px) brightness(1.02) saturate(.95)!important}
+html body #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual) img{visibility:hidden!important}
+html body #home :is(#radar,#try) .editorial-visual[data-radar-media="ready"]>img.editorial-visual-main{position:absolute!important;inset:0!important;display:block!important;visibility:visible!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;padding:clamp(12px,1.5vw,22px) clamp(12px,1.5vw,22px) 32px!important;object-fit:contain!important;object-position:center!important;border:0!important;border-radius:0!important;box-shadow:none!important;filter:drop-shadow(0 9px 16px rgba(0,0,0,.24))!important;z-index:1!important}
+html body #home :is(#radar,#try) .editorial-visual :is(.credit,.try-credit,.radar-media-credit){position:absolute!important;left:12px!important;bottom:8px!important;right:auto!important;max-width:calc(100% - 24px)!important;z-index:2!important;font-size:10px!important;line-height:1.35!important;padding:3px 6px!important;background:rgba(8,18,32,.76)!important;color:#edf5ff!important;border-radius:4px!important;white-space:normal!important;display:block!important}
+html body #home :is(#radar,#try) .editorial-visual :is(.visual-fallback,.try-image-fallback){display:none!important}
+html body #home #radar #products .product,html body #home #try :is(.issue24-try-card,.try-card){min-height:0!important;height:auto!important}
+html body #home #radar #products .product:not(.cover-story),html body #home #try .issue24-try-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto 1fr!important;align-content:start!important}
+html body #home #radar #products .product.cover-story{grid-column:1/-1!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:18px!important;align-items:center!important;padding:16px!important}
+html body #home #radar #products .product.cover-story>.visual{aspect-ratio:16/10!important;min-height:0!important;align-self:center!important}
+html body #home #radar #products .product.cover-story>.body{padding:12px 8px!important}
+html body #home :is(#radar,#try) :is(.product,.issue24-try-card,.try-card):not(:has(>.editorial-visual[data-radar-media="ready"])){grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;min-height:0!important;height:auto!important;gap:0!important}
+html body #home :is(#radar,#try) .image-fallback-card>:is(.body,.issue24-try-copy,.try-content){grid-column:1/-1!important;width:100%!important}
+html body #home :is(#radar,#try) .image-fallback-card>.editorial-visual{display:none!important}
+html body img.radar-brand-logo[hidden],html body img[data-editorial-broken]{display:none!important}
+@media(max-width:900px){html body #home #radar #products .product.cover-story{grid-template-columns:minmax(0,1fr)!important;padding:10px!important;gap:0!important}}
+
+/* Match legacy selector specificity and keep the featured card in the filter flow. */
+html body #home #radar #products .product>.visual,html body #home #try .issue24-try-card>.issue24-try-img,html body #home #try .try-card>.try-visual{display:none!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;width:100%!important;border-radius:14px!important;align-self:center!important}
+html body #home #radar #products .product>.visual.editorial-visual[data-radar-media="ready"],html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual[data-radar-media="ready"],html body #home #try .try-card>.try-visual.editorial-visual[data-radar-media="ready"]{display:block!important}
+html body #home #radar #products .product>.visual.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main,html body #home #try .try-card>.try-visual.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;object-fit:contain!important;visibility:visible!important;padding:16px 16px 30px!important;display:block!important}
+html body #home #radar #products .product>.visual.editorial-visual::before,html body #home #radar #products .product>.visual.editorial-visual::after,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual::before,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual::after{display:none!important;content:none!important}
+html body #home #radar #products .product:not(.cover-story){grid-template-columns:minmax(0,1fr)!important}
+html body #home #radar #products .product.image-fallback-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;gap:0!important}
+html body #home #radar #products .product[hidden]{display:none!important}
+@media(min-width:901px){html body #home #radar #products{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}html body #home #try .issue24-try-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}}
+@media(max-width:900px){html body #home #radar #products,html body #home #try .issue24-try-grid{grid-template-columns:minmax(0,1fr)!important}}
+
+</style>
 <style id="archive-layout">
 #archive[data-archive-layout] {
   --archive-gap: 12px;
@@ -1506,126 +1625,7 @@ html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
   }
 }
 </style>
-<style id="radar-stable-ui-v1">
-/* Stable background composite: identical scrim on poster and decoded video. */
-html body .scene.radar-stable-scene,html body.light.editorial-refresh .scene.radar-stable-scene{background:#07111f!important;filter:none!important;transform:none!important;overflow:hidden!important}
-html body .scene.radar-stable-scene .radar-bg-fallback,html body .scene.radar-stable-scene.radar-video-playing .radar-bg-fallback{position:absolute!important;inset:0!important;z-index:0!important;background:var(--daily-scenery-photo) center/cover no-repeat!important;filter:none!important;opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
-html body .scene.radar-stable-scene #radar-background-video.radar-bg-video{z-index:1!important;filter:none!important;transition:opacity .18s linear!important}
-html body:not(.light) .scene.radar-stable-scene::after,html body:not(.light) .scene.radar-stable-scene.radar-video-playing::after{content:""!important;position:absolute!important;inset:0!important;z-index:2!important;opacity:1!important;background:linear-gradient(90deg,rgba(4,13,27,.65),rgba(5,13,26,.39) 55%,rgba(5,12,24,.22)),linear-gradient(180deg,rgba(4,12,24,.16),rgba(4,12,24,.32))!important;animation:none!important;transition:none!important;pointer-events:none!important}
-html body.light .scene.radar-stable-scene::after,html body.light.editorial-refresh .scene.radar-stable-scene::after,html body.light .scene.radar-stable-scene.radar-video-playing::after,html body.light.editorial-refresh .scene.radar-stable-scene.radar-video-playing::after{content:""!important;position:absolute!important;inset:0!important;z-index:2!important;opacity:1!important;background:linear-gradient(90deg,rgba(12,30,47,.60),rgba(16,34,51,.35) 50%,rgba(20,40,57,.09) 100%)!important;animation:none!important;transition:none!important;pointer-events:none!important}
-@media(max-width:768px){html body:not(.light) .scene.radar-stable-scene::after,html body:not(.light) .scene.radar-stable-scene.radar-video-playing::after{background:linear-gradient(180deg,rgba(4,13,27,.65),rgba(4,13,27,.40))!important}html body.light .scene.radar-stable-scene::after,html body.light.editorial-refresh .scene.radar-stable-scene::after,html body.light .scene.radar-stable-scene.radar-video-playing::after,html body.light.editorial-refresh .scene.radar-stable-scene.radar-video-playing::after{background:linear-gradient(180deg,rgba(12,30,47,.62),rgba(14,32,50,.29))!important}}
-@media(prefers-reduced-motion:reduce){html body .scene.radar-stable-scene #radar-background-video.radar-bg-video{transition:none!important}}
-/* A text-only lesson is one column, not an empty half-width grid. */
-html body #academy .academy-story .lesson-pair:has(> .lesson-copy:only-child),html body #academy .academy-story .lesson-pair[data-radar-no-media]{grid-template-columns:minmax(0,1fr)!important;gap:0!important}
-html body #academy .academy-story .lesson-pair:has(> .lesson-evidence):not(:has(> .lesson-evidence :is(img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe))){grid-template-columns:minmax(0,1fr)!important;gap:0!important}
-html body #academy .academy-story .lesson-pair[data-radar-no-media]>.lesson-evidence,html body #academy .academy-story .lesson-pair>.lesson-evidence:not(:has(:is(img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe))){display:none!important}
-html body #academy .academy-story .lesson-pair[data-radar-no-media]>.lesson-copy,html body #academy .academy-story .lesson-pair>.lesson-copy:only-child{width:100%!important;max-width:none!important;min-width:0!important}
-</style>
-<style id="radar-source-links-v1">
-html body #radar .product .radar-source-links{display:flex!important;flex-flow:row wrap!important;align-items:center!important;justify-content:flex-start!important;align-self:stretch!important;gap:6px 20px!important;margin:12px 0 0!important;padding:0!important;width:100%!important;min-width:0!important}
-html body #radar .product .radar-source-links>a.source{display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;align-self:center!important;white-space:nowrap!important;width:auto!important;margin:0!important;padding:2px 0!important;line-height:1.5!important}
-@media(max-width:480px){html body #radar .product .radar-source-links{gap:6px 16px!important}}
-</style>
-<style id="radar-real-logos-v1">
-html body #home .lf-ecosystem a.lf-pill .lf-mark{display:none!important}
-html body #home .lf-ecosystem a.lf-pill .radar-brand-logo{display:block!important;width:24px!important;height:24px!important;min-width:0!important;flex:0 0 auto!important;object-fit:contain!important;object-position:center!important;border:0!important;border-radius:4px!important;background:transparent!important;box-shadow:none!important;filter:none!important}
-html body #home .lf-ecosystem a.lf-pill .radar-brand-logo[data-logo="seed"]{width:48px!important;height:24px!important}
-html body #home .lf-ecosystem a.lf-pill .radar-brand-logo[hidden]{display:none!important}
-</style>
-<style id="radar-clock-distinct-v1">
-/* Treat the live date/time as a utility control, not another section label. */
-html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock{
-  box-sizing:border-box!important;height:38px!important;min-height:38px!important;
-  padding:0 11px!important;gap:9px!important;
-  border:1px solid rgba(105,178,248,.38)!important;border-radius:11px!important;
-  background:linear-gradient(135deg,rgba(25,54,83,.91),rgba(9,24,43,.92))!important;
-  box-shadow:inset 0 1px 0 rgba(225,241,255,.11),0 4px 14px rgba(0,0,0,.16)!important;
-  color:#eaf4ff!important;
-}
-html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .clock-date{
-  display:inline-flex!important;align-items:center!important;
-  font-size:10px!important;font-weight:600!important;line-height:1!important;
-  letter-spacing:.025em!important;color:#a9c3df!important;white-space:nowrap!important;
-}
-html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time{
-  display:inline-flex!important;align-items:center!important;
-  width:auto!important;min-width:0!important;max-width:none!important;flex:0 0 auto!important;
-  padding-left:10px!important;border-left:1px solid rgba(150,190,230,.27)!important;
-  font-size:13px!important;font-weight:750!important;line-height:1!important;
-  letter-spacing:.015em!important;font-variant-numeric:tabular-nums!important;
-  color:#f3f8ff!important;text-shadow:none!important;
-}
-html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time::before{
-  content:'•';display:inline-block;margin-right:6px;color:#7dc8ff;font-size:12px;line-height:1;
-}
-html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .cal-caret{
-  margin-left:1px!important;color:#8ebbe9!important;opacity:.9!important;
-}
-html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock:hover{
-  border-color:rgba(125,195,255,.65)!important;
-  background:linear-gradient(135deg,rgba(31,66,101,.96),rgba(11,30,53,.96))!important;
-}
-html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock:focus-visible{
-  outline:2px solid rgba(125,195,255,.8)!important;outline-offset:2px!important;
-}
-html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock{
-  border-color:rgba(74,139,207,.30)!important;
-  background:linear-gradient(135deg,rgba(246,251,255,.98),rgba(222,238,253,.96))!important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 3px 12px rgba(39,83,130,.10)!important;
-  color:#193d61!important;
-}
-html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .clock-date{color:#5c7693!important}
-html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time{
-  color:#193d61!important;border-left-color:rgba(74,139,207,.25)!important;
-}
-html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time::before{color:#398bd3!important}
-html body.light header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .cal-caret{color:#527da8!important}
-@media(max-width:768px){
-  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock{
-    height:34px!important;min-height:34px!important;padding:0 8px!important;gap:7px!important;
-  }
-  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock .clock-date{font-size:9px!important}
-  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time{font-size:12px!important;padding-left:7px!important}
-  html body header.top .radar-nav-controls #calendar-wrap #calendar-toggle.clock time::before{font-size:10px!important;margin-right:4px!important}
-}
-</style>
-<style id="radar-issue02-media">html body #home #radar #products .product:has(>.visual.image-failed){grid-template-columns:minmax(0,1fr)!important}html body #home #radar #products .product>.visual.image-failed{display:none!important}html body #home #radar #products .product .visual::before{display:none!important}html body #home #radar #products .product .visual{background:#e9eef4!important}html body #home #try .issue24-try-card.issue-media-pending{grid-template-columns:minmax(0,1fr)!important;min-height:0!important}html body #home #try .issue24-try-card.issue-media-pending .issue24-try-copy{grid-column:1/-1!important}html body #academy .lesson-evidence svg{width:100%;height:auto;display:block;border-radius:8px}html body #home #radar #products .product .body>.source{display:inline-flex!important;width:auto!important;align-self:flex-start!important} </style>
-<style id="radar-editorial-media-v3">
-
-html body #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){position:relative!important;isolation:isolate!important;overflow:hidden!important;box-sizing:border-box!important;display:none!important;width:100%!important;min-width:0!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;padding:0!important;border-radius:14px!important;border:0!important;background:#172433!important;align-self:start!important;margin:0!important}
-html body.light #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){background:#dce7f1!important}
-html body #home :is(#radar,#try) .editorial-visual[data-radar-media="ready"]{display:block!important}
-html body #home :is(#radar,#try) .editorial-visual::before,html body #home :is(#radar,#try) .editorial-visual::after{content:none!important;display:none!important}
-html body #home :is(#radar,#try) .editorial-visual-bg{position:absolute!important;inset:-24px!important;display:block!important;background:var(--editorial-image) center/cover no-repeat!important;filter:blur(24px) brightness(.76) saturate(1.06)!important;transform:scale(1.08)!important;z-index:0!important;pointer-events:none!important}
-html body.light #home :is(#radar,#try) .editorial-visual-bg{filter:blur(24px) brightness(1.02) saturate(.95)!important}
-html body #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual) img{visibility:hidden!important}
-html body #home :is(#radar,#try) .editorial-visual[data-radar-media="ready"]>img.editorial-visual-main{position:absolute!important;inset:0!important;display:block!important;visibility:visible!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;padding:clamp(12px,1.5vw,22px) clamp(12px,1.5vw,22px) 32px!important;object-fit:contain!important;object-position:center!important;border:0!important;border-radius:0!important;box-shadow:none!important;filter:drop-shadow(0 9px 16px rgba(0,0,0,.24))!important;z-index:1!important}
-html body #home :is(#radar,#try) .editorial-visual :is(.credit,.try-credit,.radar-media-credit){position:absolute!important;left:12px!important;bottom:8px!important;right:auto!important;max-width:calc(100% - 24px)!important;z-index:2!important;font-size:10px!important;line-height:1.35!important;padding:3px 6px!important;background:rgba(8,18,32,.76)!important;color:#edf5ff!important;border-radius:4px!important;white-space:normal!important;display:block!important}
-html body #home :is(#radar,#try) .editorial-visual :is(.visual-fallback,.try-image-fallback){display:none!important}
-html body #home #radar #products .product,html body #home #try :is(.issue24-try-card,.try-card){min-height:0!important;height:auto!important}
-html body #home #radar #products .product:not(.cover-story),html body #home #try .issue24-try-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto 1fr!important;align-content:start!important}
-html body #home #radar #products .product.cover-story{grid-column:1/-1!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:18px!important;align-items:center!important;padding:16px!important}
-html body #home #radar #products .product.cover-story>.visual{aspect-ratio:16/10!important;min-height:0!important;align-self:center!important}
-html body #home #radar #products .product.cover-story>.body{padding:12px 8px!important}
-html body #home :is(#radar,#try) :is(.product,.issue24-try-card,.try-card):not(:has(>.editorial-visual[data-radar-media="ready"])){grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;min-height:0!important;height:auto!important;gap:0!important}
-html body #home :is(#radar,#try) .image-fallback-card>:is(.body,.issue24-try-copy,.try-content){grid-column:1/-1!important;width:100%!important}
-html body #home :is(#radar,#try) .image-fallback-card>.editorial-visual{display:none!important}
-html body img.radar-brand-logo[hidden],html body img[data-editorial-broken]{display:none!important}
-@media(max-width:900px){html body #home #radar #products .product.cover-story{grid-template-columns:minmax(0,1fr)!important;padding:10px!important;gap:0!important}}
-
-/* Match legacy selector specificity and keep the featured card in the filter flow. */
-html body #home #radar #products .product>.visual,html body #home #try .issue24-try-card>.issue24-try-img,html body #home #try .try-card>.try-visual{display:none!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;width:100%!important;border-radius:14px!important;align-self:center!important}
-html body #home #radar #products .product>.visual.editorial-visual[data-radar-media="ready"],html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual[data-radar-media="ready"],html body #home #try .try-card>.try-visual.editorial-visual[data-radar-media="ready"]{display:block!important}
-html body #home #radar #products .product>.visual.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main,html body #home #try .try-card>.try-visual.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;object-fit:contain!important;visibility:visible!important;padding:16px 16px 30px!important;display:block!important}
-html body #home #radar #products .product>.visual.editorial-visual::before,html body #home #radar #products .product>.visual.editorial-visual::after,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual::before,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual::after{display:none!important;content:none!important}
-html body #home #radar #products .product:not(.cover-story){grid-template-columns:minmax(0,1fr)!important}
-html body #home #radar #products .product.image-fallback-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;gap:0!important}
-html body #home #radar #products .product[hidden]{display:none!important}
-@media(min-width:901px){html body #home #radar #products{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}html body #home #try .issue24-try-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}}
-@media(max-width:900px){html body #home #radar #products,html body #home #try .issue24-try-grid{grid-template-columns:minmax(0,1fr)!important}}
-
-</style>
-</head><body><script id="radar-first-paint">(()=>{try{if(localStorage.getItem("radar-theme")==="light")document.body.classList.add("light");}catch(_){}const check=img=>{if(!(img instanceof HTMLImageElement)||!img.closest("#academy .lesson-evidence"))return;if(!img.getAttribute("src")||(img.complete&&!img.naturalWidth))img.setAttribute("data-radar-media-failed","");const fig=img.closest(".lesson-evidence"),pair=fig.closest(".lesson-pair");if(pair&&!fig.querySelector('img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe'))pair.setAttribute("data-radar-no-media","");};document.addEventListener("error",e=>{if(e.target instanceof HTMLImageElement){e.target.setAttribute("data-radar-media-failed","");check(e.target)}},true);document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll("#academy .lesson-evidence img").forEach(check));})();</script><div class="scene radar-stable-scene"><div class="radar-bg-fallback" aria-hidden="true"></div><video id="radar-background-video" class="radar-bg-video" muted loop playsinline preload="none" aria-hidden="true" poster="/assets/2026-11-27-background-robotics.jpg"></video></div><header class="top"><div class="wrap nav"><a class="brand" href="#home" aria-label="科技新品雷达 · 返回首页" title="返回首页"><b aria-hidden="true">✧</b></a><nav class="links"><a href="#try" lang="en">Tool Directory</a><a href="#radar" lang="en">Innovation Briefs</a><a href="#insight" lang="en">Technology Analysis</a><a href="#academy" lang="en">Product Frameworks</a><a href="#archive" lang="en">Edition Archive</a></nav><div class="radar-nav-controls"><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.12.02 · 周三</span><time id="time">12:09:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
+<link rel="stylesheet" href="/edition-layout.css"></head><body><script id="radar-first-paint">(()=>{try{if(localStorage.getItem("radar-theme")==="light")document.body.classList.add("light");}catch(_){}const check=img=>{if(!(img instanceof HTMLImageElement)||!img.closest("#academy .lesson-evidence"))return;if(!img.getAttribute("src")||(img.complete&&!img.naturalWidth))img.setAttribute("data-radar-media-failed","");const fig=img.closest(".lesson-evidence"),pair=fig.closest(".lesson-pair");if(pair&&!fig.querySelector('img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe'))pair.setAttribute("data-radar-no-media","");};document.addEventListener("error",e=>{if(e.target instanceof HTMLImageElement){e.target.setAttribute("data-radar-media-failed","");check(e.target)}},true);document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll("#academy .lesson-evidence img").forEach(check));})();</script><div class="scene radar-stable-scene"><div class="radar-bg-fallback" aria-hidden="true"></div><video id="radar-background-video" class="radar-bg-video" muted loop playsinline preload="none" aria-hidden="true" poster="/assets/2026-11-27-background-robotics.jpg"></video></div><header class="top"><div class="wrap nav"><a class="brand" href="#home" aria-label="科技新品雷达 · 返回首页" title="返回首页"><b aria-hidden="true">✧</b></a><nav class="links"><a href="#try" lang="en">Tool Directory</a><a href="#radar" lang="en">Innovation Briefs</a><a href="#insight" lang="en">Technology Analysis</a><a href="#academy" lang="en">Product Frameworks</a><a href="#archive" lang="en">Edition Archive</a></nav><div class="radar-nav-controls"><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.12.02 · 周三</span><time id="time">12:09:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
 <div aria-label="中国农历及国家节假日" class="china-calendar" hidden="" id="china-calendar" role="dialog">
 <div class="cal-top"><button aria-label="关闭日历" class="cal-close" id="cal-close" type="button">×</button></div>
 <div aria-label="日历查看方式" class="cal-tabs" role="tablist"><button aria-selected="true" class="cal-tab active" data-cal-view="month" role="tab" type="button">月历</button><button aria-selected="false" class="cal-tab" data-cal-view="schedule" role="tab" type="button">放假安排</button></div>
@@ -1660,18 +1660,24 @@ html body #home #radar #products .product[hidden]{display:none!important}
 <figure class="lesson-evidence"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" aria-label="用户控制与自由示意图"><rect width="760" height="390" rx="12" fill="#f1f5f9"/><g font-family="Arial,Microsoft YaHei,sans-serif" fill="#14283e"><text x="34" y="48" font-size="24" font-weight="bold">USER CONTROL &amp; FREEDOM</text><text x="34" y="76" font-size="14">Before · During · After an agent action</text><g text-anchor="middle"><rect x="30" y="122" width="210" height="142" rx="12" fill="#e1eafa" stroke="#86a6ca"/><text x="135" y="156" font-size="18" font-weight="bold">01 · 执行前</text><text x="135" y="190" font-size="14">预览影响范围</text><text x="135" y="216" font-size="14">确认 / 拒绝</text><rect x="275" y="122" width="210" height="142" rx="12" fill="#e0eee8" stroke="#79a998"/><text x="380" y="156" font-size="18" font-weight="bold">02 · 执行中</text><text x="380" y="190" font-size="14">暂停 / 取消</text><text x="380" y="216" font-size="14">撤回权限</text><rect x="520" y="122" width="210" height="142" rx="12" fill="#f2e7dc" stroke="#c49b76"/><text x="625" y="156" font-size="18" font-weight="bold">03 · 执行后</text><text x="625" y="190" font-size="14">查看记录</text><text x="625" y="216" font-size="14">撤销 / 删除</text></g><path d="M240 193H270M485 193H515" stroke="#71879d" stroke-width="3" stroke-linecap="round"/><path d="M264 185l8 8-8 8M509 185l8 8-8 8" fill="none" stroke="#71879d" stroke-width="3"/><text x="34" y="332" font-size="14">核心：让用户保留对关键操作的知情权、选择权与恢复路径。</text><text x="34" y="360" font-size="12">Conceptual diagram · Based on Nielsen’s heuristic #3</text></g></svg><figcaption>理论图：将用户控制拆解为执行前、执行中与执行后三个阶段。</figcaption></figure></div>
 <div class="lesson-pair"><div class="lesson-copy"><h3>案例 · Google Labs Pillowfort 的分享控制</h3><p>Pillowfort 创建的游戏默认保持私有，用户主动生成分享链接后，其他人才能访问；Remix 默认关闭，开启后才允许他人复制代码和素材。用户可以取消发布或删除项目，但已被他人 Remix 的独立副本不会随原项目删除而自动消失。</p><p>这组规则把“谁能看、谁能复制、删除后影响什么”拆成了不同控制项。对 Agent 产品而言，授权范围、执行对象和数据生命周期也应分别呈现，不能用一个笼统的“允许访问”覆盖全部权限。</p><a class="source" href="https://labs.google.com/pillowfort/help" target="_blank" rel="noopener noreferrer">Pillowfort 官方帮助与隐私说明 ↗</a></div></div>
 <div class="lesson-practice"><h3>产品经理实践启示</h3><p>为每个 Agent 动作标注风险等级与可逆性。发送消息、发布内容、付款、删除文件等外部副作用，应提供预览和明确确认；长任务应支持取消；已经完成的操作要说明是否能撤回，以及撤回是否影响第三方副本。</p><p><strong>一句话总结：</strong>自动化可以减少用户操作，但不能拿走用户对关键结果的控制权。</p></div></article></section><section data-archive-layout class="section" id="archive"><div class="section-head"><div><h2 lang="en">Edition Archive</h2></div><p>按日期回看已发布的完整刊期</p></div><div class="archive-grid">
+<a class="panel archive-item" href="/"><span class="archive-date"><time datetime="2026-12-11">2026.12.11</time> <span class="archive-status">最新刊</span></span><strong>科技新品雷达 · 12月11日</strong><small>6 款精选 · 错误恢复</small></a>
+<a class="panel archive-item" href="/archive/2026-12-10.html"><span class="archive-date"><time datetime="2026-12-10">2026.12.10</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月10日</strong><small>5 款精选 · 直接操纵</small></a>
+<a class="panel archive-item" href="/archive/2026-12-09.html"><span class="archive-date"><time datetime="2026-12-09">2026.12.09</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月9日</strong><small>5 款精选 · 可逆操作</small></a>
+<a class="panel archive-item" href="/archive/2026-12-08.html"><span class="archive-date"><time datetime="2026-12-08">2026.12.08</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月8日</strong><small>6 款精选 · 渐进披露</small></a>
+<a class="panel archive-item" href="/archive/2026-12-07.html"><span class="archive-date"><time datetime="2026-12-07">2026.12.07</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月7日</strong><small>6 款精选 · 自然映射</small></a>
+<a class="panel archive-item" href="/archive/2026-12-06.html"><span class="archive-date"><time datetime="2026-12-06">2026.12.06</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月6日</strong><small>6 款精选 · 机器人基础模型与 AI 穿戴</small></a>
+</div><details class="archive-more"><summary lang="en"><span class="archive-expand">Show all 23 issues</span><span class="archive-collapse">Collapse archive</span></summary><div class="archive-grid">
+<a class="panel archive-item" href="/archive/2026-12-04.html" aria-current="page"><span class="archive-date"><time datetime="2026-12-04">2026.12.04</time> <span class="archive-status">正在阅读</span></span><strong>科技新品雷达 · 12月4日</strong><small>6 款精选 · 用户控制与自由</small></a>
 <a class="panel archive-item" href="/archive/2026-12-02.html"><span class="archive-date"><time datetime="2026-12-02">2026.12.02</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月2日</strong><small>6 款精选 · 错误预防</small></a>
-
 <a class="panel archive-item" href="/archive/2026-12-01.html"><span class="archive-date"><time datetime="2026-12-01">2026.12.01</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月1日</strong><small>6 款精选 · 希克定律</small></a>
 <a class="panel archive-item" href="/archive/2026-11-30.html"><span class="archive-date"><time datetime="2026-11-30">2026.11.30</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月30日</strong><small>5 款精选 · 系统状态可见性</small></a>
 <a class="panel archive-item" href="/archive/2026-11-29.html"><span class="archive-date"><time datetime="2026-11-29">2026.11.29</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月29日</strong><small>6 款精选 · 识别优于回忆</small></a>
-<a class="panel archive-item" href="/archive/2026-11-28.html"><span class="archive-date"><time datetime="2026-11-28">2026.11.28</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月28日</strong><small>6款精选 · 费茨定律</small></a>
-<a class="panel archive-item" href="/archive/2026-11-27.html"><span class="archive-date"><time datetime="2026-11-27">2026.11.27</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月27日</strong><small>6款精选 · 服务蓝图</small></a>
-<a class="panel archive-item" href="/archive/2026-11-26.html"><span class="archive-date"><time datetime="2026-11-26">2026.11.26</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月26日</strong><small>6款精选 · 创新扩散理论</small></a>
-</div><details class="archive-more"><summary lang="en"><span class="archive-expand">Show all 15 issues</span><span class="archive-collapse">Collapse archive</span></summary><div class="archive-grid">
-<a class="panel archive-item" href="/archive/2026-11-25.html"><span class="archive-date"><time datetime="2026-11-25">2026.11.25</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月25日</strong><small>6款精选 · 双钻模型</small></a>
-<a class="panel archive-item" href="/archive/2026-11-24.html"><span class="archive-date"><time datetime="2026-11-24">2026.11.24</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月24日</strong><small>6款精选 · MoSCoW 模型</small></a>
-<a class="panel archive-item" href="/archive/2026-11-23.html"><span class="archive-date"><time datetime="2026-11-23">2026.11.23</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月23日</strong><small>7款新品 · Kano 模型</small></a>
+<a class="panel archive-item" href="/archive/2026-11-28.html"><span class="archive-date"><time datetime="2026-11-28">2026.11.28</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月28日</strong><small>6 款精选 · 费茨定律</small></a>
+<a class="panel archive-item" href="/archive/2026-11-27.html"><span class="archive-date"><time datetime="2026-11-27">2026.11.27</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月27日</strong><small>6 款精选 · 服务蓝图</small></a>
+<a class="panel archive-item" href="/archive/2026-11-26.html"><span class="archive-date"><time datetime="2026-11-26">2026.11.26</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月26日</strong><small>6 款精选 · 创新扩散理论</small></a>
+<a class="panel archive-item" href="/archive/2026-11-25.html"><span class="archive-date"><time datetime="2026-11-25">2026.11.25</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月25日</strong><small>6 款精选 · 双钻模型</small></a>
+<a class="panel archive-item" href="/archive/2026-11-24.html"><span class="archive-date"><time datetime="2026-11-24">2026.11.24</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月24日</strong><small>6 款精选 · MoSCoW 模型</small></a>
+<a class="panel archive-item" href="/archive/2026-11-23.html"><span class="archive-date"><time datetime="2026-11-23">2026.11.23</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月23日</strong><small>7 款新品 · Kano 模型</small></a>
 <a class="panel archive-item" href="/archive/2026-11-22.html"><span class="archive-date"><time datetime="2026-11-22">2026.11.22</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月22日</strong><small>完整刊期 · Fogg 行为模型与新品</small></a>
 <a class="panel archive-item" href="/archive/2026-11-21.html"><span class="archive-date"><time datetime="2026-11-21">2026.11.21</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月21日</strong><small>完整刊期 · RICE 与 Agent 产品</small></a>
 <a class="panel archive-item" href="/archive/2026-11-20.html"><span class="archive-date"><time datetime="2026-11-20">2026.11.20</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月20日</strong><small>完整刊期 · AI Agent 与世界模型</small></a>
@@ -1953,6 +1959,15 @@ function renderDetail(){
  head.append(strong,badge);
  var lunarLine=document.createElement("p");lunarLine.textContent=(l?"农历 "+l.month+l.day+" · ":"")+text;
  detail.append(head,lunarLine);
+ var archiveDate=document.querySelector('#archive .archive-item time[datetime="'+key+'"]');
+ if(archiveDate){
+   var issueLink=document.createElement("a");
+   issueLink.href=archiveDate.closest("a").href;
+   issueLink.textContent="阅读当期日报";
+   var issueLine=document.createElement("p");
+   issueLine.appendChild(issueLink);
+   detail.appendChild(issueLine);
+ }
  var parts=[];
  if(festival)parts.push("传统节日 · "+festival);
  if(term)parts.push("二十四节气 · "+term+"（并非法定放假日）");

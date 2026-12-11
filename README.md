@@ -55,9 +55,9 @@ Tech Radar 定位为面向产品经理的创新产品研究日报，而非普通
 - 深色与浅色两套独立主题，太阳/月亮图标切换，支持响应式布局。
 - 导航左侧仅保留返回首页的品牌图标，五个栏目居中，日期和主题采用轻量图标控件，当前栏目随滚动高亮；首页统计数字不补前导零。
 - 统一英文栏目名：Tool Directory、Innovation Briefs、Technology Analysis、Product Frameworks、Edition Archive；正文保留中文。栏目间距采用紧凑排版，归档默认展示最近 6 期，点击 Show all issues 展开全部。
-- 桌面宽屏上，导航和内容区使用相同的宽度，最大为 1900px。Tool Directory 的三张配图卡片可在宽屏并排。Innovation Briefs 封面独占一行，其余卡片两两排列，筛选后也会重新配对。手机上按顺序单列显示。
+- 导航与正文沿同一条边线对齐，内容区居中，最大宽度为 1320px。Tool Directory、Innovation Briefs 和 Technology Analysis 每行最多两项，900px 及以下单列阅读。Innovation Briefs 封面独占一行，筛选后其余卡片重新配对。版式参考 [Apple Newsroom](https://www.apple.com/newsroom/) 和 [Pentagram 作品索引](https://www.pentagram.com/work)。
 - 产品和工具图保持原始比例，底部渐变取自同一张图。宽屏上的成对产品卡将配图与标题、简介并排，设计说明和规格接在下方。Product Frameworks 的操作案例使用一个居中的连续阅读区。原理说明后紧跟两张对照图，再进入实践说明。图注和来源随图显示，手机上两图纵向排列，可点击查看原图。
-- 历史日报按日期归档，日历可跳转历史刊期。
+- 历史日报共用已发布刊期索引，可从旧日报的 Edition Archive 打开较早、较晚或最新一期，带日历的刊期也可通过日历切换。
 - 首页不展示额外副标题，突出刊期和主标题。
 
 ## 项目结构

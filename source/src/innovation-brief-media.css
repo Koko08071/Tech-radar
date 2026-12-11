@@ -107,8 +107,12 @@ html body #home #radar #products > article.product:not(.cover-story) > .visual.e
   }
 }
 
-/* A stacked card can keep its wide text measure without stretching the image mat. */
-@media (min-width: 1260px) and (max-width: 1639px) {
+#radar #products {
+  container: briefs / inline-size;
+}
+
+/* Choose the card composition from the actual width of the two-column feed. */
+@container briefs (min-width: 950px) and (max-width: 1229px) {
   html body #home #radar #products > article.product:not(.cover-story):is(:has(~ .product:not([hidden])), :nth-child(even of .product:not(.cover-story, [hidden]))) {
     > .visual.editorial-visual[data-radar-media="ready"] {
       max-width: 525px !important;
@@ -137,17 +141,17 @@ html body #home #radar #products > article.product:not(.cover-story) > .visual.e
 
 /* A paired desktop story leads with the product and its introduction side by side.
    The design note, specifications and sources then use the full measure of the card. */
-@media (min-width: 1640px) {
+@container briefs (min-width: 1230px) {
   html body #home #radar #products.products > article.product:not(.cover-story, [hidden], .image-fallback-card):has(> .visual[data-radar-media="ready"]):is(:has(~ .product:not([hidden])), :nth-child(even of .product:not(.cover-story, [hidden]))) {
     display: flow-root !important;
     padding: 18px !important;
 
     > .visual.editorial-visual {
       float: left;
-      width: 64% !important;
+      width: 50% !important;
       aspect-ratio: 1.4 !important;
       max-height: none !important;
-      margin: 0 22px 16px 0 !important;
+      margin: 0 18px 16px 0 !important;
       border: 0 !important;
       border-radius: 10px !important;
     }

@@ -1327,185 +1327,6 @@ html body #home #try :is(.issue24-try-img,.try-visual){min-height:0!important}
 .lf-pill{background:rgba(255,255,255,.035)!important;border:1px solid rgba(185,204,230,.13)!important;box-shadow:none!important;border-radius:999px!important;color:var(--ink)!important}
 .lf-pill:hover{background:rgba(255,255,255,.075)!important;box-shadow:none!important;transform:none!important}
 </style>
-<style id="archive-layout">
-#archive[data-archive-layout] {
-  --archive-gap: 12px;
-  --archive-surface: rgba(18, 27, 40, .92);
-  --archive-surface-hover: #1c2b3e;
-  --archive-border: rgba(176, 205, 237, .22);
-  --archive-date-color: #accdf0;
-  --archive-title-color: #f1f5fa;
-  --archive-meta-color: #b6c5d6;
-  --archive-focus: #9ac9fb;
-}
-
-body.light #archive[data-archive-layout] {
-  --archive-surface: rgba(249, 252, 255, .96);
-  --archive-surface-hover: #eaf3fc;
-  --archive-border: rgba(47, 86, 124, .25);
-  --archive-date-color: #285984;
-  --archive-title-color: #193047;
-  --archive-meta-color: #4c6075;
-  --archive-focus: #386b9d;
-}
-
-html :is(#home, body) #archive[data-archive-layout] .archive-grid {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: var(--archive-gap) !important;
-  align-items: stretch;
-}
-
-html :is(#home, body) #archive[data-archive-layout] .archive-item {
-  display: flex;
-  flex-direction: column;
-  justify-content: start;
-  align-items: stretch;
-  gap: 5px;
-  min-width: 0;
-  min-height: 0;
-  padding: 14px 17px !important;
-  border: 1px solid var(--archive-border) !important;
-  border-radius: 10px !important;
-  background: var(--archive-surface) !important;
-  box-shadow: none !important;
-  backdrop-filter: none !important;
-}
-
-html :is(#home, body) #archive[data-archive-layout] .archive-item:hover {
-  border-color: var(--archive-focus) !important;
-  background: var(--archive-surface-hover) !important;
-}
-
-html :is(#home, body) #archive[data-archive-layout] .archive-item:focus-visible {
-  outline: 2px solid var(--archive-focus);
-  outline-offset: 2px;
-}
-
-html :is(#home, body) #archive[data-archive-layout] .archive-item > .archive-date {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 2px 12px;
-  margin: 0;
-  color: var(--archive-date-color) !important;
-  font-size: 13px;
-  font-weight: 650;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.4;
-}
-
-#archive[data-archive-layout] .archive-date .archive-status {
-  color: var(--archive-meta-color);
-  font-size: 12px;
-  font-weight: 500;
-}
-
-html :is(#home, body) #archive[data-archive-layout] .archive-item > strong {
-  margin: 0;
-  color: var(--archive-title-color) !important;
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.45;
-}
-
-html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
-  margin: 0;
-  color: var(--archive-meta-color) !important;
-  font-size: 13px;
-  line-height: 1.45;
-  overflow-wrap: anywhere;
-}
-
-#archive[data-archive-layout] .archive-more {
-  margin-top: var(--archive-gap);
-}
-
-#archive[data-archive-layout] .archive-more[open] {
-  display: flex;
-  flex-direction: column-reverse;
-  gap: var(--archive-gap);
-  overflow-anchor: none;
-}
-
-#archive[data-archive-layout] .archive-more > summary {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  width: fit-content;
-  min-height: 44px;
-  margin-inline: auto;
-  padding: 7px 15px;
-  border: 1px solid var(--archive-border);
-  border-radius: 22px;
-  background: var(--archive-surface);
-  color: var(--archive-date-color);
-  cursor: pointer;
-  font-size: 14px;
-  font-weight: 650;
-  list-style: none;
-}
-
-#archive[data-archive-layout] .archive-more > summary::-webkit-details-marker {
-  display: none;
-}
-
-#archive[data-archive-layout] .archive-more > summary::after {
-  content: "";
-  width: 6px;
-  height: 6px;
-  margin-top: -3px;
-  border-right: 1.5px solid;
-  border-bottom: 1.5px solid;
-  transform: rotate(45deg);
-}
-
-#archive[data-archive-layout] .archive-more[open] > summary::after {
-  margin-top: 3px;
-  transform: rotate(225deg);
-}
-
-#archive[data-archive-layout] .archive-more[open] > summary {
-  border-color: transparent;
-  background: transparent;
-}
-
-#archive[data-archive-layout] .archive-more > summary:hover {
-  background: var(--archive-surface-hover);
-}
-
-#archive[data-archive-layout] .archive-more > summary:focus-visible {
-  outline: 2px solid var(--archive-focus);
-  outline-offset: 2px;
-}
-
-#archive[data-archive-layout] .archive-more:not([open]) .archive-collapse,
-#archive[data-archive-layout] .archive-more[open] .archive-expand {
-  display: none;
-}
-
-@media (max-width: 980px) {
-  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  }
-}
-
-@media (max-width: 590px) {
-  #archive[data-archive-layout] {
-    --archive-gap: 9px;
-  }
-
-  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-
-  html :is(#home, body) #archive[data-archive-layout] .archive-item {
-    padding: 12px 14px !important;
-  }
-}
-</style>
 <style id="radar-stable-ui-v1">
 /* Stable background composite: identical scrim on poster and decoded video. */
 html body .scene.radar-stable-scene,html body.light.editorial-refresh .scene.radar-stable-scene{background:#07111f!important;filter:none!important;transform:none!important;overflow:hidden!important}
@@ -1876,7 +1697,186 @@ html body #home #radar .news-toolbar{margin-bottom:14px!important}
 
 
 </style>
-</head><body><script id="radar-first-paint">(()=>{try{if(localStorage.getItem("radar-theme")==="light")document.body.classList.add("light");}catch(_){}const check=img=>{if(!(img instanceof HTMLImageElement)||!img.closest("#academy .lesson-evidence"))return;if(!img.getAttribute("src")||(img.complete&&!img.naturalWidth))img.setAttribute("data-radar-media-failed","");const fig=img.closest(".lesson-evidence"),pair=fig.closest(".lesson-pair");if(pair&&!fig.querySelector('img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe'))pair.setAttribute("data-radar-no-media","");};document.addEventListener("error",e=>{if(e.target instanceof HTMLImageElement){e.target.setAttribute("data-radar-media-failed","");check(e.target)}},true);document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll("#academy .lesson-evidence img").forEach(check));})();</script><div class="scene radar-stable-scene"><div class="radar-bg-fallback" aria-hidden="true"></div><video id="radar-background-video" class="radar-bg-video" muted loop playsinline preload="none" aria-hidden="true" poster="/assets/2026-11-27-background-robotics.jpg"></video></div><header class="top"><div class="wrap nav"><a class="brand" href="/" aria-label="科技新品雷达 · 返回首页" title="返回首页"><b aria-hidden="true">✧</b></a><nav class="links"><a href="#try" lang="en">Tool Directory</a><a href="#radar" lang="en">Innovation Briefs</a><a href="#insight" lang="en">Technology Analysis</a><a href="#academy" lang="en">Product Frameworks</a><a href="#archive" lang="en">Edition Archive</a></nav><div class="radar-nav-controls"><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.12.07 · 周一</span><time id="time">12:09:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
+<style id="archive-layout">
+#archive[data-archive-layout] {
+  --archive-gap: 12px;
+  --archive-surface: rgba(18, 27, 40, .92);
+  --archive-surface-hover: #1c2b3e;
+  --archive-border: rgba(176, 205, 237, .22);
+  --archive-date-color: #accdf0;
+  --archive-title-color: #f1f5fa;
+  --archive-meta-color: #b6c5d6;
+  --archive-focus: #9ac9fb;
+}
+
+body.light #archive[data-archive-layout] {
+  --archive-surface: rgba(249, 252, 255, .96);
+  --archive-surface-hover: #eaf3fc;
+  --archive-border: rgba(47, 86, 124, .25);
+  --archive-date-color: #285984;
+  --archive-title-color: #193047;
+  --archive-meta-color: #4c6075;
+  --archive-focus: #386b9d;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: var(--archive-gap) !important;
+  align-items: stretch;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+  gap: 5px;
+  min-width: 0;
+  min-height: 0;
+  padding: 14px 17px !important;
+  border: 1px solid var(--archive-border) !important;
+  border-radius: 10px !important;
+  background: var(--archive-surface) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item:hover {
+  border-color: var(--archive-focus) !important;
+  background: var(--archive-surface-hover) !important;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item:focus-visible {
+  outline: 2px solid var(--archive-focus);
+  outline-offset: 2px;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > .archive-date {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin: 0;
+  color: var(--archive-date-color) !important;
+  font-size: 13px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+
+#archive[data-archive-layout] .archive-date .archive-status {
+  color: var(--archive-meta-color);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > strong {
+  margin: 0;
+  color: var(--archive-title-color) !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
+  margin: 0;
+  color: var(--archive-meta-color) !important;
+  font-size: 13px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+#archive[data-archive-layout] .archive-more {
+  margin-top: var(--archive-gap);
+}
+
+#archive[data-archive-layout] .archive-more[open] {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: var(--archive-gap);
+  overflow-anchor: none;
+}
+
+#archive[data-archive-layout] .archive-more > summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: fit-content;
+  min-height: 44px;
+  margin-inline: auto;
+  padding: 7px 15px;
+  border: 1px solid var(--archive-border);
+  border-radius: 22px;
+  background: var(--archive-surface);
+  color: var(--archive-date-color);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 650;
+  list-style: none;
+}
+
+#archive[data-archive-layout] .archive-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+#archive[data-archive-layout] .archive-more > summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-right: 1.5px solid;
+  border-bottom: 1.5px solid;
+  transform: rotate(45deg);
+}
+
+#archive[data-archive-layout] .archive-more[open] > summary::after {
+  margin-top: 3px;
+  transform: rotate(225deg);
+}
+
+#archive[data-archive-layout] .archive-more[open] > summary {
+  border-color: transparent;
+  background: transparent;
+}
+
+#archive[data-archive-layout] .archive-more > summary:hover {
+  background: var(--archive-surface-hover);
+}
+
+#archive[data-archive-layout] .archive-more > summary:focus-visible {
+  outline: 2px solid var(--archive-focus);
+  outline-offset: 2px;
+}
+
+#archive[data-archive-layout] .archive-more:not([open]) .archive-collapse,
+#archive[data-archive-layout] .archive-more[open] .archive-expand {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 590px) {
+  #archive[data-archive-layout] {
+    --archive-gap: 9px;
+  }
+
+  html :is(#home, body) #archive[data-archive-layout] .archive-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  html :is(#home, body) #archive[data-archive-layout] .archive-item {
+    padding: 12px 14px !important;
+  }
+}
+</style>
+<link rel="stylesheet" href="/edition-layout.css"></head><body><script id="radar-first-paint">(()=>{try{if(localStorage.getItem("radar-theme")==="light")document.body.classList.add("light");}catch(_){}const check=img=>{if(!(img instanceof HTMLImageElement)||!img.closest("#academy .lesson-evidence"))return;if(!img.getAttribute("src")||(img.complete&&!img.naturalWidth))img.setAttribute("data-radar-media-failed","");const fig=img.closest(".lesson-evidence"),pair=fig.closest(".lesson-pair");if(pair&&!fig.querySelector('img[src]:not([src=""]):not([data-radar-media-failed]),svg,video,iframe'))pair.setAttribute("data-radar-no-media","");};document.addEventListener("error",e=>{if(e.target instanceof HTMLImageElement){e.target.setAttribute("data-radar-media-failed","");check(e.target)}},true);document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll("#academy .lesson-evidence img").forEach(check));})();</script><div class="scene radar-stable-scene"><div class="radar-bg-fallback" aria-hidden="true"></div><video id="radar-background-video" class="radar-bg-video" muted loop playsinline preload="none" aria-hidden="true" poster="/assets/2026-11-27-background-robotics.jpg"></video></div><header class="top"><div class="wrap nav"><a class="brand" href="/" aria-label="科技新品雷达 · 返回首页" title="返回首页"><b aria-hidden="true">✧</b></a><nav class="links"><a href="#try" lang="en">Tool Directory</a><a href="#radar" lang="en">Innovation Briefs</a><a href="#insight" lang="en">Technology Analysis</a><a href="#academy" lang="en">Product Frameworks</a><a href="#archive" lang="en">Edition Archive</a></nav><div class="radar-nav-controls"><div class="calendar-wrap" id="calendar-wrap"><button aria-controls="china-calendar" aria-expanded="false" aria-label="打开中国日历与节假日安排" class="clock" id="calendar-toggle" title="点击查看中国日历 · 放假及调休安排" type="button"><span class="clock-date" id="date">2026.12.07 · 周一</span><time id="time">12:09:00</time><span aria-hidden="true" class="cal-caret">⌄</span></button>
 <div aria-label="中国农历及国家节假日" class="china-calendar" hidden="" id="china-calendar" role="dialog">
 <div class="cal-top"><button aria-label="关闭日历" class="cal-close" id="cal-close" type="button">×</button></div>
 <div aria-label="日历查看方式" class="cal-tabs" role="tablist"><button aria-selected="true" class="cal-tab active" data-cal-view="month" role="tab" type="button">月历</button><button aria-selected="false" class="cal-tab" data-cal-view="schedule" role="tab" type="button">放假安排</button></div>
@@ -1946,13 +1946,18 @@ html body #home #radar .news-toolbar{margin-bottom:14px!important}
   <div class="framework-detail"><p>设计多方向摄像头时，可以把这种对应关系延伸到机位：左侧选择键切到左侧视角，上方选择键切到上方视角。按键的位置说明要切去哪一路，实时预览让操作者确认切换结果。</p><p><strong>验证方法</strong>　请首次使用设备的人切到指定视角，记录选择耗时、误选次数和纠错次数。</p></div>
 </div>
 <div class="lesson-practice"><h3>实践启示</h3><p>硬件交互评审时，先画出被控制对象与控制器的相对位置，再检查空间、方向和顺序是否一一对应。无法自然映射的功能，需要用明确的意符（标签、图标或屏幕提示）降低理解成本。</p><p><strong>一句话总结：</strong>让控制器与它控制的对象建立直观对应，用户就少做一次脑内翻译。</p></div></article></section><section data-archive-layout class="section" id="archive"><div class="section-head"><div><h2 lang="en">Edition Archive</h2></div><p>按日期回看已发布的完整刊期</p></div><div class="archive-grid">
+<a class="panel archive-item" href="/"><span class="archive-date"><time datetime="2026-12-11">2026.12.11</time> <span class="archive-status">最新刊</span></span><strong>科技新品雷达 · 12月11日</strong><small>6 款精选 · 错误恢复</small></a>
+<a class="panel archive-item" href="/archive/2026-12-10.html"><span class="archive-date"><time datetime="2026-12-10">2026.12.10</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月10日</strong><small>5 款精选 · 直接操纵</small></a>
+<a class="panel archive-item" href="/archive/2026-12-09.html"><span class="archive-date"><time datetime="2026-12-09">2026.12.09</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月9日</strong><small>5 款精选 · 可逆操作</small></a>
+<a class="panel archive-item" href="/archive/2026-12-08.html"><span class="archive-date"><time datetime="2026-12-08">2026.12.08</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月8日</strong><small>6 款精选 · 渐进披露</small></a>
+<a class="panel archive-item" href="/archive/2026-12-07.html" aria-current="page"><span class="archive-date"><time datetime="2026-12-07">2026.12.07</time> <span class="archive-status">正在阅读</span></span><strong>科技新品雷达 · 12月7日</strong><small>6 款精选 · 自然映射</small></a>
 <a class="panel archive-item" href="/archive/2026-12-06.html"><span class="archive-date"><time datetime="2026-12-06">2026.12.06</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月6日</strong><small>6 款精选 · 机器人基础模型与 AI 穿戴</small></a>
+</div><details class="archive-more"><summary lang="en"><span class="archive-expand">Show all 23 issues</span><span class="archive-collapse">Collapse archive</span></summary><div class="archive-grid">
 <a class="panel archive-item" href="/archive/2026-12-04.html"><span class="archive-date"><time datetime="2026-12-04">2026.12.04</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月4日</strong><small>6 款精选 · 用户控制与自由</small></a>
 <a class="panel archive-item" href="/archive/2026-12-02.html"><span class="archive-date"><time datetime="2026-12-02">2026.12.02</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月2日</strong><small>6 款精选 · 错误预防</small></a>
 <a class="panel archive-item" href="/archive/2026-12-01.html"><span class="archive-date"><time datetime="2026-12-01">2026.12.01</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月1日</strong><small>6 款精选 · 希克定律</small></a>
 <a class="panel archive-item" href="/archive/2026-11-30.html"><span class="archive-date"><time datetime="2026-11-30">2026.11.30</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月30日</strong><small>5 款精选 · 系统状态可见性</small></a>
 <a class="panel archive-item" href="/archive/2026-11-29.html"><span class="archive-date"><time datetime="2026-11-29">2026.11.29</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月29日</strong><small>6 款精选 · 识别优于回忆</small></a>
-</div><details class="archive-more"><summary lang="en"><span class="archive-expand">Show all 18 issues</span><span class="archive-collapse">Collapse archive</span></summary><div class="archive-grid">
 <a class="panel archive-item" href="/archive/2026-11-28.html"><span class="archive-date"><time datetime="2026-11-28">2026.11.28</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月28日</strong><small>6 款精选 · 费茨定律</small></a>
 <a class="panel archive-item" href="/archive/2026-11-27.html"><span class="archive-date"><time datetime="2026-11-27">2026.11.27</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月27日</strong><small>6 款精选 · 服务蓝图</small></a>
 <a class="panel archive-item" href="/archive/2026-11-26.html"><span class="archive-date"><time datetime="2026-11-26">2026.11.26</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 11月26日</strong><small>6 款精选 · 创新扩散理论</small></a>
@@ -2263,6 +2268,15 @@ function renderDetail(){
  head.append(strong,badge);
  var lunarLine=document.createElement("p");lunarLine.textContent=(l?"农历 "+l.month+l.day+" · ":"")+text;
  detail.append(head,lunarLine);
+ var archiveDate=document.querySelector('#archive .archive-item time[datetime="'+key+'"]');
+ if(archiveDate){
+   var issueLink=document.createElement("a");
+   issueLink.href=archiveDate.closest("a").href;
+   issueLink.textContent="阅读当期日报";
+   var issueLine=document.createElement("p");
+   issueLine.appendChild(issueLink);
+   detail.appendChild(issueLine);
+ }
  var parts=[];
  if(festival)parts.push("传统节日 · "+festival);
  if(term)parts.push("二十四节气 · "+term+"（并非法定放假日）");
