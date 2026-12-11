@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_EjAPbLFyuiMBeQRbCr4reAWi6bdD",
-    "deployment_url": "https://tech-radar-daily-27jw4vyd9-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_2Vj4wNmnXiwBJERvc1rQzNGNQVce",
+    "deployment_url": "https://tech-radar-daily-irxo4549h-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-11",
-    "git_main_commit": "923779a1f613502f93ce7f4d512ae14d9035bbbb",
-    "created_at": "2026-12-11T02:15:36.800Z",
+    "git_main_commit": "51d67c5a5643a1d2582b10ec1aeaf57d90218c2e",
+    "created_at": "2026-12-11T05:55:44.234Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_6jd13YvAaQoMwLcuL8k7T5Bp1tMn"
+      "base_deployment_id": "dpl_EjAPbLFyuiMBeQRbCr4reAWi6bdD"
     },
     "project_defaults": {
       "root_directory": "source",
@@ -780,7 +780,23 @@
       "framework_shared_reading_area": true,
       "framework_reading_width_at_1920_px": 1114,
       "calendar_to_previous_edition_checked": true,
-      "production_check": "scripts/verify-published-edition.cjs"
+      "production_check": "scripts/verify-published-edition.cjs",
+      "layout_viewport_widths": [
+        320,
+        390,
+        768,
+        1024,
+        1440,
+        1920
+      ],
+      "content_width_at_1920_px": 1320,
+      "side_margin_at_1920_px": 300,
+      "max_product_cards_per_row": 2,
+      "archived_pages_with_full_index": 22,
+      "issues_in_each_archive_index": 23,
+      "calendar_cross_month_forward_and_backward": true,
+      "calendar_archive_to_latest": true,
+      "unpublished_calendar_date_checked": "2026-12-03"
     },
     "sources_manifest": "/assets/2026-12-11/sources.json",
     "compiled_image_manifest": "/assets/2026-12-11/image-sources.json",
