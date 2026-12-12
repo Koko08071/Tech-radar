@@ -1,0 +1,101 @@
+[
+  {
+    "key": "skiva",
+    "section": "product",
+    "path": "/assets/2026-12-12/skiva.webp",
+    "source": "https://simedw.com/2026/12/10/skiva-retro-console/images/hero-console-zelda.jpg",
+    "page": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "alt": "白色 Skiva 主机上放着圆形游戏唱片和玩家棋子，两处读卡区亮起灯光",
+    "credit": "图源：Simon Edwardsson · Skiva 自制游戏机实拍",
+    "bytes": 109870,
+    "local": true
+  },
+  {
+    "key": "headstart",
+    "section": "product",
+    "path": "/assets/2026-12-12/headstart.webp",
+    "source": "https://headstart.decoupled.cam/headstart/announce/headstart-ui.jpg",
+    "page": "https://headstart.decoupled.cam/announcement/",
+    "alt": "HeadStart 桌面应用的深色主界面，左侧有跟踪设置，右侧列出支持的游戏",
+    "credit": "图源：HeadStart · 作者公布的桌面应用截图",
+    "bytes": 204216,
+    "local": true
+  },
+  {
+    "key": "thinknode-m8",
+    "section": "product",
+    "path": "/assets/2026-12-12/thinknode-m8.webp",
+    "source": "https://elecrow.com/wiki/assets/images/ThinkNode_M8_Meshtastic_Wearable_Watch_with_1.54inch_E-Ink_Display/ThinkNode-M8.webp",
+    "page": "https://elecrow.com/wiki/ThinkNode_M8_Meshtastic_Wearable_Watch_with_1.54inch_E-Ink_Display.html",
+    "alt": "黑色 ThinkNode M8 腕表的正面和侧面，电子纸屏、侧边表冠和硅胶表带清晰可见",
+    "credit": "图源：Elecrow · ThinkNode M8 官方产品图",
+    "bytes": 26950,
+    "local": true
+  },
+  {
+    "key": "ai-era",
+    "section": "product",
+    "path": "/assets/2026-12-12/ai-era.webp",
+    "source": "https://eraofai.org/",
+    "page": "https://eraofai.org/",
+    "alt": "AI Era 网页展示按世纪分布的时间刻度、主题筛选和 1703 年的事件条目",
+    "credit": "图源：AI Era · 官网时间线实屏截图",
+    "bytes": 63472,
+    "local": true
+  },
+  {
+    "key": "chrome-skills",
+    "section": "product",
+    "path": "/assets/2026-12-12/chrome-skills.webp",
+    "source": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FINAL_Skills_Blog_Header.mp4",
+    "page": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+    "alt": "Chrome 窗口左侧打开 Brand Guide 文档，右侧展开 Gemini 助手面板",
+    "credit": "图源：Google · Chrome 技能官方演示截帧",
+    "bytes": 29080,
+    "local": true
+  },
+  {
+    "key": "matic-droid",
+    "section": "product",
+    "path": "/assets/2026-12-12/matic-droid.webp",
+    "source": "https://maticrobots.com/images/webcard-droid-still-1200x630.jpg",
+    "page": "https://maticrobots.com/droid",
+    "alt": "一名孩子倚在带有两条手臂的白色 Matic 机器人上，地面放着毛绒玩具",
+    "credit": "图源：Matic Robots · Droid 新品预告官方图片",
+    "bytes": 38360,
+    "local": true
+  },
+  {
+    "key": "appflowy-linked-views",
+    "section": "tool",
+    "path": "/assets/2026-12-12/appflowy-linked-views.webp",
+    "source": "https://raw.githubusercontent.com/AppFlowy-IO/AppFlowy-Docs/6917d6d65aa43755244b29f2f13c61ed1725b2c6/.gitbook/assets/appflowy_light_mode_databases.png",
+    "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.3",
+    "alt": "AppFlowy 任务表用行列展示任务名称、状态、优先级与截止日期",
+    "credit": "图源：AppFlowy 官方文档 · 任务数据库示例，裁取任务列表",
+    "bytes": 29630,
+    "local": true
+  },
+  {
+    "key": "koko-adjust",
+    "section": "tool",
+    "path": "/assets/2026-12-12/koko-adjust.webp",
+    "source": "https://kde.org/announcements/gear/26.12.0/koko_adjust.png",
+    "page": "https://kde.org/announcements/gear/26.12.0/",
+    "alt": "Koko 在蓝色照片上方打开编辑面板，依次提供亮度、对比度和伽马三个滑块",
+    "credit": "图源：KDE · Koko 调色界面官方截图，裁去窗口外边距",
+    "bytes": 39912,
+    "local": true
+  },
+  {
+    "key": "karakeep-offline",
+    "section": "tool",
+    "path": "/assets/2026-12-12/karakeep-offline.webp",
+    "source": "https://raw.githubusercontent.com/karakeep-app/karakeep/v0.36.0/docs/static/img/screenshots/share-sheet.png",
+    "page": "https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0",
+    "alt": "iOS 分享面板列出待保存网页，Karakeep 入口位于 Safari 右侧",
+    "credit": "图源：Karakeep 官方文档 · iOS 分享入口，裁取分享面板",
+    "bytes": 52974,
+    "local": true
+  }
+]

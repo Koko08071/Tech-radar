@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.11
+## 最新刊期 · 2026.12.12
 
-- Cranksy · 摇动 Playdate，一次读一条动态。
-- XIAO × Velxio · 在买零件之前，先把测距报警器调通。
-- Search Live · 语音还在讲，步骤已经留在屏幕上。
-- WAGO Home · 同一个窗帘控制器，可以选 Wi-Fi 或 Thread。
-- SomnoSphere · 把夜里的房间变化和睡眠动静放到同一条时间线上。
-- Fitbit Air · 游泳训练也能留下心率记录。
+- Skiva · 拿起小唱片，游戏就存好了。
+- HeadStart · 转头看旁边，鼠标还指着前方。
+- ThinkNode M8 · 没有手机信号，也能从手腕查看队友消息。
+- AI Era · 点进时间线，顺着一件事找到它的史料。
+- Gemini in Chrome · 把参考文件放进技能，反复校稿时少传一遍。
+- Matic Droid · 扫过地面之后，散落的玩具谁来收？。
 
-工具包括 Godot 4.8、Kdenlive 26.12、Visual Studio Code 1.150。产品研习用 GOV.UK 的护照日期表单讲解错误恢复。
+工具包括 AppFlowy 0.15.3、Koko 26.12、Karakeep 0.36。产品研习用 VS Code 的文件树和快速打开讲解操作效率。
 
 ## 日报选品与配图
 
@@ -56,7 +56,7 @@ Tech Radar 定位为面向产品经理的创新产品研究日报，而非普通
 - 导航左侧仅保留返回首页的品牌图标，五个栏目居中，日期和主题采用轻量图标控件，当前栏目随滚动高亮；首页统计数字不补前导零。
 - 统一英文栏目名：Tool Directory、Innovation Briefs、Technology Analysis、Product Frameworks、Edition Archive；正文保留中文。栏目间距采用紧凑排版，归档默认展示最近 6 期，点击 Show all issues 展开全部。
 - 导航与正文沿同一条边线对齐，内容区居中，最大宽度为 1320px。Tool Directory、Innovation Briefs 和 Technology Analysis 每行最多两项，900px 及以下单列阅读。Innovation Briefs 封面独占一行，筛选后其余卡片重新配对。版式参考 [Apple Newsroom](https://www.apple.com/newsroom/) 和 [Pentagram 作品索引](https://www.pentagram.com/work)。
-- 产品和工具图保持原始比例，底部渐变取自同一张图。宽屏上的成对产品卡将配图与标题、简介并排，设计说明和规格接在下方。Product Frameworks 的操作案例使用一个居中的连续阅读区。原理说明后紧跟两张对照图，再进入实践说明。图注和来源随图显示，手机上两图纵向排列，可点击查看原图。
+- 产品和工具图保持原始比例，底部渐变取自同一张图。宽屏上的成对产品卡将配图与标题、简介并排，设计说明和规格接在下方。Product Frameworks 的标题、正文和对照图共用一个居中的阅读区；在 1920px 屏幕上正文约宽 1114px。桌面两幅图平分正文宽度，原理说明、对照图和实践说明依次阅读。图注和来源随图显示，手机上两图纵向排列，可点击查看原图。
 - 历史日报共用已发布刊期索引，可从旧日报的 Edition Archive 打开较早、较晚或最新一期，带日历的刊期也可通过日历切换。
 - 首页不展示额外副标题，突出刊期和主标题。
 
@@ -72,8 +72,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-11）
-│   ├── archive/                # 11 月 17 日–12 月 10 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-12）
+│   ├── archive/                # 11 月 17 日–12 月 11 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js
