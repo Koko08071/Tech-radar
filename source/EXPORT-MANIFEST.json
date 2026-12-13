@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_AEXCsP8ENi1vUs7EEf7VB22F8oL4",
-    "deployment_url": "https://tech-radar-daily-qck7spehk-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_5b4htZXi5Qs8eTde5pJk4YSdkuiE",
+    "deployment_url": "https://tech-radar-daily-3j2in6uo3-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
-    "published_edition": "2026-12-12",
-    "git_main_commit": "982768241d0f903c70270fad6e5ec9a1b71180a7",
-    "created_at": "2026-12-12T04:37:27.130Z",
+    "published_edition": "2026-12-13",
+    "git_main_commit": "9c7d533a01078a21f66cb6f857d79875f42fd75f",
+    "created_at": "2026-12-13T04:55:01.281Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_2Vj4wNmnXiwBJERvc1rQzNGNQVce"
+      "base_deployment_id": "dpl_AEXCsP8ENi1vUs7EEf7VB22F8oL4"
     },
     "project_defaults": {
       "root_directory": "source",
@@ -762,43 +762,33 @@
       "output_directory": "src"
     },
     "verification": {
+      "production_ready": true,
+      "verified_deployment_static_files": 333,
       "homepage_http": 200,
-      "desktop_width": 1920,
-      "mobile_width": 390,
-      "default_archive_visible": 6,
-      "expanded_archive_visible": 23,
-      "archive_links_http_200": 23,
+      "previous_edition_http": 200,
+      "previous_edition_archive": "/archive/2026-12-12.html",
       "product_images": 6,
       "tool_images": 3,
       "analysis_images": 3,
       "framework_images": 2,
       "verified_distinct_edition_image_files": 11,
-      "previous_edition_archive": "/archive/2026-12-11.html",
-      "previous_edition_http": 200,
-      "category_filters_checked": true,
-      "framework_full_size_links_checked": true,
-      "framework_shared_reading_area": true,
-      "framework_reading_width_at_1920_px": 1114,
-      "calendar_to_previous_edition_checked": true,
-      "production_check": "scripts/verify-published-edition.cjs",
-      "reference_edition": "2026-12-09",
-      "reference_edition_reader_viewports": [
-        320,
-        390,
-        768,
-        1024,
-        1440,
-        1920
-      ],
-      "reference_edition_desktop_figure_columns_px": [
-        543,
-        543
-      ],
-      "archived_pages_with_full_index": 23,
-      "issues_in_each_archive_index": 24
+      "local_browser_qa": {
+        "viewport_widths": [
+          1920,
+          390
+        ],
+        "archive_default_visible": 6,
+        "archive_expanded_visible": 24,
+        "category_filters_checked": true,
+        "calendar_to_previous_edition_checked": true,
+        "full_size_links_checked": true,
+        "reading_width_at_1920_px": 1114,
+        "reading_width_at_390_px": 307
+      },
+      "production_check": "scripts/verify-published-edition.cjs"
     },
-    "sources_manifest": "/assets/2026-12-12/sources.json",
-    "compiled_image_manifest": "/assets/2026-12-12/image-sources.json",
+    "sources_manifest": "/assets/2026-12-13/sources.json",
+    "compiled_image_manifest": "/assets/2026-12-13/image-sources.json",
     "media": {
       "verified_product_and_tool_images": 9,
       "background_video": "/assets/2026-12-08-background-robotics.mp4",
