@@ -1,0 +1,101 @@
+[
+  {
+    "key": "sacho",
+    "section": "product",
+    "path": "/assets/2026-12-13/sacho.webp",
+    "source": "https://www.sachoapp.com/assets/sacho_recordings_w_notate-Dv1kl-WN.png",
+    "page": "https://www.sachoapp.com/",
+    "alt": "Sacho 桌面应用的录音视图，按时间列出已保存的演奏片段。",
+    "credit": "图源：Sacho · 官网录音列表截图",
+    "bytes": 60118,
+    "local": true
+  },
+  {
+    "key": "airwriter",
+    "section": "product",
+    "path": "/assets/2026-12-13/airwriter.webp",
+    "source": "https://raw.githubusercontent.com/wr/airwriter/main/docs/images/airwriter.jpg",
+    "page": "https://github.com/wr/airwriter",
+    "alt": "接着线的黑色 AirWriter 转接器放在一叠连续打印纸上，正面多颗彩色指示灯亮起。",
+    "credit": "图源：Wells · AirWriter 作者实拍",
+    "bytes": 143058,
+    "local": true
+  },
+  {
+    "key": "motorlab",
+    "section": "product",
+    "path": "/assets/2026-12-13/motorlab.webp",
+    "source": "https://gmnz.xyz/motorlab/",
+    "page": "https://gmnz.xyz/motorlab/",
+    "alt": "透明四缸发动机里可见活塞、连杆和曲轴，画面标出火花塞与气门，底部提供暂停和倍速控件。",
+    "credit": "图源：MotorLab · 官方燃烧章节实操截图",
+    "bytes": 131864,
+    "local": true
+  },
+  {
+    "key": "logicdrawer",
+    "section": "product",
+    "path": "/assets/2026-12-13/logicdrawer.webp",
+    "source": "https://logicdrawer.app/",
+    "page": "https://logicdrawer.app/",
+    "alt": "深色画布上，时钟、触发器和半加器通过绿色导线连接，右侧显示当前输出数值。",
+    "credit": "图源：LogicDrawer · 官网演示画布局部截图",
+    "bytes": 19404,
+    "local": true
+  },
+  {
+    "key": "oiapeda",
+    "section": "product",
+    "path": "/assets/2026-12-13/oiapeda.webp",
+    "source": "https://github.com/user-attachments/assets/40a138b6-e906-423c-a917-d114ffb1c8ca",
+    "page": "https://github.com/victorcarrico/oiapeda",
+    "alt": "主机播放器左侧显示音乐视频，右侧是访客扫码加入的二维码。",
+    "credit": "图源：Victor Carrico · 项目 README 的主机播放器截图",
+    "bytes": 44928,
+    "local": true
+  },
+  {
+    "key": "isochrone-dk",
+    "section": "product",
+    "path": "/assets/2026-12-13/isochrone-dk.webp",
+    "source": "https://isochrone.dk/screenshots/desktop-dk.png",
+    "page": "https://www.isochrone.dk/",
+    "alt": "丹麦地图用不同颜色显示从所选起点乘公共交通的可达范围，左侧面板列出时刻和换乘参数。",
+    "credit": "图源：Aubry Cholleton · 丹麦版官方地图截图",
+    "bytes": 112856,
+    "local": true
+  },
+  {
+    "key": "siyuan-review",
+    "section": "tool",
+    "path": "/assets/2026-12-13/siyuan-review.webp",
+    "source": "https://raw.githubusercontent.com/siyuan-note/siyuan/v3.9.0/screenshots/feature2-4.png",
+    "page": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0",
+    "alt": "思源笔记闪卡展示关于内容块的笔记，底部列出重来、困难、良好和容易，以及对应的下次复习间隔",
+    "credit": "图源：思源笔记官方仓库 · 闪卡复习界面，裁去外边距",
+    "bytes": 88968,
+    "local": true
+  },
+  {
+    "key": "okular-signature",
+    "section": "tool",
+    "path": "/assets/2026-12-13/okular-signature.webp",
+    "source": "https://kde.org/announcements/gear/26.12.0/okular_signature.png",
+    "page": "https://kde.org/announcements/gear/26.12.0/",
+    "alt": "Okular 在 PDF 上方打开证书窗口，签名类型显示 Basic eIDAS signature，下方可填写签名原因和地点",
+    "credit": "图源：KDE Gear 26.12 · Okular 签署窗口，裁取应用界面",
+    "bytes": 28522,
+    "local": true
+  },
+  {
+    "key": "syncthing-retention",
+    "section": "tool",
+    "path": "/assets/2026-12-13/syncthing-retention.webp",
+    "source": "https://raw.githubusercontent.com/syncthing/docs/2637391129dcecb24cb4842a1bcfe97b8f29b29d/intro/gui1.png",
+    "page": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0",
+    "alt": "Syncthing 左侧展开家庭照片文件夹，下方显示其他文件夹的状态，右侧列出手机和另一台电脑的同步进度",
+    "credit": "图源：Syncthing 官方入门文档 · 同步文件夹示例，裁取文件夹与设备状态",
+    "bytes": 53900,
+    "local": true
+  }
+]

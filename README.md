@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.12
+## 最新刊期 · 2026.12.13
 
-- Skiva · 拿起小唱片，游戏就存好了。
-- HeadStart · 转头看旁边，鼠标还指着前方。
-- ThinkNode M8 · 没有手机信号，也能从手腕查看队友消息。
-- AI Era · 点进时间线，顺着一件事找到它的史料。
-- Gemini in Chrome · 把参考文件放进技能，反复校稿时少传一遍。
-- Matic Droid · 扫过地面之后，散落的玩具谁来收？。
+- Sacho · 弹下第一个音，录音自动开始。
+- AirWriter · 让 iPhone 和旧 Mac 共用一台针式打印机。
+- MotorLab · 把发动机的转速放慢，看一眼连杆在做什么。
+- LogicDrawer · 改一根线，重新核对电路的真值表。
+- OiaPeda · 共用一台音箱，每个人都能排下一首歌。
+- isochrone.dk · 从这一站出发，一小时能到哪些地方？
 
-工具包括 AppFlowy 0.15.3、Koko 26.12、Karakeep 0.36。产品研习用 VS Code 的文件树和快速打开讲解操作效率。
+工具包括 思源笔记 3.9.0、Okular 26.12、Syncthing 2.2.0。产品研习用 Vega-Lite 的十年行情图讲解概览与缩放。
 
 ## 日报选品与配图
 
@@ -72,8 +72,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-12）
-│   ├── archive/                # 11 月 17 日–12 月 11 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-13）
+│   ├── archive/                # 11 月 17 日–12 月 12 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

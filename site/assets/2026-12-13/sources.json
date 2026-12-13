@@ -1,0 +1,270 @@
+{
+  "edition": "2026-12-13",
+  "published_at": "2026-12-13",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "sacho",
+      "local": "/assets/2026-12-13/sacho.webp",
+      "page": "https://www.sachoapp.com/",
+      "image_credit": "图源：Sacho · 官网录音列表截图",
+      "image_alt": "Sacho 桌面应用的录音视图，按时间列出已保存的演奏片段。",
+      "original": "https://www.sachoapp.com/assets/sacho_recordings_w_notate-Dv1kl-WN.png",
+      "image_page": "https://www.sachoapp.com/"
+    },
+    {
+      "key": "airwriter",
+      "local": "/assets/2026-12-13/airwriter.webp",
+      "page": "https://github.com/wr/airwriter",
+      "image_credit": "图源：Wells · AirWriter 作者实拍",
+      "image_alt": "接着线的黑色 AirWriter 转接器放在一叠连续打印纸上，正面多颗彩色指示灯亮起。",
+      "original": "https://raw.githubusercontent.com/wr/airwriter/main/docs/images/airwriter.jpg",
+      "image_page": "https://github.com/wr/airwriter"
+    },
+    {
+      "key": "motorlab",
+      "local": "/assets/2026-12-13/motorlab.webp",
+      "page": "https://gmnz.xyz/motorlab/",
+      "image_credit": "图源：MotorLab · 官方燃烧章节实操截图",
+      "image_alt": "透明四缸发动机里可见活塞、连杆和曲轴，画面标出火花塞与气门，底部提供暂停和倍速控件。",
+      "original": "https://gmnz.xyz/motorlab/",
+      "image_page": "https://gmnz.xyz/motorlab/"
+    },
+    {
+      "key": "logicdrawer",
+      "local": "/assets/2026-12-13/logicdrawer.webp",
+      "page": "https://logicdrawer.app/",
+      "image_credit": "图源：LogicDrawer · 官网演示画布局部截图",
+      "image_alt": "深色画布上，时钟、触发器和半加器通过绿色导线连接，右侧显示当前输出数值。",
+      "original": "https://logicdrawer.app/",
+      "image_page": "https://logicdrawer.app/"
+    },
+    {
+      "key": "oiapeda",
+      "local": "/assets/2026-12-13/oiapeda.webp",
+      "page": "https://github.com/victorcarrico/oiapeda",
+      "image_credit": "图源：Victor Carrico · 项目 README 的主机播放器截图",
+      "image_alt": "主机播放器左侧显示音乐视频，右侧是访客扫码加入的二维码。",
+      "original": "https://github.com/user-attachments/assets/40a138b6-e906-423c-a917-d114ffb1c8ca",
+      "image_page": "https://github.com/victorcarrico/oiapeda"
+    },
+    {
+      "key": "isochrone-dk",
+      "local": "/assets/2026-12-13/isochrone-dk.webp",
+      "page": "https://www.isochrone.dk/",
+      "image_credit": "图源：Aubry Cholleton · 丹麦版官方地图截图",
+      "image_alt": "丹麦地图用不同颜色显示从所选起点乘公共交通的可达范围，左侧面板列出时刻和换乘参数。",
+      "original": "https://isochrone.dk/screenshots/desktop-dk.png",
+      "image_page": "https://www.isochrone.dk/"
+    }
+  ],
+  "tools": [
+    {
+      "key": "siyuan-review",
+      "local": "/assets/2026-12-13/siyuan-review.webp",
+      "page": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0",
+      "original": "https://raw.githubusercontent.com/siyuan-note/siyuan/v3.9.0/screenshots/feature2-4.png",
+      "image_page": "https://github.com/siyuan-note/siyuan/blob/v3.9.0/screenshots/feature2-4.png",
+      "image_credit": "图源：思源笔记官方仓库 · 闪卡复习界面，裁去外边距",
+      "image_alt": "思源笔记闪卡展示关于内容块的笔记，底部列出重来、困难、良好和容易，以及对应的下次复习间隔"
+    },
+    {
+      "key": "okular-signature",
+      "local": "/assets/2026-12-13/okular-signature.webp",
+      "page": "https://kde.org/announcements/gear/26.12.0/",
+      "original": "https://kde.org/announcements/gear/26.12.0/okular_signature.png",
+      "image_page": "https://kde.org/announcements/gear/26.12.0/okular_signature.png",
+      "image_credit": "图源：KDE Gear 26.12 · Okular 签署窗口，裁取应用界面",
+      "image_alt": "Okular 在 PDF 上方打开证书窗口，签名类型显示 Basic eIDAS signature，下方可填写签名原因和地点"
+    },
+    {
+      "key": "syncthing-retention",
+      "local": "/assets/2026-12-13/syncthing-retention.webp",
+      "page": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0",
+      "original": "https://raw.githubusercontent.com/syncthing/docs/2637391129dcecb24cb4842a1bcfe97b8f29b29d/intro/gui1.png",
+      "image_page": "https://github.com/syncthing/docs/blob/2637391129dcecb24cb4842a1bcfe97b8f29b29d/intro/gui1.png",
+      "image_credit": "图源：Syncthing 官方入门文档 · 同步文件夹示例，裁取文件夹与设备状态",
+      "image_alt": "Syncthing 左侧展开家庭照片文件夹，下方显示其他文件夹的状态，右侧列出手机和另一台电脑的同步进度"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "sacho",
+      "local": "/assets/2026-12-13/sacho.webp",
+      "page": "https://www.sachoapp.com/",
+      "image_credit": "图源：Sacho · 官网录音列表截图",
+      "image_alt": "Sacho 桌面应用的录音视图，按时间列出已保存的演奏片段。",
+      "original": "https://www.sachoapp.com/assets/sacho_recordings_w_notate-Dv1kl-WN.png",
+      "image_page": "https://www.sachoapp.com/"
+    },
+    {
+      "key": "syncthing-retention",
+      "local": "/assets/2026-12-13/syncthing-retention.webp",
+      "page": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0",
+      "original": "https://raw.githubusercontent.com/syncthing/docs/2637391129dcecb24cb4842a1bcfe97b8f29b29d/intro/gui1.png",
+      "image_page": "https://github.com/syncthing/docs/blob/2637391129dcecb24cb4842a1bcfe97b8f29b29d/intro/gui1.png",
+      "image_credit": "图源：Syncthing 官方入门文档 · 同步文件夹示例，裁取文件夹与设备状态",
+      "image_alt": "Syncthing 左侧展开家庭照片文件夹，下方显示其他文件夹的状态，右侧列出手机和另一台电脑的同步进度"
+    },
+    {
+      "key": "siyuan-review",
+      "local": "/assets/2026-12-13/siyuan-review.webp",
+      "page": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0",
+      "original": "https://raw.githubusercontent.com/siyuan-note/siyuan/v3.9.0/screenshots/feature2-4.png",
+      "image_page": "https://github.com/siyuan-note/siyuan/blob/v3.9.0/screenshots/feature2-4.png",
+      "image_credit": "图源：思源笔记官方仓库 · 闪卡复习界面，裁去外边距",
+      "image_alt": "思源笔记闪卡展示关于内容块的笔记，底部列出重来、困难、良好和容易，以及对应的下次复习间隔"
+    }
+  ],
+  "framework": {
+    "title": "可视化信息检索",
+    "sources": [
+      "https://www.cs.umd.edu/hcil/trs/96-13/96-13.html",
+      "https://doi.org/10.1109/VL.1996.545307",
+      "https://vega.github.io/vega-lite/examples/interactive_overview_detail.html",
+      "https://github.com/vega/vega-lite/blob/3b5f5d4c3f084420d8abbbfc7a8dd5bdbf7b1adc/examples/specs/interactive_overview_detail.vl.json",
+      "https://vega.github.io/vega-lite/data/sp500.csv",
+      "https://github.com/vega/vega-lite/blob/3b5f5d4c3f084420d8abbbfc7a8dd5bdbf7b1adc/LICENSE"
+    ],
+    "images": [
+      {
+        "key": "vega-sp500-full",
+        "local": "/assets/2026-12-13/vega-sp500-full.png",
+        "page": "https://vega.github.io/vega-lite/examples/interactive_overview_detail.html",
+        "image_page": "https://vega.github.io/vega-lite/examples/interactive_overview_detail.html",
+        "original": "https://vega.github.io/vega-lite/examples/interactive_overview_detail.html",
+        "image_credit": "图源：University of Washington Interactive Data Lab · Vega-Lite 官方示例操作截屏；图表代码采用 BSD 3-Clause 许可。",
+        "image_alt": "Vega-Lite 示例的初始状态，上下两幅蓝色面积图都呈现 2000 年至 2010 年的标普 500 指数走势。",
+        "capture": "打开官方示例，待示例数据加载后截取图表区域，未更改示例、数据及配色。",
+        "license": "Vega-Lite 示例代码采用 BSD 3-Clause；截屏仅含该示例图表。",
+        "license_url": "https://github.com/vega/vega-lite/blob/3b5f5d4c3f084420d8abbbfc7a8dd5bdbf7b1adc/LICENSE",
+        "width": 1088,
+        "height": 898
+      },
+      {
+        "key": "vega-sp500-brush",
+        "local": "/assets/2026-12-13/vega-sp500-brush.png",
+        "page": "https://vega.github.io/vega-lite/examples/interactive_overview_detail.html",
+        "image_page": "https://vega.github.io/vega-lite/examples/interactive_overview_detail.html",
+        "original": "https://vega.github.io/vega-lite/examples/interactive_overview_detail.html",
+        "image_credit": "图源：University of Washington Interactive Data Lab · Vega-Lite 官方示例操作截屏；图表代码采用 BSD 3-Clause 许可。",
+        "image_alt": "下图的灰色选区覆盖 2006 年末至 2009 年初，上图只呈现所选区间，横轴出现四月、七月和十月等月份刻度。",
+        "capture": "在官方示例的全期缩略图上实际拖动选区后截取图表区域。已读取浏览器图表轴范围，上图约从 2006 年 10 月至 2009 年 1 月。",
+        "license": "Vega-Lite 示例代码采用 BSD 3-Clause；截屏仅含该示例图表。",
+        "license_url": "https://github.com/vega/vega-lite/blob/3b5f5d4c3f084420d8abbbfc7a8dd5bdbf7b1adc/LICENSE",
+        "width": 1088,
+        "height": 898
+      }
+    ],
+    "example_license_notice": "Copyright (c) 2015, University of Washington Interactive Data Lab.\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its contributors\n  may be used to endorse or promote products derived from this software\n  without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+  },
+  "brand_logos": [
+    {
+      "key": "sacho",
+      "source": "https://www.sachoapp.com/assets/favicon-Cgy1QuHV.svg",
+      "local": "/assets/2026-12-13/logo-sacho.svg"
+    },
+    {
+      "key": "airwriter",
+      "source": "https://raw.githubusercontent.com/wr/airwriter/main/firmware/components/ipp_server/icons/icon-128.png",
+      "local": "/assets/2026-12-13/logo-airwriter.png"
+    },
+    {
+      "key": "motorlab",
+      "source": "https://gmnz.xyz/motorlab/",
+      "local": "/assets/2026-12-13/logo-motorlab.svg"
+    },
+    {
+      "key": "logicdrawer",
+      "source": "https://logicdrawer.app/assets/logo-rp_37hCs.svg",
+      "local": "/assets/2026-12-13/logo-logicdrawer.svg"
+    },
+    {
+      "key": "oiapeda",
+      "source": "https://avatars.githubusercontent.com/u/1665773?v=4",
+      "local": "/assets/2026-12-13/logo-oiapeda.png"
+    },
+    {
+      "key": "isochrone-dk",
+      "source": "https://isochrone.dk/logo.svg",
+      "local": "/assets/2026-12-13/logo-isochrone-dk.svg"
+    },
+    {
+      "key": "siyuan-review",
+      "local": "/assets/2026-12-13/logo-siyuan-review.png",
+      "source": "https://raw.githubusercontent.com/siyuan-note/siyuan/v3.9.0/app/src/assets/icon.png"
+    },
+    {
+      "key": "okular-signature",
+      "local": "/assets/2026-12-13/logo-okular-signature.svg",
+      "source": "https://apps.kde.org/app-icons/org.kde.okular.svg"
+    },
+    {
+      "key": "syncthing-retention",
+      "local": "/assets/2026-12-13/logo-syncthing-retention.png",
+      "source": "https://raw.githubusercontent.com/syncthing/syncthing/v2.2.0/gui/default/assets/img/favicon-default.png"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "sacho",
+      "primary_source": "https://news.ycombinator.com/item?id=50867618",
+      "source_published_utc": "2026-12-12T17:46:52Z",
+      "release_status": "开放试用"
+    },
+    {
+      "key": "airwriter",
+      "primary_source": "https://news.ycombinator.com/item?id=50868006",
+      "source_published_utc": "2026-12-12T18:24:11Z",
+      "release_status": "开源硬件，成品待发货"
+    },
+    {
+      "key": "motorlab",
+      "primary_source": "https://news.ycombinator.com/item?id=50872528",
+      "source_published_utc": "2026-12-13T03:21:00Z",
+      "release_status": "可在线操作"
+    },
+    {
+      "key": "logicdrawer",
+      "primary_source": "https://news.ycombinator.com/item?id=50872907",
+      "source_published_utc": "2026-12-13T04:39:48Z",
+      "release_status": "在线开源编辑器"
+    },
+    {
+      "key": "oiapeda",
+      "primary_source": "https://news.ycombinator.com/item?id=50868442",
+      "source_published_utc": "2026-12-12T19:07:04Z",
+      "release_status": "开源可自部署"
+    },
+    {
+      "key": "isochrone-dk",
+      "primary_source": "https://news.ycombinator.com/item?id=50839235",
+      "source_published_utc": "2026-12-10T15:10:29Z",
+      "release_status": "公开测试"
+    },
+    {
+      "key": "siyuan-review",
+      "utc": "2026-12-10T02:52:48Z",
+      "page": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0",
+      "timestamp_source": "https://api.github.com/repos/siyuan-note/siyuan/releases/tags/v3.9.0"
+    },
+    {
+      "key": "okular-signature",
+      "date": "2026-12-10",
+      "page": "https://kde.org/announcements/gear/26.12.0/",
+      "precision": "官方公告标注发布日期，未提供时刻"
+    },
+    {
+      "key": "syncthing-retention",
+      "utc": "2026-12-08T10:17:33Z",
+      "page": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0",
+      "timestamp_source": "https://api.github.com/repos/syncthing/syncthing/releases/tags/v2.2.0"
+    }
+  ]
+}
