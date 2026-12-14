@@ -1,0 +1,282 @@
+{
+  "edition": "2026-12-14",
+  "published_at": "2026-12-14",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "physiclaw",
+      "local": "/assets/2026-12-14/physiclaw.webp",
+      "page": "https://github.com/physiclaw/PhysiClaw",
+      "original": "https://docs.physiclaw.ai/_astro/gallery_05.C1Fihj0Y.webp",
+      "image_page": "https://docs.physiclaw.ai/zh/hardware-gallery/",
+      "image_credit": "图源：PhysiClaw 官方硬件图集，第 5 张实拍",
+      "image_alt": "组装好的黑色桌面装置，触控笔支架横跨手机托架，旁边可见传动带和电机。"
+    },
+    {
+      "key": "yingzao-studio",
+      "local": "/assets/2026-12-14/yingzao-studio.webp",
+      "page": "https://shi-yan.github.io/yingzaofashi/",
+      "original": "https://shi-yan.github.io/yingzaofashi/en/",
+      "image_page": "https://github.com/shi-yan/yingzaofashi",
+      "image_credit": "图源：Shi Yan《营造法式》Pavilion Studio，拆解 55% 的实际页面截图。模型及图样采用 CC BY-NC-SA 4.0。",
+      "image_alt": "楼阁工坊的拆解滑块停在 55%，屋顶、梁架和楼层沿竖直方向分开，仍对着同一处柱网。"
+    },
+    {
+      "key": "metro-layout",
+      "local": "/assets/2026-12-14/metro-layout.webp",
+      "page": "https://dawnofthe.dad/metro",
+      "original": "https://dawnofthe.dad/metro",
+      "image_page": "https://dawnofthe.dad/metro",
+      "image_credit": "图源：Metro 官方网页，选择 Seattle 和 Compare 后截图",
+      "image_alt": "西雅图线路的对照视图，左侧为原始地理坐标，右侧为折线规整后的线路。"
+    },
+    {
+      "key": "myday",
+      "local": "/assets/2026-12-14/myday.webp",
+      "page": "https://github.com/Ghaith-Ayadi/myday-app",
+      "original": "https://raw.githubusercontent.com/Ghaith-Ayadi/myday-app/HEAD/docs/screenshots/home-dark.png",
+      "image_page": "https://github.com/Ghaith-Ayadi/myday-app",
+      "image_credit": "图源：MyDay 官方项目主页，Mac 端时间带截图",
+      "image_alt": "MyDay 深色首页用一条彩色时间带表示一天的活动，下方列出工作、休闲和睡眠等时长。"
+    },
+    {
+      "key": "workpiece-assembly",
+      "local": "/assets/2026-12-14/workpiece-assembly.webp",
+      "page": "https://workpiece.dev/blog/three-machines-in-an-evening",
+      "original": "https://workpiece.dev/assets/blog/three-machines/plane-assembly.jpg",
+      "image_page": "https://workpiece.dev/blog/three-machines-in-an-evening",
+      "image_credit": "图源：Tobias Jacob / Workpiece，遥控飞机装配动画的官方封面",
+      "image_alt": "Workpiece 的第二步机翼装配图中，蓝色机翼骨架与灰色机身相接。"
+    },
+    {
+      "key": "graphball",
+      "local": "/assets/2026-12-14/graphball.webp",
+      "page": "https://graphball.github.io/",
+      "original": "https://graphball.github.io/",
+      "image_page": "https://graphball.github.io/",
+      "image_credit": "图源：Graphball 官方网页，访客进入第一关的实际界面",
+      "image_alt": "Graphball 左侧填写函数，右侧坐标系显示小球、向右下方倾斜的直线和靶心。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "notesnook-uploads",
+      "local": "/assets/2026-12-14/notesnook-uploads.webp",
+      "page": "https://notesnook.com/blog/notesnook-desktop-v3.4.15",
+      "original": "https://notesnook.com/assets/static/hero-image-dark-6.BhduKGdh.png",
+      "image_page": "https://notesnook.com/",
+      "image_credit": "图源：Notesnook 官网 · 桌面笔记编辑示例",
+      "image_alt": "Notesnook 桌面端打开一篇里斯本旅行笔记，左侧是笔记列表，正文里有待办事项和行程表"
+    },
+    {
+      "key": "lazygit-graph",
+      "local": "/assets/2026-12-14/lazygit-graph.webp",
+      "page": "https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0",
+      "original": "https://github.com/user-attachments/assets/c1c7e27c-222d-45ed-b600-3ae207951e80",
+      "image_page": "https://github.com/jesseduffield/lazygit/pull/6311",
+      "image_credit": "图源：Lazygit 官方仓库 · 内核仓库提交历史示例",
+      "image_alt": "Lazygit 终端界面左侧列出提交编号和作者，中间是彩色分支图，右侧逐行显示合并和修改的标题"
+    },
+    {
+      "key": "id-diameter",
+      "local": "/assets/2026-12-14/id-diameter.webp",
+      "page": "https://github.com/openstreetmap/iD/releases/tag/v2.43.0",
+      "original": "https://github.com/user-attachments/assets/920e7abe-d64f-4495-a612-a8a1851fcdd8",
+      "image_page": "https://github.com/openstreetmap/iD/releases/tag/v2.43.0",
+      "image_credit": "图源：OpenStreetMap iD 官方发布说明 · 节点直径示例",
+      "image_alt": "航拍图上，住宅之间的一段弯路终点周围叠着半透明大圆，旁边节点周围叠着小圆"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "yingzao-studio",
+      "local": "/assets/2026-12-14/yingzao-studio.webp",
+      "page": "https://shi-yan.github.io/yingzaofashi/",
+      "original": "https://shi-yan.github.io/yingzaofashi/en/",
+      "image_page": "https://github.com/shi-yan/yingzaofashi",
+      "image_credit": "图源：Shi Yan《营造法式》Pavilion Studio，拆解 55% 的实际页面截图。模型及图样采用 CC BY-NC-SA 4.0。",
+      "image_alt": "楼阁工坊的拆解滑块停在 55%，屋顶、梁架和楼层沿竖直方向分开，仍对着同一处柱网。"
+    },
+    {
+      "key": "notesnook-uploads",
+      "local": "/assets/2026-12-14/notesnook-uploads.webp",
+      "page": "https://notesnook.com/blog/notesnook-desktop-v3.4.15",
+      "original": "https://notesnook.com/assets/static/hero-image-dark-6.BhduKGdh.png",
+      "image_page": "https://notesnook.com/",
+      "image_credit": "图源：Notesnook 官网 · 桌面笔记编辑示例",
+      "image_alt": "Notesnook 桌面端打开一篇里斯本旅行笔记，左侧是笔记列表，正文里有待办事项和行程表"
+    },
+    {
+      "key": "id-diameter",
+      "local": "/assets/2026-12-14/id-diameter.webp",
+      "page": "https://github.com/openstreetmap/iD/releases/tag/v2.43.0",
+      "original": "https://github.com/user-attachments/assets/920e7abe-d64f-4495-a612-a8a1851fcdd8",
+      "image_page": "https://github.com/openstreetmap/iD/releases/tag/v2.43.0",
+      "image_credit": "图源：OpenStreetMap iD 官方发布说明 · 节点直径示例",
+      "image_alt": "航拍图上，住宅之间的一段弯路终点周围叠着半透明大圆，旁边节点周围叠着小圆"
+    }
+  ],
+  "framework": {
+    "title": "键盘焦点与选择",
+    "sources": [
+      "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_focus_vs_selection",
+      "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_selection_follows_focus",
+      "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/",
+      "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/",
+      "https://www.w3.org/copyright/software-license-2023/"
+    ],
+    "images": [
+      {
+        "key": "w3c-tabs-focus",
+        "local": "/assets/2026-12-14/w3c-tabs-focus.png",
+        "page": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/",
+        "image_page": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/",
+        "original": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/",
+        "image_credit": "图源：W3C Web Accessibility Initiative，© 2026 World Wide Web Consortium。官方标签页示例操作截屏，裁取控件及传记面板。",
+        "image_alt": "Carl Andersen 名字带蓝色细框，Maria Ahlefeldt 标签上沿带蓝色粗线。下方是 Maria Theresia Ahlefeldt 的生平。",
+        "capture": "在 Maria 标签获得键盘焦点后按一次右方向键。已核对焦点落在 Carl，Maria 的 aria-selected 仍为 true，当前可见面板仍属于 Maria。 两图均保留示例原配色与文字，裁去示例周围的网页内容。",
+        "license": "W3C Software and Document License 2023",
+        "license_url": "https://www.w3.org/copyright/software-license-2023/",
+        "width": 1284,
+        "height": 528
+      },
+      {
+        "key": "w3c-tabs-select",
+        "local": "/assets/2026-12-14/w3c-tabs-select.png",
+        "page": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/",
+        "image_page": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/",
+        "original": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/",
+        "image_credit": "图源：W3C Web Accessibility Initiative，© 2026 World Wide Web Consortium。官方标签页示例操作截屏，裁取控件及传记面板。",
+        "image_alt": "Carl Andersen 标签同时带有文字外的细框和顶部的粗线。下方的人名变成 Carl Joachim Andersen。",
+        "capture": "保持焦点在 Carl 标签，按回车。已核对 Carl 的 aria-selected 变为 true，原面板隐藏，Carl 面板可见。 两图均保留示例原配色与文字，裁去示例周围的网页内容。",
+        "license": "W3C Software and Document License 2023",
+        "license_url": "https://www.w3.org/copyright/software-license-2023/",
+        "width": 1284,
+        "height": 528
+      }
+    ],
+    "example_license_notice": "By obtaining and/or copying this work, you (the licensee) agree that you have read, understood, and will comply with the following terms and conditions.Permission to copy, modify, and distribute this work, with or without modification, for any purpose and without fee or royalty is hereby granted, provided that you include the following on ALL copies of the work or portions thereof, including modifications:The full text of this NOTICE in a location viewable to users of the redistributed or derivative work.Any pre-existing intellectual property disclaimers, notices, or terms and conditions. If none exist, the W3C software and document short notice should be included.Notice of any changes or modifications, through a copyright statement on the new code or document such as \"This software or document includes material copied from or derived from [title and URI of the W3C document]. Copyright © [$year-of-document] World Wide Web Consortium. https://www.w3.org/copyright/software-license-2023/\"DisclaimersTHIS WORK IS PROVIDED \"AS IS,\" AND COPYRIGHT HOLDERS MAKE NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE OR DOCUMENT WILL NOT INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.COPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF ANY USE OF THE SOFTWARE OR DOCUMENT.The name and trademarks of copyright holders may NOT be used in advertising or publicity pertaining to the work without specific, written prior permission. Title to copyright in this work will at all times remain with copyright holders.",
+    "attribution": "Screenshots include material from Tabs Example with Manual Activation, https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/ . Copyright © 2026 World Wide Web Consortium. The page has been cropped to its example. https://www.w3.org/copyright/software-license-2023/",
+    "example_biography_links": [
+      "https://en.wikipedia.org/wiki/Maria_Theresia_Ahlefeldt",
+      "https://en.wikipedia.org/wiki/Joachim_Andersen_(composer)"
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "physiclaw",
+      "source": "https://docs.physiclaw.ai/favicon.svg",
+      "local": "/assets/2026-12-14/logo-physiclaw.svg"
+    },
+    {
+      "key": "yingzao-studio",
+      "source": "https://shi-yan.github.io/yingzaofashi/assets/img/favicon.png",
+      "local": "/assets/2026-12-14/logo-yingzao-studio.png"
+    },
+    {
+      "key": "metro-layout",
+      "source": "https://dawnofthe.dad/favicon-32x32.png",
+      "local": "/assets/2026-12-14/logo-metro-layout.png"
+    },
+    {
+      "key": "myday",
+      "source": "https://raw.githubusercontent.com/Ghaith-Ayadi/myday-app/HEAD/brand/dome/mark/dome-mark-orange.svg",
+      "local": "/assets/2026-12-14/logo-myday.svg"
+    },
+    {
+      "key": "workpiece-assembly",
+      "source": "https://workpiece.dev/assets/favicon.png",
+      "local": "/assets/2026-12-14/logo-workpiece-assembly.png"
+    },
+    {
+      "key": "graphball",
+      "source": "https://graphball.github.io/",
+      "local": "/assets/2026-12-14/logo-graphball.svg"
+    },
+    {
+      "key": "notesnook-uploads",
+      "local": "/assets/2026-12-14/logo-notesnook-uploads.png",
+      "source": "https://raw.githubusercontent.com/streetwriters/notesnook/v3.4.15/resources/icon.png"
+    },
+    {
+      "key": "lazygit-graph",
+      "local": "/assets/2026-12-14/logo-lazygit-graph.png",
+      "source": "https://user-images.githubusercontent.com/8456633/174470852-339b5011-5800-4bb9-a628-ff230aa8cd4e.png"
+    },
+    {
+      "key": "id-diameter",
+      "local": "/assets/2026-12-14/logo-id-diameter.png",
+      "source": "https://raw.githubusercontent.com/openstreetmap/iD/v2.43.0/dist/img/logo.png"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "physiclaw",
+      "primary_source": "https://news.ycombinator.com/item?id=50884028",
+      "source_published_utc": "2026-12-14T01:54:29Z",
+      "release_status": "开源原型",
+      "change_source": "https://github.com/physiclaw/PhysiClaw/commit/4796b87dc7f5b85b4a4690191ba12c7556bb2e1c",
+      "region_source": "https://github.com/physiclaw",
+      "note": "9 月已公开装配教程，12 月为装配模型修订与项目展示。"
+    },
+    {
+      "key": "yingzao-studio",
+      "primary_source": "https://news.ycombinator.com/item?id=50877427",
+      "source_published_utc": "2026-12-13T15:18:50Z",
+      "release_status": "在线研习原型",
+      "license": "https://github.com/shi-yan/yingzaofashi/blob/HEAD/LICENSE"
+    },
+    {
+      "key": "metro-layout",
+      "primary_source": "https://news.ycombinator.com/item?id=50884001",
+      "source_published_utc": "2026-12-14T01:49:40Z",
+      "release_status": "在线交互演示"
+    },
+    {
+      "key": "myday",
+      "primary_source": "https://news.ycombinator.com/item?id=50880762",
+      "source_published_utc": "2026-12-13T20:29:07Z",
+      "release_status": "macOS 与 iOS 测试版",
+      "region_source": "https://ayadighaith.com",
+      "region_note": "独立开发者个人网站自述常驻里斯本。"
+    },
+    {
+      "key": "workpiece-assembly",
+      "primary_source": "https://news.ycombinator.com/item?id=50878382",
+      "source_published_utc": "2026-12-13T16:38:01Z",
+      "release_status": "数字样机",
+      "case_published": "2026-12-11",
+      "case_source": "https://workpiece.dev/blog/three-machines-in-an-evening"
+    },
+    {
+      "key": "graphball",
+      "primary_source": "https://news.ycombinator.com/item?id=50879983",
+      "source_published_utc": "2026-12-13T19:18:17Z",
+      "release_status": "可在线游玩"
+    },
+    {
+      "key": "notesnook-uploads",
+      "utc": "2026-12-12T07:43:22Z",
+      "page": "https://notesnook.com/blog/notesnook-desktop-v3.4.15",
+      "timestamp_source": "https://api.github.com/repos/streetwriters/notesnook/releases/tags/v3.4.15"
+    },
+    {
+      "key": "lazygit-graph",
+      "utc": "2026-12-12T15:26:25Z",
+      "page": "https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0",
+      "timestamp_source": "https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0"
+    },
+    {
+      "key": "id-diameter",
+      "utc": "2026-12-09T17:10:41Z",
+      "page": "https://github.com/openstreetmap/iD/releases/tag/v2.43.0",
+      "timestamp_source": "https://github.com/openstreetmap/iD/releases/tag/v2.43.0"
+    }
+  ]
+}

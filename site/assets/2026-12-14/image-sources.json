@@ -1,0 +1,101 @@
+[
+  {
+    "key": "physiclaw",
+    "section": "product",
+    "path": "/assets/2026-12-14/physiclaw.webp",
+    "source": "https://docs.physiclaw.ai/_astro/gallery_05.C1Fihj0Y.webp",
+    "page": "https://github.com/physiclaw/PhysiClaw",
+    "alt": "组装好的黑色桌面装置，触控笔支架横跨手机托架，旁边可见传动带和电机。",
+    "credit": "图源：PhysiClaw 官方硬件图集，第 5 张实拍",
+    "bytes": 67636,
+    "local": true
+  },
+  {
+    "key": "yingzao-studio",
+    "section": "product",
+    "path": "/assets/2026-12-14/yingzao-studio.webp",
+    "source": "https://shi-yan.github.io/yingzaofashi/en/",
+    "page": "https://shi-yan.github.io/yingzaofashi/",
+    "alt": "楼阁工坊的拆解滑块停在 55%，屋顶、梁架和楼层沿竖直方向分开，仍对着同一处柱网。",
+    "credit": "图源：Shi Yan《营造法式》Pavilion Studio，拆解 55% 的实际页面截图。模型及图样采用 CC BY-NC-SA 4.0。",
+    "bytes": 93902,
+    "local": true
+  },
+  {
+    "key": "metro-layout",
+    "section": "product",
+    "path": "/assets/2026-12-14/metro-layout.webp",
+    "source": "https://dawnofthe.dad/metro",
+    "page": "https://dawnofthe.dad/metro",
+    "alt": "西雅图线路的对照视图，左侧为原始地理坐标，右侧为折线规整后的线路。",
+    "credit": "图源：Metro 官方网页，选择 Seattle 和 Compare 后截图",
+    "bytes": 98514,
+    "local": true
+  },
+  {
+    "key": "myday",
+    "section": "product",
+    "path": "/assets/2026-12-14/myday.webp",
+    "source": "https://raw.githubusercontent.com/Ghaith-Ayadi/myday-app/HEAD/docs/screenshots/home-dark.png",
+    "page": "https://github.com/Ghaith-Ayadi/myday-app",
+    "alt": "MyDay 深色首页用一条彩色时间带表示一天的活动，下方列出工作、休闲和睡眠等时长。",
+    "credit": "图源：MyDay 官方项目主页，Mac 端时间带截图",
+    "bytes": 51190,
+    "local": true
+  },
+  {
+    "key": "workpiece-assembly",
+    "section": "product",
+    "path": "/assets/2026-12-14/workpiece-assembly.webp",
+    "source": "https://workpiece.dev/assets/blog/three-machines/plane-assembly.jpg",
+    "page": "https://workpiece.dev/blog/three-machines-in-an-evening",
+    "alt": "Workpiece 的第二步机翼装配图中，蓝色机翼骨架与灰色机身相接。",
+    "credit": "图源：Tobias Jacob / Workpiece，遥控飞机装配动画的官方封面",
+    "bytes": 69542,
+    "local": true
+  },
+  {
+    "key": "graphball",
+    "section": "product",
+    "path": "/assets/2026-12-14/graphball.webp",
+    "source": "https://graphball.github.io/",
+    "page": "https://graphball.github.io/",
+    "alt": "Graphball 左侧填写函数，右侧坐标系显示小球、向右下方倾斜的直线和靶心。",
+    "credit": "图源：Graphball 官方网页，访客进入第一关的实际界面",
+    "bytes": 49872,
+    "local": true
+  },
+  {
+    "key": "notesnook-uploads",
+    "section": "tool",
+    "path": "/assets/2026-12-14/notesnook-uploads.webp",
+    "source": "https://notesnook.com/assets/static/hero-image-dark-6.BhduKGdh.png",
+    "page": "https://notesnook.com/blog/notesnook-desktop-v3.4.15",
+    "alt": "Notesnook 桌面端打开一篇里斯本旅行笔记，左侧是笔记列表，正文里有待办事项和行程表",
+    "credit": "图源：Notesnook 官网 · 桌面笔记编辑示例",
+    "bytes": 30546,
+    "local": true
+  },
+  {
+    "key": "lazygit-graph",
+    "section": "tool",
+    "path": "/assets/2026-12-14/lazygit-graph.webp",
+    "source": "https://github.com/user-attachments/assets/c1c7e27c-222d-45ed-b600-3ae207951e80",
+    "page": "https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0",
+    "alt": "Lazygit 终端界面左侧列出提交编号和作者，中间是彩色分支图，右侧逐行显示合并和修改的标题",
+    "credit": "图源：Lazygit 官方仓库 · 内核仓库提交历史示例",
+    "bytes": 135316,
+    "local": true
+  },
+  {
+    "key": "id-diameter",
+    "section": "tool",
+    "path": "/assets/2026-12-14/id-diameter.webp",
+    "source": "https://github.com/user-attachments/assets/920e7abe-d64f-4495-a612-a8a1851fcdd8",
+    "page": "https://github.com/openstreetmap/iD/releases/tag/v2.43.0",
+    "alt": "航拍图上，住宅之间的一段弯路终点周围叠着半透明大圆，旁边节点周围叠着小圆",
+    "credit": "图源：OpenStreetMap iD 官方发布说明 · 节点直径示例",
+    "bytes": 76646,
+    "local": true
+  }
+]
