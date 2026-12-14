@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_5b4htZXi5Qs8eTde5pJk4YSdkuiE",
-    "deployment_url": "https://tech-radar-daily-3j2in6uo3-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_7tqhzuzcTs8HzAXguBZeKv48iWuA",
+    "deployment_url": "https://tech-radar-daily-1v456dhhw-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
-    "published_edition": "2026-12-13",
-    "git_main_commit": "9c7d533a01078a21f66cb6f857d79875f42fd75f",
-    "created_at": "2026-12-13T04:55:01.281Z",
+    "published_edition": "2026-12-14",
+    "git_main_commit": "e19e6229b40a462808435145a2c5b9451dd018be",
+    "created_at": "2026-12-14T09:09:17.203Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_AEXCsP8ENi1vUs7EEf7VB22F8oL4"
+      "base_deployment_id": "dpl_5b4htZXi5Qs8eTde5pJk4YSdkuiE"
     },
     "project_defaults": {
       "root_directory": "source",
@@ -763,10 +763,12 @@
     },
     "verification": {
       "production_ready": true,
-      "verified_deployment_static_files": 333,
+      "verified_deployment_static_files": 357,
+      "public_http_files_verified": 40,
+      "archive_links_http_200": 25,
       "homepage_http": 200,
       "previous_edition_http": 200,
-      "previous_edition_archive": "/archive/2026-12-12.html",
+      "previous_edition_archive": "/archive/2026-12-13.html",
       "product_images": 6,
       "tool_images": 3,
       "analysis_images": 3,
@@ -778,7 +780,7 @@
           390
         ],
         "archive_default_visible": 6,
-        "archive_expanded_visible": 24,
+        "archive_expanded_visible": 25,
         "category_filters_checked": true,
         "calendar_to_previous_edition_checked": true,
         "full_size_links_checked": true,
@@ -787,8 +789,8 @@
       },
       "production_check": "scripts/verify-published-edition.cjs"
     },
-    "sources_manifest": "/assets/2026-12-13/sources.json",
-    "compiled_image_manifest": "/assets/2026-12-13/image-sources.json",
+    "sources_manifest": "/assets/2026-12-14/sources.json",
+    "compiled_image_manifest": "/assets/2026-12-14/image-sources.json",
     "media": {
       "verified_product_and_tool_images": 9,
       "background_video": "/assets/2026-12-08-background-robotics.mp4",
