@@ -1,0 +1,90 @@
+[
+  {
+    "key": "fsub",
+    "section": "product",
+    "path": "/assets/2026-12-15/fsub.webp",
+    "source": "https://fireflyk64.github.io/makingfsub/img/splash-poster.jpg",
+    "page": "https://fireflyk64.github.io/makingfsub/",
+    "alt": "两幅掌机演示画面分别显示 F-Sub 的赛车视角和游戏菜单",
+    "credit": "图源：fireflyk64 · 作者用 Miyoo Mini 演示游戏的实拍封面",
+    "bytes": 32412,
+    "local": true
+  },
+  {
+    "key": "paperstage",
+    "section": "product",
+    "path": "/assets/2026-12-15/paperstage.webp",
+    "source": "https://paperstage.tech/write",
+    "page": "https://paperstage.tech/",
+    "alt": "Paperstage 编辑器显示导入演示文件、从示例开始和打开写作界面的入口",
+    "credit": "图源：Paperstage · 官方在线编辑器的入口实截图",
+    "bytes": 43306,
+    "local": true
+  },
+  {
+    "key": "inflation-town",
+    "section": "product",
+    "path": "/assets/2026-12-15/inflation-town.webp",
+    "source": "https://noisehuntlab.com/lab/inflation-town/",
+    "page": "https://noisehuntlab.com/lab/inflation-town/",
+    "alt": "小镇模拟器左侧显示逐月交易，右侧展示居民和商店的资金流向",
+    "credit": "图源：NoiseHuntLab · 官方模拟器运行后的界面截图",
+    "bytes": 85960,
+    "local": true
+  },
+  {
+    "key": "silknest",
+    "section": "product",
+    "path": "/assets/2026-12-15/silknest.webp",
+    "source": "https://silknest.app/videos-new/stack.jpg",
+    "page": "https://silknest.app/",
+    "alt": "演示在两个 Mac 窗口之间排队复制地址，再逐项填入表单",
+    "credit": "图源：SilkNest · Paste Stack 官方演示封面",
+    "bytes": 48682,
+    "local": true
+  },
+  {
+    "key": "jopa",
+    "section": "product",
+    "path": "/assets/2026-12-15/jopa.webp",
+    "source": "https://vovala14.github.io/Jopa/",
+    "page": "https://vovala14.github.io/Jopa/",
+    "alt": "Jopa 演示工作台左侧是参数面板，右侧显示内置样片，明确标注 DEMO MODE",
+    "credit": "图源：Jopa · 公开演示界面截屏，预览中为项目内置样片",
+    "bytes": 96048,
+    "local": true
+  },
+  {
+    "key": "remotion-markers",
+    "section": "tool",
+    "path": "/assets/2026-12-15/remotion-markers.webp",
+    "source": "https://remotion.media/studio-markers/docs/markers-hero-8795a50355c6.png",
+    "page": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.550",
+    "alt": "Remotion Studio 的时间轴上有多个彩色标记，其中一个展开评论和时间码",
+    "credit": "图源：Remotion 官方文档 · 时间轴标记",
+    "bytes": 23208,
+    "local": true
+  },
+  {
+    "key": "localsend-tv",
+    "section": "tool",
+    "path": "/assets/2026-12-15/localsend-tv.webp",
+    "source": "https://localsend.org/img/hero-desktop.webp",
+    "page": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
+    "alt": "桌面端 LocalSend 正在接收文件，列表显示传输进度",
+    "credit": "图源：LocalSend 官网 · 桌面端传输示例",
+    "bytes": 156234,
+    "local": true
+  },
+  {
+    "key": "anki-case",
+    "section": "tool",
+    "path": "/assets/2026-12-15/anki-case.webp",
+    "source": "https://github.com/user-attachments/assets/fa6571e2-7b9f-4973-9a7f-00a049ce31ae",
+    "page": "https://github.com/ankitects/anki/releases/tag/26.11",
+    "alt": "Anki 答案比较区域以绿色显示输入的单词 test",
+    "credit": "图源：Anki 官方仓库 · 新模板选项的改动截图",
+    "bytes": 16148,
+    "local": true
+  }
+]

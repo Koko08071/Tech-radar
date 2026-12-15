@@ -1,0 +1,197 @@
+{
+  "edition": "2026-12-15",
+  "published_at": "2026-12-15",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "fsub",
+      "local": "/assets/2026-12-15/fsub.webp",
+      "page": "https://fireflyk64.github.io/makingfsub/",
+      "original": "https://fireflyk64.github.io/makingfsub/img/splash-poster.jpg",
+      "image_page": "https://fireflyk64.github.io/makingfsub/img/splash-poster.jpg",
+      "image_credit": "图源：fireflyk64 · 作者用 Miyoo Mini 演示游戏的实拍封面",
+      "image_alt": "两幅掌机演示画面分别显示 F-Sub 的赛车视角和游戏菜单"
+    },
+    {
+      "key": "paperstage",
+      "local": "/assets/2026-12-15/paperstage.webp",
+      "page": "https://paperstage.tech/",
+      "original": "https://paperstage.tech/write",
+      "image_page": "https://paperstage.tech/",
+      "image_credit": "图源：Paperstage · 官方在线编辑器的入口实截图",
+      "image_alt": "Paperstage 编辑器显示导入演示文件、从示例开始和打开写作界面的入口"
+    },
+    {
+      "key": "inflation-town",
+      "local": "/assets/2026-12-15/inflation-town.webp",
+      "page": "https://noisehuntlab.com/lab/inflation-town/",
+      "original": "https://noisehuntlab.com/lab/inflation-town/",
+      "image_page": "https://noisehuntlab.com/lab/inflation-town/",
+      "image_credit": "图源：NoiseHuntLab · 官方模拟器运行后的界面截图",
+      "image_alt": "小镇模拟器左侧显示逐月交易，右侧展示居民和商店的资金流向"
+    },
+    {
+      "key": "silknest",
+      "local": "/assets/2026-12-15/silknest.webp",
+      "page": "https://silknest.app/",
+      "original": "https://silknest.app/videos-new/stack.jpg",
+      "image_page": "https://silknest.app/videos-new/stack.jpg",
+      "image_credit": "图源：SilkNest · Paste Stack 官方演示封面",
+      "image_alt": "演示在两个 Mac 窗口之间排队复制地址，再逐项填入表单"
+    },
+    {
+      "key": "jopa",
+      "local": "/assets/2026-12-15/jopa.webp",
+      "page": "https://vovala14.github.io/Jopa/",
+      "original": "https://vovala14.github.io/Jopa/",
+      "image_page": "https://vovala14.github.io/Jopa/",
+      "image_credit": "图源：Jopa · 公开演示界面截屏，预览中为项目内置样片",
+      "image_alt": "Jopa 演示工作台左侧是参数面板，右侧显示内置样片，明确标注 DEMO MODE"
+    }
+  ],
+  "tools": [
+    {
+      "key": "remotion-markers",
+      "local": "/assets/2026-12-15/remotion-markers.webp",
+      "page": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.550",
+      "original": "https://remotion.media/studio-markers/docs/markers-hero-8795a50355c6.png",
+      "image_page": "https://www.remotion.dev/docs/studio/markers",
+      "image_credit": "图源：Remotion 官方文档 · 时间轴标记",
+      "image_alt": "Remotion Studio 的时间轴上有多个彩色标记，其中一个展开评论和时间码"
+    },
+    {
+      "key": "localsend-tv",
+      "local": "/assets/2026-12-15/localsend-tv.webp",
+      "page": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
+      "original": "https://localsend.org/img/hero-desktop.webp",
+      "image_page": "https://localsend.org/",
+      "image_credit": "图源：LocalSend 官网 · 桌面端传输示例",
+      "image_alt": "桌面端 LocalSend 正在接收文件，列表显示传输进度"
+    },
+    {
+      "key": "anki-case",
+      "local": "/assets/2026-12-15/anki-case.webp",
+      "page": "https://github.com/ankitects/anki/releases/tag/26.11",
+      "original": "https://github.com/user-attachments/assets/fa6571e2-7b9f-4973-9a7f-00a049ce31ae",
+      "image_page": "https://github.com/ankitects/anki/pull/5264",
+      "image_credit": "图源：Anki 官方仓库 · 新模板选项的改动截图",
+      "image_alt": "Anki 答案比较区域以绿色显示输入的单词 test"
+    }
+  ],
+  "analysis_images": [],
+  "framework": {
+    "title": "内容重排",
+    "sources": [
+      "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "https://www.w3.org/WAI/WCAG22/Techniques/css/C32",
+      "https://www.w3.org/WAI/WCAG22/working-examples/css-grid/",
+      "https://www.w3.org/copyright/software-license-2023/"
+    ],
+    "images": [
+      {
+        "key": "reflow-wide",
+        "local": "/assets/2026-12-15/reflow-wide.png",
+        "page": "https://www.w3.org/WAI/WCAG22/Techniques/css/C32",
+        "image_page": "https://www.w3.org/WAI/WCAG22/working-examples/css-grid/",
+        "original": "https://www.w3.org/WAI/WCAG22/working-examples/css-grid/",
+        "image_credit": "图源：W3C WCAG 官方工作示例，页面局部截屏。",
+        "image_alt": "W3C 网格示例宽屏截图，Main 文字区与 Aside 并排，两个内容面板并排。",
+        "capture": "Chromium 视口宽 1120 CSS 像素，核对页面无横向溢出后截取页面上段。",
+        "license_url": "https://www.w3.org/copyright/software-license-2023/",
+        "width": 1120,
+        "height": 825
+      },
+      {
+        "key": "reflow-narrow",
+        "local": "/assets/2026-12-15/reflow-narrow.png",
+        "page": "https://www.w3.org/WAI/WCAG22/Techniques/css/C32",
+        "image_page": "https://www.w3.org/WAI/WCAG22/working-examples/css-grid/",
+        "original": "https://www.w3.org/WAI/WCAG22/working-examples/css-grid/",
+        "image_credit": "图源：W3C WCAG 官方工作示例，页面局部截屏。",
+        "image_alt": "W3C 网格示例的窄屏截图，导航换行，正文和 Panel 1 从上到下排列。",
+        "capture": "Chromium 视口宽 320 CSS 像素，核对页面无横向溢出后截取页面上段。",
+        "license_url": "https://www.w3.org/copyright/software-license-2023/",
+        "width": 320,
+        "height": 790
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "remotion-markers",
+      "local": "/assets/2026-12-15/remotion-logo.png",
+      "source": "https://www.remotion.dev/img/favicon.png"
+    },
+    {
+      "key": "localsend-tv",
+      "local": "/assets/2026-12-15/localsend-logo.png",
+      "source": "https://localsend.org/img/logo.png"
+    },
+    {
+      "key": "anki-case",
+      "local": "/assets/2026-12-15/anki-logo.svg",
+      "source": "https://apps.ankiweb.net/logo.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "fsub",
+      "primary_source": "https://news.ycombinator.com/item?id=50892023",
+      "product_source": "https://fireflyk64.github.io/makingfsub/",
+      "source_published_utc": "2026-12-14T16:08:26Z",
+      "release_status": "开源，可试玩"
+    },
+    {
+      "key": "paperstage",
+      "primary_source": "https://news.ycombinator.com/item?id=50891643",
+      "product_source": "https://paperstage.tech/",
+      "source_published_utc": "2026-12-14T15:46:08Z",
+      "release_status": "网页编辑器可用"
+    },
+    {
+      "key": "inflation-town",
+      "primary_source": "https://news.ycombinator.com/item?id=50898976",
+      "product_source": "https://noisehuntlab.com/lab/inflation-town/",
+      "source_published_utc": "2026-12-14T23:51:55Z",
+      "release_status": "网页教学模拟可用"
+    },
+    {
+      "key": "silknest",
+      "primary_source": "https://news.ycombinator.com/item?id=50891493",
+      "product_source": "https://silknest.app/",
+      "source_published_utc": "2026-12-14T15:36:56Z",
+      "release_status": "Mac 应用可下载"
+    },
+    {
+      "key": "jopa",
+      "primary_source": "https://news.ycombinator.com/item?id=50899188",
+      "product_source": "https://vovala14.github.io/Jopa/",
+      "source_published_utc": "2026-12-15T00:14:58Z",
+      "release_status": "开源，网页为界面演示"
+    },
+    {
+      "key": "remotion-markers",
+      "utc": "2026-12-14T14:19:08Z",
+      "page": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.550",
+      "timestamp_source": "https://api.github.com/repos/remotion-dev/remotion/releases/tags/v4.0.550"
+    },
+    {
+      "key": "localsend-tv",
+      "utc": "2026-12-12T13:22:09Z",
+      "page": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
+      "timestamp_source": "https://api.github.com/repos/localsend/localsend/releases/tags/v1.19.1"
+    },
+    {
+      "key": "anki-case",
+      "utc": "2026-12-09T16:57:23Z",
+      "page": "https://github.com/ankitects/anki/releases/tag/26.11",
+      "timestamp_source": "https://api.github.com/repos/ankitects/anki/releases/tags/26.11"
+    }
+  ]
+}

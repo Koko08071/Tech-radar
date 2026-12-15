@@ -93,35 +93,7 @@
       "image_alt": "航拍图上，住宅之间的一段弯路终点周围叠着半透明大圆，旁边节点周围叠着小圆"
     }
   ],
-  "analysis_images": [
-    {
-      "key": "yingzao-studio",
-      "local": "/assets/2026-12-14/yingzao-studio.webp",
-      "page": "https://shi-yan.github.io/yingzaofashi/",
-      "original": "https://shi-yan.github.io/yingzaofashi/en/",
-      "image_page": "https://github.com/shi-yan/yingzaofashi",
-      "image_credit": "图源：Shi Yan《营造法式》Pavilion Studio，拆解 55% 的实际页面截图。模型及图样采用 CC BY-NC-SA 4.0。",
-      "image_alt": "楼阁工坊的拆解滑块停在 55%，屋顶、梁架和楼层沿竖直方向分开，仍对着同一处柱网。"
-    },
-    {
-      "key": "notesnook-uploads",
-      "local": "/assets/2026-12-14/notesnook-uploads.webp",
-      "page": "https://notesnook.com/blog/notesnook-desktop-v3.4.15",
-      "original": "https://notesnook.com/assets/static/hero-image-dark-6.BhduKGdh.png",
-      "image_page": "https://notesnook.com/",
-      "image_credit": "图源：Notesnook 官网 · 桌面笔记编辑示例",
-      "image_alt": "Notesnook 桌面端打开一篇里斯本旅行笔记，左侧是笔记列表，正文里有待办事项和行程表"
-    },
-    {
-      "key": "id-diameter",
-      "local": "/assets/2026-12-14/id-diameter.webp",
-      "page": "https://github.com/openstreetmap/iD/releases/tag/v2.43.0",
-      "original": "https://github.com/user-attachments/assets/920e7abe-d64f-4495-a612-a8a1851fcdd8",
-      "image_page": "https://github.com/openstreetmap/iD/releases/tag/v2.43.0",
-      "image_credit": "图源：OpenStreetMap iD 官方发布说明 · 节点直径示例",
-      "image_alt": "航拍图上，住宅之间的一段弯路终点周围叠着半透明大圆，旁边节点周围叠着小圆"
-    }
-  ],
+  "analysis_images": [],
   "framework": {
     "title": "键盘焦点与选择",
     "sources": [

@@ -63,6 +63,35 @@
     gap: var(--edition-gap) !important;
   }
 
+  header.top #calendar-toggle.clock {
+    min-height: 42px !important;
+    height: 42px !important;
+    padding-inline: clamp(9px, 1vw, 14px) !important;
+    gap: clamp(8px, 0.75vw, 12px) !important;
+    font-variant-numeric: tabular-nums;
+  }
+  header.top #calendar-toggle.clock .clock-date {
+    font-size: clamp(13px, 1.04vw, 15px) !important;
+    font-weight: 650 !important;
+    letter-spacing: 0 !important;
+    color: #edf5ff !important;
+  }
+  body.light header.top #calendar-toggle.clock .clock-date { color: #1f4263 !important; }
+  header.top #calendar-toggle.clock #time {
+    font-size: clamp(13px, 1.04vw, 15px) !important;
+    font-weight: 600 !important;
+    padding-left: clamp(8px, 0.75vw, 12px) !important;
+  }
+  header.top #calendar-toggle.clock #time::before { content: none !important; }
+  header.top #calendar-toggle.clock:focus-visible { outline: 2px solid #7dc8ff !important; outline-offset: 2px; }
+  header.top #china-calendar { width: min(360px, calc(100vw - 24px)); }
+  header.top #cal-month-title { font-size: 17px !important; }
+  header.top #china-calendar .cal-day { min-height: 40px !important; }
+  header.top #china-calendar .cal-day .cal-num { font-size: 15px !important; line-height: 19px !important; }
+  header.top #china-calendar .cal-day .cal-lunar { font-size: 10px !important; line-height: 13px !important; }
+  header.top #china-calendar .cal-detail-header strong { font-size: 13px !important; }
+  header.top #china-calendar .cal-detail p { font-size: 12px !important; }
+
   @media (min-width: 901px) {
     /* An odd last illustrated tool gets the same image width as the pair above. */
     #try .issue24-try-card:last-child:nth-child(odd):has(> .issue24-try-img):not(.image-fallback-card) {

@@ -295,6 +295,54 @@ body.light #home #academy .framework-reader .section-head {
   grid-template-areas: "intro" "detail" "photo";
   grid-template-rows: auto;
 }
+
+#insight .analysis-reader {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1186px;
+  margin-inline: auto;
+  padding: 0 clamp(16px, 3vw, 48px);
+  border-radius: 14px;
+  background: #111d2a;
+  color: #edf3ff;
+  --analysis-rule: #34485c;
+  --analysis-link: #a7d4ff;
+}
+body.light #insight .analysis-reader {
+  background: #f5f9fc;
+  color: #183047;
+  --analysis-rule: #c4d3e2;
+  --analysis-link: #1b5381;
+}
+#insight .analysis-essay {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 2fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 64px);
+  padding-block: clamp(22px, 3vw, 38px);
+}
+#insight .analysis-essay + .analysis-essay { border-top: 1px solid var(--analysis-rule); }
+#insight .analysis-essay h3 {
+  margin: 0;
+  color: inherit;
+  font-weight: 720;
+  font-size: clamp(21px, 1.6vw, 29px);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+#insight .analysis-essay p { margin: 0 0 0.8em; font-size: clamp(16px, 1.1vw, 19px); line-height: 1.78; color: inherit; }
+#insight .analysis-essay p:first-child { font-weight: 650; }
+#insight .analysis-essay .analysis-evidence { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+#insight .analysis-essay .analysis-evidence a {
+  color: var(--analysis-link);
+  font-size: 0.91rem;
+  line-height: 1.6;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+@media (max-width: 760px) {
+  #insight .analysis-essay { grid-template-columns: minmax(0, 1fr); gap: 11px; }
+}
 @media (max-width: 900px) {
   #academy .framework-example {
     grid-template-columns: minmax(0, 1fr);
