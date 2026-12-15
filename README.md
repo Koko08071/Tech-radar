@@ -44,7 +44,8 @@ Tech Radar 定位为面向产品经理的创新产品研究日报，而非普通
 ## Technology Analysis 内容原则
 
 - 每篇提出清楚的判断，写明证据、适用边界及验证方法。引用新品和工具时，重点分析跨产品的设计取舍或实际影响。
-- 正文优先，配图用于呈现分析所需的对照、数据或机制。避免在同一期重复使用新品和工具的封面图。
+- 每篇优先配一幅与论点直接相关的对照图、时间轴或机制图，不重复使用当期新品和工具的封面。编辑绘制的示意图须明确区分假设与实测，并将图片、替代文字、出处与参考链接记入当期 `sources.json` 的 `analysis_images`。
+- 使用 `.analysis-reader` 连续排版。每篇 `.analysis-essay` 按标题与判断、图解与图注、案例与验证方法、来源组织。桌面左图右文，手机先读判断再看图，可打开原图。无合适配图时正文居中，不保留空图列。
 
 ## Product Frameworks 内容原则
 
@@ -59,7 +60,7 @@ Tech Radar 定位为面向产品经理的创新产品研究日报，而非普通
 - 深色与浅色两套独立主题，太阳/月亮图标切换，支持响应式布局。
 - 导航左侧仅保留返回首页的品牌图标，五个栏目居中，日期和主题采用轻量图标控件，当前栏目随滚动高亮；首页统计数字不补前导零。
 - 统一英文栏目名：Tool Directory、Innovation Briefs、Technology Analysis、Product Frameworks、Edition Archive；正文保留中文。栏目间距采用紧凑排版，归档默认展示最近 6 期，点击 Show all issues 展开全部。
-- 导航与正文沿同一条边线对齐，内容区居中，最大宽度为 1320px。Tool Directory、Innovation Briefs 和 Technology Analysis 每行最多两项，900px 及以下单列阅读。Innovation Briefs 封面独占一行，筛选后其余卡片重新配对。版式参考 [Apple Newsroom](https://www.apple.com/newsroom/) 和 [Pentagram 作品索引](https://www.pentagram.com/work)。
+- 导航与正文沿同一条边线对齐，内容区居中，最大宽度为 1320px。Tool Directory 和 Innovation Briefs 每行最多两项，900px 及以下单列阅读。Innovation Briefs 封面独占一行，筛选后其余卡片重新配对。版式参考 [Apple Newsroom](https://www.apple.com/newsroom/) 和 [Pentagram 作品索引](https://www.pentagram.com/work)。
 - 产品和工具图保持原始比例，底部渐变取自同一张图。宽屏上的成对产品卡将配图与标题、简介并排，设计说明和规格接在下方。Product Frameworks 的标题、正文和对照图共用一个居中的阅读区；在 1920px 屏幕上正文约宽 1114px。桌面两幅图平分正文宽度，原理说明、对照图和实践说明依次阅读。图注和来源随图显示，手机上两图纵向排列，可点击查看原图。
 - 历史日报共用已发布刊期索引，可从旧日报的 Edition Archive 打开较早、较晚或最新一期，带日历的刊期也可通过日历切换。
 - 首页不展示额外副标题，突出刊期和主标题。

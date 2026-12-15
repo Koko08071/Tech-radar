@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="18" fill="#e4f3ff">
+  <title>两次复制都可以立即粘贴，只有普通文本写入历史（设计示意）</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#193c51"/><stop offset="1" stop-color="#14233e"/></linearGradient>
+    <g id="ok"><circle r="16" fill="#64dfc9" fill-opacity=".14"/><path d="M-7 0l5 5 10 -11" stroke="#81fce0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <g id="note" stroke="#b9dffa" fill="none" stroke-width="2" stroke-linejoin="round">
+      <path d="M0 0H24L34 10V44H0Z M24 0V10H34 M7 18H27 M7 25H27 M7 32H20"/>
+    </g>
+  </defs>
+  <rect width="460" height="280" fill="url(#bg)"/>
+  <g text-anchor="middle"><text x="96" y="42">复制内容</text><text x="242" y="42">立即粘贴</text><text x="378" y="42">写入历史</text></g>
+  <path d="M24 61H436M24 155H436" stroke="#adcfe6" stroke-opacity=".24"/>
+  <use href="#note" x="26" y="86"/>
+  <text x="74" y="115">普通文本</text>
+  <g transform="translate(26 182)" stroke="#ffd69f" stroke-width="2.5" fill="none">
+    <rect x="0" y="14" width="34" height="28" rx="6"/><path d="M7 14V10a10 10 0 0 1 20 0V14 M17 27V34"/>
+    <circle cx="17" cy="26" r="3" fill="#ffd69f"/>
+  </g>
+  <text x="74" y="213">排除内容</text>
+  <path d="M164 108H207m-7 -6 7 6 -7 6M164 205H207m-7 -6 7 6 -7 6" fill="none" stroke="#a6c4dd" stroke-width="2"/>
+  <use href="#ok" x="242" y="108"/><use href="#ok" x="242" y="205"/>
+  <use href="#ok" x="378" y="108"/>
+  <g transform="translate(378 205)"><circle r="16" fill="#ffd69f" fill-opacity=".14"/><path d="M-7 0H7" stroke="#ffd69f" stroke-linecap="round" stroke-width="3"/></g>
+  <text x="378" y="250" fill="#ffd69f" text-anchor="middle">不留记录</text>
+</svg>

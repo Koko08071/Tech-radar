@@ -84,7 +84,41 @@
       "image_alt": "Anki 答案比较区域以绿色显示输入的单词 test"
     }
   ],
-  "analysis_images": [],
+  "analysis_images": [
+    {
+      "key": "price-paths",
+      "local": "/assets/2026-12-15/price-paths.svg",
+      "page": "https://noisehuntlab.com/lab/inflation-town/",
+      "image_alt": "两条价格曲线从同一起点出发，减产后的实线高于正常生产的虚线，竖线标出同期差值。",
+      "image_credit": "科技新品雷达原创图解。假设情境下的价格走势，未使用实测数据。",
+      "references": [
+        "https://noisehuntlab.com/lab/inflation-town/",
+        "https://www.core-econ.org/doing-economics/"
+      ]
+    },
+    {
+      "key": "edit-timeline",
+      "local": "/assets/2026-12-15/edit-timeline.svg",
+      "page": "https://www.remotion.dev/docs/studio/markers",
+      "image_alt": "上方原版第 4 秒位于镜头 B。下方插入两秒片头后，第 4 秒落在镜头 A，同一帧移动到第 6 秒。",
+      "image_credit": "科技新品雷达原创图解。剪辑示意，竖线标出同一帧在两版中的位置。",
+      "references": [
+        "https://www.remotion.dev/docs/studio/markers",
+        "https://paperstage.tech/write"
+      ]
+    },
+    {
+      "key": "clipboard-history",
+      "local": "/assets/2026-12-15/clipboard-history.svg",
+      "page": "https://silknest.app/",
+      "image_alt": "普通文本和被排除的内容都可以立即粘贴，只有普通文本进入历史记录。",
+      "image_credit": "科技新品雷达原创图解。设计示意，展示一种按来源排除记录的规则。",
+      "references": [
+        "https://silknest.app/",
+        "https://developer.apple.com/documentation/uikit/uipasteboard"
+      ]
+    }
+  ],
   "framework": {
     "title": "内容重排",
     "sources": [

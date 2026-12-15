@@ -298,50 +298,104 @@ body.light #home #academy .framework-reader .section-head {
 
 #insight .analysis-reader {
   box-sizing: border-box;
-  width: 100%;
-  max-width: 1186px;
+  width: min(100%, 1186px);
   margin-inline: auto;
-  padding: 0 clamp(16px, 3vw, 48px);
+  padding-inline: clamp(16px, 2.3vw, 36px);
   border-radius: 14px;
   background: #111d2a;
-  color: #edf3ff;
+  color: #f1f6ff;
+  --analysis-text: #cddbec;
+  --analysis-muted: #afc2d9;
   --analysis-rule: #34485c;
-  --analysis-link: #a7d4ff;
+  --analysis-link: #9cd7ff;
 }
 body.light #insight .analysis-reader {
   background: #f5f9fc;
-  color: #183047;
+  color: #142d45;
+  --analysis-text: #304962;
+  --analysis-muted: #50657c;
   --analysis-rule: #c4d3e2;
-  --analysis-link: #1b5381;
+  --analysis-link: #145b91;
 }
 #insight .analysis-essay {
   display: grid;
-  grid-template-columns: minmax(0, 0.86fr) minmax(0, 2fr);
-  align-items: start;
-  gap: clamp(24px, 4vw, 64px);
-  padding-block: clamp(22px, 3vw, 38px);
+  grid-template-columns: minmax(0, 42em);
+  justify-content: center;
+  gap: 14px;
+  padding-block: clamp(24px, 2.5vw, 36px);
+  font-size: clamp(16px, 1.16vw, 18px);
+  line-height: 1.78;
+  overflow-wrap: anywhere;
 }
 #insight .analysis-essay + .analysis-essay { border-top: 1px solid var(--analysis-rule); }
 #insight .analysis-essay h3 {
   margin: 0;
   color: inherit;
+  font-size: clamp(22px, 1.75vw, 29px);
   font-weight: 720;
-  font-size: clamp(21px, 1.6vw, 29px);
-  line-height: 1.35;
-  overflow-wrap: anywhere;
+  line-height: 1.38;
+  text-wrap: balance;
 }
-#insight .analysis-essay p { margin: 0 0 0.8em; font-size: clamp(16px, 1.1vw, 19px); line-height: 1.78; color: inherit; }
-#insight .analysis-essay p:first-child { font-weight: 650; }
-#insight .analysis-essay .analysis-evidence { display: flex; flex-wrap: wrap; gap: 6px 18px; }
-#insight .analysis-essay .analysis-evidence a {
+#insight .analysis-intro h3 span { display: inline-block; }
+#insight .analysis-essay p {
+  margin: 0 0 0.78em;
+  font: inherit;
+  color: var(--analysis-text);
+  text-wrap: pretty;
+}
+#insight .analysis-intro p {
+  margin: 0.55em 0 0;
+  color: inherit;
+  font-weight: 560;
+  line-height: 1.65;
+}
+#insight .analysis-figure {
+  width: min(100%, 500px);
+  margin: 0;
+  align-self: center;
+  justify-self: center;
+}
+#insight .analysis-figure a { display: block; border-radius: 10px; cursor: zoom-in; }
+#insight .analysis-figure img { display: block; width: 100%; height: auto; border-radius: inherit; }
+#insight .analysis-figure figcaption {
+  margin-top: 9px;
+  color: var(--analysis-muted);
+  font-size: 14px;
+  line-height: 1.55;
+  text-align: center;
+  text-wrap: balance;
+}
+#insight .analysis-figure:has(img[data-editorial-broken]) { display: none; }
+#insight .analysis-test { border-inline-start: 3px solid var(--analysis-link); padding-left: 0.85em; }
+#insight .analysis-test strong { margin-right: 0.65em; color: var(--analysis-link); white-space: nowrap; }
+#insight .analysis-evidence { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+#insight .analysis-evidence a {
+  display: inline-flex;
+  align-items: center;
   color: var(--analysis-link);
-  font-size: 0.91rem;
+  font-size: 15px;
   line-height: 1.6;
   text-decoration: underline;
-  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);
+  text-underline-offset: 0.24em;
 }
-@media (max-width: 760px) {
-  #insight .analysis-essay { grid-template-columns: minmax(0, 1fr); gap: 11px; }
+#insight .analysis-evidence a:hover { text-decoration-color: currentColor; }
+#insight .analysis-reader a:focus-visible { outline: 2px solid var(--analysis-link); outline-offset: 4px; }
+@media (min-width: 901px) {
+  #insight .analysis-essay:has(.analysis-figure img:not([data-editorial-broken])) {
+    grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+    column-gap: clamp(24px, 2.65vw, 44px);
+  }
+  #insight .analysis-figure { grid-column: 1; grid-row: 1 / 3; }
+}
+@media (max-width: 900px) {
+  #insight .analysis-evidence a { min-height: 38px; }
+}
+@media (max-width: 900px) {
+  #insight .analysis-evidence a { min-height: 38px; }
+}
+@media (max-width: 900px) {
+  #insight .analysis-evidence a { min-height: 38px; }
 }
 @media (max-width: 900px) {
   #academy .framework-example {
