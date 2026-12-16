@@ -14,15 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.15
+## 最新刊期 · 2026.12.16
 
-- F-Sub · 把弯道塞进 Game Boy 的赛车画面。
-- Paperstage · 写好段落，再决定哪一层先出现。
-- Inflation Town · 给一座小镇减少产量，再观察价格。
-- SilkNest · 把复制的多行文字排成粘贴队列。
-- Jopa · 把本地生成工作流中的常用参数摆到前面。
+- GitHub Music Box · 摇动手柄，听一年的代码节奏。
+- BreadPilot · 从虚拟面包板走到真实开发板。
+- Shaker · 同一只杯子，敲杯沿和杯底听起来有什么不同？
+- Haunts · 在地图上分清想去和常去的地方。
+- Pond · 把散落的网络收藏变成可搬走的文件夹。
+- PlotterPal · 为一支真实的笔生成线条。
 
-工具包括 Remotion 4.0.550、LocalSend 1.19.1、Anki 26.11。产品研习讨论「内容重排」。
+工具包括 hubnx Video、Chartreuse.js、Color Schemer。产品研习讨论「三态复选框」。
 
 ## 日报选品与配图
 
@@ -77,8 +78,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-15）
-│   ├── archive/                # 11 月 17 日–12 月 14 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-16）
+│   ├── archive/                # 11 月 17 日–12 月 15 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

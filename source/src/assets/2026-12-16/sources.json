@@ -1,0 +1,297 @@
+{
+  "edition": "2026-12-16",
+  "published_at": "2026-12-16",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "music-box",
+      "local": "/assets/2026-12-16/music-box.webp",
+      "page": "https://github.burd.in/u/buburdin",
+      "original": "https://github.burd.in/u/buburdin",
+      "image_page": "https://github.burd.in/u/buburdin",
+      "image_credit": "图源：GitHub Music Box 作者公开示例，网页实截",
+      "image_alt": "粉色背景上，标有星期的打孔纸带穿过绿色音乐盒，右侧有红色摇柄。"
+    },
+    {
+      "key": "breadpilot",
+      "local": "/assets/2026-12-16/breadpilot.webp",
+      "page": "https://github.com/Prestical/BreadPilot",
+      "original": "https://github.com/user-attachments/assets/919bad64-f333-4c27-89ca-9026c7e96684",
+      "image_page": "https://github.com/Prestical/BreadPilot",
+      "image_credit": "图源：BreadPilot v0.6.0 官方演示视频 00:47.5 截帧",
+      "image_alt": "三维面包板上有按钮、红色发光二极管和多条通往控制板的彩色导线。"
+    },
+    {
+      "key": "shaker",
+      "local": "/assets/2026-12-16/shaker.webp",
+      "page": "https://douglastarr.com/shaker/",
+      "original": "https://douglastarr.com/shaker/",
+      "image_page": "https://douglastarr.com/shaker/",
+      "image_credit": "图源：Doug Tarr / Shaker，声学实验区网页截图，裁去外围留白",
+      "image_alt": "网页左侧是带橙色敲击点的陶瓷杯，右侧可调整材料、敲击物和房间。"
+    },
+    {
+      "key": "haunts",
+      "local": "/assets/2026-12-16/haunts.webp",
+      "page": "https://hauntsapp.com/",
+      "original": "https://hauntsapp.com/",
+      "image_page": "https://hauntsapp.com/",
+      "image_credit": "图源：Haunts 官方网站开发版示例地图，局部截图，地点为样例",
+      "image_alt": "地图上用咖啡杯、面碗和小旗标出不同地点，常去地点旁有皇冠。"
+    },
+    {
+      "key": "pond-library",
+      "local": "/assets/2026-12-16/pond-library.webp",
+      "page": "https://pond.raphaelsalaja.com",
+      "original": "https://raw.githubusercontent.com/raphaelsalaja/pond/HEAD/.github/assets/library.webp",
+      "image_page": "https://raw.githubusercontent.com/raphaelsalaja/pond/HEAD/.github/assets/library.webp",
+      "image_credit": "图源：Pond 项目仓库 Library 官方截图",
+      "image_alt": "Pond 桌面资料库中间是多列素材，右侧显示当前条目的预览和来源信息。"
+    },
+    {
+      "key": "plotterpal",
+      "local": "/assets/2026-12-16/plotterpal.webp",
+      "page": "https://www.grahamwahlberg.com/projects/PlotterPal/index.html",
+      "original": "https://www.grahamwahlberg.com/projects/PlotterPal/index.html",
+      "image_page": "https://www.grahamwahlberg.com/projects/PlotterPal/index.html",
+      "image_credit": "图源：Graham Wahlberg / PlotterPal，流场编辑器网页局部截图",
+      "image_alt": "左侧控制栏可设置随机种子和密度，右侧纸张预览中有多组流动的黑色曲线。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "hubnx-video",
+      "local": "/assets/2026-12-16/hubnx-video.webp",
+      "page": "https://github.com/hubnx/video",
+      "original": "https://raw.githubusercontent.com/hubnx/video/HEAD/site/public/screens/clean-up-dark.webp",
+      "image_page": "https://raw.githubusercontent.com/hubnx/video/HEAD/site/public/screens/clean-up-dark.webp",
+      "image_credit": "图源：hubnx Video 项目官方编辑器截图",
+      "image_alt": "剪辑界面左侧为带字幕的视频，右侧逐字稿标出多处停顿，底部为音轨。"
+    },
+    {
+      "key": "chartreuse",
+      "local": "/assets/2026-12-16/chartreuse.webp",
+      "page": "https://chartreuse.dev/",
+      "original": "https://chartreuse.dev/",
+      "image_page": "https://chartreuse.dev/",
+      "image_credit": "图源：Chartreuse 官网图表演示局部截图",
+      "image_alt": "动态条形图按国家排列彩色横条，下方有回放、速度和声音控件。"
+    },
+    {
+      "key": "color-schemer",
+      "local": "/assets/2026-12-16/color-schemer.webp",
+      "page": "https://colorschemer.com/app",
+      "original": "https://colorschemer.com/app",
+      "image_page": "https://colorschemer.com/app",
+      "image_credit": "图源：Color Schemer 官方网站桌面应用演示局部截图",
+      "image_alt": "桌面调色界面将一个品牌色展开成多组带十六进制颜色值的色阶。"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "pulse",
+      "local": "/assets/2026-12-16/pulse.svg",
+      "page": "https://news.ycombinator.com/item?id=50913559",
+      "image_alt": "两周的提交次数分别为 3 次和 14 次，均分布在周一、周三、周五。下方两行的孔位相同。",
+      "image_credit": "科技新品雷达原创图解。假设的提交记录，圆孔仅表示当天有活动。",
+      "references": [
+        "https://news.ycombinator.com/item?id=50913559",
+        "https://chartreuse.dev/"
+      ]
+    },
+    {
+      "key": "transfer",
+      "local": "/assets/2026-12-16/transfer.svg",
+      "page": "https://github.com/Prestical/BreadPilot/releases/tag/v0.6.0",
+      "image_alt": "左列为仿真连接和矢量路径，右列为实物接触和纸面墨迹。两种输出各有额外的检查项目。",
+      "image_credit": "科技新品雷达原创图解。验收示意，右侧列出需要用实物复核的条件。",
+      "references": [
+        "https://github.com/Prestical/BreadPilot/releases/tag/v0.6.0",
+        "https://www.grahamwahlberg.com/projects/PlotterPal/index.html"
+      ]
+    },
+    {
+      "key": "presence",
+      "local": "/assets/2026-12-16/presence.svg",
+      "page": "https://hauntsapp.com/",
+      "image_alt": "同一地点的收藏、上周签到和刚刚分享的位置，分别表达想去、去过和当下自报在场，三者不能互相推断。",
+      "image_credit": "科技新品雷达原创图解。情境示意，三条记录分别来自不同操作。",
+      "references": [
+        "https://hauntsapp.com/",
+        "https://pond.raphaelsalaja.com"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "三态复选框",
+    "sources": [
+      "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/",
+      "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox-mixed/",
+      "https://www.w3.org/copyright/software-license/"
+    ],
+    "images": [
+      {
+        "key": "mixed",
+        "local": "/assets/2026-12-16/condiments-mixed.png",
+        "page": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/",
+        "image_page": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox-mixed/",
+        "original": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox-mixed/",
+        "image_credit": "W3C APG 官方三态复选框交互示例，局部截屏。",
+        "image_alt": "W3C 三明治配料示例，番茄打勾，其余三项未选，总开关内有斜线。",
+        "capture": "从控件左上角截取 520 × 318 像素，省略右侧空白。",
+        "license_url": "https://www.w3.org/copyright/software-license/",
+        "width": 520,
+        "height": 318
+      },
+      {
+        "key": "true",
+        "local": "/assets/2026-12-16/condiments-true.png",
+        "page": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/",
+        "image_page": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox-mixed/",
+        "original": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox-mixed/",
+        "image_credit": "W3C APG 官方三态复选框交互示例，局部截屏。",
+        "image_alt": "W3C 示例中四种配料均已勾选，总开关同步显示勾号。",
+        "capture": "从控件左上角截取 520 × 318 像素，省略右侧空白。",
+        "license_url": "https://www.w3.org/copyright/software-license/",
+        "width": 520,
+        "height": 318
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "music-box",
+      "local": "/assets/2026-12-16/music-box-logo.ico",
+      "source": "https://github.burd.in/favicon.ico"
+    },
+    {
+      "key": "breadpilot",
+      "local": "/assets/2026-12-16/breadlogo.png",
+      "source": "https://raw.githubusercontent.com/Prestical/BreadPilot/HEAD/apps/desktop/build/icon.png"
+    },
+    {
+      "key": "shaker",
+      "local": "/assets/2026-12-16/shaker-logo.svg",
+      "source": "https://douglastarr.com/shaker/mark.svg"
+    },
+    {
+      "key": "haunts",
+      "local": "/assets/2026-12-16/haunts-logo.ico",
+      "source": "https://hauntsapp.com/favicon.ico"
+    },
+    {
+      "key": "pond-library",
+      "local": "/assets/2026-12-16/pond-library-logo.png",
+      "source": "https://pond.raphaelsalaja.com/favicon.png"
+    },
+    {
+      "key": "plotterpal",
+      "local": "/assets/2026-12-16/plotterpal-logo.svg",
+      "source": "https://www.grahamwahlberg.com/brand/favicon.svg"
+    },
+    {
+      "key": "hubnx-video",
+      "local": "/assets/2026-12-16/hubnx-video-logo.svg",
+      "source": "https://video.hubnx.com/favicon.svg"
+    },
+    {
+      "key": "chartreuse",
+      "local": "/assets/2026-12-16/chartreuse-logo.svg",
+      "source": "https://chartreuse.dev/favicon.svg"
+    },
+    {
+      "key": "color-schemer",
+      "local": "/assets/2026-12-16/color-schemer-logo.png",
+      "source": "https://colorschemer.com/favicon.png"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "music-box",
+      "primary_source": "https://news.ycombinator.com/item?id=50913559",
+      "product_source": "https://github.burd.in/u/buburdin",
+      "source_published_utc": "2026-12-16T01:31:11Z",
+      "release_status": "在线体验",
+      "date_basis": "北京时间 12 月 16 日公开介绍",
+      "showcase": "https://news.ycombinator.com/item?id=50913559"
+    },
+    {
+      "key": "breadpilot",
+      "primary_source": "https://github.com/Prestical/BreadPilot/releases/tag/v0.6.0",
+      "product_source": "https://github.com/Prestical/BreadPilot",
+      "source_published_utc": "2026-12-15T16:09:47Z",
+      "release_status": "开源桌面应用",
+      "date_basis": "北京时间 12 月 16 日发布 v0.6.0",
+      "showcase": "https://news.ycombinator.com/item?id=50907782"
+    },
+    {
+      "key": "shaker",
+      "primary_source": "https://news.ycombinator.com/item?id=50909065",
+      "product_source": "https://douglastarr.com/shaker/",
+      "source_published_utc": "2026-12-15T18:52:23Z",
+      "release_status": "浏览器实验",
+      "date_basis": "北京时间 12 月 16 日公开介绍",
+      "showcase": "https://news.ycombinator.com/item?id=50909065"
+    },
+    {
+      "key": "haunts",
+      "primary_source": "https://news.ycombinator.com/item?id=50913389",
+      "product_source": "https://hauntsapp.com/",
+      "source_published_utc": "2026-12-16T01:13:01Z",
+      "release_status": "iOS 邀请制",
+      "date_basis": "北京时间 12 月 16 日公开介绍",
+      "showcase": "https://news.ycombinator.com/item?id=50913389",
+      "region_source": "https://hauntsapp.com/terms",
+      "region_basis": "运营主体 Jackalope Digital LLC 注册在美国科罗拉多州。"
+    },
+    {
+      "key": "pond-library",
+      "primary_source": "https://news.ycombinator.com/item?id=50907488",
+      "product_source": "https://pond.raphaelsalaja.com",
+      "source_published_utc": "2026-12-15T17:06:06Z",
+      "release_status": "开源应用",
+      "date_basis": "北京时间 12 月 16 日公开介绍",
+      "showcase": "https://news.ycombinator.com/item?id=50907488",
+      "region_source": "https://raphaelsalaja.com/",
+      "region_basis": "作者 Raphael Salaja 个人主页注明常驻爱尔兰。"
+    },
+    {
+      "key": "plotterpal",
+      "primary_source": "https://news.ycombinator.com/item?id=50909252",
+      "product_source": "https://www.grahamwahlberg.com/projects/PlotterPal/index.html",
+      "source_published_utc": "2026-12-15T19:06:49Z",
+      "release_status": "在线设计工具",
+      "date_basis": "北京时间 12 月 16 日公开介绍",
+      "showcase": "https://news.ycombinator.com/item?id=50909252",
+      "region_source": "https://www.grahamwahlberg.com/",
+      "region_basis": "作者 Graham Wahlberg 个人主页标注美国加利福尼亚州。"
+    },
+    {
+      "key": "hubnx-video",
+      "page": "https://github.com/hubnx/video",
+      "utc": "2026-12-15T19:41:30Z",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50909662",
+      "date_basis": "北京时间 12 月 16 日公开展示，非首次发布日"
+    },
+    {
+      "key": "chartreuse",
+      "page": "https://chartreuse.dev/",
+      "utc": "2026-12-15T18:44:56Z",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50908957",
+      "date_basis": "北京时间 12 月 16 日公开展示，非首次发布日"
+    },
+    {
+      "key": "color-schemer",
+      "page": "https://colorschemer.com/app",
+      "utc": "2026-12-15T20:58:15Z",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50910634",
+      "date_basis": "北京时间 12 月 16 日公开展示，非首次发布日"
+    }
+  ]
+}

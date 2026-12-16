@@ -1,0 +1,101 @@
+[
+  {
+    "key": "music-box",
+    "section": "product",
+    "path": "/assets/2026-12-16/music-box.webp",
+    "source": "https://github.burd.in/u/buburdin",
+    "page": "https://github.burd.in/u/buburdin",
+    "alt": "粉色背景上，标有星期的打孔纸带穿过绿色音乐盒，右侧有红色摇柄。",
+    "credit": "图源：GitHub Music Box 作者公开示例，网页实截",
+    "bytes": 187534,
+    "local": true
+  },
+  {
+    "key": "breadpilot",
+    "section": "product",
+    "path": "/assets/2026-12-16/breadpilot.webp",
+    "source": "https://github.com/user-attachments/assets/919bad64-f333-4c27-89ca-9026c7e96684",
+    "page": "https://github.com/Prestical/BreadPilot",
+    "alt": "三维面包板上有按钮、红色发光二极管和多条通往控制板的彩色导线。",
+    "credit": "图源：BreadPilot v0.6.0 官方演示视频 00:47.5 截帧",
+    "bytes": 139738,
+    "local": true
+  },
+  {
+    "key": "shaker",
+    "section": "product",
+    "path": "/assets/2026-12-16/shaker.webp",
+    "source": "https://douglastarr.com/shaker/",
+    "page": "https://douglastarr.com/shaker/",
+    "alt": "网页左侧是带橙色敲击点的陶瓷杯，右侧可调整材料、敲击物和房间。",
+    "credit": "图源：Doug Tarr / Shaker，声学实验区网页截图，裁去外围留白",
+    "bytes": 37576,
+    "local": true
+  },
+  {
+    "key": "haunts",
+    "section": "product",
+    "path": "/assets/2026-12-16/haunts.webp",
+    "source": "https://hauntsapp.com/",
+    "page": "https://hauntsapp.com/",
+    "alt": "地图上用咖啡杯、面碗和小旗标出不同地点，常去地点旁有皇冠。",
+    "credit": "图源：Haunts 官方网站开发版示例地图，局部截图，地点为样例",
+    "bytes": 31918,
+    "local": true
+  },
+  {
+    "key": "pond-library",
+    "section": "product",
+    "path": "/assets/2026-12-16/pond-library.webp",
+    "source": "https://raw.githubusercontent.com/raphaelsalaja/pond/HEAD/.github/assets/library.webp",
+    "page": "https://pond.raphaelsalaja.com",
+    "alt": "Pond 桌面资料库中间是多列素材，右侧显示当前条目的预览和来源信息。",
+    "credit": "图源：Pond 项目仓库 Library 官方截图",
+    "bytes": 146254,
+    "local": true
+  },
+  {
+    "key": "plotterpal",
+    "section": "product",
+    "path": "/assets/2026-12-16/plotterpal.webp",
+    "source": "https://www.grahamwahlberg.com/projects/PlotterPal/index.html",
+    "page": "https://www.grahamwahlberg.com/projects/PlotterPal/index.html",
+    "alt": "左侧控制栏可设置随机种子和密度，右侧纸张预览中有多组流动的黑色曲线。",
+    "credit": "图源：Graham Wahlberg / PlotterPal，流场编辑器网页局部截图",
+    "bytes": 114502,
+    "local": true
+  },
+  {
+    "key": "hubnx-video",
+    "section": "tool",
+    "path": "/assets/2026-12-16/hubnx-video.webp",
+    "source": "https://raw.githubusercontent.com/hubnx/video/HEAD/site/public/screens/clean-up-dark.webp",
+    "page": "https://github.com/hubnx/video",
+    "alt": "剪辑界面左侧为带字幕的视频，右侧逐字稿标出多处停顿，底部为音轨。",
+    "credit": "图源：hubnx Video 项目官方编辑器截图",
+    "bytes": 67002,
+    "local": true
+  },
+  {
+    "key": "chartreuse",
+    "section": "tool",
+    "path": "/assets/2026-12-16/chartreuse.webp",
+    "source": "https://chartreuse.dev/",
+    "page": "https://chartreuse.dev/",
+    "alt": "动态条形图按国家排列彩色横条，下方有回放、速度和声音控件。",
+    "credit": "图源：Chartreuse 官网图表演示局部截图",
+    "bytes": 37430,
+    "local": true
+  },
+  {
+    "key": "color-schemer",
+    "section": "tool",
+    "path": "/assets/2026-12-16/color-schemer.webp",
+    "source": "https://colorschemer.com/app",
+    "page": "https://colorschemer.com/app",
+    "alt": "桌面调色界面将一个品牌色展开成多组带十六进制颜色值的色阶。",
+    "credit": "图源：Color Schemer 官方网站桌面应用演示局部截图",
+    "bytes": 37432,
+    "local": true
+  }
+]
