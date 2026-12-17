@@ -1,0 +1,293 @@
+{
+  "edition": "2026-12-17",
+  "published_at": "2026-12-17",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "piaf",
+      "local": "/assets/2026-12-17/piaf.webp",
+      "page": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "original": "https://livingmechanisms.com/_astro/prototype.DeOmLGV9_26MdHi.webp",
+      "image_page": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "image_credit": "图源：Thibault Mathian 制作日志，3D 打印外壳样机实拍，局部裁切",
+      "image_alt": "工作台上正在运行的白色空气监测器，顶部亮着一排青色指示灯，电子纸显示多组读数。",
+      "crop_px": [
+        35,
+        475,
+        1510,
+        1610
+      ]
+    },
+    {
+      "key": "cloudburst",
+      "local": "/assets/2026-12-17/cloudburst.webp",
+      "page": "https://tactile.earth/cloudburst/",
+      "original": "https://tactile.earth/cloudburst/manoa-rain.jpg",
+      "image_page": "https://tactile.earth/cloudburst/manoa-rain.jpg",
+      "image_credit": "图源：Cloudburst 官网马诺阿谷演示图，地图 © Mapbox、© OpenStreetMap 贡献者、GEBCO",
+      "image_alt": "金色山脊之间，云朵降下蓝色雨水，水聚集在标有 Mānoa 的山谷里。"
+    },
+    {
+      "key": "media-search",
+      "local": "/assets/2026-12-17/media-search.webp",
+      "page": "https://github.com/sohamw03/media-search",
+      "original": "https://raw.githubusercontent.com/sohamw03/media-search/HEAD/docs/screenshots/search.webp",
+      "image_page": "https://raw.githubusercontent.com/sohamw03/media-search/HEAD/docs/screenshots/search.webp",
+      "image_credit": "图源：Media Search 项目官方搜索界面截图",
+      "image_alt": "深色手机界面按 morning coffee 检索，网格里同时有文档卡片和咖啡照片。"
+    },
+    {
+      "key": "cooklang-flow",
+      "local": "/assets/2026-12-17/cooklang-flow.webp",
+      "page": "https://cooklang.github.io/spec-2.0-demo/",
+      "original": "https://cooklang.github.io/spec-2.0-demo/og.png",
+      "image_page": "https://cooklang.github.io/spec-2.0-demo/",
+      "image_credit": "图源：Cooklang 官方语法提案演示图，裁取松饼流程",
+      "image_alt": "不同颜色的食材准备步骤在中间合流，右侧依序列出混合和加热步骤。",
+      "crop_px": [
+        433,
+        0,
+        1200,
+        510
+      ]
+    },
+    {
+      "key": "arden",
+      "local": "/assets/2026-12-17/arden.webp",
+      "page": "https://github.com/arden-hq/arden",
+      "original": "https://raw.githubusercontent.com/arden-hq/arden/HEAD/docs/media/arden-product-light.png",
+      "image_page": "https://github.com/arden-hq/arden",
+      "image_credit": "图源：Arden 项目仓库官方桌面截图",
+      "image_alt": "左侧是多个工作空间，中间是对话和操作记录，右侧为当前空间的任务与规则面板。"
+    },
+    {
+      "key": "luka",
+      "local": "/assets/2026-12-17/luka.webp",
+      "page": "https://github.com/dejan/luka",
+      "original": "https://raw.githubusercontent.com/dejan/luka/HEAD/docs/screenshots/readme/jingle-bells.png",
+      "image_page": "https://raw.githubusercontent.com/dejan/luka/HEAD/docs/screenshots/readme/jingle-bells.png",
+      "image_credit": "图源：Luka 项目官方 Jingle Bells 示例截图",
+      "image_alt": "左侧拼接彩色程序积木，右侧虚拟 Arduino 接入面包板、彩灯和显示屏。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "tracy",
+      "local": "/assets/2026-12-17/tracy.webp",
+      "page": "https://heytracy.dev/",
+      "original": "https://heytracy.dev/",
+      "image_page": "https://heytracy.dev/",
+      "image_credit": "图源：Tracy 官网交互演示实截，黄色圈线为演示及操作标记",
+      "image_alt": "Tracy 网页演示中，黄色线条圈出标题和说明文字，下方显示录制及绘图工具。"
+    },
+    {
+      "key": "rescrawl",
+      "local": "/assets/2026-12-17/rescrawl.webp",
+      "page": "https://github.com/zhengkyl/rescrawl",
+      "original": "https://rescrawl.kylezhe.ng/",
+      "image_page": "https://rescrawl.kylezhe.ng/",
+      "image_credit": "图源：Rescrawl 官方演示页实截，三条曲线为试画笔迹",
+      "image_alt": "白色画布上有三条不同振幅的手绘波浪线，底部显示钢笔、画笔和橡皮工具。"
+    },
+    {
+      "key": "open-notes",
+      "local": "/assets/2026-12-17/open-notes.webp",
+      "page": "https://github.com/mathnotes-app/OpenNotes",
+      "original": "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/HEAD/docs/assets/pdf-annotation.png",
+      "image_page": "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/HEAD/docs/assets/pdf-annotation.png",
+      "image_credit": "图源：OpenNotes 仓库官方 PDF 批注截图",
+      "image_alt": "平板上的阅读材料带黄色高亮、手写标记和页面上方的笔具栏。"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "contact",
+      "local": "/assets/2026-12-17/contact.svg",
+      "page": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "image_alt": "排线的金属触点都朝上。左边连接器的弹片在排线下方，右边弹片与上方触点接触。",
+      "image_credit": "科技新品雷达原创图解。接触方向示意，未按实物比例绘制。",
+      "references": [
+        "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+        "https://livingmechanisms.com/"
+      ]
+    },
+    {
+      "key": "samples",
+      "local": "/assets/2026-12-17/samples.svg",
+      "page": "https://github.com/sohamw03/media-search",
+      "image_alt": "时间轴上的四个取样点没有覆盖红杯短暂出现的区间。连续画面有红杯，采样的四帧里都没有。",
+      "image_credit": "科技新品雷达原创图解。假设取样时刻，仅演示遗漏机制。",
+      "references": [
+        "https://github.com/sohamw03/media-search",
+        "https://github.com/sohamw03/media-search/releases"
+      ]
+    },
+    {
+      "key": "flow",
+      "local": "/assets/2026-12-17/flow.svg",
+      "page": "https://cooklang.github.io/spec-2.0-demo/",
+      "image_alt": "两台打蛋器可以并行打发甲和乙，再混合。只有一台时要依次打发，混合开始得更晚。",
+      "image_credit": "科技新品雷达原创图解。厨房排程示意，色块长度不代表实测时长。",
+      "references": [
+        "https://cooklang.github.io/spec-2.0-demo/",
+        "https://github.com/cooklang/spec-2.0-demo"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "点击目标尺寸与间距",
+    "sources": [
+      "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+      "https://www.w3.org/copyright/software-license/"
+    ],
+    "images": [
+      {
+        "key": "spacing-toolbar",
+        "local": "/assets/2026-12-17/spacing-toolbar.png",
+        "page": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+        "image_page": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html#target-spacing-toolbar",
+        "original": "https://www.w3.org/WAI/WCAG22/Understanding/img/target-spacing-toolbar.svg",
+        "image_credit": "W3C WAI，WCAG 2.2 理解文档图 5，原图按三倍分辨率转为 PNG，未裁切。",
+        "image_alt": "三排工具栏，上两排符合要求，最后一排的小按钮过于紧密，检查圆相互重叠。",
+        "license_url": "https://www.w3.org/copyright/software-license/",
+        "width": 1680,
+        "height": 795
+      },
+      {
+        "key": "large-small-touching",
+        "local": "/assets/2026-12-17/large-small-touching.png",
+        "page": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+        "image_page": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html#target-large-small-touching",
+        "original": "https://www.w3.org/WAI/WCAG22/Understanding/img/target-large-small-touching.svg",
+        "image_credit": "W3C WAI，WCAG 2.2 理解文档图 10，原图按三倍分辨率转为 PNG，未裁切。",
+        "image_alt": "两组缩略图和放大按钮。上组紧挨着，检查圆进入大图，下组相隔四个像素，圆与边界相切。",
+        "license_url": "https://www.w3.org/copyright/software-license/",
+        "width": 1380,
+        "height": 960
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "piaf",
+      "local": "/assets/2026-12-17/piaf-logo.svg",
+      "source": "https://livingmechanisms.com/mark.svg"
+    },
+    {
+      "key": "cooklang-flow",
+      "local": "/assets/2026-12-17/cook-logo.png",
+      "source": "https://github.com/cooklang.png?size=96"
+    },
+    {
+      "key": "arden",
+      "local": "/assets/2026-12-17/arden-logo.png",
+      "source": "https://github.com/arden-hq.png?size=96"
+    },
+    {
+      "key": "luka",
+      "local": "/assets/2026-12-17/luka-logo.png",
+      "source": "https://raw.githubusercontent.com/dejan/luka/HEAD/src-tauri/icons/128x128.png"
+    },
+    {
+      "key": "tracy",
+      "local": "/assets/2026-12-17/tracy-icon.png",
+      "source": "https://heytracy.dev/assets/app-icon.png"
+    },
+    {
+      "key": "open-notes",
+      "local": "/assets/2026-12-17/notes-logo.png",
+      "source": "https://github.com/mathnotes-app.png?size=96"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "piaf",
+      "primary_source": "https://news.ycombinator.com/item?id=50921706",
+      "product_source": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "source_published_utc": "2026-12-16T16:16:25Z",
+      "date_basis": "北京时间 12 月 17 日公开介绍",
+      "additional_source": "https://livingmechanisms.com/",
+      "release_status": "原型已运行，首批可预订"
+    },
+    {
+      "key": "cloudburst",
+      "primary_source": "https://news.ycombinator.com/item?id=50924255",
+      "product_source": "https://tactile.earth/cloudburst/",
+      "source_published_utc": "2026-12-16T19:01:09Z",
+      "date_basis": "北京时间 12 月 17 日公开介绍",
+      "release_status": "网页实验"
+    },
+    {
+      "key": "media-search",
+      "primary_source": "https://news.ycombinator.com/item?id=50923482",
+      "product_source": "https://github.com/sohamw03/media-search",
+      "source_published_utc": "2026-12-16T18:14:11Z",
+      "date_basis": "北京时间 12 月 17 日公开介绍",
+      "release_status": "开源 Android 应用"
+    },
+    {
+      "key": "cooklang-flow",
+      "primary_source": "https://news.ycombinator.com/item?id=50923842",
+      "product_source": "https://cooklang.github.io/spec-2.0-demo/",
+      "source_published_utc": "2026-12-16T18:37:04Z",
+      "date_basis": "北京时间 12 月 17 日公开介绍",
+      "additional_source": "https://github.com/cooklang/spec-2.0-demo",
+      "release_status": "语法提案演示"
+    },
+    {
+      "key": "arden",
+      "primary_source": "https://news.ycombinator.com/item?id=50927116",
+      "product_source": "https://github.com/arden-hq/arden",
+      "source_published_utc": "2026-12-16T22:18:39Z",
+      "date_basis": "北京时间 12 月 17 日公开介绍",
+      "additional_source": "https://fromarden.com/",
+      "release_status": "开源 Mac 应用"
+    },
+    {
+      "key": "luka",
+      "primary_source": "https://news.ycombinator.com/item?id=50923879",
+      "product_source": "https://github.com/dejan/luka",
+      "source_published_utc": "2026-12-16T18:39:30Z",
+      "date_basis": "北京时间 12 月 17 日公开介绍",
+      "region_source": "https://github.com/dejan",
+      "region_basis": "作者公开资料标注柏林。",
+      "release_status": "开源桌面应用"
+    },
+    {
+      "key": "tracy",
+      "primary_source": "https://news.ycombinator.com/item?id=50927103",
+      "product_source": "https://heytracy.dev/",
+      "source_published_utc": "2026-12-16T22:17:36Z",
+      "date_basis": "北京时间 12 月 17 日公开介绍",
+      "utc": "2026-12-16T22:17:36Z",
+      "page": "https://heytracy.dev/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50927103"
+    },
+    {
+      "key": "rescrawl",
+      "primary_source": "https://news.ycombinator.com/item?id=50921019",
+      "product_source": "https://github.com/zhengkyl/rescrawl",
+      "source_published_utc": "2026-12-16T15:26:30Z",
+      "date_basis": "北京时间 12 月 16 日公开介绍",
+      "utc": "2026-12-16T15:26:30Z",
+      "page": "https://github.com/zhengkyl/rescrawl",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50921019"
+    },
+    {
+      "key": "open-notes",
+      "primary_source": "https://news.ycombinator.com/item?id=50920818",
+      "product_source": "https://github.com/mathnotes-app/OpenNotes",
+      "source_published_utc": "2026-12-16T15:12:02Z",
+      "date_basis": "北京时间 12 月 16 日公开介绍",
+      "utc": "2026-12-16T15:12:02Z",
+      "page": "https://github.com/mathnotes-app/OpenNotes",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50920818"
+    }
+  ]
+}

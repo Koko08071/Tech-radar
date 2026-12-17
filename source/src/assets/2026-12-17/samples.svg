@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>视频里出现过，为什么相册搜不到？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="111" y="37" font-size="18" font-weight="500" fill="#c2d8ed">视频中的连续画面</text>
+<text x="239" y="79" font-size="18" font-weight="650" fill="#ffcf8d">红杯出现</text>
+<rect x="26" y="94" width="40" height="48" rx="4" fill="#3e5d7f"/>
+<rect x="72" y="94" width="40" height="48" rx="4" fill="#3e5d7f"/>
+<rect x="118" y="94" width="40" height="48" rx="4" fill="#3e5d7f"/>
+<rect x="164" y="94" width="40" height="48" rx="4" fill="#3e5d7f"/>
+<rect x="210" y="94" width="40" height="48" rx="4" fill="#783d48"/>
+<rect x="256" y="94" width="40" height="48" rx="4" fill="#3e5d7f"/>
+<rect x="302" y="94" width="40" height="48" rx="4" fill="#3e5d7f"/>
+<rect x="348" y="94" width="40" height="48" rx="4" fill="#3e5d7f"/>
+<rect x="394" y="94" width="40" height="48" rx="4" fill="#3e5d7f"/>
+<path d="M217 104H239L236 131H220Z" fill="#ff8085"/>
+<path d="M238 110Q253 114 237 122" stroke="#ff8085" stroke-width="3" fill="none"/>
+<path d="M25 164L435 164" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<path d="M46 147L46 187" stroke="#82eadb" stroke-width="2" stroke-linecap="round"/>
+<circle cx="46" cy="164" r="6" fill="#82eadb"/>
+<rect x="26" y="191" width="40" height="38" rx="4" stroke="#82eadb" stroke-width="2" fill="#3e5d7f"/>
+<path d="M138 147L138 187" stroke="#82eadb" stroke-width="2" stroke-linecap="round"/>
+<circle cx="138" cy="164" r="6" fill="#82eadb"/>
+<rect x="118" y="191" width="40" height="38" rx="4" stroke="#82eadb" stroke-width="2" fill="#3e5d7f"/>
+<path d="M322 147L322 187" stroke="#82eadb" stroke-width="2" stroke-linecap="round"/>
+<circle cx="322" cy="164" r="6" fill="#82eadb"/>
+<rect x="302" y="191" width="40" height="38" rx="4" stroke="#82eadb" stroke-width="2" fill="#3e5d7f"/>
+<path d="M414 147L414 187" stroke="#82eadb" stroke-width="2" stroke-linecap="round"/>
+<circle cx="414" cy="164" r="6" fill="#82eadb"/>
+<rect x="394" y="191" width="40" height="38" rx="4" stroke="#82eadb" stroke-width="2" fill="#3e5d7f"/>
+<text x="230" y="260" font-size="18" font-weight="600" fill="#82eadb">用于检索的四帧</text>
+</svg>

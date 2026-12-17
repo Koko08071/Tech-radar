@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.16
+## 最新刊期 · 2026.12.17
 
-- GitHub Music Box · 摇动手柄，听一年的代码节奏。
-- BreadPilot · 从虚拟面包板走到真实开发板。
-- Shaker · 同一只杯子，敲杯沿和杯底听起来有什么不同？
-- Haunts · 在地图上分清想去和常去的地方。
-- Pond · 把散落的网络收藏变成可搬走的文件夹。
-- PlotterPal · 为一支真实的笔生成线条。
+- Piaf · 把空气读数留在桌面上。
+- Cloudburst · 在家乡的山坡上放一朵雨云。
+- Media Search · 拿起相机，在自己的文件里找相似内容。
+- Cooklang Recipe Flow · 从一份松饼食谱看出哪些步骤能并行。
+- Arden · 把临时提问交接给长期项目。
+- Luka · 把积木程序带进 C++ 编辑器。
 
-工具包括 hubnx Video、Chartreuse.js、Color Schemer。产品研习讨论「三态复选框」。
+工具包括 Tracy、Rescrawl、OpenNotes。产品研习讨论「点击目标尺寸与间距」。
 
 ## 日报选品与配图
 
@@ -78,8 +78,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-16）
-│   ├── archive/                # 11 月 17 日–12 月 15 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-17）
+│   ├── archive/                # 11 月 17 日–12 月 16 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

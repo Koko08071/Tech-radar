@@ -1,0 +1,101 @@
+[
+  {
+    "key": "piaf",
+    "section": "product",
+    "path": "/assets/2026-12-17/piaf.webp",
+    "source": "https://livingmechanisms.com/_astro/prototype.DeOmLGV9_26MdHi.webp",
+    "page": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "alt": "工作台上正在运行的白色空气监测器，顶部亮着一排青色指示灯，电子纸显示多组读数。",
+    "credit": "图源：Thibault Mathian 制作日志，3D 打印外壳样机实拍，局部裁切",
+    "bytes": 124634,
+    "local": true
+  },
+  {
+    "key": "cloudburst",
+    "section": "product",
+    "path": "/assets/2026-12-17/cloudburst.webp",
+    "source": "https://tactile.earth/cloudburst/manoa-rain.jpg",
+    "page": "https://tactile.earth/cloudburst/",
+    "alt": "金色山脊之间，云朵降下蓝色雨水，水聚集在标有 Mānoa 的山谷里。",
+    "credit": "图源：Cloudburst 官网马诺阿谷演示图，地图 © Mapbox、© OpenStreetMap 贡献者、GEBCO",
+    "bytes": 102734,
+    "local": true
+  },
+  {
+    "key": "media-search",
+    "section": "product",
+    "path": "/assets/2026-12-17/media-search.webp",
+    "source": "https://raw.githubusercontent.com/sohamw03/media-search/HEAD/docs/screenshots/search.webp",
+    "page": "https://github.com/sohamw03/media-search",
+    "alt": "深色手机界面按 morning coffee 检索，网格里同时有文档卡片和咖啡照片。",
+    "credit": "图源：Media Search 项目官方搜索界面截图",
+    "bytes": 99670,
+    "local": true
+  },
+  {
+    "key": "cooklang-flow",
+    "section": "product",
+    "path": "/assets/2026-12-17/cooklang-flow.webp",
+    "source": "https://cooklang.github.io/spec-2.0-demo/og.png",
+    "page": "https://cooklang.github.io/spec-2.0-demo/",
+    "alt": "不同颜色的食材准备步骤在中间合流，右侧依序列出混合和加热步骤。",
+    "credit": "图源：Cooklang 官方语法提案演示图，裁取松饼流程",
+    "bytes": 42516,
+    "local": true
+  },
+  {
+    "key": "arden",
+    "section": "product",
+    "path": "/assets/2026-12-17/arden.webp",
+    "source": "https://raw.githubusercontent.com/arden-hq/arden/HEAD/docs/media/arden-product-light.png",
+    "page": "https://github.com/arden-hq/arden",
+    "alt": "左侧是多个工作空间，中间是对话和操作记录，右侧为当前空间的任务与规则面板。",
+    "credit": "图源：Arden 项目仓库官方桌面截图",
+    "bytes": 76158,
+    "local": true
+  },
+  {
+    "key": "luka",
+    "section": "product",
+    "path": "/assets/2026-12-17/luka.webp",
+    "source": "https://raw.githubusercontent.com/dejan/luka/HEAD/docs/screenshots/readme/jingle-bells.png",
+    "page": "https://github.com/dejan/luka",
+    "alt": "左侧拼接彩色程序积木，右侧虚拟 Arduino 接入面包板、彩灯和显示屏。",
+    "credit": "图源：Luka 项目官方 Jingle Bells 示例截图",
+    "bytes": 85140,
+    "local": true
+  },
+  {
+    "key": "tracy",
+    "section": "tool",
+    "path": "/assets/2026-12-17/tracy.webp",
+    "source": "https://heytracy.dev/",
+    "page": "https://heytracy.dev/",
+    "alt": "Tracy 网页演示中，黄色线条圈出标题和说明文字，下方显示录制及绘图工具。",
+    "credit": "图源：Tracy 官网交互演示实截，黄色圈线为演示及操作标记",
+    "bytes": 63642,
+    "local": true
+  },
+  {
+    "key": "rescrawl",
+    "section": "tool",
+    "path": "/assets/2026-12-17/rescrawl.webp",
+    "source": "https://rescrawl.kylezhe.ng/",
+    "page": "https://github.com/zhengkyl/rescrawl",
+    "alt": "白色画布上有三条不同振幅的手绘波浪线，底部显示钢笔、画笔和橡皮工具。",
+    "credit": "图源：Rescrawl 官方演示页实截，三条曲线为试画笔迹",
+    "bytes": 25840,
+    "local": true
+  },
+  {
+    "key": "open-notes",
+    "section": "tool",
+    "path": "/assets/2026-12-17/open-notes.webp",
+    "source": "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/HEAD/docs/assets/pdf-annotation.png",
+    "page": "https://github.com/mathnotes-app/OpenNotes",
+    "alt": "平板上的阅读材料带黄色高亮、手写标记和页面上方的笔具栏。",
+    "credit": "图源：OpenNotes 仓库官方 PDF 批注截图",
+    "bytes": 76268,
+    "local": true
+  }
+]
