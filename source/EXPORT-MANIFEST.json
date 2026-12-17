@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_7TugXyAQi1j1mJuRGZjptYRceRuq",
-    "deployment_url": "https://tech-radar-daily-4e6esohiz-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_EDDembEoBG9gjv43dMJ22p1Z7f7y",
+    "deployment_url": "https://tech-radar-daily-lnaa1ifww-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
-    "published_edition": "2026-12-16",
-    "git_main_commit": "9740261c929d41031bff43a333a4a0e8f801046e",
-    "created_at": "2026-12-16T02:12:18.520Z",
+    "published_edition": "2026-12-17",
+    "git_main_commit": "7dda5e60346e70b14b18b971f42a0930782daa37",
+    "created_at": "2026-12-17T02:23:52.559Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_2FbWppFrfc45cCNzQDipeYWVFccp"
+      "base_deployment_id": "dpl_7TugXyAQi1j1mJuRGZjptYRceRuq"
     },
     "project_defaults": {
       "root_directory": "source",
@@ -763,12 +763,12 @@
     },
     "verification": {
       "production_ready": true,
-      "verified_deployment_static_files": 404,
-      "public_http_files_verified": 48,
-      "archive_links_http_200": 27,
+      "verified_deployment_static_files": 428,
+      "public_http_files_verified": 49,
+      "archive_links_http_200": 28,
       "homepage_http": 200,
       "previous_edition_http": 200,
-      "previous_edition_archive": "/archive/2026-12-15.html",
+      "previous_edition_archive": "/archive/2026-12-16.html",
       "product_images": 6,
       "tool_images": 3,
       "analysis_articles": 3,
@@ -781,7 +781,7 @@
           390
         ],
         "archive_default_visible": 6,
-        "archive_expanded_visible": 27,
+        "archive_expanded_visible": 28,
         "category_filters_checked": true,
         "calendar_to_previous_edition_checked": true,
         "full_size_links_checked": true,
@@ -801,8 +801,8 @@
       },
       "production_check": "scripts/verify-published-edition.cjs"
     },
-    "sources_manifest": "/assets/2026-12-16/sources.json",
-    "compiled_image_manifest": "/assets/2026-12-16/image-sources.json",
+    "sources_manifest": "/assets/2026-12-17/sources.json",
+    "compiled_image_manifest": "/assets/2026-12-17/image-sources.json",
     "media": {
       "verified_product_and_tool_images": 9,
       "background_video": "/assets/2026-12-08-background-robotics.mp4",
