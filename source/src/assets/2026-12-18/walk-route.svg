@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>只隔一条河，哪家酒店回去更快？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<path d="M240 -5L245 285" stroke="#39779f" stroke-width="52"/>
+<path d="M24 72H434M24 141H211M273 141H435M26 220H208M105 30V250M183 28V253M303 34V254M390 25V259" stroke="#50708b" stroke-width="9" fill="none"/>
+<path d="M204 63L282 63" stroke="#c2d8ed" stroke-width="3" stroke-linecap="round"/>
+<path d="M204 81L282 81" stroke="#c2d8ed" stroke-width="3" stroke-linecap="round"/>
+<text x="242" y="46" font-size="18" font-weight="500" fill="#c2d8ed">桥</text>
+<path d="M183 141V72H303V141" stroke="#ffcf8d" stroke-width="5" fill="none"/>
+<path d="M183 141H105V220H46" stroke="#82eadb" stroke-width="5" fill="none"/>
+<circle cx="183" cy="141" r="8" stroke="#15283e" stroke-width="3" fill="white"/>
+<circle cx="303" cy="141" r="8" stroke="#15283e" stroke-width="3" fill="#ffcf8d"/>
+<circle cx="46" cy="220" r="8" stroke="#15283e" stroke-width="3" fill="#82eadb"/>
+<text x="162" y="177" font-size="18" font-weight="500" fill="#eaf5ff">会场</text>
+<text x="337" y="177" font-size="20" font-weight="650" fill="#ffcf8d">酒店甲</text>
+<text x="61" y="255" font-size="20" font-weight="650" fill="#82eadb">酒店乙</text>
+<text x="242" y="245" font-size="18" font-weight="500" fill="#c2d8ed">河</text>
+</svg>

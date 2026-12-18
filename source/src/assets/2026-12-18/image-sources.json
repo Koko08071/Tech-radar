@@ -1,0 +1,101 @@
+[
+  {
+    "key": "mighty-pro",
+    "section": "product",
+    "path": "/assets/2026-12-18/mighty-pro.webp",
+    "source": "https://mightycamera.com/pro-hand-black.jpg",
+    "page": "https://mightycamera.com/pro",
+    "alt": "手指捏住黑色方形相机板，镜头上方排列着测距元件，四角有安装孔。",
+    "credit": "图源：Mighty Camera 官方手持实拍，裁取板卡区域",
+    "bytes": 90574,
+    "local": true
+  },
+  {
+    "key": "staynearer",
+    "section": "product",
+    "path": "/assets/2026-12-18/staynearer.webp",
+    "source": "https://staynearer.com/",
+    "page": "https://staynearer.com/",
+    "alt": "会场周围有浅蓝色步行范围，直达线路把更远的站点及其步行圈连接起来。",
+    "credit": "图源：StayNearer 官网步行与直达线路示例，局部截图",
+    "bytes": 20712,
+    "local": true
+  },
+  {
+    "key": "whiteboard-review",
+    "section": "product",
+    "path": "/assets/2026-12-18/whiteboard-review.webp",
+    "source": "https://whiteboard.build/",
+    "page": "https://whiteboard.build/",
+    "alt": "退款示例的目录、流程图和代码说明在同一视图中展开。",
+    "credit": "图源：Whiteboard 官网交互式评审示例，局部截图",
+    "bytes": 39084,
+    "local": true
+  },
+  {
+    "key": "gem-alarm",
+    "section": "product",
+    "path": "/assets/2026-12-18/gem-alarm.webp",
+    "source": "https://gemalarm.app/",
+    "page": "https://gemalarm.app/",
+    "alt": "手机的闹钟界面周围列有记忆方格、数学题和二维码等关铃任务。",
+    "credit": "图源：Gem Alarm 官网任务选择演示，局部截图",
+    "bytes": 27580,
+    "local": true
+  },
+  {
+    "key": "humanoit",
+    "section": "product",
+    "path": "/assets/2026-12-18/humanoit.webp",
+    "source": "https://raw.githubusercontent.com/azakhary/humanoit/HEAD/docs/images/face.webp",
+    "page": "https://github.com/azakhary/humanoit",
+    "alt": "三维面部布满可调标记，鼻尖处于选中状态，左侧面板显示编辑选项。",
+    "credit": "图源：Avetis Zakharyan / Humanoit 仓库官方编辑器截图",
+    "bytes": 90636,
+    "local": true
+  },
+  {
+    "key": "nail-excel",
+    "section": "product",
+    "path": "/assets/2026-12-18/nail-excel.webp",
+    "source": "https://nailexcel.com/",
+    "page": "https://nailexcel.com/",
+    "alt": "练习表格按区域列出销售额，题目要求在 C6 中合计北区的数据。",
+    "credit": "图源：Nail Excel 官网 SUMIF 练习演示，局部截图",
+    "bytes": 29594,
+    "local": true
+  },
+  {
+    "key": "fanzen",
+    "section": "tool",
+    "path": "/assets/2026-12-18/fanzen.webp",
+    "source": "https://fanzen.app/",
+    "page": "https://fanzen.app/",
+    "alt": "窗口左侧列出风扇模式，中间是自动控制设置，右侧展示转速。",
+    "credit": "图源：Fanzen 官网模式与转速演示，局部截图",
+    "bytes": 38810,
+    "local": true
+  },
+  {
+    "key": "peiltrail",
+    "section": "tool",
+    "path": "/assets/2026-12-18/peiltrail.webp",
+    "source": "https://raw.githubusercontent.com/Gidrono/PeilTrail/main/docs/use-cases/02-code-review.gif",
+    "page": "https://github.com/Gidrono/PeilTrail",
+    "alt": "深色代码页面上，一串橙红色像素方块沿着鼠标经过的一行文字延伸。",
+    "credit": "图源：PeilTrail 官方代码评审演示动图第 134 帧",
+    "bytes": 46152,
+    "local": true
+  },
+  {
+    "key": "webbae",
+    "section": "tool",
+    "path": "/assets/2026-12-18/webbae.webp",
+    "source": "https://webbae.greg.technology/",
+    "page": "https://webbae.greg.technology/",
+    "alt": "播放器列出曲目、播放按钮和混响等控制项，下面是对应的调用示例。",
+    "credit": "图源：webbae 官方播放器和调用示例，局部截图",
+    "bytes": 35448,
+    "local": true
+  }
+]

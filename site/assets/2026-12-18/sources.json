@@ -1,0 +1,321 @@
+{
+  "edition": "2026-12-18",
+  "published_at": "2026-12-18",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "mighty-pro",
+      "local": "/assets/2026-12-18/mighty-pro.webp",
+      "page": "https://mightycamera.com/pro",
+      "original": "https://mightycamera.com/pro-hand-black.jpg",
+      "image_page": "https://mightycamera.com/pro-hand-black.jpg",
+      "image_credit": "图源：Mighty Camera 官方手持实拍，裁取板卡区域",
+      "image_alt": "手指捏住黑色方形相机板，镜头上方排列着测距元件，四角有安装孔。",
+      "crop_px": [
+        95,
+        207,
+        825,
+        940
+      ]
+    },
+    {
+      "key": "staynearer",
+      "local": "/assets/2026-12-18/staynearer.webp",
+      "page": "https://staynearer.com/",
+      "original": "https://staynearer.com/",
+      "image_page": "https://staynearer.com/",
+      "image_credit": "图源：StayNearer 官网步行与直达线路示例，局部截图",
+      "image_alt": "会场周围有浅蓝色步行范围，直达线路把更远的站点及其步行圈连接起来。",
+      "crop_px": [
+        730,
+        106,
+        1280,
+        605
+      ]
+    },
+    {
+      "key": "whiteboard-review",
+      "local": "/assets/2026-12-18/whiteboard-review.webp",
+      "page": "https://whiteboard.build/",
+      "original": "https://whiteboard.build/",
+      "image_page": "https://whiteboard.build/",
+      "image_credit": "图源：Whiteboard 官网交互式评审示例，局部截图",
+      "image_alt": "退款示例的目录、流程图和代码说明在同一视图中展开。",
+      "crop_px": [
+        40,
+        292,
+        1320,
+        866
+      ]
+    },
+    {
+      "key": "gem-alarm",
+      "local": "/assets/2026-12-18/gem-alarm.webp",
+      "page": "https://gemalarm.app/",
+      "original": "https://gemalarm.app/",
+      "image_page": "https://gemalarm.app/",
+      "image_credit": "图源：Gem Alarm 官网任务选择演示，局部截图",
+      "image_alt": "手机的闹钟界面周围列有记忆方格、数学题和二维码等关铃任务。",
+      "crop_px": [
+        166,
+        95,
+        1195,
+        858
+      ]
+    },
+    {
+      "key": "humanoit",
+      "local": "/assets/2026-12-18/humanoit.webp",
+      "page": "https://github.com/azakhary/humanoit",
+      "original": "https://raw.githubusercontent.com/azakhary/humanoit/HEAD/docs/images/face.webp",
+      "image_page": "https://github.com/azakhary/humanoit",
+      "image_credit": "图源：Avetis Zakharyan / Humanoit 仓库官方编辑器截图",
+      "image_alt": "三维面部布满可调标记，鼻尖处于选中状态，左侧面板显示编辑选项。"
+    },
+    {
+      "key": "nail-excel",
+      "local": "/assets/2026-12-18/nail-excel.webp",
+      "page": "https://nailexcel.com/",
+      "original": "https://nailexcel.com/",
+      "image_page": "https://nailexcel.com/",
+      "image_credit": "图源：Nail Excel 官网 SUMIF 练习演示，局部截图",
+      "image_alt": "练习表格按区域列出销售额，题目要求在 C6 中合计北区的数据。",
+      "crop_px": [
+        693,
+        152,
+        1290,
+        688
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "key": "fanzen",
+      "local": "/assets/2026-12-18/fanzen.webp",
+      "page": "https://fanzen.app/",
+      "original": "https://fanzen.app/",
+      "image_page": "https://fanzen.app/",
+      "image_credit": "图源：Fanzen 官网模式与转速演示，局部截图",
+      "image_alt": "窗口左侧列出风扇模式，中间是自动控制设置，右侧展示转速。",
+      "crop_px": [
+        98,
+        74,
+        951,
+        573
+      ]
+    },
+    {
+      "key": "peiltrail",
+      "local": "/assets/2026-12-18/peiltrail.webp",
+      "page": "https://github.com/Gidrono/PeilTrail",
+      "original": "https://raw.githubusercontent.com/Gidrono/PeilTrail/main/docs/use-cases/02-code-review.gif",
+      "image_page": "https://raw.githubusercontent.com/Gidrono/PeilTrail/main/docs/use-cases/02-code-review.gif",
+      "image_credit": "图源：PeilTrail 官方代码评审演示动图第 134 帧",
+      "image_alt": "深色代码页面上，一串橙红色像素方块沿着鼠标经过的一行文字延伸。"
+    },
+    {
+      "key": "webbae",
+      "local": "/assets/2026-12-18/webbae.webp",
+      "page": "https://webbae.greg.technology/",
+      "original": "https://webbae.greg.technology/",
+      "image_page": "https://webbae.greg.technology/",
+      "image_credit": "图源：webbae 官方播放器和调用示例，局部截图",
+      "image_alt": "播放器列出曲目、播放按钮和混响等控制项，下面是对应的调用示例。",
+      "crop_px": [
+        333,
+        38,
+        1032,
+        487
+      ]
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "depth-grid",
+      "local": "/assets/2026-12-18/depth-grid.svg",
+      "page": "https://mightycamera.com/pro",
+      "image_alt": "稀疏网格上标出测距位置，另一侧在相同的取样点之间增加了重建像素，原始测距点没有增加。",
+      "image_credit": "科技新品雷达原创图解。网格为简化示意，点数未按真实比例绘制。",
+      "references": [
+        "https://mightycamera.com/pro",
+        "https://news.ycombinator.com/item?id=50939404"
+      ]
+    },
+    {
+      "key": "walk-route",
+      "local": "/assets/2026-12-18/walk-route.svg",
+      "page": "https://staynearer.com/",
+      "image_alt": "会场和乙位于河的左岸。甲在右岸，看起来近，但需要向上绕行过桥，再沿右岸返回。",
+      "image_credit": "科技新品雷达原创图解。虚构街区，线条展示两条可走的路线。",
+      "references": [
+        "https://staynearer.com/",
+        "https://news.ycombinator.com/item?id=50938666"
+      ]
+    },
+    {
+      "key": "mode-order",
+      "local": "/assets/2026-12-18/mode-order.svg",
+      "page": "https://fanzen.app/",
+      "image_alt": "甲的条件是接电，乙的条件是接电且软件运行。软件打开时乙优先，退出后只剩甲符合。",
+      "image_credit": "科技新品雷达原创图解。假设只有甲乙两个模式参与自动选择。",
+      "references": [
+        "https://fanzen.app/",
+        "https://news.ycombinator.com/item?id=50943630"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "非文本对比度",
+    "sources": [
+      "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+      "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+      "https://www.w3.org/copyright/software-license/"
+    ],
+    "images": [
+      {
+        "key": "pie-fail",
+        "local": "/assets/2026-12-18/pie-fail.png",
+        "page": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+        "image_page": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html#figure-failing-pie-chart",
+        "original": "https://www.w3.org/WAI/WCAG22/Understanding/img/graphics-contrast_pie-chart_fail.png",
+        "image_credit": "W3C WAI，WCAG 2.2 理解文档图 46，未裁切，示例数据。",
+        "image_alt": "W3C 示例图 46，紧挨的灰色、黄色等扇区没有清晰的分界。",
+        "license_url": "https://www.w3.org/copyright/software-license/",
+        "width": 500,
+        "height": 440
+      },
+      {
+        "key": "pie-pass",
+        "local": "/assets/2026-12-18/pie-pass.png",
+        "page": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+        "image_page": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html#figure-passing-pie-chart",
+        "original": "https://www.w3.org/WAI/WCAG22/Understanding/img/graphics-contrast_pie-chart_pass.png",
+        "image_credit": "W3C WAI，WCAG 2.2 理解文档图 48，未裁切，示例数据。",
+        "image_alt": "W3C 示例图 48，深色扇区由白色间隙隔开，亮黄色扇区另加深色轮廓。",
+        "license_url": "https://www.w3.org/copyright/software-license/",
+        "width": 500,
+        "height": 449
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "mighty-pro",
+      "local": "/assets/2026-12-18/77-logo.png",
+      "source": "https://mightycamera.com/logo.png"
+    },
+    {
+      "key": "staynearer",
+      "local": "/assets/2026-12-18/stay.ico",
+      "source": "https://staynearer.com/favicon.ico"
+    },
+    {
+      "key": "whiteboard-review",
+      "local": "/assets/2026-12-18/53-logo.svg",
+      "source": "https://whiteboard.build/assets/favicon-O1RqUf5j.svg"
+    },
+    {
+      "key": "nail-excel",
+      "local": "/assets/2026-12-18/68-logo.ico",
+      "source": "https://nailexcel.com/favicon.ico"
+    },
+    {
+      "key": "fanzen",
+      "local": "/assets/2026-12-18/fan-logo.svg",
+      "source": "https://fanzen.app/app-icon-light.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "mighty-pro",
+      "primary_source": "https://news.ycombinator.com/item?id=50939404",
+      "product_source": "https://mightycamera.com/pro",
+      "source_published_utc": "2026-12-17T17:41:40Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "region_source": "https://mightycamera.com/pro",
+      "region_basis": "官网页脚注明美国旧金山。",
+      "release_status": "首批预售"
+    },
+    {
+      "key": "staynearer",
+      "primary_source": "https://news.ycombinator.com/item?id=50938666",
+      "product_source": "https://staynearer.com/",
+      "source_published_utc": "2026-12-17T16:52:43Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "release_status": "在线服务"
+    },
+    {
+      "key": "whiteboard-review",
+      "primary_source": "https://news.ycombinator.com/item?id=50941287",
+      "product_source": "https://whiteboard.build/",
+      "source_published_utc": "2026-12-17T19:35:30Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "release_status": "公开测试"
+    },
+    {
+      "key": "gem-alarm",
+      "primary_source": "https://news.ycombinator.com/item?id=50940537",
+      "product_source": "https://gemalarm.app/",
+      "source_published_utc": "2026-12-17T18:47:21Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "region_source": "https://gemalarm.app/privacy",
+      "region_basis": "隐私说明列出美国得州运营者。",
+      "release_status": "iPhone 与 Android 应用"
+    },
+    {
+      "key": "humanoit",
+      "primary_source": "https://news.ycombinator.com/item?id=50942393",
+      "product_source": "https://github.com/azakhary/humanoit",
+      "source_published_utc": "2026-12-17T20:44:34Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "additional_source": "https://github.com/azakhary/humanoit/blob/HEAD/docs/editor.md",
+      "release_status": "开源编辑器"
+    },
+    {
+      "key": "nail-excel",
+      "primary_source": "https://news.ycombinator.com/item?id=50940166",
+      "product_source": "https://nailexcel.com/",
+      "source_published_utc": "2026-12-17T18:24:50Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "region_source": "https://nailexcel.com/privacy",
+      "region_basis": "运营主体为美国特拉华州的 MaitoAI, LLC。",
+      "release_status": "在线练习"
+    },
+    {
+      "key": "fanzen",
+      "primary_source": "https://news.ycombinator.com/item?id=50943630",
+      "product_source": "https://fanzen.app/",
+      "source_published_utc": "2026-12-17T22:12:53Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "utc": "2026-12-17T22:12:53Z",
+      "page": "https://fanzen.app/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50943630"
+    },
+    {
+      "key": "peiltrail",
+      "primary_source": "https://news.ycombinator.com/item?id=50938835",
+      "product_source": "https://github.com/Gidrono/PeilTrail",
+      "source_published_utc": "2026-12-17T17:03:11Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "utc": "2026-12-17T17:03:11Z",
+      "page": "https://github.com/Gidrono/PeilTrail",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50938835"
+    },
+    {
+      "key": "webbae",
+      "primary_source": "https://news.ycombinator.com/item?id=50941349",
+      "product_source": "https://webbae.greg.technology/",
+      "source_published_utc": "2026-12-17T19:40:07Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "utc": "2026-12-17T19:40:07Z",
+      "page": "https://webbae.greg.technology/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50941349"
+    }
+  ]
+}
