@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.19
+## 最新刊期 · 2026.12.20
 
-- Flight Replay · 把发射直播里的数字还原成一条飞行轨迹。
-- Niblings · 挂断电话，刚才口述的小程序就能用了。
-- Rumio Assets · 让机器人在仿真里练习拉开洗衣机门。
-- Knot Check · 鞋带为什么总松？回放打结时的两次交叉。
-- Soverne · 按硬盘剩余空间打包一套离线资料库。
-- Pocket Bird · 让一只像素鸟停在笔记的代码块上。
+- Pieria 1.1.4 · 同一幅画，电视缓缓移动，电子纸只取一帧。
+- Overhead 2.0 · 举起手机，看头顶的飞机要去哪里。
+- Linjal · 两条线围出一个面，就能给它单独上色。
+- Omalauncher 2.0 · 切换应用后，语音对话还能接着说。
+- NowAurora · 极光有活动，为什么眼前还是一片黑？
+- Memory Mix · 聚会前分别选照片，等人到齐再揭晓。
 
-工具包括 Mosaic、Sendaro、Socket Index。产品研习讨论「冗余编码」。
+工具包括 dcat、Aurum、Small Mistakes。产品研习讨论「提交前核对」。
 
 ## 日报选品与配图
 
@@ -78,8 +78,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-19）
-│   ├── archive/                # 11 月 17 日–12 月 18 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-20）
+│   ├── archive/                # 11 月 17 日–12 月 19 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

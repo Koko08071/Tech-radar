@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>同一张照片换块屏幕，先保住哪一部分？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<defs>
+<clipPath id="crop0">
+<rect x="37" y="24" width="156" height="190" rx="7"/>
+</clipPath>
+</defs>
+<g clip-path="url(#crop0)">
+<rect x="37" y="24" width="156" height="190" fill="#0b1b2b"/>
+<g transform="translate(30 24) scale(2.15)" >
+<rect width="156" height="90" fill="#427392"/>
+<path d="M0 47L66 23 118 44 156 24V90H0Z" fill="#28526c"/>
+<circle cx="31" cy="38" r="12" fill="#82eadb"/>
+<rect x="11" y="54" rx="15" width="40" height="50" fill="#82eadb"/>
+<circle cx="128" cy="38" r="12" fill="#ffcf8d"/>
+<rect x="108" y="54" rx="15" width="40" height="50" fill="#ffcf8d"/>
+</g>
+</g>
+<rect x="37" y="24" width="156" height="190" rx="7" fill="none" stroke="#91b4d0" stroke-width="2"/>
+<defs>
+<clipPath id="crop1">
+<rect x="267" y="24" width="156" height="190" rx="7"/>
+</clipPath>
+</defs>
+<g clip-path="url(#crop1)">
+<rect x="267" y="24" width="156" height="190" fill="#0b1b2b"/>
+<g transform="translate(267 74)">
+<rect width="156" height="90" fill="#427392"/>
+<path d="M0 47L66 23 118 44 156 24V90H0Z" fill="#28526c"/>
+<circle cx="31" cy="38" r="12" fill="#82eadb"/>
+<rect x="11" y="54" rx="15" width="40" height="50" fill="#82eadb"/>
+<circle cx="128" cy="38" r="12" fill="#ffcf8d"/>
+<rect x="108" y="54" rx="15" width="40" height="50" fill="#ffcf8d"/>
+</g>
+</g>
+<rect x="267" y="24" width="156" height="190" rx="7" fill="none" stroke="#91b4d0" stroke-width="2"/>
+<text x="115" y="251" font-size="20" font-weight="700" fill="#c2d8ed">铺满画框</text>
+<text x="345" y="251" font-size="20" font-weight="700" fill="#c2d8ed">完整显示</text>
+</svg>

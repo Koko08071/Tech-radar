@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>航班位置很新，标签为什么还会偏？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<path d="M230 30L230 250" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="115" y="43" font-size="19" font-weight="700" fill="#c2d8ed">两处同向偏移</text>
+<text x="345" y="43" font-size="19" font-weight="700" fill="#c2d8ed">只有一处偏移</text>
+<path d="M54 98 l5 0 12 -3 -9 -16 7 0 16 17 11 1 q11 4 0 8 l-11 1 -16 17 -7 0 9 -16 -12 -3 -5 0 -6 6 0 -18 Z" fill="#82eadb"/>
+<circle cx="131" cy="101" r="29" fill="none" stroke="#ffcf8d" stroke-width="2.7" stroke-dasharray="5 4"/>
+<path d="M74 176 l5 0 12 -3 -9 -16 7 0 16 17 11 1 q11 4 0 8 l-11 1 -16 17 -7 0 9 -16 -12 -3 -5 0 -6 6 0 -18 Z" fill="#82eadb"/>
+<circle cx="151" cy="179" r="29" fill="none" stroke="#ffcf8d" stroke-width="2.7" stroke-dasharray="5 4"/>
+<path d="M279 98 l5 0 12 -3 -9 -16 7 0 16 17 11 1 q11 4 0 8 l-11 1 -16 17 -7 0 9 -16 -12 -3 -5 0 -6 6 0 -18 Z" fill="#82eadb"/>
+<circle cx="356" cy="101" r="29" fill="none" stroke="#ffcf8d" stroke-width="2.7" stroke-dasharray="5 4"/>
+<path d="M329 176 l5 0 12 -3 -9 -16 7 0 16 17 11 1 q11 4 0 8 l-11 1 -16 17 -7 0 9 -16 -12 -3 -5 0 -6 6 0 -18 Z" fill="#82eadb"/>
+<circle cx="350" cy="179" r="29" fill="none" stroke="#ffcf8d" stroke-width="2.7" stroke-dasharray="5 4"/>
+<text x="115" y="248" font-size="19" font-weight="500" fill="#ffcf8d">先查设备朝向</text>
+<text x="345" y="248" font-size="19" font-weight="500" fill="#ffcf8d">再查更新时刻</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>极光活动有 35%，为什么观测机会是零？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="75" y="46" font-size="19" font-weight="600" fill="#82eadb">极光活动</text>
+<path d="M150 40L338 40" stroke="#39536f" stroke-width="11" stroke-linecap="round"/>
+<text x="397" y="46" font-size="20" font-weight="700" fill="#82eadb">35%</text>
+<path d="M150 40L215.8 40" stroke="#82eadb" stroke-width="11" stroke-linecap="round"/>
+<text x="75" y="93" font-size="19" font-weight="600" fill="#82eadb">黑暗程度</text>
+<path d="M150 87L338 87" stroke="#39536f" stroke-width="11" stroke-linecap="round"/>
+<text x="397" y="93" font-size="20" font-weight="700" fill="#82eadb">100%</text>
+<path d="M150 87L338.0 87" stroke="#82eadb" stroke-width="11" stroke-linecap="round"/>
+<text x="75" y="140" font-size="19" font-weight="600" fill="#ffcf8d">晴空条件</text>
+<path d="M150 134L338 134" stroke="#39536f" stroke-width="11" stroke-linecap="round"/>
+<text x="397" y="140" font-size="20" font-weight="700" fill="#ffcf8d">0%</text>
+<circle cx="150" cy="134" r="6" fill="#ffcf8d"/>
+<text x="75" y="187" font-size="19" font-weight="600" fill="#82eadb">月光因子</text>
+<path d="M150 181L338 181" stroke="#39536f" stroke-width="11" stroke-linecap="round"/>
+<text x="397" y="187" font-size="20" font-weight="700" fill="#82eadb">80%</text>
+<path d="M150 181L300.4 181" stroke="#82eadb" stroke-width="11" stroke-linecap="round"/>
+<path d="M26 214L433 214" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="164" y="253" font-size="21" font-weight="700" fill="#c2d8ed">当时的观测机会</text>
+<text x="367" y="254" font-size="27" font-weight="700" fill="#ffcf8d">0%</text>
+</svg>

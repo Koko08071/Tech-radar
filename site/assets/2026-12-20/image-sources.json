@@ -1,0 +1,101 @@
+[
+  {
+    "key": "pieria",
+    "section": "product",
+    "path": "/assets/2026-12-20/pieria.webp",
+    "source": "https://raw.githubusercontent.com/pieria-art/Pieria/HEAD/static/docs/hero-starry-night.jpg",
+    "page": "https://github.com/pieria-art/Pieria",
+    "alt": "梵高《星月夜》铺满横屏，左侧叠放一张深色的作品说明卡和二维码。",
+    "credit": "图源：Pieria 项目展示截图，梵高《星月夜》与作品说明",
+    "bytes": 344606,
+    "local": true
+  },
+  {
+    "key": "overhead",
+    "section": "product",
+    "path": "/assets/2026-12-20/overhead.webp",
+    "source": "https://overhead.cloud/_astro/ipad-flight-tall.iUBr51Xu_1GteMd.webp",
+    "page": "https://overhead.cloud/",
+    "alt": "山谷上空出现飞机轮廓，下方卡片显示新加坡飞往伦敦的航线和飞行数据。",
+    "credit": "图源：Overhead 官方 iPad 航班卡片截图",
+    "bytes": 238184,
+    "local": true
+  },
+  {
+    "key": "linjal",
+    "section": "product",
+    "path": "/assets/2026-12-20/linjal.webp",
+    "source": "https://linjal.app/template/spectrum",
+    "page": "https://linjal.app/template/spectrum",
+    "alt": "深色画布上两块三角棱镜之间出现彩虹光束，底部时间轴排列多组关键帧。",
+    "credit": "图源：Linjal 的 Spectrum 模板，编辑器截图",
+    "bytes": 104228,
+    "local": true
+  },
+  {
+    "key": "omalauncher",
+    "section": "product",
+    "path": "/assets/2026-12-20/omalauncher.webp",
+    "source": "https://raw.githubusercontent.com/SimonSchubert/omalauncher/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/06.png",
+    "page": "https://github.com/SimonSchubert/omalauncher",
+    "alt": "手机屏幕中是与编程助手的语音对话，右侧以波形显示发言状态。",
+    "credit": "图源：Omalauncher 官方语音对话界面示例",
+    "bytes": 88922,
+    "local": true
+  },
+  {
+    "key": "nowaurora",
+    "section": "product",
+    "path": "/assets/2026-12-20/nowaurora.webp",
+    "source": "https://nowaurora.com/en/",
+    "page": "https://nowaurora.com/en/",
+    "alt": "预报面板把观测机会、极光活动、天色、晴空和月光分项列出，下方为逐时刻度。",
+    "credit": "图源：NowAurora 罗瓦涅米预报，局部截图",
+    "bytes": 24210,
+    "local": true
+  },
+  {
+    "key": "memory-mix",
+    "section": "product",
+    "path": "/assets/2026-12-20/memory-mix.webp",
+    "source": "https://memorymix.pages.dev/assets/intro-CLknAv8-.mp4",
+    "page": "https://memorymix.pages.dev/",
+    "alt": "左栏列出一月、因斯布鲁克与地点示意图，右侧为河边雪景。",
+    "credit": "图源：Memory Mix 官网演示 01:27 截帧，裁去播放控件，示例照片来自 Unsplash",
+    "bytes": 103582,
+    "local": true
+  },
+  {
+    "key": "dcat",
+    "section": "tool",
+    "path": "/assets/2026-12-20/dcat.webp",
+    "source": "https://github.com/user-attachments/assets/e0c3bb1e-a8f3-4cc6-bb7a-cca1505ab9c6",
+    "page": "https://github.com/Murat65536/dcat",
+    "alt": "黑色终端中显示棕色的三角龙骨架模型。",
+    "credit": "图源：dcat 项目演示动图首帧，局部裁切",
+    "bytes": 17004,
+    "local": true
+  },
+  {
+    "key": "aurum",
+    "section": "tool",
+    "path": "/assets/2026-12-20/aurum.webp",
+    "source": "https://www.aurumapp.org/payday-calculator",
+    "page": "https://www.aurumapp.org/payday-calculator",
+    "alt": "每天支出填入 30 美元，结果面板显示到发薪日前还有 7 天，余额为 110 美元。",
+    "credit": "图源：Aurum 发薪日计算器局部截图，输入为编辑试算数据",
+    "bytes": 23794,
+    "local": true
+  },
+  {
+    "key": "small-mistakes",
+    "section": "tool",
+    "path": "/assets/2026-12-20/small-mistakes.webp",
+    "source": "https://smallmistakes.app/",
+    "page": "https://smallmistakes.app/",
+    "alt": "两张并排的卡片分别写着 mosic 和 music，上方询问哪个拼写正确。",
+    "credit": "图源：Small Mistakes 英文拼写题，局部截图",
+    "bytes": 19640,
+    "local": true
+  }
+]

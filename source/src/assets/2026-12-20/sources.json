@@ -1,0 +1,336 @@
+{
+  "edition": "2026-12-20",
+  "published_at": "2026-12-20",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "pieria",
+      "local": "/assets/2026-12-20/pieria.webp",
+      "page": "https://github.com/pieria-art/Pieria",
+      "original": "https://raw.githubusercontent.com/pieria-art/Pieria/HEAD/static/docs/hero-starry-night.jpg",
+      "image_page": "https://github.com/pieria-art/Pieria",
+      "image_credit": "图源：Pieria 项目展示截图，梵高《星月夜》与作品说明",
+      "image_alt": "梵高《星月夜》铺满横屏，左侧叠放一张深色的作品说明卡和二维码。"
+    },
+    {
+      "key": "overhead",
+      "local": "/assets/2026-12-20/overhead.webp",
+      "page": "https://overhead.cloud/",
+      "original": "https://overhead.cloud/_astro/ipad-flight-tall.iUBr51Xu_1GteMd.webp",
+      "image_page": "https://overhead.cloud/_astro/ipad-flight-tall.iUBr51Xu_1GteMd.webp",
+      "image_credit": "图源：Overhead 官方 iPad 航班卡片截图",
+      "image_alt": "山谷上空出现飞机轮廓，下方卡片显示新加坡飞往伦敦的航线和飞行数据。"
+    },
+    {
+      "key": "linjal",
+      "local": "/assets/2026-12-20/linjal.webp",
+      "page": "https://linjal.app/template/spectrum",
+      "original": "https://linjal.app/template/spectrum",
+      "image_page": "https://linjal.app/template/spectrum",
+      "image_credit": "图源：Linjal 的 Spectrum 模板，编辑器截图",
+      "image_alt": "深色画布上两块三角棱镜之间出现彩虹光束，底部时间轴排列多组关键帧。"
+    },
+    {
+      "key": "omalauncher",
+      "local": "/assets/2026-12-20/omalauncher.webp",
+      "page": "https://github.com/SimonSchubert/omalauncher",
+      "original": "https://raw.githubusercontent.com/SimonSchubert/omalauncher/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/06.png",
+      "image_page": "https://github.com/SimonSchubert/omalauncher",
+      "image_credit": "图源：Omalauncher 官方语音对话界面示例",
+      "image_alt": "手机屏幕中是与编程助手的语音对话，右侧以波形显示发言状态。"
+    },
+    {
+      "key": "nowaurora",
+      "local": "/assets/2026-12-20/nowaurora.webp",
+      "page": "https://nowaurora.com/en/",
+      "original": "https://nowaurora.com/en/",
+      "image_page": "https://nowaurora.com/en/",
+      "image_credit": "图源：NowAurora 罗瓦涅米预报，局部截图",
+      "image_alt": "预报面板把观测机会、极光活动、天色、晴空和月光分项列出，下方为逐时刻度。",
+      "crop_px": [
+        136,
+        141,
+        594,
+        850
+      ]
+    },
+    {
+      "key": "memory-mix",
+      "local": "/assets/2026-12-20/memory-mix.webp",
+      "page": "https://memorymix.pages.dev/",
+      "original": "https://memorymix.pages.dev/assets/intro-CLknAv8-.mp4",
+      "image_page": "https://memorymix.pages.dev/",
+      "image_credit": "图源：Memory Mix 官网演示 01:27 截帧，裁去播放控件，示例照片来自 Unsplash",
+      "image_alt": "左栏列出一月、因斯布鲁克与地点示意图，右侧为河边雪景。",
+      "crop_px": [
+        0,
+        2,
+        1036,
+        440
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "key": "dcat",
+      "local": "/assets/2026-12-20/dcat.webp",
+      "page": "https://github.com/Murat65536/dcat",
+      "original": "https://github.com/user-attachments/assets/e0c3bb1e-a8f3-4cc6-bb7a-cca1505ab9c6",
+      "image_page": "https://github.com/Murat65536/dcat",
+      "image_credit": "图源：dcat 项目演示动图首帧，局部裁切",
+      "image_alt": "黑色终端中显示棕色的三角龙骨架模型。",
+      "crop_px": [
+        195,
+        43,
+        880,
+        523
+      ]
+    },
+    {
+      "key": "aurum",
+      "local": "/assets/2026-12-20/aurum.webp",
+      "page": "https://www.aurumapp.org/payday-calculator",
+      "original": "https://www.aurumapp.org/payday-calculator",
+      "image_page": "https://www.aurumapp.org/payday-calculator",
+      "image_credit": "图源：Aurum 发薪日计算器局部截图，输入为编辑试算数据",
+      "image_alt": "每天支出填入 30 美元，结果面板显示到发薪日前还有 7 天，余额为 110 美元。",
+      "crop_px": [
+        321,
+        344,
+        1034,
+        897
+      ]
+    },
+    {
+      "key": "small-mistakes",
+      "local": "/assets/2026-12-20/small-mistakes.webp",
+      "page": "https://smallmistakes.app/",
+      "original": "https://smallmistakes.app/",
+      "image_page": "https://smallmistakes.app/",
+      "image_credit": "图源：Small Mistakes 英文拼写题，局部截图",
+      "image_alt": "两张并排的卡片分别写着 mosic 和 music，上方询问哪个拼写正确。",
+      "crop_px": [
+        205,
+        78,
+        1155,
+        852
+      ]
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "viewfinder",
+      "local": "/assets/2026-12-20/viewfinder.svg",
+      "page": "https://overhead.cloud/",
+      "image_alt": "左侧两架飞机的标记都偏向右边，右侧仅一架偏移，另一架与标记对齐。",
+      "image_credit": "科技新品雷达原创图解。圆环代表标签位置，两种偏差均为假设。",
+      "references": [
+        "https://overhead.cloud/",
+        "https://nowaurora.com/en/"
+      ]
+    },
+    {
+      "key": "frame-fit",
+      "local": "/assets/2026-12-20/frame-fit.svg",
+      "page": "https://github.com/pieria-art/Pieria",
+      "image_alt": "两个相同的竖向画框里，左边放大的横图只显示一个人，右边缩小留边后两个人都能看见。",
+      "image_credit": "科技新品雷达原创图解。假设的双人照片，比较同一画框里的两种取景。",
+      "references": [
+        "https://github.com/pieria-art/Pieria",
+        "https://memorymix.pages.dev/"
+      ]
+    },
+    {
+      "key": "aurora-factors",
+      "local": "/assets/2026-12-20/aurora-factors.svg",
+      "page": "https://nowaurora.com/en/",
+      "image_alt": "四条横向刻度依次标出极光活动百分之三十五、黑暗程度百分之百、晴空条件百分之零和月光因子百分之八十，合并结果为零。",
+      "image_credit": "科技新品雷达原创图解。来自本期截取的罗瓦涅米页面，非实时预报。",
+      "references": [
+        "https://nowaurora.com/en/",
+        "https://www.aurumapp.org/payday-calculator"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "提交前核对",
+    "sources": [
+      "https://design-system.service.gov.uk/patterns/check-answers/",
+      "https://design-system.service.gov.uk/patterns/check-answers/default/",
+      "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "review-answers",
+        "local": "/assets/2026-12-20/review-answers.png",
+        "page": "https://design-system.service.gov.uk/patterns/check-answers/",
+        "image_page": "https://design-system.service.gov.uk/patterns/check-answers/default/",
+        "original": "https://design-system.service.gov.uk/patterns/check-answers/default/",
+        "crop_px": [
+          354,
+          480,
+          1706,
+          1296
+        ],
+        "image_credit": "GOV.UK Design System · Check answers，官方示例局部截图。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "GOV.UK 个人信息示例，姓名、生日、客户编号、地址和联系方式旁各有 Change 链接。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1352,
+        "height": 816
+      },
+      {
+        "key": "review-send",
+        "local": "/assets/2026-12-20/review-send.png",
+        "page": "https://design-system.service.gov.uk/patterns/check-answers/",
+        "image_page": "https://design-system.service.gov.uk/patterns/check-answers/default/",
+        "original": "https://design-system.service.gov.uk/patterns/check-answers/default/",
+        "crop_px": [
+          354,
+          1700,
+          1706,
+          2516
+        ],
+        "image_credit": "GOV.UK Design System · Check answers，官方示例局部截图。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "示例页末尾显示住址和六个月的许可期限，下面是提交说明与绿色的确认发送按钮。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1352,
+        "height": 816
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "overhead",
+      "local": "/assets/2026-12-20/1-logo.svg",
+      "source": "https://overhead.cloud/_astro/overhead-icon-liquid.CsM1H9F5.svg"
+    },
+    {
+      "key": "linjal",
+      "local": "/assets/2026-12-20/0-logo.svg",
+      "source": "https://linjal.app/favicon.svg"
+    },
+    {
+      "key": "nowaurora",
+      "local": "/assets/2026-12-20/29-logo.svg",
+      "source": "https://nowaurora.com/icon.svg"
+    },
+    {
+      "key": "memory-mix",
+      "local": "/assets/2026-12-20/25-logo.png",
+      "source": "https://memorymix.pages.dev/favicon-32.png"
+    },
+    {
+      "key": "aurum",
+      "local": "/assets/2026-12-20/58-logo.png",
+      "source": "https://www.aurumapp.org/favicon.png"
+    },
+    {
+      "key": "small-mistakes",
+      "local": "/assets/2026-12-20/42-logo.svg",
+      "source": "https://smallmistakes.app/favicon.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "pieria",
+      "primary_source": "https://news.ycombinator.com/item?id=50966836",
+      "product_source": "https://github.com/pieria-art/Pieria",
+      "source_published_utc": "2026-12-19T16:36:29Z",
+      "date_basis": "北京时间 12 月 18 日发布",
+      "additional_source": "https://github.com/pieria-art/Pieria/releases/tag/v1.1.4",
+      "version": "v1.1.4",
+      "release_published_utc": "2026-12-17T21:40:48Z",
+      "version_source": "https://github.com/pieria-art/Pieria/releases/tag/v1.1.4",
+      "release_status": "自托管版本更新"
+    },
+    {
+      "key": "overhead",
+      "primary_source": "https://news.ycombinator.com/item?id=50970462",
+      "product_source": "https://overhead.cloud/",
+      "source_published_utc": "2026-12-19T21:40:09Z",
+      "date_basis": "北京时间 12 月 20 日公开介绍",
+      "region_source": "https://nico.codes/about",
+      "region_basis": "开发者官网自述常驻美国纽约。",
+      "release_status": "作者确认本周已更新",
+      "version_date_note": "作者称本周发布 2.0，日期采用作者公开介绍时间。"
+    },
+    {
+      "key": "linjal",
+      "primary_source": "https://news.ycombinator.com/item?id=50970619",
+      "product_source": "https://linjal.app/template/spectrum",
+      "source_published_utc": "2026-12-19T21:57:38Z",
+      "date_basis": "北京时间 12 月 20 日公开介绍",
+      "region_source": "https://github.com/leonlarsson",
+      "region_basis": "作者个人主页标注瑞典。",
+      "additional_source": "https://github.com/leonlarsson/linjal",
+      "release_status": "在线编辑器"
+    },
+    {
+      "key": "omalauncher",
+      "primary_source": "https://news.ycombinator.com/item?id=50964894",
+      "product_source": "https://github.com/SimonSchubert/omalauncher",
+      "source_published_utc": "2026-12-19T13:44:59Z",
+      "date_basis": "北京时间 12 月 19 日发布",
+      "region_source": "https://github.com/SimonSchubert",
+      "region_basis": "作者个人主页标注德国柏林。",
+      "additional_source": "https://github.com/SimonSchubert/omalauncher/releases/tag/v2.0.0",
+      "version": "v2.0.0",
+      "release_published_utc": "2026-12-18T22:14:53Z",
+      "version_source": "https://github.com/SimonSchubert/omalauncher/releases/tag/v2.0.0",
+      "release_status": "GitHub 版本更新"
+    },
+    {
+      "key": "nowaurora",
+      "primary_source": "https://news.ycombinator.com/item?id=50967966",
+      "product_source": "https://nowaurora.com/en/",
+      "source_published_utc": "2026-12-19T17:57:09Z",
+      "date_basis": "北京时间 12 月 20 日公开介绍",
+      "release_status": "网页可体验"
+    },
+    {
+      "key": "memory-mix",
+      "primary_source": "https://news.ycombinator.com/item?id=50968128",
+      "product_source": "https://memorymix.pages.dev/",
+      "source_published_utc": "2026-12-19T18:09:30Z",
+      "date_basis": "北京时间 12 月 20 日公开介绍",
+      "release_status": "网页可体验"
+    },
+    {
+      "key": "dcat",
+      "primary_source": "https://news.ycombinator.com/item?id=50964715",
+      "product_source": "https://github.com/Murat65536/dcat",
+      "source_published_utc": "2026-12-19T13:20:24Z",
+      "date_basis": "北京时间 12 月 19 日公开介绍",
+      "utc": "2026-12-19T13:20:24Z",
+      "page": "https://github.com/Murat65536/dcat",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50964715"
+    },
+    {
+      "key": "aurum",
+      "primary_source": "https://news.ycombinator.com/item?id=50965904",
+      "product_source": "https://www.aurumapp.org/payday-calculator",
+      "source_published_utc": "2026-12-19T15:25:40Z",
+      "date_basis": "北京时间 12 月 19 日公开介绍",
+      "utc": "2026-12-19T15:25:40Z",
+      "page": "https://www.aurumapp.org/payday-calculator",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50965904"
+    },
+    {
+      "key": "small-mistakes",
+      "primary_source": "https://news.ycombinator.com/item?id=50967124",
+      "product_source": "https://smallmistakes.app/",
+      "source_published_utc": "2026-12-19T16:57:06Z",
+      "date_basis": "北京时间 12 月 20 日公开介绍",
+      "utc": "2026-12-19T16:57:06Z",
+      "page": "https://smallmistakes.app/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50967124"
+    }
+  ]
+}
