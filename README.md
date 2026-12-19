@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.18
+## 最新刊期 · 2026.12.19
 
-- Mighty Pro · 指尖大小的相机，怎样同时看见颜色、距离和运动？
-- StayNearer · 从会场出发，按步行时间找酒店。
-- Whiteboard · 从一张退款流程图追到具体的代码改动。
-- Gem Alarm · 把关闹钟的动作移到床边以外。
-- Humanoit · 同一个角色，改完体型就能检查衣服是否合身。
-- Nail Excel · 让一条写错的公式告诉你错在哪个参数。
+- Flight Replay · 把发射直播里的数字还原成一条飞行轨迹。
+- Niblings · 挂断电话，刚才口述的小程序就能用了。
+- Rumio Assets · 让机器人在仿真里练习拉开洗衣机门。
+- Knot Check · 鞋带为什么总松？回放打结时的两次交叉。
+- Soverne · 按硬盘剩余空间打包一套离线资料库。
+- Pocket Bird · 让一只像素鸟停在笔记的代码块上。
 
-工具包括 Fanzen、PeilTrail、webbae。产品研习讨论「非文本对比度」。
+工具包括 Mosaic、Sendaro、Socket Index。产品研习讨论「冗余编码」。
 
 ## 日报选品与配图
 
@@ -78,8 +78,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-18）
-│   ├── archive/                # 11 月 17 日–12 月 17 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-19）
+│   ├── archive/                # 11 月 17 日–12 月 18 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

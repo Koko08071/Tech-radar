@@ -1,0 +1,327 @@
+{
+  "edition": "2026-12-19",
+  "published_at": "2026-12-19",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "flight-replay",
+      "local": "/assets/2026-12-19/flight-replay.webp",
+      "page": "https://github.com/egnaro9/flight-replay",
+      "original": "https://raw.githubusercontent.com/egnaro9/flight-replay/HEAD/docs/hero.jpg",
+      "image_page": "https://raw.githubusercontent.com/egnaro9/flight-replay/HEAD/docs/hero.jpg",
+      "image_credit": "图源：Flight Replay 项目提供的 Starship Flight 15 回放截图",
+      "image_alt": "地球弧面上方标有飞行器位置和飞行事件，右侧是随时间变化的多组曲线。"
+    },
+    {
+      "key": "niblings",
+      "local": "/assets/2026-12-19/niblings.webp",
+      "page": "https://bloodynora.ai/",
+      "original": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-amoled-1.75c-6.jpg",
+      "image_page": "https://www.waveshare.com/esp32-s3-touch-amoled-1.75c.htm",
+      "image_credit": "图源：微雪官方开发板产品图，局部裁切",
+      "image_alt": "银色圆形 ESP32-S3 开发板斜放，可见黑色触摸屏和侧边按键。",
+      "crop_px": [
+        118,
+        105,
+        684,
+        693
+      ]
+    },
+    {
+      "key": "rumio",
+      "local": "/assets/2026-12-19/rumio.webp",
+      "page": "https://tryrumio.com/assets",
+      "original": "https://tryrumio.com/assets",
+      "image_page": "https://tryrumio.com/assets",
+      "image_credit": "图源：Rumio 洗衣机交互示例，局部截图",
+      "image_alt": "左侧显示滚筒洗衣机三维模型，右侧列出活动部件和开门力曲线。",
+      "crop_px": [
+        116,
+        76,
+        1250,
+        794
+      ]
+    },
+    {
+      "key": "knot-check",
+      "local": "/assets/2026-12-19/knot-check.webp",
+      "page": "https://assortedfantasy.github.io/knot-check/",
+      "original": "https://assortedfantasy.github.io/knot-check/",
+      "image_page": "https://assortedfantasy.github.io/knot-check/",
+      "image_credit": "图源：Knot Check 第一次交叉选择界面，局部截图",
+      "image_alt": "俯视运动鞋和两根不同颜色的鞋带，右侧有两种交叉方向可选。",
+      "crop_px": [
+        42,
+        71,
+        1320,
+        837
+      ]
+    },
+    {
+      "key": "soverne",
+      "local": "/assets/2026-12-19/soverne.webp",
+      "page": "https://so.verne.sh/",
+      "original": "https://so.verne.sh/",
+      "image_page": "https://so.verne.sh/",
+      "image_credit": "图源：Soverne 自定义清单界面截图",
+      "image_alt": "清单左侧列出各类资料占用的空间，右侧提供硬件筛选和逐项选择。"
+    },
+    {
+      "key": "pocket-bird",
+      "local": "/assets/2026-12-19/pocket-bird.webp",
+      "page": "https://github.com/IdreesInc/Pocket-Bird",
+      "original": "https://raw.githubusercontent.com/IdreesInc/Pocket-Bird/HEAD/images/pocket-bird-on-code-block.gif",
+      "image_page": "https://github.com/IdreesInc/Pocket-Bird",
+      "image_credit": "图源：Pocket Bird 官方演示动图第 111 帧，局部裁切",
+      "image_alt": "像素小鸟停在深色笔记的代码块上方，鼠标触碰时弹出一颗爱心。",
+      "crop_px": [
+        336,
+        177,
+        937,
+        530
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "key": "mosaic",
+      "local": "/assets/2026-12-19/mosaic.webp",
+      "page": "https://onsi.github.io/mosaic/",
+      "original": "https://onsi.github.io/mosaic/",
+      "image_page": "https://onsi.github.io/mosaic/",
+      "image_credit": "图源：Mosaic 官网分屏示例，局部截图",
+      "image_alt": "蓝色窗口占据左侧，右侧依次排开橙、红、绿三个窗口。",
+      "crop_px": [
+        283,
+        102,
+        1084,
+        552
+      ]
+    },
+    {
+      "key": "sendaro",
+      "local": "/assets/2026-12-19/sendaro.webp",
+      "page": "https://sendaro.email/tools/smtp-bounce-code-decoder",
+      "original": "https://sendaro.email/tools/smtp-bounce-code-decoder",
+      "image_page": "https://sendaro.email/tools/smtp-bounce-code-decoder",
+      "image_credit": "图源：Sendaro 退信解码示例，局部截图",
+      "image_alt": "退信输入框下方显示 550 5.1.1 的解码结果与永久性错误提示。",
+      "crop_px": [
+        211,
+        277,
+        1148,
+        857
+      ]
+    },
+    {
+      "key": "socket-index",
+      "local": "/assets/2026-12-19/socket-index.webp",
+      "page": "https://socketindex.com/",
+      "original": "https://socketindex.com/",
+      "image_page": "https://socketindex.com/",
+      "image_credit": "图源：Socket Index 首期选型统计，局部截图",
+      "image_alt": "四类芯片并排列出厂商被选中的比例和各自样本量。",
+      "crop_px": [
+        113,
+        91,
+        1247,
+        661
+      ]
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "flight-gap",
+      "local": "/assets/2026-12-19/flight-gap.svg",
+      "page": "https://github.com/egnaro9/flight-replay",
+      "image_alt": "时间轴上的两个标记之间，代表模型估算的橙色虚线接替了直播读数的青色实线。",
+      "image_credit": "科技新品雷达原创图解。时间范围取自项目说明，曲线形状仅作示意。",
+      "references": [
+        "https://github.com/egnaro9/flight-replay",
+        "https://tryrumio.com/assets"
+      ]
+    },
+    {
+      "key": "one-change",
+      "local": "/assets/2026-12-19/one-change.svg",
+      "page": "https://assortedfantasy.github.io/knot-check/",
+      "image_alt": "起结时蓝带从上方经过，分支后的两种操作分别让蓝带或橙带从上方经过。",
+      "image_credit": "科技新品雷达原创图解。对照两次交叉的上下关系，未模拟受力和松脱。",
+      "references": [
+        "https://assortedfantasy.github.io/knot-check/",
+        "https://socketindex.com/"
+      ]
+    },
+    {
+      "key": "offline-kit",
+      "local": "/assets/2026-12-19/offline-kit.svg",
+      "page": "https://so.verne.sh/",
+      "image_alt": "上方容量条显示文件可以装下，下方依次检查读取文件、启动程序和完成任务。",
+      "image_credit": "科技新品雷达原创图解。离线验收步骤示例，未对两款产品做性能测试。",
+      "references": [
+        "https://so.verne.sh/",
+        "https://niblings.ai/"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "冗余编码",
+    "sources": [
+      "https://design-system.service.gov.uk/get-started/focus-states/",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "link",
+        "local": "/assets/2026-12-19/link.png",
+        "page": "https://design-system.service.gov.uk/get-started/focus-states/",
+        "image_page": "https://design-system.service.gov.uk/get-started/focus-states/#link-focus-state-style",
+        "original": "https://design-system.service.gov.uk/get-started/focus-states/link-focus.png",
+        "image_credit": "GOV.UK Design System，Focus states，原图未裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "一条带黄色底和粗黑下沿的链接横跨黑、蓝、灰、白四种背景。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1444,
+        "height": 492
+      },
+      {
+        "key": "input",
+        "local": "/assets/2026-12-19/input.png",
+        "page": "https://design-system.service.gov.uk/get-started/focus-states/",
+        "image_page": "https://design-system.service.gov.uk/get-started/focus-states/#form-input-focus-state-style",
+        "original": "https://design-system.service.gov.uk/get-started/focus-states/text-input-focus.png",
+        "image_credit": "GOV.UK Design System，Focus states，原图未裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "姓名输入框获得焦点前后对照，下方输入框出现黄色外圈和加粗黑边。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1444,
+        "height": 580
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "niblings",
+      "local": "/assets/2026-12-19/19-logo.svg",
+      "source": "https://bloodynora.ai/img/mark.svg"
+    },
+    {
+      "key": "rumio",
+      "local": "/assets/2026-12-19/16-logo.svg",
+      "source": "https://tryrumio.com/sim/icon.svg"
+    },
+    {
+      "key": "soverne",
+      "local": "/assets/2026-12-19/79-logo.svg",
+      "source": "https://so.verne.sh/mark.svg"
+    },
+    {
+      "key": "mosaic",
+      "local": "/assets/2026-12-19/43-logo.png",
+      "source": "https://onsi.github.io/mosaic/favicon.png"
+    },
+    {
+      "key": "sendaro",
+      "local": "/assets/2026-12-19/4-logo.ico",
+      "source": "https://sendaro.email/favicon.ico?favicon.035a4fowf1ch4.ico"
+    },
+    {
+      "key": "socket-index",
+      "local": "/assets/2026-12-19/64-logo.ico",
+      "source": "https://socketindex.com/favicon.ico"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "flight-replay",
+      "primary_source": "https://news.ycombinator.com/item?id=50952731",
+      "product_source": "https://github.com/egnaro9/flight-replay",
+      "source_published_utc": "2026-12-18T15:27:11Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "region_source": "https://github.com/egnaro9",
+      "region_basis": "项目维护者 GitHub 主页标示美国南卡罗来纳州 Summerville。",
+      "release_status": "开源项目"
+    },
+    {
+      "key": "niblings",
+      "primary_source": "https://news.ycombinator.com/item?id=50957440",
+      "product_source": "https://bloodynora.ai/",
+      "source_published_utc": "2026-12-18T21:19:07Z",
+      "date_basis": "北京时间 12 月 19 日公开介绍",
+      "additional_source": "https://www.waveshare.com/esp32-s3-touch-amoled-1.75c.htm",
+      "release_status": "DIY 方案",
+      "setup": "https://niblings.ai/setup/",
+      "demo": "https://niblings.ai/"
+    },
+    {
+      "key": "rumio",
+      "primary_source": "https://news.ycombinator.com/item?id=50957728",
+      "product_source": "https://tryrumio.com/assets",
+      "source_published_utc": "2026-12-18T21:41:34Z",
+      "date_basis": "北京时间 12 月 19 日公开介绍",
+      "release_status": "在线演示"
+    },
+    {
+      "key": "knot-check",
+      "primary_source": "https://news.ycombinator.com/item?id=50956901",
+      "product_source": "https://assortedfantasy.github.io/knot-check/",
+      "source_published_utc": "2026-12-18T20:28:32Z",
+      "date_basis": "北京时间 12 月 19 日公开介绍",
+      "region_source": "https://github.com/assortedfantasy",
+      "region_basis": "项目作者 GitHub 主页标示加拿大。",
+      "release_status": "网页可体验"
+    },
+    {
+      "key": "soverne",
+      "primary_source": "https://news.ycombinator.com/item?id=50952641",
+      "product_source": "https://so.verne.sh/",
+      "source_published_utc": "2026-12-18T15:19:45Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "release_status": "开源网页"
+    },
+    {
+      "key": "pocket-bird",
+      "primary_source": "https://news.ycombinator.com/item?id=50952341",
+      "product_source": "https://github.com/IdreesInc/Pocket-Bird",
+      "source_published_utc": "2026-12-18T14:57:15Z",
+      "date_basis": "北京时间 12 月 18 日公开介绍",
+      "region_source": "https://github.com/IdreesInc",
+      "region_basis": "项目作者 GitHub 主页标示美国旧金山。",
+      "release_status": "开源扩展"
+    },
+    {
+      "key": "mosaic",
+      "primary_source": "https://news.ycombinator.com/item?id=50954968",
+      "product_source": "https://onsi.github.io/mosaic/",
+      "source_published_utc": "2026-12-18T18:03:40Z",
+      "date_basis": "北京时间 12 月 19 日公开介绍",
+      "utc": "2026-12-18T18:03:40Z",
+      "page": "https://onsi.github.io/mosaic/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50954968"
+    },
+    {
+      "key": "sendaro",
+      "primary_source": "https://news.ycombinator.com/item?id=50959444",
+      "product_source": "https://sendaro.email/tools/smtp-bounce-code-decoder",
+      "source_published_utc": "2026-12-19T00:08:23Z",
+      "date_basis": "北京时间 12 月 19 日公开介绍",
+      "utc": "2026-12-19T00:08:23Z",
+      "page": "https://sendaro.email/tools/smtp-bounce-code-decoder",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50959444"
+    },
+    {
+      "key": "socket-index",
+      "primary_source": "https://news.ycombinator.com/item?id=50953568",
+      "product_source": "https://socketindex.com/",
+      "source_published_utc": "2026-12-18T16:31:46Z",
+      "date_basis": "北京时间 12 月 19 日公开介绍",
+      "utc": "2026-12-18T16:31:46Z",
+      "page": "https://socketindex.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50953568"
+    }
+  ]
+}

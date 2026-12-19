@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <!-- Rumio Sim's mark for a browser's tab: the room with a doorway that is also a robot's face, on the application's
+       dark tile. The tile fills the square, since a tab draws it at sixteen pixels. -->
+  <rect width="96" height="96" rx="21" fill="#1d1e21"/>
+  <g transform="translate(7.7 7.7) scale(.84)" fill="#e0a94a">
+    <path fill-rule="evenodd" d="M28 13H68A15 15 0 0 1 83 28V68A15 15 0 0 1 68 83H58V70H38V83H28A15 15 0 0 1 13 68V28A15 15 0 0 1 28 13ZM35 31H61A11 11 0 0 1 61 53H35A11 11 0 0 1 35 31Z"/>
+    <circle cx="37" cy="42" r="5"/>
+    <circle cx="59" cy="42" r="5"/>
+  </g>
+</svg>

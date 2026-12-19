@@ -1,0 +1,101 @@
+[
+  {
+    "key": "flight-replay",
+    "section": "product",
+    "path": "/assets/2026-12-19/flight-replay.webp",
+    "source": "https://raw.githubusercontent.com/egnaro9/flight-replay/HEAD/docs/hero.jpg",
+    "page": "https://github.com/egnaro9/flight-replay",
+    "alt": "地球弧面上方标有飞行器位置和飞行事件，右侧是随时间变化的多组曲线。",
+    "credit": "图源：Flight Replay 项目提供的 Starship Flight 15 回放截图",
+    "bytes": 72358,
+    "local": true
+  },
+  {
+    "key": "niblings",
+    "section": "product",
+    "path": "/assets/2026-12-19/niblings.webp",
+    "source": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-amoled-1.75c-6.jpg",
+    "page": "https://bloodynora.ai/",
+    "alt": "银色圆形 ESP32-S3 开发板斜放，可见黑色触摸屏和侧边按键。",
+    "credit": "图源：微雪官方开发板产品图，局部裁切",
+    "bytes": 14984,
+    "local": true
+  },
+  {
+    "key": "rumio",
+    "section": "product",
+    "path": "/assets/2026-12-19/rumio.webp",
+    "source": "https://tryrumio.com/assets",
+    "page": "https://tryrumio.com/assets",
+    "alt": "左侧显示滚筒洗衣机三维模型，右侧列出活动部件和开门力曲线。",
+    "credit": "图源：Rumio 洗衣机交互示例，局部截图",
+    "bytes": 36142,
+    "local": true
+  },
+  {
+    "key": "knot-check",
+    "section": "product",
+    "path": "/assets/2026-12-19/knot-check.webp",
+    "source": "https://assortedfantasy.github.io/knot-check/",
+    "page": "https://assortedfantasy.github.io/knot-check/",
+    "alt": "俯视运动鞋和两根不同颜色的鞋带，右侧有两种交叉方向可选。",
+    "credit": "图源：Knot Check 第一次交叉选择界面，局部截图",
+    "bytes": 73768,
+    "local": true
+  },
+  {
+    "key": "soverne",
+    "section": "product",
+    "path": "/assets/2026-12-19/soverne.webp",
+    "source": "https://so.verne.sh/",
+    "page": "https://so.verne.sh/",
+    "alt": "清单左侧列出各类资料占用的空间，右侧提供硬件筛选和逐项选择。",
+    "credit": "图源：Soverne 自定义清单界面截图",
+    "bytes": 58356,
+    "local": true
+  },
+  {
+    "key": "pocket-bird",
+    "section": "product",
+    "path": "/assets/2026-12-19/pocket-bird.webp",
+    "source": "https://raw.githubusercontent.com/IdreesInc/Pocket-Bird/HEAD/images/pocket-bird-on-code-block.gif",
+    "page": "https://github.com/IdreesInc/Pocket-Bird",
+    "alt": "像素小鸟停在深色笔记的代码块上方，鼠标触碰时弹出一颗爱心。",
+    "credit": "图源：Pocket Bird 官方演示动图第 111 帧，局部裁切",
+    "bytes": 19924,
+    "local": true
+  },
+  {
+    "key": "mosaic",
+    "section": "tool",
+    "path": "/assets/2026-12-19/mosaic.webp",
+    "source": "https://onsi.github.io/mosaic/",
+    "page": "https://onsi.github.io/mosaic/",
+    "alt": "蓝色窗口占据左侧，右侧依次排开橙、红、绿三个窗口。",
+    "credit": "图源：Mosaic 官网分屏示例，局部截图",
+    "bytes": 74678,
+    "local": true
+  },
+  {
+    "key": "sendaro",
+    "section": "tool",
+    "path": "/assets/2026-12-19/sendaro.webp",
+    "source": "https://sendaro.email/tools/smtp-bounce-code-decoder",
+    "page": "https://sendaro.email/tools/smtp-bounce-code-decoder",
+    "alt": "退信输入框下方显示 550 5.1.1 的解码结果与永久性错误提示。",
+    "credit": "图源：Sendaro 退信解码示例，局部截图",
+    "bytes": 38472,
+    "local": true
+  },
+  {
+    "key": "socket-index",
+    "section": "tool",
+    "path": "/assets/2026-12-19/socket-index.webp",
+    "source": "https://socketindex.com/",
+    "page": "https://socketindex.com/",
+    "alt": "四类芯片并排列出厂商被选中的比例和各自样本量。",
+    "credit": "图源：Socket Index 首期选型统计，局部截图",
+    "bytes": 53890,
+    "local": true
+  }
+]
