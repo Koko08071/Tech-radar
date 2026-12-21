@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>文件改了名字，旧链接该指向哪里？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="36" font-size="21" font-weight="700" fill="#82eadb">同一份文件</text>
+<path d="M25 135L435 135" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="230" y="172" font-size="20" font-weight="700" fill="#ffcf8d">同一笔工程的两次报价</text>
+<rect x="28" y="59" width="141" height="57" rx="8" fill="#2a4865"/>
+<text x="98" y="95" font-size="21" font-weight="650" fill="#82eadb">设计稿</text>
+<rect x="291" y="59" width="141" height="57" rx="8" fill="#2a4865"/>
+<text x="361" y="95" font-size="21" font-weight="650" fill="#82eadb">交付稿</text>
+<text x="230" y="77" font-size="17" font-weight="500" fill="#c2d8ed">改名后</text>
+<path d="M186 92L272 92" stroke="#c2d8ed" stroke-width="2" stroke-linecap="round"/>
+<path d="M265 85L272 92" stroke="#c2d8ed" stroke-width="2" stroke-linecap="round"/>
+<path d="M265 99L272 92" stroke="#c2d8ed" stroke-width="2" stroke-linecap="round"/>
+<rect x="28" y="193" width="141" height="57" rx="8" fill="#2a4865"/>
+<text x="98" y="229" font-size="21" font-weight="650" fill="#ffcf8d">800 元</text>
+<rect x="291" y="193" width="141" height="57" rx="8" fill="#2a4865"/>
+<text x="361" y="229" font-size="21" font-weight="650" fill="#ffcf8d">950 元</text>
+<text x="230" y="211" font-size="17" font-weight="500" fill="#c2d8ed">改价后</text>
+<path d="M186 226L272 226" stroke="#c2d8ed" stroke-width="2" stroke-linecap="round"/>
+<path d="M265 219L272 226" stroke="#c2d8ed" stroke-width="2" stroke-linecap="round"/>
+<path d="M265 233L272 226" stroke="#c2d8ed" stroke-width="2" stroke-linecap="round"/>
+<text x="98" y="272" font-size="16" font-weight="500" fill="#c2d8ed">已确认</text>
+<text x="362" y="272" font-size="16" font-weight="500" fill="#c2d8ed">待确认</text>
+</svg>

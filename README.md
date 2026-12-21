@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.20
+## 最新刊期 · 2026.12.21
 
-- Pieria 1.1.4 · 同一幅画，电视缓缓移动，电子纸只取一帧。
-- Overhead 2.0 · 举起手机，看头顶的飞机要去哪里。
-- Linjal · 两条线围出一个面，就能给它单独上色。
-- Omalauncher 2.0 · 切换应用后，语音对话还能接着说。
-- NowAurora · 极光有活动，为什么眼前还是一片黑？
-- Memory Mix · 聚会前分别选照片，等人到齐再揭晓。
+- Zeitenwende · 同一个时区，太阳正午能差多久？
+- OPDS Browser · 在墨水屏上挑好书，直接下载到阅读器。
+- HydroSim · 在地图上选定一格，看湖泊怎样变成林地。
+- ChangeGate · 施工临时加项，先把价格和工期放在一起。
+- Compunity · 会后复盘，别漏掉自己答应的那句话。
+- Nounogram · 让孩子为了破解谜题，主动把单词写下来。
 
-工具包括 dcat、Aurum、Small Mistakes。产品研习讨论「提交前核对」。
+工具包括 Linkano、getkeebs、Sky Dip。产品研习讨论「一页一问」。
 
 ## 日报选品与配图
 
@@ -78,8 +78,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-20）
-│   ├── archive/                # 11 月 17 日–12 月 19 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-21）
+│   ├── archive/                # 11 月 17 日–12 月 20 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

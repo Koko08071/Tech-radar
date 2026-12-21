@@ -1,0 +1,334 @@
+{
+  "edition": "2026-12-21",
+  "published_at": "2026-12-21",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "zeitenwende",
+      "local": "/assets/2026-12-21/zeitenwende.webp",
+      "page": "https://github.com/fwilhe2/Zeitenwende",
+      "original": "https://raw.githubusercontent.com/fwilhe2/Zeitenwende/HEAD/docs/media/spain-poland.png",
+      "image_page": "https://github.com/fwilhe2/Zeitenwende",
+      "image_credit": "图源：Zeitenwende 项目截图，6 月 21 日，地图数据 © OpenStreetMap 贡献者，底图 NASA",
+      "image_alt": "欧洲地图叠加钟表与太阳时差值，右下角并排比较西班牙和波兰四座城市。",
+      "license_url": "https://raw.githubusercontent.com/fwilhe2/Zeitenwende/HEAD/DATA-LICENSES.md",
+      "attribution": "MIT screenshot. Time zones: timezone-boundary-builder, © OpenStreetMap contributors, ODbL 1.0. Imagery: NASA. Place names: Natural Earth."
+    },
+    {
+      "key": "opds-browser",
+      "local": "/assets/2026-12-21/opds-browser.webp",
+      "page": "https://dylanlangston.github.io/opds-browser/",
+      "original": "https://dylanlangston.github.io/opds-browser/screenshots/05-book-detail.png",
+      "image_page": "https://dylanlangston.github.io/opds-browser/",
+      "image_credit": "图源：OPDS Browser 官方 X4 Pro 墨水屏截图",
+      "image_alt": "阅读器展示《爱丽丝梦游仙境》的封面、作者、文件大小、简介与下载按钮。"
+    },
+    {
+      "key": "hydrosim",
+      "local": "/assets/2026-12-21/hydrosim.webp",
+      "page": "https://aperocky.com/projects/hydrosim/",
+      "original": "https://raw.githubusercontent.com/aperocky/hydro-sim/HEAD/images/watershed-year-250.png",
+      "image_page": "https://github.com/aperocky/hydro-sim",
+      "image_credit": "图源：HydroSim 项目第 250 年模拟截图",
+      "image_alt": "河床穿过绿色山谷，右侧检查面板显示坐标 76、127 的地块已是林地。"
+    },
+    {
+      "key": "changegate",
+      "local": "/assets/2026-12-21/changegate.webp",
+      "page": "https://changegate.us.ci/",
+      "original": "https://changegate.us.ci/",
+      "image_page": "https://changegate.us.ci/",
+      "image_credit": "图源：ChangeGate 官网厨房改造演示，局部截图",
+      "image_alt": "厨房配电箱扩容报价单和手机答复并排，示例增加 1,450 美元和两天工期。",
+      "crop_px": [
+        590,
+        141,
+        1320,
+        787
+      ]
+    },
+    {
+      "key": "compunity",
+      "local": "/assets/2026-12-21/compunity.webp",
+      "page": "https://compunity.ai/en/solutions/meeting-notes/",
+      "original": "https://compunity.ai/en/solutions/meeting-notes/",
+      "image_page": "https://compunity.ai/en/solutions/meeting-notes/",
+      "image_credit": "图源：Compunity 官网会议演示，局部截图",
+      "image_alt": "会议画面旁浮出一个记录窗口，分行显示三个人对发布日期、材料和会议室的讨论。",
+      "crop_px": [
+        112,
+        167,
+        1249,
+        729
+      ]
+    },
+    {
+      "key": "nounogram",
+      "local": "/assets/2026-12-21/nounogram.webp",
+      "page": "https://nounogram.com/",
+      "original": "https://nounogram.com/images/screenshot-daily.webp",
+      "image_page": "https://nounogram.com/images/screenshot-daily.webp",
+      "image_credit": "图源：Nounogram 官网每日题示例",
+      "image_alt": "蓝色背景上排列三张大小不同的网格，黑格、字母和边缘数字共同组成谜题。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "linkano",
+      "local": "/assets/2026-12-21/linkano.webp",
+      "page": "https://www.cottonanddickens.com/linkano/",
+      "original": "https://www.cottonanddickens.com/linkano/assets/screenshot-graph.png",
+      "image_page": "https://www.cottonanddickens.com/linkano/assets/screenshot-graph.png",
+      "image_credit": "图源：Linkano 官网关系图截图",
+      "image_alt": "不同颜色的节点代表文件和其他工作资料，连线显示它们之间的关联。"
+    },
+    {
+      "key": "getkeebs",
+      "local": "/assets/2026-12-21/getkeebs.webp",
+      "page": "https://getkeebs.com",
+      "original": "https://getkeebs.com",
+      "image_page": "https://getkeebs.com",
+      "image_credit": "图源：getkeebs 键盘检索页局部截图，产品图来自 Keychron、LUMINKEY 和 Mode Designs",
+      "image_alt": "三张键盘卡片并排展示外观、布局、安装结构、外壳和报价。",
+      "crop_px": [
+        58,
+        8,
+        1302,
+        697
+      ]
+    },
+    {
+      "key": "sky-dip",
+      "local": "/assets/2026-12-21/sky-dip.webp",
+      "page": "https://skydip.app",
+      "original": "https://skydip.app",
+      "image_page": "https://skydip.app",
+      "image_credit": "图源：Sky Dip 官网价格变化示例，局部截图，非实时报价",
+      "image_alt": "示例曲线对比丹佛飞往旧金山的已付价 428 美元与后续报价 356 美元。",
+      "crop_px": [
+        709,
+        148,
+        1231,
+        708
+      ]
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "file-version",
+      "local": "/assets/2026-12-21/file-version.svg",
+      "page": "https://www.cottonanddickens.com/linkano/",
+      "image_alt": "上半图中设计稿改名后仍是同一文件，下半图中原报价八百元已确认，新报价九百五十元待确认。",
+      "image_credit": "科技新品雷达原创图解。金额为教学假设，示意文件与版本的区别。",
+      "references": [
+        "https://www.cottonanddickens.com/linkano/",
+        "https://changegate.us.ci/"
+      ]
+    },
+    {
+      "key": "watershed",
+      "local": "/assets/2026-12-21/watershed.svg",
+      "page": "https://raw.githubusercontent.com/aperocky/hydro-sim/HEAD/images/watershed-year-150.png",
+      "image_alt": "第 150 年水面为 710.56 米、湖底为 659.60 米。第 250 年林地为 673.43 米，高于旧湖底。",
+      "image_credit": "科技新品雷达原创图解。按项目两张模拟截图绘制，湖底高程为推算值。",
+      "references": [
+        "https://raw.githubusercontent.com/aperocky/hydro-sim/HEAD/images/watershed-year-150.png",
+        "https://raw.githubusercontent.com/aperocky/hydro-sim/HEAD/images/watershed-year-250.png"
+      ]
+    },
+    {
+      "key": "solar-noon",
+      "local": "/assets/2026-12-21/solar-noon.svg",
+      "page": "https://github.com/fwilhe2/Zeitenwende",
+      "image_alt": "在相同的钟表刻度上，华沙的太阳正午位于 11 点 34 分，马德里位于 13 点 12 分，中间相差 98 分钟。",
+      "image_credit": "科技新品雷达原创图解。项目 12 月 21 日示例，两地均按中欧时间。",
+      "references": [
+        "https://github.com/fwilhe2/Zeitenwende",
+        "https://news.ycombinator.com/item?id=50975769"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "一页一问",
+    "sources": [
+      "https://design-system.service.gov.uk/patterns/question-pages/",
+      "https://design-system.service.gov.uk/patterns/question-pages/default/",
+      "https://design-system.service.gov.uk/patterns/question-pages/date-of-birth/",
+      "https://designnotes.blog.gov.uk/2015/07/03/one-thing-per-page/",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "question-one",
+        "local": "/assets/2026-12-21/question-one.png",
+        "page": "https://design-system.service.gov.uk/patterns/question-pages/",
+        "image_page": "https://design-system.service.gov.uk/patterns/question-pages/default/",
+        "original": "https://design-system.service.gov.uk/patterns/question-pages/default/",
+        "crop_px": [
+          8,
+          124,
+          1016,
+          1006
+        ],
+        "image_credit": "GOV.UK Design System · Question pages，官方示例局部截图。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "英国政府网站的居住地区问题，四个单选项下方有继续按钮。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1008,
+        "height": 882
+      },
+      {
+        "key": "question-dob",
+        "local": "/assets/2026-12-21/question-dob.png",
+        "page": "https://design-system.service.gov.uk/patterns/question-pages/",
+        "image_page": "https://design-system.service.gov.uk/patterns/question-pages/date-of-birth/",
+        "original": "https://design-system.service.gov.uk/patterns/question-pages/date-of-birth/",
+        "crop_px": [
+          8,
+          124,
+          1016,
+          884
+        ],
+        "image_credit": "GOV.UK Design System · Question pages，官方示例局部截图。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "出生日期问题带有示例，日、月、年三个输入框并排放在同一页。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1008,
+        "height": 760
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "opds-browser",
+      "local": "/assets/2026-12-21/24-logo.png",
+      "source": "https://dylanlangston.github.io/opds-browser/icon.png"
+    },
+    {
+      "key": "changegate",
+      "local": "/assets/2026-12-21/26-logo.svg",
+      "source": "https://changegate.us.ci/icon.svg?icon.23j-czuawchgz.svg"
+    },
+    {
+      "key": "compunity",
+      "local": "/assets/2026-12-21/27-logo.svg",
+      "source": "https://compunity.ai/favicon.svg"
+    },
+    {
+      "key": "nounogram",
+      "local": "/assets/2026-12-21/48-logo.webp",
+      "source": "https://nounogram.com/images/app_icon.webp"
+    },
+    {
+      "key": "linkano",
+      "local": "/assets/2026-12-21/89-logo.png",
+      "source": "https://www.cottonanddickens.com/linkano/assets/icon.png"
+    },
+    {
+      "key": "getkeebs",
+      "local": "/assets/2026-12-21/59-logo.ico",
+      "source": "https://getkeebs.com/favicon.ico"
+    },
+    {
+      "key": "sky-dip",
+      "local": "/assets/2026-12-21/37-logo.png",
+      "source": "https://skydip.app/icons/apple-touch-icon.png"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "zeitenwende",
+      "primary_source": "https://news.ycombinator.com/item?id=50975769",
+      "product_source": "https://github.com/fwilhe2/Zeitenwende",
+      "source_published_utc": "2026-12-20T11:35:23Z",
+      "date_basis": "北京时间 12 月 20 日公开介绍",
+      "additional_source": "https://github.com/fwilhe2/Zeitenwende/blob/HEAD/DATA-LICENSES.md",
+      "release_status": "开源项目"
+    },
+    {
+      "key": "opds-browser",
+      "primary_source": "https://news.ycombinator.com/item?id=50982435",
+      "product_source": "https://dylanlangston.github.io/opds-browser/",
+      "source_published_utc": "2026-12-20T22:14:35Z",
+      "date_basis": "北京时间 12 月 21 日发布安装包",
+      "region_source": "https://github.com/dylanlangston",
+      "region_basis": "作者 GitHub 个人资料标明美国华盛顿与巴尔的摩地区。",
+      "additional_source": "https://github.com/dylanlangston/opds-browser/releases",
+      "release_status": "已提供安装包",
+      "version": "v2026.12.202253",
+      "release_published_utc": "2026-12-20T22:53:58Z",
+      "version_source": "https://github.com/dylanlangston/opds-browser/releases"
+    },
+    {
+      "key": "hydrosim",
+      "primary_source": "https://news.ycombinator.com/item?id=50979689",
+      "product_source": "https://aperocky.com/projects/hydrosim/",
+      "source_published_utc": "2026-12-20T18:05:28Z",
+      "date_basis": "北京时间 12 月 21 日公开介绍",
+      "region_source": "https://github.com/aperocky",
+      "region_basis": "作者 GitHub 个人资料标明美国弗吉尼亚州。",
+      "additional_source": "https://github.com/aperocky/hydro-sim",
+      "release_status": "网页模拟器"
+    },
+    {
+      "key": "changegate",
+      "primary_source": "https://news.ycombinator.com/item?id=50982212",
+      "product_source": "https://changegate.us.ci/",
+      "source_published_utc": "2026-12-20T21:52:41Z",
+      "date_basis": "北京时间 12 月 21 日公开介绍",
+      "release_status": "在线服务"
+    },
+    {
+      "key": "compunity",
+      "primary_source": "https://news.ycombinator.com/item?id=50982187",
+      "product_source": "https://compunity.ai/en/solutions/meeting-notes/",
+      "source_published_utc": "2026-12-20T21:48:55Z",
+      "date_basis": "北京时间 12 月 21 日公开介绍",
+      "region_source": "https://compunity.ai/en/solutions/meeting-notes/",
+      "region_basis": "官网页脚标明德国开发，Servist Software GmbH。",
+      "release_status": "Windows 功能演示"
+    },
+    {
+      "key": "nounogram",
+      "primary_source": "https://news.ycombinator.com/item?id=50980259",
+      "product_source": "https://nounogram.com/",
+      "source_published_utc": "2026-12-20T18:53:31Z",
+      "date_basis": "北京时间 12 月 21 日公开介绍",
+      "release_status": "网页与移动应用"
+    },
+    {
+      "key": "linkano",
+      "primary_source": "https://news.ycombinator.com/item?id=50976445",
+      "product_source": "https://www.cottonanddickens.com/linkano/",
+      "source_published_utc": "2026-12-20T13:01:47Z",
+      "date_basis": "北京时间 12 月 20 日公开介绍",
+      "utc": "2026-12-20T13:01:47Z",
+      "page": "https://www.cottonanddickens.com/linkano/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50976445"
+    },
+    {
+      "key": "getkeebs",
+      "primary_source": "https://news.ycombinator.com/item?id=50978720",
+      "product_source": "https://getkeebs.com",
+      "source_published_utc": "2026-12-20T16:48:51Z",
+      "date_basis": "北京时间 12 月 21 日公开介绍",
+      "utc": "2026-12-20T16:48:51Z",
+      "page": "https://getkeebs.com",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50978720"
+    },
+    {
+      "key": "sky-dip",
+      "primary_source": "https://news.ycombinator.com/item?id=50981044",
+      "product_source": "https://skydip.app",
+      "source_published_utc": "2026-12-20T20:07:41Z",
+      "date_basis": "北京时间 12 月 21 日公开介绍",
+      "utc": "2026-12-20T20:07:41Z",
+      "page": "https://skydip.app",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50981044"
+    }
+  ]
+}

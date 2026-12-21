@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>湖泊变成林地，两个高度相减说明什么？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="115" y="37" font-size="20" font-weight="650" fill="#c2d8ed">第 150 年 · 湖泊</text>
+<text x="342" y="37" font-size="20" font-weight="650" fill="#c2d8ed">第 250 年 · 林地</text>
+<rect x="24" y="90" width="181" height="123" rx="0" fill="#235d89"/>
+<rect x="24" y="213" width="181" height="14" rx="0" fill="#826a50"/>
+<rect x="255" y="180" width="181" height="47" rx="0" fill="#326d64"/>
+<path d="M24 90L205 90" stroke="#80d6ff" stroke-width="3" stroke-linecap="round"/>
+<path d="M255 180L436 180" stroke="#82eadb" stroke-width="3" stroke-linecap="round"/>
+<path d="M24 214L205 214" stroke="#ffcf8d" stroke-width="3" stroke-linecap="round"/>
+<path d="M205 214H435" stroke="#ffcf8d" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="115" y="78" font-size="18" font-weight="500" fill="#a4e1ff">水面 710.56 米</text>
+<text x="115" y="158" font-size="19" font-weight="600" fill="#ffffff">水深 50.96 米</text>
+<text x="116" y="253" font-size="18" font-weight="500" fill="#ffcf8d">湖底 659.60 米</text>
+<text x="345" y="165" font-size="18" font-weight="500" fill="#82eadb">地面 673.43 米</text>
+<path d="M305 134v-23" stroke="#addec1" stroke-width="4"/>
+<path d="M288 119l17 -41 17 41Z" fill="#72c6a5"/>
+<path d="M345 134v-23" stroke="#addec1" stroke-width="4"/>
+<path d="M328 119l17 -41 17 41Z" fill="#72c6a5"/>
+<path d="M385 134v-23" stroke="#addec1" stroke-width="4"/>
+<path d="M368 119l17 -41 17 41Z" fill="#72c6a5"/>
+</svg>

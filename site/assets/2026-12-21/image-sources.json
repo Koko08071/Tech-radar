@@ -1,0 +1,101 @@
+[
+  {
+    "key": "zeitenwende",
+    "section": "product",
+    "path": "/assets/2026-12-21/zeitenwende.webp",
+    "source": "https://raw.githubusercontent.com/fwilhe2/Zeitenwende/HEAD/docs/media/spain-poland.png",
+    "page": "https://github.com/fwilhe2/Zeitenwende",
+    "alt": "欧洲地图叠加钟表与太阳时差值，右下角并排比较西班牙和波兰四座城市。",
+    "credit": "图源：Zeitenwende 项目截图，6 月 21 日，地图数据 © OpenStreetMap 贡献者，底图 NASA",
+    "bytes": 224760,
+    "local": true
+  },
+  {
+    "key": "opds-browser",
+    "section": "product",
+    "path": "/assets/2026-12-21/opds-browser.webp",
+    "source": "https://dylanlangston.github.io/opds-browser/screenshots/05-book-detail.png",
+    "page": "https://dylanlangston.github.io/opds-browser/",
+    "alt": "阅读器展示《爱丽丝梦游仙境》的封面、作者、文件大小、简介与下载按钮。",
+    "credit": "图源：OPDS Browser 官方 X4 Pro 墨水屏截图",
+    "bytes": 67538,
+    "local": true
+  },
+  {
+    "key": "hydrosim",
+    "section": "product",
+    "path": "/assets/2026-12-21/hydrosim.webp",
+    "source": "https://raw.githubusercontent.com/aperocky/hydro-sim/HEAD/images/watershed-year-250.png",
+    "page": "https://aperocky.com/projects/hydrosim/",
+    "alt": "河床穿过绿色山谷，右侧检查面板显示坐标 76、127 的地块已是林地。",
+    "credit": "图源：HydroSim 项目第 250 年模拟截图",
+    "bytes": 105306,
+    "local": true
+  },
+  {
+    "key": "changegate",
+    "section": "product",
+    "path": "/assets/2026-12-21/changegate.webp",
+    "source": "https://changegate.us.ci/",
+    "page": "https://changegate.us.ci/",
+    "alt": "厨房配电箱扩容报价单和手机答复并排，示例增加 1,450 美元和两天工期。",
+    "credit": "图源：ChangeGate 官网厨房改造演示，局部截图",
+    "bytes": 40606,
+    "local": true
+  },
+  {
+    "key": "compunity",
+    "section": "product",
+    "path": "/assets/2026-12-21/compunity.webp",
+    "source": "https://compunity.ai/en/solutions/meeting-notes/",
+    "page": "https://compunity.ai/en/solutions/meeting-notes/",
+    "alt": "会议画面旁浮出一个记录窗口，分行显示三个人对发布日期、材料和会议室的讨论。",
+    "credit": "图源：Compunity 官网会议演示，局部截图",
+    "bytes": 24756,
+    "local": true
+  },
+  {
+    "key": "nounogram",
+    "section": "product",
+    "path": "/assets/2026-12-21/nounogram.webp",
+    "source": "https://nounogram.com/images/screenshot-daily.webp",
+    "page": "https://nounogram.com/",
+    "alt": "蓝色背景上排列三张大小不同的网格，黑格、字母和边缘数字共同组成谜题。",
+    "credit": "图源：Nounogram 官网每日题示例",
+    "bytes": 41014,
+    "local": true
+  },
+  {
+    "key": "linkano",
+    "section": "tool",
+    "path": "/assets/2026-12-21/linkano.webp",
+    "source": "https://www.cottonanddickens.com/linkano/assets/screenshot-graph.png",
+    "page": "https://www.cottonanddickens.com/linkano/",
+    "alt": "不同颜色的节点代表文件和其他工作资料，连线显示它们之间的关联。",
+    "credit": "图源：Linkano 官网关系图截图",
+    "bytes": 27372,
+    "local": true
+  },
+  {
+    "key": "getkeebs",
+    "section": "tool",
+    "path": "/assets/2026-12-21/getkeebs.webp",
+    "source": "https://getkeebs.com",
+    "page": "https://getkeebs.com",
+    "alt": "三张键盘卡片并排展示外观、布局、安装结构、外壳和报价。",
+    "credit": "图源：getkeebs 键盘检索页局部截图，产品图来自 Keychron、LUMINKEY 和 Mode Designs",
+    "bytes": 62476,
+    "local": true
+  },
+  {
+    "key": "sky-dip",
+    "section": "tool",
+    "path": "/assets/2026-12-21/sky-dip.webp",
+    "source": "https://skydip.app",
+    "page": "https://skydip.app",
+    "alt": "示例曲线对比丹佛飞往旧金山的已付价 428 美元与后续报价 356 美元。",
+    "credit": "图源：Sky Dip 官网价格变化示例，局部截图，非实时报价",
+    "bytes": 18690,
+    "local": true
+  }
+]
