@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>屏幕上没亮过灯，任务就没停过吗？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="41" font-size="20" font-weight="700" fill="#c2d8ed">每隔 3 秒查看一次</text>
+<rect x="47" y="116" width="366" height="18" rx="5" fill="#82eadb"/>
+<rect x="108" y="116" width="61" height="18" rx="5" fill="#ffcf8d"/>
+<path d="M47 94L47 157" stroke="#c2d8ed" stroke-width="2" stroke-linecap="round"/>
+<circle cx="47" cy="125" r="7" fill="#102339"/>
+<text x="47" y="179" font-size="18" font-weight="500" fill="#eaf5ff">0 秒</text>
+<text x="47" y="85" font-size="16" font-weight="500" fill="#82eadb">运行</text>
+<path d="M230 94L230 157" stroke="#c2d8ed" stroke-width="2" stroke-linecap="round"/>
+<circle cx="230" cy="125" r="7" fill="#102339"/>
+<text x="230" y="179" font-size="18" font-weight="500" fill="#eaf5ff">3 秒</text>
+<text x="230" y="85" font-size="16" font-weight="500" fill="#82eadb">运行</text>
+<path d="M413 94L413 157" stroke="#c2d8ed" stroke-width="2" stroke-linecap="round"/>
+<circle cx="413" cy="125" r="7" fill="#102339"/>
+<text x="413" y="179" font-size="18" font-weight="500" fill="#eaf5ff">6 秒</text>
+<text x="413" y="85" font-size="16" font-weight="500" fill="#82eadb">运行</text>
+<path d="M138 139L138 201" stroke="#ffcf8d" stroke-width="2" stroke-linecap="round"/>
+<text x="230" y="239" font-size="18" font-weight="500" fill="#ffcf8d">第 1 至 2 秒暂停，三次都没看到</text>
+</svg>

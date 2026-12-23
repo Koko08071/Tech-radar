@@ -1,0 +1,317 @@
+{
+  "edition": "2026-12-22",
+  "published_at": "2026-12-22",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "agent-control",
+      "local": "/assets/2026-12-22/agent-control.webp",
+      "page": "https://chrisbeach.co.uk/agent-control/",
+      "original": "https://video.chrisbeach.co.uk/agent-control/real.jpg?v=1",
+      "image_page": "https://chrisbeach.co.uk/agent-control/",
+      "image_credit": "图源：Chris Beach · Agent Control 实拍视频封面，演示会话",
+      "image_alt": "桌面触控屏列出多个会话，等待输入的一行以琥珀色突出。"
+    },
+    {
+      "key": "eise",
+      "local": "/assets/2026-12-22/eise.webp",
+      "page": "https://eise.app/",
+      "original": "https://eise.app/screenshot-og.jpg",
+      "image_page": "https://eise.app/",
+      "image_credit": "图源：Eise.app · 官方处理界面",
+      "image_alt": "木星处理界面展示行星圆面、云带纹理与侧边调节选项。"
+    },
+    {
+      "key": "paper-lib",
+      "local": "/assets/2026-12-22/paper-lib.webp",
+      "page": "https://github.com/Florian-Barthel/paper_lib",
+      "original": "https://raw.githubusercontent.com/Florian-Barthel/paper_lib/HEAD/assets/reader.png",
+      "image_page": "https://raw.githubusercontent.com/Florian-Barthel/paper_lib/HEAD/assets/reader.png",
+      "image_credit": "图源：Paper Lib · 项目仓库阅读器截图",
+      "image_alt": "论文阅读器保留正文位置，并在旁边展示文献预览。"
+    },
+    {
+      "key": "brownstone",
+      "local": "/assets/2026-12-22/brownstone.webp",
+      "page": "https://brownstoneatlas.com",
+      "original": "https://brownstoneatlas.com/api/render?fmt=og&area=manhattan&lat=40.711240&lon=-74.007560&title=&zoom=4.5&orient=north_up",
+      "image_page": "https://brownstoneatlas.com",
+      "image_credit": "图源：Brownstone Atlas · 曼哈顿视图，底图来自纽约公共图书馆和美国国会图书馆馆藏",
+      "image_alt": "纽约曼哈顿历史火险地图，彩色街区内标有建筑轮廓和地块编号。"
+    },
+    {
+      "key": "playback",
+      "local": "/assets/2026-12-22/playback.webp",
+      "page": "https://playback.dev/",
+      "original": "https://playback.dev/",
+      "image_page": "https://playback.dev/",
+      "image_credit": "图源：Playback · 官网反馈演示截图，已裁切",
+      "image_alt": "右侧为手机上的反馈流程，左侧展示与之对应的报告。",
+      "crop_px": [
+        165,
+        58,
+        1196,
+        760
+      ]
+    },
+    {
+      "key": "aloud",
+      "local": "/assets/2026-12-22/aloud.webp",
+      "page": "https://www.aloudlibrary.com",
+      "original": "https://www.aloudlibrary.com",
+      "image_page": "https://www.aloudlibrary.com",
+      "image_credit": "图源：Aloud · 官网演讲稿阅读界面，已裁切",
+      "image_alt": "演讲稿用大号文字分行排版，读者可点选单词定位。",
+      "crop_px": [
+        337,
+        81,
+        1017,
+        928
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "key": "hushwise",
+      "local": "/assets/2026-12-22/hushwise.webp",
+      "page": "https://hushwise.app/",
+      "original": "https://hushwise.app/_astro/ui-home-light-lg.DyDCpeh5_ZijEbA.webp",
+      "image_page": "https://hushwise.app/_astro/ui-home-light-lg.DyDCpeh5_ZijEbA.webp",
+      "image_credit": "图源：HushWise · 官网应用截图",
+      "image_alt": "HushWise 的桌面应用主界面。"
+    },
+    {
+      "key": "record-book",
+      "local": "/assets/2026-12-22/record-book.webp",
+      "page": "https://record-book.com/watch/",
+      "original": "https://record-book.com/watch/",
+      "image_page": "https://record-book.com/watch/",
+      "image_credit": "图源：The Record Book · 里程碑日历测试版截图，已裁切",
+      "image_alt": "球员里程碑列表显示纪录进度和预计场次。",
+      "crop_px": [
+        158,
+        253,
+        1204,
+        782
+      ]
+    },
+    {
+      "key": "technic",
+      "local": "/assets/2026-12-22/technic.webp",
+      "page": "https://technic.dev/track/ai-vendor-risk/",
+      "original": "https://technic.dev/track/ai-vendor-risk/",
+      "image_page": "https://technic.dev/track/ai-vendor-risk/",
+      "image_credit": "图源：technic.dev · AI 供应商跟踪页截图，已裁切",
+      "image_alt": "左侧按供应商排列变更时间线，右侧按维度对照变化。",
+      "crop_px": [
+        12,
+        0,
+        1040,
+        858
+      ]
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2026-12-22/alignment.svg",
+      "page": "https://eise.app/about/help/",
+      "image_alt": "三帧中同一亮点位置不同，对齐后落在同一条虚线上。",
+      "image_credit": "科技新品雷达原创图解。以亮点代替同一处细节，仅示意平移对齐。",
+      "references": [
+        "https://eise.app/about/help/",
+        "https://brownstoneatlas.com"
+      ]
+    },
+    {
+      "key": "poll",
+      "local": "/assets/2026-12-22/poll.svg",
+      "page": "https://chrisbeach.co.uk/agent-control/",
+      "image_alt": "第零、三、六秒查询都看到运行状态，第一至二秒之间的暂停没有被采到。",
+      "image_credit": "科技新品雷达原创图解。按三秒查询间隔构造的例子，非设备实测。",
+      "references": [
+        "https://chrisbeach.co.uk/agent-control/",
+        "https://playback.dev/"
+      ]
+    },
+    {
+      "key": "speech",
+      "local": "/assets/2026-12-22/speech.svg",
+      "page": "https://www.aloudlibrary.com",
+      "image_alt": "上方的阅读指针退回一个词，下面的听写草稿保留前一句、撤回后一句。",
+      "image_credit": "科技新品雷达原创图解。两种纠错范围的示意，例句为编辑拟写。",
+      "references": [
+        "https://www.aloudlibrary.com",
+        "https://hushwise.app/"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "操作结果反馈",
+    "sources": [
+      "https://design-system.service.gov.uk/components/notification-banner/",
+      "https://design-system.service.gov.uk/components/notification-banner/success/",
+      "https://design-system.service.gov.uk/patterns/confirmation-pages/default/",
+      "https://design-system.service.gov.uk/patterns/confirmation-pages/",
+      "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "feedback-green",
+        "local": "/assets/2026-12-22/feedback-green.png",
+        "page": "https://design-system.service.gov.uk/components/notification-banner/",
+        "image_page": "https://design-system.service.gov.uk/components/notification-banner/success/",
+        "original": "https://design-system.service.gov.uk/components/notification-banner/success/",
+        "crop_px": [
+          10,
+          10,
+          1070,
+          490
+        ],
+        "image_credit": "GOV.UK Design System · 操作结果反馈，官方示例局部截图。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "成功提示横幅中列出已经完成的两个动作和联系邮箱。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1060,
+        "height": 480
+      },
+      {
+        "key": "feedback-receipt",
+        "local": "/assets/2026-12-22/feedback-receipt.png",
+        "page": "https://design-system.service.gov.uk/patterns/confirmation-pages/",
+        "image_page": "https://design-system.service.gov.uk/patterns/confirmation-pages/default/",
+        "original": "https://design-system.service.gov.uk/patterns/confirmation-pages/default/",
+        "crop_px": [
+          10,
+          170,
+          1050,
+          848
+        ],
+        "image_credit": "GOV.UK Design System · 操作结果反馈，官方示例局部截图。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "绿色确认面板展示申请完成字样及参考编号 HDJ2123F。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1040,
+        "height": 678
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "playback",
+      "local": "/assets/2026-12-22/93-logo.svg",
+      "source": "https://playback.dev/favicon.svg"
+    },
+    {
+      "key": "aloud",
+      "local": "/assets/2026-12-22/35-logo.ico",
+      "source": "https://www.aloudlibrary.com/favicon.ico"
+    },
+    {
+      "key": "hushwise",
+      "local": "/assets/2026-12-22/96-logo.ico",
+      "source": "https://hushwise.app/favicon.ico"
+    },
+    {
+      "key": "record-book",
+      "local": "/assets/2026-12-22/26-logo.svg",
+      "source": "https://record-book.com/favicon.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "agent-control",
+      "primary_source": "https://news.ycombinator.com/item?id=50994979",
+      "product_source": "https://chrisbeach.co.uk/agent-control/",
+      "source_published_utc": "2026-12-21T18:55:13Z",
+      "date_basis": "作者文章署期 12 月 21 日，GitHub 版本发布时间折合北京时间 12 月 22 日。",
+      "region_source": "https://github.com/chrisbeach",
+      "region_basis": "作者 GitHub 资料标注英国肯特郡。",
+      "additional_source": "https://github.com/chrisbeach/claude-agent-control/releases/tag/v1.0.0",
+      "release_status": "v1.0.0 开源发布",
+      "release_utc": "2026-12-21T19:06:19Z"
+    },
+    {
+      "key": "eise",
+      "primary_source": "https://news.ycombinator.com/item?id=50997037",
+      "product_source": "https://eise.app/",
+      "source_published_utc": "2026-12-21T20:43:14Z",
+      "date_basis": "北京时间 12 月 22 日公开介绍",
+      "region_source": "https://github.com/timing",
+      "region_basis": "项目维护者 GitHub 资料标注荷兰。",
+      "additional_source": "https://eise.app/about/help/",
+      "release_status": "网页版可用"
+    },
+    {
+      "key": "paper-lib",
+      "primary_source": "https://news.ycombinator.com/item?id=50993443",
+      "product_source": "https://github.com/Florian-Barthel/paper_lib",
+      "source_published_utc": "2026-12-21T17:09:30Z",
+      "date_basis": "北京时间 12 月 22 日公开介绍",
+      "region_source": "https://github.com/Florian-Barthel",
+      "region_basis": "项目维护者 GitHub 资料标注德国柏林。",
+      "release_status": "源码可用"
+    },
+    {
+      "key": "brownstone",
+      "primary_source": "https://news.ycombinator.com/item?id=50992087",
+      "product_source": "https://brownstoneatlas.com",
+      "source_published_utc": "2026-12-21T15:36:15Z",
+      "date_basis": "北京时间 12 月 21 日公开介绍",
+      "release_status": "在线地图"
+    },
+    {
+      "key": "playback",
+      "primary_source": "https://news.ycombinator.com/item?id=50992088",
+      "product_source": "https://playback.dev/",
+      "source_published_utc": "2026-12-21T15:36:27Z",
+      "date_basis": "北京时间 12 月 21 日公开介绍",
+      "additional_source": "https://playback.dev/changelog",
+      "release_status": "iOS SDK 0.1.2",
+      "privacy_source": "https://playback.dev/docs/privacy"
+    },
+    {
+      "key": "aloud",
+      "primary_source": "https://news.ycombinator.com/item?id=50996045",
+      "product_source": "https://www.aloudlibrary.com",
+      "source_published_utc": "2026-12-21T19:52:32Z",
+      "date_basis": "北京时间 12 月 22 日公开介绍",
+      "release_status": "网页可用"
+    },
+    {
+      "key": "hushwise",
+      "primary_source": "https://news.ycombinator.com/item?id=50992048",
+      "product_source": "https://hushwise.app/",
+      "source_published_utc": "2026-12-21T15:33:45Z",
+      "date_basis": "北京时间 12 月 21 日公开介绍",
+      "utc": "2026-12-21T15:33:45Z",
+      "page": "https://hushwise.app/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50992048"
+    },
+    {
+      "key": "record-book",
+      "primary_source": "https://news.ycombinator.com/item?id=50997087",
+      "product_source": "https://record-book.com/watch/",
+      "source_published_utc": "2026-12-21T20:45:21Z",
+      "date_basis": "北京时间 12 月 22 日公开介绍",
+      "utc": "2026-12-21T20:45:21Z",
+      "page": "https://record-book.com/watch/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50997087"
+    },
+    {
+      "key": "technic",
+      "primary_source": "https://news.ycombinator.com/item?id=50995711",
+      "product_source": "https://technic.dev/track/ai-vendor-risk/",
+      "source_published_utc": "2026-12-21T19:35:47Z",
+      "date_basis": "北京时间 12 月 22 日公开介绍",
+      "utc": "2026-12-21T19:35:47Z",
+      "page": "https://technic.dev/track/ai-vendor-risk/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=50995711"
+    }
+  ]
+}

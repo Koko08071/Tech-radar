@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.21
+## 最新刊期 · 2026.12.22
 
-- Zeitenwende · 同一个时区，太阳正午能差多久？
-- OPDS Browser · 在墨水屏上挑好书，直接下载到阅读器。
-- HydroSim · 在地图上选定一格，看湖泊怎样变成林地。
-- ChangeGate · 施工临时加项，先把价格和工期放在一起。
-- Compunity · 会后复盘，别漏掉自己答应的那句话。
-- Nounogram · 让孩子为了破解谜题，主动把单词写下来。
+- Agent Control · 桌上一块小屏，先看哪个任务在等你。
+- Eise.app · 木星拍糊了，留下多少帧才合适？
+- Paper Lib · 读到一条引文，顺手看被引论文的图。
+- Brownstone Atlas · 把纽约旧地图的接缝放回街道上。
+- Playback · 手机上摇一摇，指出刚才出错的位置。
+- Aloud · 读到哪个词，页面就跟到哪里。
 
-工具包括 Linkano、getkeebs、Sky Dip。产品研习讨论「一页一问」。
+工具包括 HushWise、The Record Book、technic.dev。产品研习讨论「操作结果反馈」。
 
 ## 日报选品与配图
 
@@ -78,8 +78,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-21）
-│   ├── archive/                # 11 月 17 日–12 月 20 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-22）
+│   ├── archive/                # 11 月 17 日–12 月 21 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js
