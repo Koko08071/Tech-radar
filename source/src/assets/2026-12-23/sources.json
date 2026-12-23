@@ -1,0 +1,340 @@
+{
+  "edition": "2026-12-23",
+  "published_at": "2026-12-23",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "kinetic",
+      "local": "/assets/2026-12-23/kinetic.webp",
+      "page": "https://rizamohamed.com/kinetic/",
+      "original": "https://rizamohamed.com/kinetic/",
+      "image_page": "https://rizamohamed.com/kinetic/",
+      "image_credit": "图源：Kinetic · 官方仿真回放截图，已裁切",
+      "image_alt": "机械臂夹住红色杯子，画面左右分别显示网格与着色视图，下方有夹爪切换和受力读数。",
+      "crop_px": [
+        112,
+        65,
+        1247,
+        653
+      ]
+    },
+    {
+      "key": "movement",
+      "local": "/assets/2026-12-23/movement.webp",
+      "page": "https://arkham.github.io/seiko-7009/",
+      "original": "https://arkham.github.io/seiko-7009/",
+      "image_page": "https://arkham.github.io/seiko-7009/",
+      "image_credit": "图源：Arkham · Seiko 7009 项目爆炸视图截图",
+      "image_alt": "7009A 机芯沿轴线分层展开，左侧是零件组和维修步骤。"
+    },
+    {
+      "key": "naimer",
+      "local": "/assets/2026-12-23/naimer.webp",
+      "page": "https://github.com/jackn11/naimer-keyboard",
+      "original": "https://raw.githubusercontent.com/jackn11/naimer-keyboard/HEAD/docs/demo.gif",
+      "image_page": "https://raw.githubusercontent.com/jackn11/naimer-keyboard/HEAD/docs/demo.gif",
+      "image_credit": "图源：Jack Naimer · 官方演示动图截帧，Copyright Jack Naimer",
+      "image_alt": "演示逐个列出 S 键代表的三个字母，以及不同候选短语的权重。",
+      "frame_index_zero_based": 123
+    },
+    {
+      "key": "lightkeep",
+      "local": "/assets/2026-12-23/lightkeep.webp",
+      "page": "https://github.com/IFAKA/lightkeep",
+      "original": "https://raw.githubusercontent.com/IFAKA/lightkeep/HEAD/docs/pics/day.png",
+      "image_page": "https://github.com/IFAKA/lightkeep",
+      "image_credit": "图源：IFAKA · LIGHTKEEP 仓库原始游戏画面",
+      "image_alt": "像素风格的林地里有一朵红花，底部显示生命、饥饿和物品栏。"
+    },
+    {
+      "key": "somnium",
+      "local": "/assets/2026-12-23/somnium.webp",
+      "page": "https://pkaeding.github.io/somnium/",
+      "original": "https://pkaeding.github.io/somnium/",
+      "image_page": "https://pkaeding.github.io/somnium/",
+      "image_credit": "图源：Somnium · 官方界面截图，天体纹理由 Solar System Scope 提供，CC BY 4.0",
+      "image_alt": "太阳系轨道图旁显示行星尺寸滑杆和光行时间，底部为日期控件。",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attributions": "https://raw.githubusercontent.com/pkaeding/somnium/HEAD/docs/CREDITS.md"
+    },
+    {
+      "key": "silicon",
+      "local": "/assets/2026-12-23/silicon.webp",
+      "page": "https://silicon.explananda.org/",
+      "original": "https://silicon.explananda.org/",
+      "image_page": "https://silicon.explananda.org/",
+      "image_credit": "图源：Explananda · The Silicon Web 供应链图截图，已裁切",
+      "image_alt": "晶圆工序围成环状，设备和部件供应商分布在左右两侧。",
+      "crop_px": [
+        41,
+        15,
+        1316,
+        690
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "key": "front-page",
+      "local": "/assets/2026-12-23/front-page.webp",
+      "page": "https://frontpagescience.com/",
+      "original": "https://frontpagescience.com/",
+      "image_page": "https://frontpagescience.com/",
+      "image_credit": "图源：Front Page Science · 论文索引截图，已裁切",
+      "image_alt": "论文索引左侧按学科筛选，右侧列出论文和讨论数据。",
+      "crop_px": [
+        95,
+        5,
+        1265,
+        913
+      ]
+    },
+    {
+      "key": "slideshow",
+      "local": "/assets/2026-12-23/slideshow.webp",
+      "page": "https://slideshowreader.com/",
+      "original": "https://slideshowreader.com/slideshow-demo.mp4",
+      "image_page": "https://slideshowreader.com/slideshow-demo.mp4",
+      "image_credit": "图源：Slideshow Reader · 官网演示约第 10 秒截帧，已裁切",
+      "image_alt": "文章按页显示，右侧打开字体和主题设置，底部标出进度。",
+      "crop_px": [
+        234,
+        145,
+        1685,
+        1023
+      ]
+    },
+    {
+      "key": "gameday",
+      "local": "/assets/2026-12-23/gameday.webp",
+      "page": "https://gamedayscope.com/",
+      "original": "https://gamedayscope.com/",
+      "image_page": "https://gamedayscope.com/",
+      "image_credit": "图源：GamedayScope · 官网设置页截图，已裁切",
+      "image_alt": "上半部提供邮编与城市示例，下面按类型排列流媒体服务选项。",
+      "crop_px": [
+        64,
+        67,
+        1290,
+        773
+      ]
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2026-12-23/alignment.svg",
+      "page": "https://rizamohamed.com/kinetic/#rl",
+      "image_alt": "在 300 条路线中原脚本通过 215 条，调优脚本和学习策略各通过 300 条。",
+      "image_credit": "科技新品雷达原创图解。按 Kinetic 公布的仿真结果绘制，未做实车测试。",
+      "references": [
+        "https://rizamohamed.com/kinetic/#rl",
+        "https://github.com/rizamohamedt/kinetic"
+      ]
+    },
+    {
+      "key": "scale",
+      "local": "/assets/2026-12-23/scale.svg",
+      "page": "https://pkaeding.github.io/somnium/",
+      "image_alt": "两点中心不动而圆面放大，另一组相同厚度的零件沿竖向拉开。",
+      "image_credit": "科技新品雷达原创图解。左图只改变直径，右图只改变层间距。图形不按实物比例。",
+      "references": [
+        "https://pkaeding.github.io/somnium/",
+        "https://arkham.github.io/seiko-7009/"
+      ]
+    },
+    {
+      "key": "revision",
+      "local": "/assets/2026-12-23/revision.svg",
+      "page": "https://github.com/jackn11/naimer-keyboard",
+      "image_alt": "按下 G、H、D、H 这组键，末尾的 H 既能代表 Y 也能代表 N，可能得到 they 或 then。",
+      "image_credit": "科技新品雷达原创图解。按公开键位表推演的两种拼法，未预测模型概率。",
+      "references": [
+        "https://github.com/jackn11/naimer-keyboard",
+        "https://raw.githubusercontent.com/jackn11/naimer-keyboard/HEAD/docs/demo.gif"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "手风琴面板",
+    "sources": [
+      "https://design-system.service.gov.uk/components/accordion/",
+      "https://design-system.service.gov.uk/components/accordion/default/",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "accordion-closed",
+        "local": "/assets/2026-12-23/accordion-closed.png",
+        "page": "https://design-system.service.gov.uk/components/accordion/",
+        "image_page": "https://design-system.service.gov.uk/components/accordion/default/",
+        "original": "https://design-system.service.gov.uk/components/accordion/default/",
+        "crop_px": [
+          10,
+          10,
+          1090,
+          985
+        ],
+        "image_credit": "GOV.UK Design System · Accordion，官方示例局部截图。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "四个章节均处于收起状态，每个标题下有显示按钮，顶部另有全部展开按钮。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1080,
+        "height": 975
+      },
+      {
+        "key": "accordion-receipt",
+        "local": "/assets/2026-12-23/accordion-receipt.png",
+        "page": "https://design-system.service.gov.uk/components/accordion/",
+        "image_page": "https://design-system.service.gov.uk/components/accordion/default/",
+        "original": "https://design-system.service.gov.uk/components/accordion/default/",
+        "crop_px": [
+          10,
+          10,
+          1090,
+          1120
+        ],
+        "image_credit": "GOV.UK Design System · Accordion，官方示例局部截图。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "第一节露出正文，按钮变为隐藏，其他章节保持收起状态。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1080,
+        "height": 1110
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "kinetic",
+      "local": "/assets/2026-12-23/38-logo.png",
+      "source": "https://rizamohamed.com/icons/riza-64.png"
+    },
+    {
+      "key": "movement",
+      "local": "/assets/2026-12-23/95-logo.svg",
+      "source": "https://arkham.github.io/seiko-7009/mark.svg"
+    },
+    {
+      "key": "somnium",
+      "local": "/assets/2026-12-23/16-logo.svg",
+      "source": "https://pkaeding.github.io/somnium/"
+    },
+    {
+      "key": "silicon",
+      "local": "/assets/2026-12-23/48-logo.svg",
+      "source": "https://silicon.explananda.org/favicon.svg"
+    },
+    {
+      "key": "front-page",
+      "local": "/assets/2026-12-23/23-logo.svg",
+      "source": "https://frontpagescience.com/favicon.svg"
+    },
+    {
+      "key": "slideshow",
+      "local": "/assets/2026-12-23/96-logo.svg",
+      "source": "https://slideshowreader.com/icon.svg"
+    },
+    {
+      "key": "gameday",
+      "local": "/assets/2026-12-23/13-logo.svg",
+      "source": "https://gamedayscope.com/favicon.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "kinetic",
+      "primary_source": "https://news.ycombinator.com/item?id=51011674",
+      "product_source": "https://rizamohamed.com/kinetic/",
+      "source_published_utc": "2026-12-22T19:16:41Z",
+      "date_basis": "北京时间 12 月 23 日公开介绍",
+      "region_source": "https://github.com/rizamohamedt",
+      "region_basis": "项目维护者 GitHub 资料标注印度孟买及喀拉拉邦。",
+      "additional_source": "https://github.com/rizamohamedt/kinetic",
+      "release_status": "开源实验台",
+      "contact_source": "https://raw.githubusercontent.com/rizamohamedt/kinetic/HEAD/docs/tactile.md"
+    },
+    {
+      "key": "movement",
+      "primary_source": "https://news.ycombinator.com/item?id=51008047",
+      "product_source": "https://arkham.github.io/seiko-7009/",
+      "source_published_utc": "2026-12-22T15:26:12Z",
+      "date_basis": "北京时间 12 月 22 日公开介绍",
+      "region_source": "https://github.com/arkham",
+      "region_basis": "项目维护者 GitHub 资料标注英国。",
+      "additional_source": "https://github.com/Arkham/seiko-7009",
+      "release_status": "第三方交互模型"
+    },
+    {
+      "key": "naimer",
+      "primary_source": "https://news.ycombinator.com/item?id=51009485",
+      "product_source": "https://github.com/jackn11/naimer-keyboard",
+      "source_published_utc": "2026-12-22T16:52:35Z",
+      "date_basis": "北京时间 12 月 23 日公开介绍",
+      "additional_source": "https://github.com/jackn11/naimer-keyboard/releases",
+      "release_status": "Mac 安装包可用"
+    },
+    {
+      "key": "lightkeep",
+      "primary_source": "https://news.ycombinator.com/item?id=51014379",
+      "product_source": "https://github.com/IFAKA/lightkeep",
+      "source_published_utc": "2026-12-22T21:56:46Z",
+      "date_basis": "北京时间 12 月 23 日公开介绍",
+      "additional_source": "https://ifaka.github.io/lightkeep/",
+      "release_status": "有实机测试和网页试玩",
+      "board_measurements": "https://raw.githubusercontent.com/IFAKA/lightkeep/HEAD/docs/SPEED.md"
+    },
+    {
+      "key": "somnium",
+      "primary_source": "https://news.ycombinator.com/item?id=51013933",
+      "product_source": "https://pkaeding.github.io/somnium/",
+      "source_published_utc": "2026-12-22T21:29:55Z",
+      "date_basis": "北京时间 12 月 23 日公开介绍",
+      "additional_source": "https://raw.githubusercontent.com/pkaeding/somnium/HEAD/docs/CREDITS.md",
+      "release_status": "网页交互演示"
+    },
+    {
+      "key": "silicon",
+      "primary_source": "https://news.ycombinator.com/item?id=51011044",
+      "product_source": "https://silicon.explananda.org/",
+      "source_published_utc": "2026-12-22T18:33:38Z",
+      "date_basis": "北京时间 12 月 23 日公开介绍",
+      "additional_source": "https://silicon.explananda.org/resources",
+      "release_status": "在线交互指南"
+    },
+    {
+      "key": "front-page",
+      "primary_source": "https://news.ycombinator.com/item?id=51013386",
+      "product_source": "https://frontpagescience.com/",
+      "source_published_utc": "2026-12-22T20:58:13Z",
+      "date_basis": "北京时间 12 月 23 日公开介绍",
+      "utc": "2026-12-22T20:58:13Z",
+      "page": "https://frontpagescience.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51013386",
+      "methodology": "https://frontpagescience.com/about"
+    },
+    {
+      "key": "slideshow",
+      "primary_source": "https://news.ycombinator.com/item?id=51007982",
+      "product_source": "https://slideshowreader.com/",
+      "source_published_utc": "2026-12-22T15:22:47Z",
+      "date_basis": "北京时间 12 月 22 日公开介绍",
+      "utc": "2026-12-22T15:22:47Z",
+      "page": "https://slideshowreader.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51007982"
+    },
+    {
+      "key": "gameday",
+      "primary_source": "https://news.ycombinator.com/item?id=51014204",
+      "product_source": "https://gamedayscope.com/",
+      "source_published_utc": "2026-12-22T21:44:13Z",
+      "date_basis": "北京时间 12 月 23 日公开介绍",
+      "utc": "2026-12-22T21:44:13Z",
+      "page": "https://gamedayscope.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51014204"
+    }
+  ]
+}

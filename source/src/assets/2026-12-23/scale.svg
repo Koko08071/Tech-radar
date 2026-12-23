@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>为了看清零件，图上哪些距离变了？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="116" y="39" font-size="20" font-weight="700" fill="#82eadb">放大圆面</text>
+<text x="344" y="39" font-size="20" font-weight="700" fill="#ffcf8d">拉开层距</text>
+<path d="M230 26L230 254" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<path d="M65 62v161" stroke="#6284a5" stroke-dasharray="4 4"/>
+<circle cx="65" cy="86" r="5" fill="#82eadb"/>
+<circle cx="65" cy="86" r="2" fill="#14283d"/>
+<circle cx="65" cy="184" r="26" fill="#82eadb"/>
+<circle cx="65" cy="184" r="2" fill="#14283d"/>
+<path d="M167 62v161" stroke="#6284a5" stroke-dasharray="4 4"/>
+<circle cx="167" cy="86" r="5" fill="#82eadb"/>
+<circle cx="167" cy="86" r="2" fill="#14283d"/>
+<circle cx="167" cy="184" r="26" fill="#82eadb"/>
+<circle cx="167" cy="184" r="2" fill="#14283d"/>
+<rect x="286" y="69" width="116" height="11" rx="5" fill="#ffcf8d"/>
+<rect x="286" y="139" width="116" height="11" rx="5" fill="#ffcf8d"/>
+<rect x="286" y="82" width="116" height="11" rx="5" fill="#e69c62"/>
+<rect x="286" y="176" width="116" height="11" rx="5" fill="#e69c62"/>
+<rect x="286" y="95" width="116" height="11" rx="5" fill="#b4724e"/>
+<rect x="286" y="213" width="116" height="11" rx="5" fill="#b4724e"/>
+<text x="116" y="138" font-size="23" font-weight="500" fill="#c2d8ed">↓</text>
+<text x="116" y="252" font-size="17" font-weight="500" fill="#c2d8ed">中心位置不变</text>
+<text x="344" y="252" font-size="17" font-weight="500" fill="#c2d8ed">每层厚度不变</text>
+</svg>

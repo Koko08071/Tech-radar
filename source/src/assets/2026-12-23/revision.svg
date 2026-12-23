@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>一句话打到一半，前面的词还会变吗？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="38" font-size="20" font-weight="700" fill="#c2d8ed">同一串按键</text>
+<rect x="91" y="56" width="56" height="50" rx="5" fill="#315677"/>
+<text x="119" y="89" font-size="24" font-weight="700" fill="#ffffff">G</text>
+<rect x="165" y="56" width="56" height="50" rx="5" fill="#315677"/>
+<text x="193" y="89" font-size="24" font-weight="700" fill="#ffffff">H</text>
+<rect x="239" y="56" width="56" height="50" rx="5" fill="#315677"/>
+<text x="267" y="89" font-size="24" font-weight="700" fill="#ffffff">D</text>
+<rect x="313" y="56" width="56" height="50" rx="5" fill="#805939"/>
+<text x="341" y="89" font-size="24" font-weight="700" fill="#ffcf8d">H</text>
+<path d="M230 119L117 162" stroke="#739fc2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="117" cy="162" r="4" fill="#82eadb"/>
+<text x="117" y="207" font-size="29" font-weight="700" fill="#82eadb">they</text>
+<text x="117" y="245" font-size="17" font-weight="500" fill="#c2d8ed">H 代表 Y</text>
+<path d="M230 119L343 162" stroke="#739fc2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="343" cy="162" r="4" fill="#82eadb"/>
+<text x="343" y="207" font-size="29" font-weight="700" fill="#82eadb">then</text>
+<text x="343" y="245" font-size="17" font-weight="500" fill="#c2d8ed">H 代表 N</text>
+</svg>

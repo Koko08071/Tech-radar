@@ -1,0 +1,101 @@
+[
+  {
+    "key": "kinetic",
+    "section": "product",
+    "path": "/assets/2026-12-23/kinetic.webp",
+    "source": "https://rizamohamed.com/kinetic/",
+    "page": "https://rizamohamed.com/kinetic/",
+    "alt": "机械臂夹住红色杯子，画面左右分别显示网格与着色视图，下方有夹爪切换和受力读数。",
+    "credit": "图源：Kinetic · 官方仿真回放截图，已裁切",
+    "bytes": 33810,
+    "local": true
+  },
+  {
+    "key": "movement",
+    "section": "product",
+    "path": "/assets/2026-12-23/movement.webp",
+    "source": "https://arkham.github.io/seiko-7009/",
+    "page": "https://arkham.github.io/seiko-7009/",
+    "alt": "7009A 机芯沿轴线分层展开，左侧是零件组和维修步骤。",
+    "credit": "图源：Arkham · Seiko 7009 项目爆炸视图截图",
+    "bytes": 89746,
+    "local": true
+  },
+  {
+    "key": "naimer",
+    "section": "product",
+    "path": "/assets/2026-12-23/naimer.webp",
+    "source": "https://raw.githubusercontent.com/jackn11/naimer-keyboard/HEAD/docs/demo.gif",
+    "page": "https://github.com/jackn11/naimer-keyboard",
+    "alt": "演示逐个列出 S 键代表的三个字母，以及不同候选短语的权重。",
+    "credit": "图源：Jack Naimer · 官方演示动图截帧，Copyright Jack Naimer",
+    "bytes": 28652,
+    "local": true
+  },
+  {
+    "key": "lightkeep",
+    "section": "product",
+    "path": "/assets/2026-12-23/lightkeep.webp",
+    "source": "https://raw.githubusercontent.com/IFAKA/lightkeep/HEAD/docs/pics/day.png",
+    "page": "https://github.com/IFAKA/lightkeep",
+    "alt": "像素风格的林地里有一朵红花，底部显示生命、饥饿和物品栏。",
+    "credit": "图源：IFAKA · LIGHTKEEP 仓库原始游戏画面",
+    "bytes": 24306,
+    "local": true
+  },
+  {
+    "key": "somnium",
+    "section": "product",
+    "path": "/assets/2026-12-23/somnium.webp",
+    "source": "https://pkaeding.github.io/somnium/",
+    "page": "https://pkaeding.github.io/somnium/",
+    "alt": "太阳系轨道图旁显示行星尺寸滑杆和光行时间，底部为日期控件。",
+    "credit": "图源：Somnium · 官方界面截图，天体纹理由 Solar System Scope 提供，CC BY 4.0",
+    "bytes": 88342,
+    "local": true
+  },
+  {
+    "key": "silicon",
+    "section": "product",
+    "path": "/assets/2026-12-23/silicon.webp",
+    "source": "https://silicon.explananda.org/",
+    "page": "https://silicon.explananda.org/",
+    "alt": "晶圆工序围成环状，设备和部件供应商分布在左右两侧。",
+    "credit": "图源：Explananda · The Silicon Web 供应链图截图，已裁切",
+    "bytes": 73532,
+    "local": true
+  },
+  {
+    "key": "front-page",
+    "section": "tool",
+    "path": "/assets/2026-12-23/front-page.webp",
+    "source": "https://frontpagescience.com/",
+    "page": "https://frontpagescience.com/",
+    "alt": "论文索引左侧按学科筛选，右侧列出论文和讨论数据。",
+    "credit": "图源：Front Page Science · 论文索引截图，已裁切",
+    "bytes": 95232,
+    "local": true
+  },
+  {
+    "key": "slideshow",
+    "section": "tool",
+    "path": "/assets/2026-12-23/slideshow.webp",
+    "source": "https://slideshowreader.com/slideshow-demo.mp4",
+    "page": "https://slideshowreader.com/",
+    "alt": "文章按页显示，右侧打开字体和主题设置，底部标出进度。",
+    "credit": "图源：Slideshow Reader · 官网演示约第 10 秒截帧，已裁切",
+    "bytes": 72594,
+    "local": true
+  },
+  {
+    "key": "gameday",
+    "section": "tool",
+    "path": "/assets/2026-12-23/gameday.webp",
+    "source": "https://gamedayscope.com/",
+    "page": "https://gamedayscope.com/",
+    "alt": "上半部提供邮编与城市示例，下面按类型排列流媒体服务选项。",
+    "credit": "图源：GamedayScope · 官网设置页截图，已裁切",
+    "bytes": 52732,
+    "local": true
+  }
+]

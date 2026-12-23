@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Silicon wafer with one chip highlighted</title>
+  <path fill="#225bd3" d="M16 0a16 16 0 1 0 16 16H16Z"/>
+  <path d="M7 5v22M15 16v14M23 16v13M3 9h13M2 17h14M5 25h22"
+        stroke="#99c0ff" stroke-width="2"/>
+  <rect x="18" y="2" width="12" height="12" rx="2" fill="#5295ff"/>
+</svg>
