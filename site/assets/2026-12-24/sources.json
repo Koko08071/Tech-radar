@@ -1,0 +1,346 @@
+{
+  "edition": "2026-12-24",
+  "published_at": "2026-12-24",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "now-spinning",
+      "local": "/assets/2026-12-24/now-spinning.webp",
+      "page": "https://github.com/TomerAberbach/now-spinning",
+      "original": "https://raw.githubusercontent.com/TomerAberbach/now-spinning/main/assets/panel-angle.jpg",
+      "image_page": "https://github.com/TomerAberbach/now-spinning",
+      "image_credit": "图源：Tomer Aberbach · Now Spinning 墨水屏实拍",
+      "image_alt": "木框墨水屏挂在唱片封套下方，显示面别、曲名、进度和下一首。"
+    },
+    {
+      "key": "picrelief",
+      "local": "/assets/2026-12-24/picrelief.webp",
+      "page": "https://picrelief.com/",
+      "original": "https://picrelief.com/_astro/print-pug-on.CbWFfzto_1MC4oX.webp",
+      "image_page": "https://picrelief.com/",
+      "image_credit": "图源：PicRelief · 白色 PLA 背光打印实拍，官网已裁切",
+      "image_alt": "透光板放在木座上，背光照出小狗和毯子的明暗层次。"
+    },
+    {
+      "key": "say-sans",
+      "local": "/assets/2026-12-24/say-sans.webp",
+      "page": "https://adam.am/saysans/",
+      "original": "https://adam.am/saysans/",
+      "image_page": "https://adam.am/saysans/",
+      "image_credit": "图源：Adam Miribyan · Say Sans 官网演示截图，已裁切",
+      "image_alt": "四个以 ough 结尾的英文单词上下排列，字母上方标注不同的读音提示。",
+      "crop_px": [
+        310,
+        230,
+        1050,
+        816
+      ]
+    },
+    {
+      "key": "mergeclause",
+      "local": "/assets/2026-12-24/mergeclause.webp",
+      "page": "https://github.com/AnmolSahai/mergeclause",
+      "original": "https://mergeclause.com/",
+      "image_page": "https://mergeclause.com/",
+      "image_credit": "图源：mergeclause · 官网示例合同对比截图，已裁切",
+      "image_alt": "第 3 条责任条款中否定词和月数被改动，第 6 条高亮适用法律的变化。",
+      "crop_px": [
+        182,
+        242,
+        1174,
+        688
+      ]
+    },
+    {
+      "key": "orbital",
+      "local": "/assets/2026-12-24/orbital.webp",
+      "page": "https://orbital-neighborhoods.spandan7724.workers.dev",
+      "original": "https://orbital-neighborhoods.spandan7724.workers.dev",
+      "image_page": "https://orbital-neighborhoods.spandan7724.workers.dev",
+      "image_credit": "图源：Orbital Neighborhoods · 历史视图截图，GCAT 数据来自 Jonathan McDowell（CC BY 4.0），地球影像来自 NASA",
+      "image_alt": "地球周围的点按轨道物体状态分色，下方是带事件标记和总量曲线的时间轴。",
+      "data_license": "https://creativecommons.org/licenses/by/4.0/",
+      "data_source": "https://planet4589.org/space/gcat/"
+    },
+    {
+      "key": "xmd",
+      "local": "/assets/2026-12-24/xmd.webp",
+      "page": "https://labs.getfactor.dev",
+      "original": "https://labs.getfactor.dev/xmd/examples/cold-plate.png",
+      "image_page": "https://labs.getfactor.dev/xmd/docs/examples",
+      "image_credit": "图源：XMD · 官方冷板模型渲染图，透明区域加深色底",
+      "image_alt": "冷板上盖露出蛇形通道，通道内的多孔结构随路径转弯。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "whatis",
+      "local": "/assets/2026-12-24/whatis.webp",
+      "page": "https://github.com/Cole-Godfrey/whatis.nvim",
+      "original": "https://raw.githubusercontent.com/Cole-Godfrey/whatis.nvim/HEAD/.github/demo.gif",
+      "image_page": "https://raw.githubusercontent.com/Cole-Godfrey/whatis.nvim/HEAD/.github/demo.gif",
+      "image_credit": "图源：Cole Godfrey · 项目演示动图截帧，已裁切",
+      "image_alt": "编辑器浮窗解释一条工作日定时规则并列出接下来的三个时间。",
+      "crop_px": [
+        10,
+        0,
+        1134,
+        330
+      ],
+      "frame_index_zero_based": 222
+    },
+    {
+      "key": "setti",
+      "local": "/assets/2026-12-24/setti.webp",
+      "page": "https://github.com/Balanov/setti",
+      "original": "https://github.com/Balanov/setti/releases/download/v0.1.0/screenshot.png",
+      "image_page": "https://github.com/Balanov/setti/releases/download/v0.1.0/screenshot.png",
+      "image_credit": "图源：Setti · v0.1.0 官方俄文界面截图",
+      "image_alt": "设置搜索框下方列出系统主题、透明效果、窗口动画等开关。"
+    },
+    {
+      "key": "frontier",
+      "local": "/assets/2026-12-24/frontier.webp",
+      "page": "https://ai-model-frontier.pages.dev/",
+      "original": "https://ai-model-frontier.pages.dev/",
+      "image_page": "https://ai-model-frontier.pages.dev/",
+      "image_credit": "图源：AI model frontier in 3D · 网页界面截图，数据来自 Artificial Analysis",
+      "image_alt": "三维台阶图把平均成本、估算时间和评测得分放在同一视图中。"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2026-12-24/alignment.svg",
+      "page": "https://github.com/TomerAberbach/now-spinning/blob/main/docs/how-it-works.md",
+      "image_alt": "甲乙两张唱片都以曲目 A 开场，第二首分别为 B 和 C。听到 B 后，只有甲的曲序吻合。",
+      "image_credit": "科技新品雷达原创图解。虚构曲序示意，假定只有这两个候选版本。",
+      "references": [
+        "https://github.com/TomerAberbach/now-spinning/blob/main/docs/how-it-works.md",
+        "https://github.com/TomerAberbach/now-spinning/blob/main/docs/usage.md"
+      ]
+    },
+    {
+      "key": "thickness",
+      "local": "/assets/2026-12-24/thickness.svg",
+      "page": "https://picrelief.com/",
+      "image_alt": "相同背光照向两块截面，厚度分别为零点八和三毫米。薄处更亮，厚处更暗。",
+      "image_credit": "科技新品雷达原创图解。按 PicRelief 示例厚度绘制。颜色仅表示明暗趋势。",
+      "references": [
+        "https://picrelief.com/",
+        "https://picrelief.com/blog/lithophane-print-settings",
+        "https://labs.getfactor.dev/xmd/docs/examples"
+      ]
+    },
+    {
+      "key": "latency",
+      "local": "/assets/2026-12-24/latency.svg",
+      "page": "https://ai-model-frontier.pages.dev/",
+      "image_alt": "甲生成十秒、查询三十秒，共四十秒。乙生成二十秒、查询五秒，共二十五秒。",
+      "image_credit": "科技新品雷达原创图解。假设各步依次执行。数字为教学示例，非模型实测。",
+      "references": [
+        "https://ai-model-frontier.pages.dev/",
+        "https://artificialanalysis.ai/models?agentic-speed=cost-vs-time-per-task"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "任务清单",
+    "sources": [
+      "https://design-system.service.gov.uk/patterns/complete-multiple-tasks/",
+      "https://design-system.service.gov.uk/components/task-list/",
+      "https://design-system.service.gov.uk/components/task-list/in-progress/",
+      "https://design-system.service.gov.uk/components/task-list/cannot-start-yet/",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "tasks-progress",
+        "local": "/assets/2026-12-24/tasks-progress.png",
+        "page": "https://design-system.service.gov.uk/patterns/complete-multiple-tasks/",
+        "image_page": "https://design-system.service.gov.uk/components/task-list/in-progress/",
+        "original": "https://design-system.service.gov.uk/components/task-list/in-progress/",
+        "crop_px": [
+          20,
+          14,
+          1120,
+          476
+        ],
+        "image_credit": "GOV.UK Design System · Task list，官方示例局部截图。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "求职任务清单将联系方式、工作经历、资格和陈述标为已完成、进行中和未开始。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1100,
+        "height": 462
+      },
+      {
+        "key": "tasks-cannot",
+        "local": "/assets/2026-12-24/tasks-cannot.png",
+        "page": "https://design-system.service.gov.uk/patterns/complete-multiple-tasks/",
+        "image_page": "https://design-system.service.gov.uk/components/task-list/cannot-start-yet/",
+        "original": "https://design-system.service.gov.uk/components/task-list/cannot-start-yet/",
+        "crop_px": [
+          20,
+          14,
+          1120,
+          476
+        ],
+        "image_credit": "GOV.UK Design System · Task list，官方示例局部截图。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "前两项有链接，基金申请一项显示暂不能开始，下面给出公布日期。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1100,
+        "height": 462
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "picrelief",
+      "local": "/assets/2026-12-24/0-logo.svg",
+      "source": "https://picrelief.com/favicon.svg"
+    },
+    {
+      "key": "say-sans",
+      "local": "/assets/2026-12-24/27-logo.svg",
+      "source": "https://adam.am/saysans/"
+    },
+    {
+      "key": "mergeclause",
+      "local": "/assets/2026-12-24/19-logo.svg",
+      "source": "https://mergeclause.com/favicon.svg"
+    },
+    {
+      "key": "orbital",
+      "local": "/assets/2026-12-24/90-logo.svg",
+      "source": "https://orbital-neighborhoods.spandan7724.workers.dev"
+    },
+    {
+      "key": "xmd",
+      "local": "/assets/2026-12-24/94-logo.ico",
+      "source": "https://labs.getfactor.dev/favicon.ico?favicon.1fe8ri6w_fivx.ico"
+    },
+    {
+      "key": "frontier",
+      "local": "/assets/2026-12-24/29-logo.svg",
+      "source": "https://ai-model-frontier.pages.dev/favicon.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "now-spinning",
+      "primary_source": "https://news.ycombinator.com/item?id=51024059",
+      "product_source": "https://github.com/TomerAberbach/now-spinning",
+      "source_published_utc": "2026-12-23T15:06:38Z",
+      "date_basis": "北京时间 12 月 23 日公开介绍",
+      "region_source": "https://github.com/TomerAberbach",
+      "region_basis": "项目维护者 GitHub 资料标注美国新泽西州。",
+      "additional_source": "https://github.com/TomerAberbach/now-spinning/blob/main/docs/how-it-works.md",
+      "release_status": "开源自制项目",
+      "release_utc": "2026-12-22T21:07:15Z",
+      "release_source": "https://github.com/TomerAberbach/now-spinning/releases/tag/v0.3.2",
+      "version": "v0.3.2",
+      "release_date_basis": "北京时间 12 月 23 日发布 v0.3.2"
+    },
+    {
+      "key": "picrelief",
+      "primary_source": "https://news.ycombinator.com/item?id=51032014",
+      "product_source": "https://picrelief.com/",
+      "source_published_utc": "2026-12-24T02:03:33Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "additional_source": "https://picrelief.com/blog/lithophane-print-settings",
+      "release_status": "网页可用",
+      "about": "https://picrelief.com/about"
+    },
+    {
+      "key": "say-sans",
+      "primary_source": "https://news.ycombinator.com/item?id=51028540",
+      "product_source": "https://adam.am/saysans/",
+      "source_published_utc": "2026-12-23T20:34:29Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "additional_source": "https://adam.am/saysans/credits.txt",
+      "release_status": "美式英语早期版",
+      "license": "https://adam.am/saysans/OFL.txt"
+    },
+    {
+      "key": "mergeclause",
+      "primary_source": "https://news.ycombinator.com/item?id=51029358",
+      "product_source": "https://github.com/AnmolSahai/mergeclause",
+      "source_published_utc": "2026-12-23T21:49:21Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "additional_source": "https://mergeclause.com/",
+      "release_status": "开源工具与网页示例",
+      "release_utc": "2026-12-23T21:10:58.790Z",
+      "release_source": "https://www.npmjs.com/package/mergeclause/v/0.2.0",
+      "version": "v0.2.0",
+      "release_date_basis": "北京时间 12 月 24 日发布 v0.2.0",
+      "version_source": "https://registry.npmjs.org/mergeclause",
+      "changelog": "https://raw.githubusercontent.com/AnmolSahai/mergeclause/HEAD/CHANGELOG.md"
+    },
+    {
+      "key": "orbital",
+      "primary_source": "https://news.ycombinator.com/item?id=51024336",
+      "product_source": "https://orbital-neighborhoods.spandan7724.workers.dev",
+      "source_published_utc": "2026-12-23T15:25:52Z",
+      "date_basis": "北京时间 12 月 23 日公开介绍",
+      "additional_source": "https://planet4589.org/space/gcat/",
+      "release_status": "网页交互地图"
+    },
+    {
+      "key": "xmd",
+      "primary_source": "https://news.ycombinator.com/item?id=51024171",
+      "product_source": "https://labs.getfactor.dev",
+      "source_published_utc": "2026-12-23T15:14:11Z",
+      "date_basis": "北京时间 12 月 23 日公开介绍",
+      "region_source": "https://github.com/feweir",
+      "region_basis": "项目维护者 GitHub 资料标注欧洲。",
+      "additional_source": "https://labs.getfactor.dev/xmd/docs/examples",
+      "release_status": "桌面版可下载",
+      "release_utc": "2026-12-21T11:09:39Z",
+      "release_source": "https://github.com/feweir/xmd/releases/tag/v0.3.0",
+      "version": "v0.3.0",
+      "release_date_basis": "北京时间 12 月 21 日发布 v0.3.0"
+    },
+    {
+      "key": "whatis",
+      "primary_source": "https://news.ycombinator.com/item?id=51028778",
+      "product_source": "https://github.com/Cole-Godfrey/whatis.nvim",
+      "source_published_utc": "2026-12-23T20:57:28Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "utc": "2026-12-23T20:57:28Z",
+      "page": "https://github.com/Cole-Godfrey/whatis.nvim",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51028778",
+      "release_source": "https://github.com/Cole-Godfrey/whatis.nvim/releases/tag/v0.13.0",
+      "release_utc": "2026-12-24T02:02:29Z",
+      "demo": "https://cole-godfrey.github.io/whatis.nvim/"
+    },
+    {
+      "key": "setti",
+      "primary_source": "https://news.ycombinator.com/item?id=51026426",
+      "product_source": "https://github.com/Balanov/setti",
+      "source_published_utc": "2026-12-23T17:55:00Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "utc": "2026-12-23T17:55:00Z",
+      "page": "https://github.com/Balanov/setti",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51026426",
+      "release_source": "https://github.com/Balanov/setti/releases/tag/v0.1.0",
+      "release_utc": "2026-12-23T16:43:44Z"
+    },
+    {
+      "key": "frontier",
+      "primary_source": "https://news.ycombinator.com/item?id=51028238",
+      "product_source": "https://ai-model-frontier.pages.dev/",
+      "source_published_utc": "2026-12-23T20:07:52Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "utc": "2026-12-23T20:07:52Z",
+      "page": "https://ai-model-frontier.pages.dev/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51028238",
+      "original_data": "https://artificialanalysis.ai/models?agentic-speed=cost-vs-time-per-task",
+      "snapshot_date": "2026-12-23"
+    }
+  ]
+}

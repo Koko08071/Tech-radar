@@ -1,0 +1,101 @@
+[
+  {
+    "key": "now-spinning",
+    "section": "product",
+    "path": "/assets/2026-12-24/now-spinning.webp",
+    "source": "https://raw.githubusercontent.com/TomerAberbach/now-spinning/main/assets/panel-angle.jpg",
+    "page": "https://github.com/TomerAberbach/now-spinning",
+    "alt": "木框墨水屏挂在唱片封套下方，显示面别、曲名、进度和下一首。",
+    "credit": "图源：Tomer Aberbach · Now Spinning 墨水屏实拍",
+    "bytes": 145322,
+    "local": true
+  },
+  {
+    "key": "picrelief",
+    "section": "product",
+    "path": "/assets/2026-12-24/picrelief.webp",
+    "source": "https://picrelief.com/_astro/print-pug-on.CbWFfzto_1MC4oX.webp",
+    "page": "https://picrelief.com/",
+    "alt": "透光板放在木座上，背光照出小狗和毯子的明暗层次。",
+    "credit": "图源：PicRelief · 白色 PLA 背光打印实拍，官网已裁切",
+    "bytes": 70316,
+    "local": true
+  },
+  {
+    "key": "say-sans",
+    "section": "product",
+    "path": "/assets/2026-12-24/say-sans.webp",
+    "source": "https://adam.am/saysans/",
+    "page": "https://adam.am/saysans/",
+    "alt": "四个以 ough 结尾的英文单词上下排列，字母上方标注不同的读音提示。",
+    "credit": "图源：Adam Miribyan · Say Sans 官网演示截图，已裁切",
+    "bytes": 14030,
+    "local": true
+  },
+  {
+    "key": "mergeclause",
+    "section": "product",
+    "path": "/assets/2026-12-24/mergeclause.webp",
+    "source": "https://mergeclause.com/",
+    "page": "https://github.com/AnmolSahai/mergeclause",
+    "alt": "第 3 条责任条款中否定词和月数被改动，第 6 条高亮适用法律的变化。",
+    "credit": "图源：mergeclause · 官网示例合同对比截图，已裁切",
+    "bytes": 40410,
+    "local": true
+  },
+  {
+    "key": "orbital",
+    "section": "product",
+    "path": "/assets/2026-12-24/orbital.webp",
+    "source": "https://orbital-neighborhoods.spandan7724.workers.dev",
+    "page": "https://orbital-neighborhoods.spandan7724.workers.dev",
+    "alt": "地球周围的点按轨道物体状态分色，下方是带事件标记和总量曲线的时间轴。",
+    "credit": "图源：Orbital Neighborhoods · 历史视图截图，GCAT 数据来自 Jonathan McDowell（CC BY 4.0），地球影像来自 NASA",
+    "bytes": 240664,
+    "local": true
+  },
+  {
+    "key": "xmd",
+    "section": "product",
+    "path": "/assets/2026-12-24/xmd.webp",
+    "source": "https://labs.getfactor.dev/xmd/examples/cold-plate.png",
+    "page": "https://labs.getfactor.dev",
+    "alt": "冷板上盖露出蛇形通道，通道内的多孔结构随路径转弯。",
+    "credit": "图源：XMD · 官方冷板模型渲染图，透明区域加深色底",
+    "bytes": 107080,
+    "local": true
+  },
+  {
+    "key": "whatis",
+    "section": "tool",
+    "path": "/assets/2026-12-24/whatis.webp",
+    "source": "https://raw.githubusercontent.com/Cole-Godfrey/whatis.nvim/HEAD/.github/demo.gif",
+    "page": "https://github.com/Cole-Godfrey/whatis.nvim",
+    "alt": "编辑器浮窗解释一条工作日定时规则并列出接下来的三个时间。",
+    "credit": "图源：Cole Godfrey · 项目演示动图截帧，已裁切",
+    "bytes": 27038,
+    "local": true
+  },
+  {
+    "key": "setti",
+    "section": "tool",
+    "path": "/assets/2026-12-24/setti.webp",
+    "source": "https://github.com/Balanov/setti/releases/download/v0.1.0/screenshot.png",
+    "page": "https://github.com/Balanov/setti",
+    "alt": "设置搜索框下方列出系统主题、透明效果、窗口动画等开关。",
+    "credit": "图源：Setti · v0.1.0 官方俄文界面截图",
+    "bytes": 33350,
+    "local": true
+  },
+  {
+    "key": "frontier",
+    "section": "tool",
+    "path": "/assets/2026-12-24/frontier.webp",
+    "source": "https://ai-model-frontier.pages.dev/",
+    "page": "https://ai-model-frontier.pages.dev/",
+    "alt": "三维台阶图把平均成本、估算时间和评测得分放在同一视图中。",
+    "credit": "图源：AI model frontier in 3D · 网页界面截图，数据来自 Artificial Analysis",
+    "bytes": 130792,
+    "local": true
+  }
+]

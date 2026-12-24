@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>预览里看得清，印出来为什么偏暗？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="40" font-size="19" font-weight="700" fill="#c2d8ed">同一种材料  ·  同一盏灯</text>
+<rect x="34" y="64" width="166" height="46" rx="5" fill="#fff4bf"/>
+<text x="117" y="94" font-size="19" font-weight="700" fill="#1a2939">较亮</text>
+<rect x="53" y="171" width="128" height="20" rx="5" fill="#90b2ca"/>
+<text x="117" y="187.0" font-size="17" font-weight="700" fill="#122a40">0.8 mm</text>
+<path d="M75 222L75 201" stroke="#ffcf8d" stroke-width="2" stroke-linecap="round"/>
+<path d="M70 208l5 -9 5 9" fill="none" stroke="#ffcf8d" stroke-width="2"/>
+<path d="M117 222L117 201" stroke="#ffcf8d" stroke-width="2" stroke-linecap="round"/>
+<path d="M112 208l5 -9 5 9" fill="none" stroke="#ffcf8d" stroke-width="2"/>
+<path d="M159 222L159 201" stroke="#ffcf8d" stroke-width="2" stroke-linecap="round"/>
+<path d="M154 208l5 -9 5 9" fill="none" stroke="#ffcf8d" stroke-width="2"/>
+<rect x="39" y="229" width="156" height="6" rx="5" fill="#ffcf8d"/>
+<text x="117" y="260" font-size="16" font-weight="500" fill="#ffcf8d">背光</text>
+<rect x="260" y="64" width="166" height="46" rx="5" fill="#ae8963"/>
+<text x="343" y="94" font-size="19" font-weight="700" fill="#1a2939">较暗</text>
+<rect x="279" y="116" width="128" height="75" rx="5" fill="#90b2ca"/>
+<text x="343" y="159.5" font-size="17" font-weight="700" fill="#122a40">3.0 mm</text>
+<path d="M301 222L301 201" stroke="#ffcf8d" stroke-width="2" stroke-linecap="round"/>
+<path d="M296 208l5 -9 5 9" fill="none" stroke="#ffcf8d" stroke-width="2"/>
+<path d="M343 222L343 201" stroke="#ffcf8d" stroke-width="2" stroke-linecap="round"/>
+<path d="M338 208l5 -9 5 9" fill="none" stroke="#ffcf8d" stroke-width="2"/>
+<path d="M385 222L385 201" stroke="#ffcf8d" stroke-width="2" stroke-linecap="round"/>
+<path d="M380 208l5 -9 5 9" fill="none" stroke="#ffcf8d" stroke-width="2"/>
+<rect x="265" y="229" width="156" height="6" rx="5" fill="#ffcf8d"/>
+<text x="343" y="260" font-size="16" font-weight="500" fill="#ffcf8d">背光</text>
+<path d="M230 60L230 254" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+</svg>
