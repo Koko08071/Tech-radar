@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.24
+## 最新刊期 · 2026.12.25
 
-- Now Spinning · 唱片翻到 B 面，墙上的墨水屏也能跟上。
-- PicRelief · 把照片的明暗，变成能透光的厚薄。
-- Say Sans · 同样写着 ough，怎么读出四种声音？
-- mergeclause · 同一句合同被两个人改过，谁的版本留下？
-- Orbital Neighborhoods · 把地球身边的轨道物体倒回 1957 年。
-- XMD · 沿着冷却液的流向，改变冷板内部的孔格。
+- CubeMage · 转动手里的魔方，屏幕上的教练跟着走。
+- DocTwill · 旧表格上的“创建订单”，会把订单发出去吗？
+- Aman Check · 二手 Mac 验机报告，哪些项目还没测？
+- Deforestation Scanner · 卫星图上少了一块绿，哪里值得去现场看？
+- Typst Visual Editor · 在整篇论文里，直接编辑引用的章节。
+- Causality · 一台服务器下线，另一台能接住多少请求？
 
-工具包括 whatis.nvim、Setti、AI Model Frontier。产品研习讨论「任务清单」。
+工具包括 Postermaker、GitLab CI X-Ray、SoftRyva PDF Studio。产品研习讨论「字数限制」。
 
 ## 日报选品与配图
 
@@ -78,8 +78,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-24）
-│   ├── archive/                # 11 月 17 日–12 月 23 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-25）
+│   ├── archive/                # 11 月 17 日–12 月 24 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

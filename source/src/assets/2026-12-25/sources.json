@@ -1,0 +1,345 @@
+{
+  "edition": "2026-12-25",
+  "published_at": "2026-12-25",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "cubemage",
+      "local": "/assets/2026-12-25/cubemage.webp",
+      "page": "https://cubemage.natn.io/",
+      "original": "https://cubemage.natn.io/",
+      "image_page": "https://cubemage.natn.io/",
+      "image_credit": "图源：CubeMage · 官网练习界面截图",
+      "image_alt": "魔方上标出白橙棱块，右边列出当前位置、目标位置与转动步骤。"
+    },
+    {
+      "key": "doctwill",
+      "local": "/assets/2026-12-25/doctwill.webp",
+      "page": "https://www.doctwill.com/",
+      "original": "https://www.doctwill.com/",
+      "image_page": "https://www.doctwill.com/",
+      "image_credit": "图源：DocTwill · 官网工作簿讲解截图，已裁切",
+      "image_alt": "左侧为备件表，右侧说明按钮会读取哪些行，下面给出结论和出处。",
+      "crop_px": [
+        19,
+        3,
+        1340,
+        703
+      ]
+    },
+    {
+      "key": "aman-check",
+      "local": "/assets/2026-12-25/aman-check.webp",
+      "page": "https://github.com/MidZai/aman_check",
+      "original": "https://raw.githubusercontent.com/MidZai/aman_check/main/docs/screenshots/overview.png",
+      "image_page": "https://github.com/MidZai/aman_check",
+      "image_credit": "图源：Aman Check · 项目仓库概览截图",
+      "image_alt": "MacBook Pro 硬件概览列出电池容量、固态硬盘健康数据和通电时间。"
+    },
+    {
+      "key": "deforestation",
+      "local": "/assets/2026-12-25/deforestation.webp",
+      "page": "https://deforestation-scanner.tech/",
+      "original": "https://deforestation-scanner.tech/",
+      "image_page": "https://deforestation-scanner.tech/",
+      "image_credit": "图源：Deforestation Scanner · 官网案例截图，已裁切。PlanetScope 影像对照来自 Sai Ganesh Veeravalli 的研究",
+      "image_alt": "印度 Hasdeo Arand 矿区的前后对照影像，中间有可拖动分隔线，左侧列出原案例估算。",
+      "crop_px": [
+        58,
+        0,
+        1300,
+        480
+      ]
+    },
+    {
+      "key": "typst-wysiwyg",
+      "local": "/assets/2026-12-25/typst-wysiwyg.webp",
+      "page": "https://explosion-scratch.github.io/typst-wysiwyg/",
+      "original": "https://raw.githubusercontent.com/Explosion-Scratch/typst-wysiwyg/HEAD/docs/images/editor.png",
+      "image_page": "https://github.com/Explosion-Scratch/typst-wysiwyg",
+      "image_credit": "图源：Typst WYSIWYG Editor · 项目仓库编辑界面截图",
+      "image_alt": "左侧是页面缩略图，右侧文档中正在编辑一条数学公式。"
+    },
+    {
+      "key": "causality",
+      "local": "/assets/2026-12-25/causality.webp",
+      "page": "https://causality-lab.vercel.app/",
+      "original": "https://causality-lab.vercel.app/",
+      "image_page": "https://causality-lab.vercel.app/",
+      "image_credit": "图源：Causality · 官网模拟运行截图，已裁切",
+      "image_alt": "请求从客户端经负载均衡器流向两台服务器和数据库，底部显示完成数及延迟。",
+      "crop_px": [
+        75,
+        94,
+        1284,
+        792
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "key": "postermaker",
+      "local": "/assets/2026-12-25/postermaker.webp",
+      "page": "https://postermaker.savrum.com",
+      "original": "https://postermaker.savrum.com",
+      "image_page": "https://postermaker.savrum.com",
+      "image_credit": "图源：Postermaker · 官网打印预览截图，已裁切",
+      "image_alt": "海报被分成两列四行，纸张标有 A1 至 D2 编号，右侧设置重叠宽度和纸张方向。",
+      "crop_px": [
+        316,
+        55,
+        1352,
+        916
+      ]
+    },
+    {
+      "key": "gitlab-xray",
+      "local": "/assets/2026-12-25/gitlab-xray.webp",
+      "page": "https://wakeci.dev/xray",
+      "original": "https://wakeci.dev/xray",
+      "image_page": "https://wakeci.dev/xray",
+      "image_credit": "图源：Wake · GitLab CI X-Ray 示例排程截图，已裁切",
+      "image_alt": "示例流水线按行展示任务耗时和关键路径，顶部列出两种排程的预计总时长。",
+      "crop_px": [
+        105,
+        71,
+        1247,
+        855
+      ]
+    },
+    {
+      "key": "pdf-studio",
+      "local": "/assets/2026-12-25/pdf-studio.webp",
+      "page": "https://softryva.com/tools/pdf-studio/",
+      "original": "https://softryva.com/tools/pdf-studio/",
+      "image_page": "https://softryva.com/tools/pdf-studio/",
+      "image_credit": "图源：SoftRyva · 内置 PDF 样稿截图",
+      "image_alt": "编辑区打开一份三页样稿，底部为可选择的页面缩略图，两侧有整理工具和导出选项。"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2026-12-25/alignment.svg",
+      "page": "https://sgveeravalli.com/blog/2025/hasdeoarand/",
+      "image_alt": "两条时间轴共用年份刻度，案例影像从 2016 到 2025，扫描从 2017 到 2024。",
+      "image_credit": "科技新品雷达原创图解。横线对照两组影像的年份，长度不表示损失面积。",
+      "references": [
+        "https://sgveeravalli.com/blog/2025/hasdeoarand/",
+        "https://deforestation-scanner.tech/",
+        "https://deforestation-scanner.tech/docs/methodology.html"
+      ]
+    },
+    {
+      "key": "evidence",
+      "local": "/assets/2026-12-25/evidence.svg",
+      "page": "https://github.com/MidZai/aman_check",
+      "image_alt": "十格中八格表示正常，两格带问号表示未测。下方分别标明通过率和覆盖率。",
+      "image_credit": "科技新品雷达原创图解。假设十项检查同等计数，非真实验机报告。",
+      "references": [
+        "https://github.com/MidZai/aman_check",
+        "https://www.doctwill.com/changelog"
+      ]
+    },
+    {
+      "key": "schedule",
+      "local": "/assets/2026-12-25/schedule.svg",
+      "page": "https://wakeci.dev/xray",
+      "image_alt": "两项构建各需八分钟和两分钟，测试需三分钟。等待整组构建结束需十一分钟，只等相关构建需八分钟。",
+      "image_credit": "科技新品雷达原创图解。教学排程假设有两台空闲机器，单位为分钟。",
+      "references": [
+        "https://wakeci.dev/xray",
+        "https://docs.gitlab.com/ci/yaml/needs/"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "字数限制",
+    "sources": [
+      "https://design-system.service.gov.uk/components/character-count/",
+      "https://design-system.service.gov.uk/components/character-count/default/",
+      "https://design-system.service.gov.uk/components/character-count/threshold/",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "count-near",
+        "local": "/assets/2026-12-25/count-near.png",
+        "page": "https://design-system.service.gov.uk/components/character-count/",
+        "image_page": "https://design-system.service.gov.uk/components/character-count/default/",
+        "original": "https://design-system.service.gov.uk/components/character-count/default/",
+        "crop_px": [
+          12,
+          15,
+          1088,
+          643
+        ],
+        "image_credit": "GOV.UK Design System · Character count，官方示例截图，演示文本由编辑填入，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "官方示例中输入一段志愿活动说明，计数器提示还剩 21 个字符。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1076,
+        "height": 628
+      },
+      {
+        "key": "count-over",
+        "local": "/assets/2026-12-25/count-over.png",
+        "page": "https://design-system.service.gov.uk/components/character-count/",
+        "image_page": "https://design-system.service.gov.uk/components/character-count/default/",
+        "original": "https://design-system.service.gov.uk/components/character-count/default/",
+        "crop_px": [
+          12,
+          15,
+          1088,
+          643
+        ],
+        "image_credit": "GOV.UK Design System · Character count，官方示例截图，演示文本由编辑填入，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "同一段文字加上答疑活动说明后，红色提示指出多了 16 个字符。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1076,
+        "height": 628
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "cubemage",
+      "local": "/assets/2026-12-25/27-logo.svg",
+      "source": "https://cubemage.natn.io/logo.svg"
+    },
+    {
+      "key": "doctwill",
+      "local": "/assets/2026-12-25/84-logo.png",
+      "source": "https://www.doctwill.com/favicon-32.png"
+    },
+    {
+      "key": "aman-check",
+      "local": "/assets/2026-12-25/71-logo.png",
+      "source": "https://raw.githubusercontent.com/MidZai/aman_check/main/Branding/Aman-Disk-brand/app-icon/aman-icon-macos-1024.png"
+    },
+    {
+      "key": "deforestation",
+      "local": "/assets/2026-12-25/90-logo.svg",
+      "source": "https://deforestation-scanner.tech/assets/mark.svg"
+    },
+    {
+      "key": "causality",
+      "local": "/assets/2026-12-25/78-logo.svg",
+      "source": "https://causality-lab.vercel.app/favicon.svg"
+    },
+    {
+      "key": "postermaker",
+      "local": "/assets/2026-12-25/83-logo.svg",
+      "source": "https://postermaker.savrum.com"
+    },
+    {
+      "key": "gitlab-xray",
+      "local": "/assets/2026-12-25/85-logo.svg",
+      "source": "https://wakeci.dev/favicon.svg"
+    },
+    {
+      "key": "pdf-studio",
+      "local": "/assets/2026-12-25/96-logo.webp",
+      "source": "https://softryva.com/images/softryva-favicon.webp"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "cubemage",
+      "primary_source": "https://news.ycombinator.com/item?id=51042235",
+      "product_source": "https://cubemage.natn.io/",
+      "source_published_utc": "2026-12-24T20:15:21Z",
+      "date_basis": "北京时间 12 月 25 日公开介绍",
+      "region_source": "https://github.com/nat-n",
+      "region_basis": "项目维护者 GitHub 资料标注瑞士洛桑。",
+      "additional_source": "https://github.com/nat-n/CubeMage",
+      "release_status": "网页可体验"
+    },
+    {
+      "key": "doctwill",
+      "primary_source": "https://news.ycombinator.com/item?id=51038159",
+      "product_source": "https://www.doctwill.com/",
+      "source_published_utc": "2026-12-24T14:33:27Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "additional_source": "https://www.doctwill.com/changelog",
+      "release_status": "v0.5.0 测试版",
+      "release_source": "https://www.doctwill.com/changelog",
+      "version": "0.5.0",
+      "release_date": "2026-12-25",
+      "package_metadata": "https://pypi.org/pypi/doctwill/json"
+    },
+    {
+      "key": "aman-check",
+      "primary_source": "https://news.ycombinator.com/item?id=51038933",
+      "product_source": "https://github.com/MidZai/aman_check",
+      "source_published_utc": "2026-12-24T15:36:18Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "additional_source": "https://github.com/MidZai/aman_check/releases/tag/v1.1.4",
+      "release_status": "v1.1.4 更新",
+      "release_source": "https://github.com/MidZai/aman_check/releases",
+      "release_utc": "2026-12-24T08:25:34Z"
+    },
+    {
+      "key": "deforestation",
+      "primary_source": "https://news.ycombinator.com/item?id=51037658",
+      "product_source": "https://deforestation-scanner.tech/",
+      "source_published_utc": "2026-12-24T13:51:59Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "additional_source": "https://deforestation-scanner.tech/docs/methodology.html",
+      "release_status": "在线扫描工具",
+      "case_study": "https://sgveeravalli.com/blog/2025/hasdeoarand/"
+    },
+    {
+      "key": "typst-wysiwyg",
+      "primary_source": "https://news.ycombinator.com/item?id=51043229",
+      "product_source": "https://explosion-scratch.github.io/typst-wysiwyg/",
+      "source_published_utc": "2026-12-24T21:51:22Z",
+      "date_basis": "北京时间 12 月 25 日公开介绍",
+      "additional_source": "https://github.com/Explosion-Scratch/typst-wysiwyg",
+      "release_status": "Alpha 试用版"
+    },
+    {
+      "key": "causality",
+      "primary_source": "https://news.ycombinator.com/item?id=51038456",
+      "product_source": "https://causality-lab.vercel.app/",
+      "source_published_utc": "2026-12-24T14:59:24Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "release_status": "浏览器模拟器"
+    },
+    {
+      "key": "postermaker",
+      "primary_source": "https://news.ycombinator.com/item?id=51038174",
+      "product_source": "https://postermaker.savrum.com",
+      "source_published_utc": "2026-12-24T14:34:24Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "utc": "2026-12-24T14:34:24Z",
+      "page": "https://postermaker.savrum.com",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51038174"
+    },
+    {
+      "key": "gitlab-xray",
+      "primary_source": "https://news.ycombinator.com/item?id=51038138",
+      "product_source": "https://wakeci.dev/xray",
+      "source_published_utc": "2026-12-24T14:31:56Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "utc": "2026-12-24T14:31:56Z",
+      "page": "https://wakeci.dev/xray",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51038138"
+    },
+    {
+      "key": "pdf-studio",
+      "primary_source": "https://news.ycombinator.com/item?id=51037060",
+      "product_source": "https://softryva.com/tools/pdf-studio/",
+      "source_published_utc": "2026-12-24T13:01:09Z",
+      "date_basis": "北京时间 12 月 24 日公开介绍",
+      "utc": "2026-12-24T13:01:09Z",
+      "page": "https://softryva.com/tools/pdf-studio/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51037060"
+    }
+  ]
+}

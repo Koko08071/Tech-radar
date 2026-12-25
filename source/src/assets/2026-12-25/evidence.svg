@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>没有发现问题，和没有检查差多远？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="40" font-size="20" font-weight="700" fill="#c2d8ed">原计划检查 10 项</text>
+<rect x="34" y="66" width="32" height="39" rx="5" fill="#82eadb"/>
+<text x="50" y="93" font-size="21" font-weight="700" fill="#14283c">✓</text>
+<rect x="74" y="66" width="32" height="39" rx="5" fill="#82eadb"/>
+<text x="90" y="93" font-size="21" font-weight="700" fill="#14283c">✓</text>
+<rect x="114" y="66" width="32" height="39" rx="5" fill="#82eadb"/>
+<text x="130" y="93" font-size="21" font-weight="700" fill="#14283c">✓</text>
+<rect x="154" y="66" width="32" height="39" rx="5" fill="#82eadb"/>
+<text x="170" y="93" font-size="21" font-weight="700" fill="#14283c">✓</text>
+<rect x="194" y="66" width="32" height="39" rx="5" fill="#82eadb"/>
+<text x="210" y="93" font-size="21" font-weight="700" fill="#14283c">✓</text>
+<rect x="234" y="66" width="32" height="39" rx="5" fill="#82eadb"/>
+<text x="250" y="93" font-size="21" font-weight="700" fill="#14283c">✓</text>
+<rect x="274" y="66" width="32" height="39" rx="5" fill="#82eadb"/>
+<text x="290" y="93" font-size="21" font-weight="700" fill="#14283c">✓</text>
+<rect x="314" y="66" width="32" height="39" rx="5" fill="#82eadb"/>
+<text x="330" y="93" font-size="21" font-weight="700" fill="#14283c">✓</text>
+<rect x="354" y="66" width="32" height="39" rx="5" fill="#ffcf8d"/>
+<text x="370" y="93" font-size="21" font-weight="700" fill="#14283c">?</text>
+<rect x="394" y="66" width="32" height="39" rx="5" fill="#ffcf8d"/>
+<text x="410" y="93" font-size="21" font-weight="700" fill="#14283c">?</text>
+<text x="190" y="134" font-size="18" font-weight="700" fill="#82eadb">8 项正常</text>
+<text x="390" y="134" font-size="16" font-weight="700" fill="#ffcf8d">2 项未测</text>
+<path d="M30 154L430 154" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="123" y="193" font-size="17" font-weight="500" fill="#c2d8ed">已测项通过率</text>
+<text x="123" y="240" font-size="29" font-weight="700" fill="#82eadb">8 / 8</text>
+<text x="337" y="193" font-size="17" font-weight="500" fill="#c2d8ed">检查覆盖率</text>
+<text x="337" y="240" font-size="29" font-weight="700" fill="#ffcf8d">8 / 10</text>
+</svg>

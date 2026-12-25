@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>一项测试提前了，整条流水线能快多少？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="129" y="34" font-size="18" font-weight="700" fill="#c2d8ed">等两项构建完成</text>
+<text x="377" y="34" font-size="18" font-weight="700" fill="#82eadb">11 分钟</text>
+<rect x="46" y="49" width="262" height="31" rx="3" fill="#97b8de"/>
+<text x="177.0" y="71" font-size="16" font-weight="700" fill="#102339">另一项构建  8</text>
+<rect x="46" y="84" width="64" height="31" rx="3" fill="#82eadb"/>
+<text x="78.0" y="106" font-size="16" font-weight="700" fill="#102339">网页 2</text>
+<rect x="310" y="84" width="97" height="31" rx="3" fill="#ffcf8d"/>
+<text x="358.5" y="106" font-size="16" font-weight="700" fill="#102339">测试 3</text>
+<text x="210" y="105" font-size="16" font-weight="500" fill="#c2d8ed">等待 6 分钟</text>
+<text x="129" y="157" font-size="18" font-weight="700" fill="#c2d8ed">只等网页构建完成</text>
+<text x="377" y="157" font-size="18" font-weight="700" fill="#82eadb">8 分钟</text>
+<rect x="46" y="172" width="262" height="31" rx="3" fill="#97b8de"/>
+<text x="177.0" y="194" font-size="16" font-weight="700" fill="#102339">另一项构建  8</text>
+<rect x="46" y="207" width="64" height="31" rx="3" fill="#82eadb"/>
+<text x="78.0" y="229" font-size="16" font-weight="700" fill="#102339">网页 2</text>
+<rect x="112" y="207" width="97" height="31" rx="3" fill="#ffcf8d"/>
+<text x="160.5" y="229" font-size="16" font-weight="700" fill="#102339">测试 3</text>
+<text x="230" y="266" font-size="17" font-weight="500" fill="#c2d8ed">总用时减少 3 分钟</text>
+</svg>

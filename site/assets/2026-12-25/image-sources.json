@@ -1,0 +1,101 @@
+[
+  {
+    "key": "cubemage",
+    "section": "product",
+    "path": "/assets/2026-12-25/cubemage.webp",
+    "source": "https://cubemage.natn.io/",
+    "page": "https://cubemage.natn.io/",
+    "alt": "魔方上标出白橙棱块，右边列出当前位置、目标位置与转动步骤。",
+    "credit": "图源：CubeMage · 官网练习界面截图",
+    "bytes": 76748,
+    "local": true
+  },
+  {
+    "key": "doctwill",
+    "section": "product",
+    "path": "/assets/2026-12-25/doctwill.webp",
+    "source": "https://www.doctwill.com/",
+    "page": "https://www.doctwill.com/",
+    "alt": "左侧为备件表，右侧说明按钮会读取哪些行，下面给出结论和出处。",
+    "credit": "图源：DocTwill · 官网工作簿讲解截图，已裁切",
+    "bytes": 135460,
+    "local": true
+  },
+  {
+    "key": "aman-check",
+    "section": "product",
+    "path": "/assets/2026-12-25/aman-check.webp",
+    "source": "https://raw.githubusercontent.com/MidZai/aman_check/main/docs/screenshots/overview.png",
+    "page": "https://github.com/MidZai/aman_check",
+    "alt": "MacBook Pro 硬件概览列出电池容量、固态硬盘健康数据和通电时间。",
+    "credit": "图源：Aman Check · 项目仓库概览截图",
+    "bytes": 47304,
+    "local": true
+  },
+  {
+    "key": "deforestation",
+    "section": "product",
+    "path": "/assets/2026-12-25/deforestation.webp",
+    "source": "https://deforestation-scanner.tech/",
+    "page": "https://deforestation-scanner.tech/",
+    "alt": "印度 Hasdeo Arand 矿区的前后对照影像，中间有可拖动分隔线，左侧列出原案例估算。",
+    "credit": "图源：Deforestation Scanner · 官网案例截图，已裁切。PlanetScope 影像对照来自 Sai Ganesh Veeravalli 的研究",
+    "bytes": 97166,
+    "local": true
+  },
+  {
+    "key": "typst-wysiwyg",
+    "section": "product",
+    "path": "/assets/2026-12-25/typst-wysiwyg.webp",
+    "source": "https://raw.githubusercontent.com/Explosion-Scratch/typst-wysiwyg/HEAD/docs/images/editor.png",
+    "page": "https://explosion-scratch.github.io/typst-wysiwyg/",
+    "alt": "左侧是页面缩略图，右侧文档中正在编辑一条数学公式。",
+    "credit": "图源：Typst WYSIWYG Editor · 项目仓库编辑界面截图",
+    "bytes": 101548,
+    "local": true
+  },
+  {
+    "key": "causality",
+    "section": "product",
+    "path": "/assets/2026-12-25/causality.webp",
+    "source": "https://causality-lab.vercel.app/",
+    "page": "https://causality-lab.vercel.app/",
+    "alt": "请求从客户端经负载均衡器流向两台服务器和数据库，底部显示完成数及延迟。",
+    "credit": "图源：Causality · 官网模拟运行截图，已裁切",
+    "bytes": 31260,
+    "local": true
+  },
+  {
+    "key": "postermaker",
+    "section": "tool",
+    "path": "/assets/2026-12-25/postermaker.webp",
+    "source": "https://postermaker.savrum.com",
+    "page": "https://postermaker.savrum.com",
+    "alt": "海报被分成两列四行，纸张标有 A1 至 D2 编号，右侧设置重叠宽度和纸张方向。",
+    "credit": "图源：Postermaker · 官网打印预览截图，已裁切",
+    "bytes": 45482,
+    "local": true
+  },
+  {
+    "key": "gitlab-xray",
+    "section": "tool",
+    "path": "/assets/2026-12-25/gitlab-xray.webp",
+    "source": "https://wakeci.dev/xray",
+    "page": "https://wakeci.dev/xray",
+    "alt": "示例流水线按行展示任务耗时和关键路径，顶部列出两种排程的预计总时长。",
+    "credit": "图源：Wake · GitLab CI X-Ray 示例排程截图，已裁切",
+    "bytes": 53738,
+    "local": true
+  },
+  {
+    "key": "pdf-studio",
+    "section": "tool",
+    "path": "/assets/2026-12-25/pdf-studio.webp",
+    "source": "https://softryva.com/tools/pdf-studio/",
+    "page": "https://softryva.com/tools/pdf-studio/",
+    "alt": "编辑区打开一份三页样稿，底部为可选择的页面缩略图，两侧有整理工具和导出选项。",
+    "credit": "图源：SoftRyva · 内置 PDF 样稿截图",
+    "bytes": 111906,
+    "local": true
+  }
+]
