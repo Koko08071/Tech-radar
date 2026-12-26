@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 112 112" width="512" height="512">
+  <!-- 8-płatkowa korona kwiatu jako jedna czysta ścieżka wektorowa -->
+  <path fill="#F44E42" d="M 46.19 26.67
+       A 14 14 0 1 1 73.81 26.67
+       A 14 14 0 1 1 93.33 46.19
+       A 14 14 0 1 1 93.33 73.81
+       A 14 14 0 1 1 73.81 93.33
+       A 14 14 0 1 1 46.19 93.33
+       A 14 14 0 1 1 26.67 73.81
+       A 14 14 0 1 1 26.67 46.19
+       A 14 14 0 1 1 46.19 26.67 Z" />
+  <!-- Środek kwiatu -->
+  <circle cx="60" cy="60" r="21" fill="#F39C12" />
+</svg>

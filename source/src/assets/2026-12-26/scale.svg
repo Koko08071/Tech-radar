@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>纸上尺寸偏小，先量图纸还是零件？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="32" font-size="19" font-weight="700" fill="#c2d8ed">校验线与零件图宽  ·  毫米</text>
+<text x="230" y="65" font-size="18" font-weight="700" fill="#82eadb">按 100% 打印</text>
+<text x="64" y="101" font-size="16" font-weight="500" fill="#c2d8ed">校验线</text>
+<text x="398" y="101" font-size="17" font-weight="700" fill="#82eadb">50</text>
+<path d="M107 95L351 95" stroke="#82eadb" stroke-width="2" stroke-linecap="round"/>
+<path d="M107 87L107 103" stroke="#82eadb" stroke-width="2" stroke-linecap="round"/>
+<path d="M351 87L351 103" stroke="#82eadb" stroke-width="2" stroke-linecap="round"/>
+<text x="64" y="136" font-size="16" font-weight="500" fill="#c2d8ed">零件图</text>
+<text x="398" y="136" font-size="17" font-weight="700" fill="#82eadb">50</text>
+<rect x="107" y="121" width="244" height="18" rx="2" fill="#82eadb"/>
+<text x="230" y="178" font-size="18" font-weight="700" fill="#ffcf8d">整页缩到 95%</text>
+<text x="64" y="214" font-size="16" font-weight="500" fill="#c2d8ed">校验线</text>
+<text x="398" y="214" font-size="17" font-weight="700" fill="#ffcf8d">47.5</text>
+<path d="M107 208L338.8 208" stroke="#ffcf8d" stroke-width="2" stroke-linecap="round"/>
+<path d="M107 200L107 216" stroke="#ffcf8d" stroke-width="2" stroke-linecap="round"/>
+<path d="M338.8 200L338.8 216" stroke="#ffcf8d" stroke-width="2" stroke-linecap="round"/>
+<text x="64" y="249" font-size="16" font-weight="500" fill="#c2d8ed">零件图</text>
+<text x="398" y="249" font-size="17" font-weight="700" fill="#ffcf8d">47.5</text>
+<rect x="107" y="234" width="231.8" height="18" rx="2" fill="#ffcf8d"/>
+</svg>

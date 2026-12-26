@@ -1,0 +1,342 @@
+{
+  "edition": "2026-12-26",
+  "published_at": "2026-12-26",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "filamech",
+      "local": "/assets/2026-12-26/filamech.webp",
+      "page": "https://printmytoy.app",
+      "original": "https://printmytoy.app",
+      "image_page": "https://printmytoy.app",
+      "image_credit": "图源：Danilo Campos · Filamech 官网交互模型截图",
+      "image_alt": "左侧展示骨架和整机的打印估算，右侧是配有扳手的白色机器人三维模型。"
+    },
+    {
+      "key": "rejigged",
+      "local": "/assets/2026-12-26/rejigged.webp",
+      "page": "https://rejigged.app/",
+      "original": "https://rejigged.app/img/film-165575b8fa66a771.webp",
+      "image_page": "https://rejigged.app/striking-scorpion.html",
+      "image_credit": "图源：Rejigged · 机械蝎三维模型演示封面，非实拍，已裁切",
+      "image_alt": "黄色与黑色积木组成的八足机械蝎，尾部高高弯起，前方伸出两只钳子。",
+      "crop_px": [
+        90,
+        87,
+        633,
+        493
+      ]
+    },
+    {
+      "key": "human-timeline",
+      "local": "/assets/2026-12-26/human-timeline.webp",
+      "page": "https://humantimelineproject.pages.dev/",
+      "original": "https://humantimelineproject.pages.dev/",
+      "image_page": "https://humantimelineproject.pages.dev/",
+      "image_credit": "图源：Human Timeline Project · 地图截图，边界经简化，来自 Cliopatria（CC BY 4.0），底图来自 Natural Earth",
+      "image_alt": "公元 500 年的世界地图，年份和收录数量显示在左下方，时间轴贯穿底部。",
+      "data_source": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "key": "orderpilot",
+      "local": "/assets/2026-12-26/orderpilot.webp",
+      "page": "https://www.orderpilot.com.ng/",
+      "original": "https://www.orderpilot.com.ng/assets/landing/showcase-orders.png",
+      "image_page": "https://www.orderpilot.com.ng/assets/landing/showcase-orders.png",
+      "image_credit": "图源：OrderPilot · 官网订单工作台示例截图，已裁切",
+      "image_alt": "订单页将提取出的结构化字段与买家的原始消息并列，黄色提示提醒商家复核。",
+      "crop_px": [
+        242,
+        355,
+        1420,
+        896
+      ]
+    },
+    {
+      "key": "drop-lab",
+      "local": "/assets/2026-12-26/drop-lab.webp",
+      "page": "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site",
+      "original": "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site",
+      "image_page": "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site",
+      "image_credit": "图源：Drop Lab · 编辑运行网页仿真截帧，非实测",
+      "image_alt": "瓷砖模式下两只耳机分别沿橙色和蓝色轨迹反弹，右侧可调节高度、倾角和地面。"
+    },
+    {
+      "key": "plinket",
+      "local": "/assets/2026-12-26/plinket.webp",
+      "page": "https://plinket.mmaik.com/",
+      "original": "https://plinket.mmaik.com/",
+      "image_page": "https://plinket.mmaik.com/",
+      "image_credit": "图源：Plinket · 官网应用界面展示区截图，已裁切",
+      "image_alt": "夕阳下的樱花盆景、夜间花园和种子组合工坊三个手机界面并排展示。",
+      "crop_px": [
+        152,
+        128,
+        1208,
+        777
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "key": "drafting-table",
+      "local": "/assets/2026-12-26/drafting-table.webp",
+      "page": "https://drafting-table.justice.engineering/stl-to-svg/",
+      "original": "https://drafting-table.justice.engineering/stl-to-svg/",
+      "image_page": "https://drafting-table.justice.engineering/stl-to-svg/",
+      "image_credit": "图源：Drafting Table · 在线转换器示例截图",
+      "image_alt": "角码的俯视图、等轴测图、正视图和右视图排成两行，右侧显示模型单位和尺寸。"
+    },
+    {
+      "key": "leaksweep",
+      "local": "/assets/2026-12-26/leaksweep.webp",
+      "page": "https://leaksweep.stunlist.com/",
+      "original": "https://leaksweep.stunlist.com/",
+      "image_page": "https://leaksweep.stunlist.com/",
+      "image_credit": "图源：LeakSweep · 内置模拟账单扫描结果截图，已裁切",
+      "image_alt": "上方列出年支出估算和涨价次数，下方用黄色标记订阅原价。",
+      "crop_px": [
+        178,
+        0,
+        1182,
+        754
+      ]
+    },
+    {
+      "key": "microsprite",
+      "local": "/assets/2026-12-26/microsprite.webp",
+      "page": "https://microsprite.com/",
+      "original": "https://microsprite.com/editor",
+      "image_page": "https://microsprite.com/editor",
+      "image_credit": "图源：Microsprite · 官网示例在编辑器中的截图，已裁切",
+      "image_alt": "左侧是四帧像素角色缩略图，中间是编辑网格，右侧展示预览、播放速度和洋葱皮设置。",
+      "crop_px": [
+        0,
+        0,
+        1360,
+        858
+      ]
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2026-12-26/alignment.svg",
+      "page": "https://printmytoy.app",
+      "image_alt": "骨架估算用时 99 分钟、耗材 18.6 克，完整套件 268 分钟、52.8 克，两者相差 169 分钟。",
+      "image_credit": "科技新品雷达原创图解。按 Filamech 页面估算绘制。169 分钟是两种打印范围的差值，不是整机节省的工时。",
+      "references": [
+        "https://printmytoy.app",
+        "https://raw.githubusercontent.com/daniloc/filamech/HEAD/docs/STATUS.md",
+        "https://rejigged.app/checks.html"
+      ]
+    },
+    {
+      "key": "billing",
+      "local": "/assets/2026-12-26/billing.svg",
+      "page": "https://leaksweep.stunlist.com/sample-statement.csv",
+      "image_alt": "一月 4 美元，二月至六月每月 17 美元。半年实付合计 89 美元，按现价续订一年估计为 204 美元。",
+      "image_credit": "科技新品雷达原创图解。根据 LeakSweep 内置虚构交易计算，单位为美元。",
+      "references": [
+        "https://leaksweep.stunlist.com/sample-statement.csv",
+        "https://leaksweep.stunlist.com/"
+      ]
+    },
+    {
+      "key": "scale",
+      "local": "/assets/2026-12-26/scale.svg",
+      "page": "https://drafting-table.justice.engineering/support.html#print-scale",
+      "image_alt": "同一份图纸按实际大小打印时，校验线和零件投影各为 50 毫米，缩放到百分之九十五后均为 47.5 毫米。",
+      "image_credit": "科技新品雷达原创图解。教学推算，假设视图比例为 1∶2。实际缩放量取决于打印设置。",
+      "references": [
+        "https://drafting-table.justice.engineering/support.html#print-scale",
+        "https://drafting-table.justice.engineering/stl-to-svg/"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "单选与多选",
+    "sources": [
+      "https://design-system.service.gov.uk/components/radios/",
+      "https://design-system.service.gov.uk/components/checkboxes/",
+      "https://design-system.service.gov.uk/components/radios/default/",
+      "https://design-system.service.gov.uk/components/checkboxes/default/",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "choice-single",
+        "local": "/assets/2026-12-26/choice-single.png",
+        "page": "https://design-system.service.gov.uk/components/radios/",
+        "image_page": "https://design-system.service.gov.uk/components/radios/default/",
+        "original": "https://design-system.service.gov.uk/components/radios/default/",
+        "crop_px": [
+          12,
+          16,
+          1088,
+          630
+        ],
+        "image_credit": "GOV.UK Design System · Radios，官方示例截图，选项由编辑勾选，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "居住地示例，苏格兰旁的圆点被选中，其余三个选项为空。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1076,
+        "height": 614
+      },
+      {
+        "key": "choice-multi",
+        "local": "/assets/2026-12-26/choice-multi.png",
+        "page": "https://design-system.service.gov.uk/components/checkboxes/",
+        "image_page": "https://design-system.service.gov.uk/components/checkboxes/default/",
+        "original": "https://design-system.service.gov.uk/components/checkboxes/default/",
+        "crop_px": [
+          12,
+          16,
+          1088,
+          630
+        ],
+        "image_credit": "GOV.UK Design System · Checkboxes，官方示例截图，选项由编辑勾选，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "运输废弃物示例，动物尸体废弃物和农业废弃物同时打勾。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1076,
+        "height": 614
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "filamech",
+      "local": "/assets/2026-12-26/99-logo.svg",
+      "source": "https://printmytoy.app/bot.svg"
+    },
+    {
+      "key": "rejigged",
+      "local": "/assets/2026-12-26/46-logo.svg",
+      "source": "https://rejigged.app/icon.svg"
+    },
+    {
+      "key": "human-timeline",
+      "local": "/assets/2026-12-26/2-logo.svg",
+      "source": "https://humantimelineproject.pages.dev/favicon.svg"
+    },
+    {
+      "key": "orderpilot",
+      "local": "/assets/2026-12-26/25-logo.svg",
+      "source": "https://www.orderpilot.com.ng/assets/favicon.svg?v=3"
+    },
+    {
+      "key": "drop-lab",
+      "local": "/assets/2026-12-26/35-logo.svg",
+      "source": "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site"
+    },
+    {
+      "key": "plinket",
+      "local": "/assets/2026-12-26/75-logo.svg",
+      "source": "https://plinket.mmaik.com/favicon.svg"
+    },
+    {
+      "key": "leaksweep",
+      "local": "/assets/2026-12-26/16-logo.svg",
+      "source": "https://leaksweep.stunlist.com/"
+    },
+    {
+      "key": "microsprite",
+      "local": "/assets/2026-12-26/45-logo.png",
+      "source": "https://microsprite.com/assets/icons/favicon-192.png"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "filamech",
+      "primary_source": "https://news.ycombinator.com/item?id=51045919",
+      "product_source": "https://printmytoy.app",
+      "source_published_utc": "2026-12-25T03:48:45Z",
+      "date_basis": "北京时间 12 月 25 日公开介绍",
+      "additional_source": "https://github.com/daniloc/filamech",
+      "release_status": "开源套件可下载",
+      "print_status": "https://raw.githubusercontent.com/daniloc/filamech/HEAD/docs/STATUS.md"
+    },
+    {
+      "key": "rejigged",
+      "primary_source": "https://news.ycombinator.com/item?id=51051252",
+      "product_source": "https://rejigged.app/",
+      "source_published_utc": "2026-12-25T16:49:28Z",
+      "date_basis": "北京时间 12 月 26 日公开介绍",
+      "additional_source": "https://rejigged.app/striking-scorpion.html",
+      "release_status": "数字图纸在售，机械蝎未经实搭",
+      "checks": "https://rejigged.app/checks.html"
+    },
+    {
+      "key": "human-timeline",
+      "primary_source": "https://news.ycombinator.com/item?id=51055504",
+      "product_source": "https://humantimelineproject.pages.dev/",
+      "source_published_utc": "2026-12-26T00:15:13Z",
+      "date_basis": "北京时间 12 月 26 日公开介绍",
+      "additional_source": "https://humantimelineproject.pages.dev/method/",
+      "release_status": "在线开放"
+    },
+    {
+      "key": "orderpilot",
+      "primary_source": "https://news.ycombinator.com/item?id=51053844",
+      "product_source": "https://www.orderpilot.com.ng/",
+      "source_published_utc": "2026-12-25T20:58:19Z",
+      "date_basis": "北京时间 12 月 26 日公开介绍",
+      "region_source": "https://www.orderpilot.com.ng/terms-of-service",
+      "region_basis": "服务条款明确运营地为尼日利亚。",
+      "release_status": "开放试用"
+    },
+    {
+      "key": "drop-lab",
+      "primary_source": "https://news.ycombinator.com/item?id=51052793",
+      "product_source": "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site",
+      "source_published_utc": "2026-12-25T19:14:47Z",
+      "date_basis": "北京时间 12 月 26 日公开介绍",
+      "release_status": "网页实验模型"
+    },
+    {
+      "key": "plinket",
+      "primary_source": "https://news.ycombinator.com/item?id=51048448",
+      "product_source": "https://plinket.mmaik.com/",
+      "source_published_utc": "2026-12-25T11:33:41Z",
+      "date_basis": "北京时间 12 月 25 日公开介绍",
+      "release_status": "Android 公开测试"
+    },
+    {
+      "key": "drafting-table",
+      "primary_source": "https://news.ycombinator.com/item?id=51050103",
+      "product_source": "https://drafting-table.justice.engineering/stl-to-svg/",
+      "source_published_utc": "2026-12-25T14:48:50Z",
+      "date_basis": "北京时间 12 月 25 日公开介绍",
+      "utc": "2026-12-25T14:48:50Z",
+      "page": "https://drafting-table.justice.engineering/stl-to-svg/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51050103",
+      "support": "https://drafting-table.justice.engineering/support.html#print-scale"
+    },
+    {
+      "key": "leaksweep",
+      "primary_source": "https://news.ycombinator.com/item?id=51054494",
+      "product_source": "https://leaksweep.stunlist.com/",
+      "source_published_utc": "2026-12-25T22:11:48Z",
+      "date_basis": "北京时间 12 月 26 日公开介绍",
+      "utc": "2026-12-25T22:11:48Z",
+      "page": "https://leaksweep.stunlist.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51054494"
+    },
+    {
+      "key": "microsprite",
+      "primary_source": "https://news.ycombinator.com/item?id=51051388",
+      "product_source": "https://microsprite.com/",
+      "source_published_utc": "2026-12-25T17:03:56Z",
+      "date_basis": "北京时间 12 月 26 日公开介绍",
+      "utc": "2026-12-25T17:03:56Z",
+      "page": "https://microsprite.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51051388"
+    }
+  ]
+}

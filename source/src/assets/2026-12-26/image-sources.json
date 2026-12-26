@@ -1,0 +1,101 @@
+[
+  {
+    "key": "filamech",
+    "section": "product",
+    "path": "/assets/2026-12-26/filamech.webp",
+    "source": "https://printmytoy.app",
+    "page": "https://printmytoy.app",
+    "alt": "左侧展示骨架和整机的打印估算，右侧是配有扳手的白色机器人三维模型。",
+    "credit": "图源：Danilo Campos · Filamech 官网交互模型截图",
+    "bytes": 242318,
+    "local": true
+  },
+  {
+    "key": "rejigged",
+    "section": "product",
+    "path": "/assets/2026-12-26/rejigged.webp",
+    "source": "https://rejigged.app/img/film-165575b8fa66a771.webp",
+    "page": "https://rejigged.app/",
+    "alt": "黄色与黑色积木组成的八足机械蝎，尾部高高弯起，前方伸出两只钳子。",
+    "credit": "图源：Rejigged · 机械蝎三维模型演示封面，非实拍，已裁切",
+    "bytes": 28116,
+    "local": true
+  },
+  {
+    "key": "human-timeline",
+    "section": "product",
+    "path": "/assets/2026-12-26/human-timeline.webp",
+    "source": "https://humantimelineproject.pages.dev/",
+    "page": "https://humantimelineproject.pages.dev/",
+    "alt": "公元 500 年的世界地图，年份和收录数量显示在左下方，时间轴贯穿底部。",
+    "credit": "图源：Human Timeline Project · 地图截图，边界经简化，来自 Cliopatria（CC BY 4.0），底图来自 Natural Earth",
+    "bytes": 161314,
+    "local": true
+  },
+  {
+    "key": "orderpilot",
+    "section": "product",
+    "path": "/assets/2026-12-26/orderpilot.webp",
+    "source": "https://www.orderpilot.com.ng/assets/landing/showcase-orders.png",
+    "page": "https://www.orderpilot.com.ng/",
+    "alt": "订单页将提取出的结构化字段与买家的原始消息并列，黄色提示提醒商家复核。",
+    "credit": "图源：OrderPilot · 官网订单工作台示例截图，已裁切",
+    "bytes": 43232,
+    "local": true
+  },
+  {
+    "key": "drop-lab",
+    "section": "product",
+    "path": "/assets/2026-12-26/drop-lab.webp",
+    "source": "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site",
+    "page": "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site",
+    "alt": "瓷砖模式下两只耳机分别沿橙色和蓝色轨迹反弹，右侧可调节高度、倾角和地面。",
+    "credit": "图源：Drop Lab · 编辑运行网页仿真截帧，非实测",
+    "bytes": 69534,
+    "local": true
+  },
+  {
+    "key": "plinket",
+    "section": "product",
+    "path": "/assets/2026-12-26/plinket.webp",
+    "source": "https://plinket.mmaik.com/",
+    "page": "https://plinket.mmaik.com/",
+    "alt": "夕阳下的樱花盆景、夜间花园和种子组合工坊三个手机界面并排展示。",
+    "credit": "图源：Plinket · 官网应用界面展示区截图，已裁切",
+    "bytes": 44818,
+    "local": true
+  },
+  {
+    "key": "drafting-table",
+    "section": "tool",
+    "path": "/assets/2026-12-26/drafting-table.webp",
+    "source": "https://drafting-table.justice.engineering/stl-to-svg/",
+    "page": "https://drafting-table.justice.engineering/stl-to-svg/",
+    "alt": "角码的俯视图、等轴测图、正视图和右视图排成两行，右侧显示模型单位和尺寸。",
+    "credit": "图源：Drafting Table · 在线转换器示例截图",
+    "bytes": 43364,
+    "local": true
+  },
+  {
+    "key": "leaksweep",
+    "section": "tool",
+    "path": "/assets/2026-12-26/leaksweep.webp",
+    "source": "https://leaksweep.stunlist.com/",
+    "page": "https://leaksweep.stunlist.com/",
+    "alt": "上方列出年支出估算和涨价次数，下方用黄色标记订阅原价。",
+    "credit": "图源：LeakSweep · 内置模拟账单扫描结果截图，已裁切",
+    "bytes": 67832,
+    "local": true
+  },
+  {
+    "key": "microsprite",
+    "section": "tool",
+    "path": "/assets/2026-12-26/microsprite.webp",
+    "source": "https://microsprite.com/editor",
+    "page": "https://microsprite.com/",
+    "alt": "左侧是四帧像素角色缩略图，中间是编辑网格，右侧展示预览、播放速度和洋葱皮设置。",
+    "credit": "图源：Microsprite · 官网示例在编辑器中的截图，已裁切",
+    "bytes": 50892,
+    "local": true
+  }
+]

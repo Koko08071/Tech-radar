@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>半年付了 89 美元，为什么年费显示 204 美元？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="34" font-size="19" font-weight="700" fill="#c2d8ed">同一项订阅的六次扣款</text>
+<rect x="42" y="133" width="36" height="16" rx="5" fill="#ffcf8d"/>
+<text x="60" y="123" font-size="18" font-weight="700" fill="#ffcf8d">4</text>
+<text x="60" y="173" font-size="16" font-weight="500" fill="#c2d8ed">1 月</text>
+<rect x="110" y="81" width="36" height="68" rx="5" fill="#82eadb"/>
+<text x="128" y="71" font-size="18" font-weight="700" fill="#82eadb">17</text>
+<text x="128" y="173" font-size="16" font-weight="500" fill="#c2d8ed">2 月</text>
+<rect x="178" y="81" width="36" height="68" rx="5" fill="#82eadb"/>
+<text x="196" y="71" font-size="18" font-weight="700" fill="#82eadb">17</text>
+<text x="196" y="173" font-size="16" font-weight="500" fill="#c2d8ed">3 月</text>
+<rect x="246" y="81" width="36" height="68" rx="5" fill="#82eadb"/>
+<text x="264" y="71" font-size="18" font-weight="700" fill="#82eadb">17</text>
+<text x="264" y="173" font-size="16" font-weight="500" fill="#c2d8ed">4 月</text>
+<rect x="314" y="81" width="36" height="68" rx="5" fill="#82eadb"/>
+<text x="332" y="71" font-size="18" font-weight="700" fill="#82eadb">17</text>
+<text x="332" y="173" font-size="16" font-weight="500" fill="#c2d8ed">5 月</text>
+<rect x="382" y="81" width="36" height="68" rx="5" fill="#82eadb"/>
+<text x="400" y="71" font-size="18" font-weight="700" fill="#82eadb">17</text>
+<text x="400" y="173" font-size="16" font-weight="500" fill="#c2d8ed">6 月</text>
+<path d="M26 193L434 193" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="123" y="222" font-size="17" font-weight="500" fill="#c2d8ed">半年已付</text>
+<text x="123" y="254" font-size="20" font-weight="700" fill="#c2d8ed">4 + 17 × 5 = 89</text>
+<text x="337" y="222" font-size="17" font-weight="500" fill="#82eadb">按现价续一年</text>
+<text x="337" y="254" font-size="20" font-weight="700" fill="#82eadb">17 × 12 = 204</text>
+</svg>
