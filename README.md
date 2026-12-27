@@ -14,16 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.26
+## 最新刊期 · 2026.12.27
 
-- Filamech · 先打印一副能摆姿势的骨架，再给它换装甲。
-- Rejigged · 一盒旧装载机积木，还能搭出机械蝎吗？
-- Human Timeline Project · 把世界地图拨到公元 500 年。
-- OrderPilot · 客户在私信里改了尺码，库存什么时候扣？
-- Drop Lab · 耳机飞出充电盒，第一次落地后还会滚多远？
-- Plinket · 几天没打卡，回来时花还开着。
+- Tessera · 床头这块小屏，点一下开灯，长按切到晚安场景。
+- Every Sign Counts · 新闻里一闪而过的手语，怎么找到它？
+- Nostos · 从读书摘录写到交稿，脚注还能跟着走吗？
+- Compact Agenda · 会后勾掉提醒，纪要里的待办也一起打勾。
+- Twohand · 按住组合键，让触控板变成屏幕分区图。
+- Klatka · 让相册再剪一版，先锁住舍不得删的镜头。
 
-工具包括 Drafting Table、LeakSweep、Microsprite。产品研习讨论「单选与多选」。
+工具包括 Opportunity Hunter、Graphite、LocalMetaClean。产品研习讨论「日期输入与纠错」。
 
 ## 日报选品与配图
 
@@ -78,8 +78,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-26）
-│   ├── archive/                # 11 月 17 日–12 月 25 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-27）
+│   ├── archive/                # 11 月 17 日–12 月 26 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

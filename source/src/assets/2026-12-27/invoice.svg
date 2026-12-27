@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>账面一分不差，为什么还得问付款人？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="34" font-size="20" font-weight="700" fill="#c2d8ed">实收 993  +  手续费 7  =  1,000</text>
+<rect x="38" y="58" width="228" height="62" rx="6" fill="#82eadb"/>
+<text x="152.0" y="82" font-size="16" font-weight="600" fill="#153047">104 号发票</text>
+<text x="152.0" y="107" font-size="21" font-weight="700" fill="#102339">600</text>
+<rect x="269" y="58" width="152" height="62" rx="6" fill="#ffcf8d"/>
+<text x="345.0" y="82" font-size="16" font-weight="600" fill="#153047">105 号发票</text>
+<text x="345.0" y="107" font-size="21" font-weight="700" fill="#102339">400</text>
+<rect x="38" y="141" width="228" height="62" rx="6" fill="#82eadb"/>
+<text x="152.0" y="165" font-size="16" font-weight="600" fill="#153047">104 号发票</text>
+<text x="152.0" y="190" font-size="21" font-weight="700" fill="#102339">600</text>
+<rect x="269" y="141" width="152" height="62" rx="6" fill="#ffcf8d"/>
+<text x="345.0" y="165" font-size="16" font-weight="600" fill="#153047">106 号发票</text>
+<text x="345.0" y="190" font-size="21" font-weight="700" fill="#102339">400</text>
+<text x="230" y="249" font-size="18" font-weight="700" fill="#c2d8ed">两种组合都能对上同一笔入账</text>
+</svg>

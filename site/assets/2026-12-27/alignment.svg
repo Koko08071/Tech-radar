@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>屏幕显示已关好，为什么还要保留关闭键？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="35" font-size="21" font-weight="700" fill="#c2d8ed">已发送关闭指令</text>
+<text x="230" y="65" font-size="17" font-weight="500" fill="#ffcf8d">没有位置回传</text>
+<path d="M230 77L230 91" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<path d="M119 91L341 91" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<path d="M119 91L119 108" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<path d="M341 91L341 108" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<rect x="47" y="108" width="144" height="95" rx="6" fill="#0d2034"/>
+<rect x="43" y="104" width="152" height="9" rx="2" fill="#c2d8ed"/>
+<rect x="52" y="116" width="134" height="8" rx="2" fill="#82eadb"/>
+<rect x="52" y="126" width="134" height="8" rx="2" fill="#82eadb"/>
+<rect x="52" y="136" width="134" height="8" rx="2" fill="#82eadb"/>
+<rect x="52" y="146" width="134" height="8" rx="2" fill="#82eadb"/>
+<rect x="52" y="156" width="134" height="8" rx="2" fill="#82eadb"/>
+<rect x="52" y="166" width="134" height="8" rx="2" fill="#82eadb"/>
+<rect x="52" y="176" width="134" height="8" rx="2" fill="#82eadb"/>
+<rect x="52" y="186" width="134" height="8" rx="2" fill="#82eadb"/>
+<text x="119" y="235" font-size="19" font-weight="700" fill="#82eadb">已经关好</text>
+<rect x="269" y="108" width="144" height="95" rx="6" fill="#0d2034"/>
+<rect x="265" y="104" width="152" height="9" rx="2" fill="#c2d8ed"/>
+<rect x="274" y="116" width="134" height="8" rx="2" fill="#ffcf8d"/>
+<rect x="274" y="126" width="134" height="8" rx="2" fill="#ffcf8d"/>
+<rect x="274" y="136" width="134" height="8" rx="2" fill="#ffcf8d"/>
+<rect x="274" y="146" width="134" height="8" rx="2" fill="#ffcf8d"/>
+<text x="341" y="235" font-size="19" font-weight="700" fill="#ffcf8d">中途停住</text>
+<text x="230" y="264" font-size="16" font-weight="500" fill="#c2d8ed">只看指令，分不出哪种结果</text>
+</svg>

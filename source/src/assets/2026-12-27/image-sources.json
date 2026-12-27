@@ -1,0 +1,101 @@
+[
+  {
+    "key": "tessera",
+    "section": "product",
+    "path": "/assets/2026-12-27/tessera.webp",
+    "source": "https://raw.githubusercontent.com/MaxGramser/homeassistant_espscreen/HEAD/docs/images/photo-guition-page-2.jpg",
+    "page": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "alt": "木桌上的 4 英寸 Guition 触控屏，晚间页面上方是两个场景，下方显示灯光和风扇控制。",
+    "credit": "图源：MaxGramser · Tessera 项目实拍，展示面板布局",
+    "bytes": 91044,
+    "local": true
+  },
+  {
+    "key": "every-sign-counts",
+    "section": "product",
+    "path": "/assets/2026-12-27/every-sign-counts.webp",
+    "source": "https://vrroom.github.io/everysigncounts/",
+    "page": "https://vrroom.github.io/everysigncounts/",
+    "alt": "左侧示范“菠萝”的印度手语动作，右侧为新闻视频，下方有播放和标记按钮。",
+    "credit": "图源：Every Sign Counts · 演示截帧，已裁切，视频来自 ISLRTC 和 ISH News",
+    "bytes": 32036,
+    "local": true
+  },
+  {
+    "key": "nostos",
+    "section": "product",
+    "path": "/assets/2026-12-27/nostos.webp",
+    "source": "https://nostos.page/assets/images/app-screens/opt/studio-desktop-dark@1200.webp",
+    "page": "https://nostos.page/",
+    "alt": "深色写作区左边是包含《瓦尔登湖》引文的文章，右边列出来自不同作品的参考摘录。",
+    "credit": "图源：Nostos · 官网 Studio 写作界面截图",
+    "bytes": 31536,
+    "local": true
+  },
+  {
+    "key": "compact-agenda",
+    "section": "product",
+    "path": "/assets/2026-12-27/compact-agenda.webp",
+    "source": "https://compactagenda.com/assets/shots/en-US/mac-notes.jpg",
+    "page": "https://compactagenda.com/",
+    "alt": "设计评审笔记中保留了会议链接、议程、结论和三项行动清单，其中第一项已完成。",
+    "credit": "图源：Compact Agenda · 官网 Mac 笔记界面截图，已裁切",
+    "bytes": 58880,
+    "local": true
+  },
+  {
+    "key": "twohand",
+    "section": "product",
+    "path": "/assets/2026-12-27/twohand.webp",
+    "source": "https://raw.githubusercontent.com/pa/twohand/HEAD/Artwork/demo.webp",
+    "page": "https://github.com/pa/twohand",
+    "alt": "双指滑动的触控板示意与左右分区的 Mac 窗口预览并列。",
+    "credit": "图源：pa · Twohand 官方操作演示截帧",
+    "bytes": 13830,
+    "local": true
+  },
+  {
+    "key": "klatka",
+    "section": "product",
+    "path": "/assets/2026-12-27/klatka.webp",
+    "source": "https://raw.githubusercontent.com/bishonen/klatka/HEAD/docs/editor.jpg",
+    "page": "https://github.com/bishonen/klatka",
+    "alt": "中央预览显示西海岸旅行标题，左侧为素材，底部时间轴展示镜头和音轨。",
+    "credit": "图源：Klatka · 仓库编辑器截图，示例照片署名见补充资料",
+    "bytes": 184142,
+    "local": true
+  },
+  {
+    "key": "invoice-review",
+    "section": "tool",
+    "path": "/assets/2026-12-27/invoice-review.webp",
+    "source": "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation",
+    "page": "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation",
+    "alt": "筛选后列出三笔待复核款项，每行右侧解释原因与下一步。",
+    "credit": "图源：Opportunity Hunter · 发票核对样例截图，已筛选并裁切",
+    "bytes": 39164,
+    "local": true
+  },
+  {
+    "key": "graphite",
+    "section": "tool",
+    "path": "/assets/2026-12-27/graphite.webp",
+    "source": "https://write.aroice.in/",
+    "page": "https://write.aroice.in/",
+    "alt": "编辑器保留左侧文档栏，光标所在的欢迎标题清晰可见，下方正文变淡。",
+    "credit": "图源：Graphite · 官网专注模式截图，已裁切",
+    "bytes": 28990,
+    "local": true
+  },
+  {
+    "key": "localmetaclean",
+    "section": "tool",
+    "path": "/assets/2026-12-27/localmetaclean.webp",
+    "source": "https://localmetaclean.com/remove-metadata-from-video/",
+    "page": "https://localmetaclean.com/remove-metadata-from-video/",
+    "alt": "示例文件表格并排列出元数据字段、原始值和处理结果，包含位置与设备信息。",
+    "credit": "图源：LocalMetaClean · 官方 MOV 样本对照表截图，已裁切",
+    "bytes": 45074,
+    "local": true
+  }
+]

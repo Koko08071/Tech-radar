@@ -1,0 +1,354 @@
+{
+  "edition": "2026-12-27",
+  "published_at": "2026-12-27",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "tessera",
+      "local": "/assets/2026-12-27/tessera.webp",
+      "page": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "original": "https://raw.githubusercontent.com/MaxGramser/homeassistant_espscreen/HEAD/docs/images/photo-guition-page-2.jpg",
+      "image_page": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "image_credit": "图源：MaxGramser · Tessera 项目实拍，展示面板布局",
+      "image_alt": "木桌上的 4 英寸 Guition 触控屏，晚间页面上方是两个场景，下方显示灯光和风扇控制。"
+    },
+    {
+      "key": "every-sign-counts",
+      "local": "/assets/2026-12-27/every-sign-counts.webp",
+      "page": "https://vrroom.github.io/everysigncounts/",
+      "original": "https://vrroom.github.io/everysigncounts/",
+      "image_page": "https://vrroom.github.io/everysigncounts/",
+      "image_credit": "图源：Every Sign Counts · 演示截帧，已裁切，视频来自 ISLRTC 和 ISH News",
+      "image_alt": "左侧示范“菠萝”的印度手语动作，右侧为新闻视频，下方有播放和标记按钮。",
+      "crop_px": [
+        271,
+        122,
+        1090,
+        686
+      ],
+      "website_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "video_credit": "词典视频来自 ISLRTC，新闻视频来自 ISH News，视频权利归原权利人。",
+      "authors": "Sumit Chaturvedi, Suvrat Chaturvedi, Julie Dorsey"
+    },
+    {
+      "key": "nostos",
+      "local": "/assets/2026-12-27/nostos.webp",
+      "page": "https://nostos.page/",
+      "original": "https://nostos.page/assets/images/app-screens/opt/studio-desktop-dark@1200.webp",
+      "image_page": "https://nostos.page/",
+      "image_credit": "图源：Nostos · 官网 Studio 写作界面截图",
+      "image_alt": "深色写作区左边是包含《瓦尔登湖》引文的文章，右边列出来自不同作品的参考摘录。"
+    },
+    {
+      "key": "compact-agenda",
+      "local": "/assets/2026-12-27/compact-agenda.webp",
+      "page": "https://compactagenda.com/",
+      "original": "https://compactagenda.com/assets/shots/en-US/mac-notes.jpg",
+      "image_page": "https://compactagenda.com/",
+      "image_credit": "图源：Compact Agenda · 官网 Mac 笔记界面截图，已裁切",
+      "image_alt": "设计评审笔记中保留了会议链接、议程、结论和三项行动清单，其中第一项已完成。",
+      "crop_px": [
+        466,
+        0,
+        1640,
+        657
+      ]
+    },
+    {
+      "key": "twohand",
+      "local": "/assets/2026-12-27/twohand.webp",
+      "page": "https://github.com/pa/twohand",
+      "original": "https://raw.githubusercontent.com/pa/twohand/HEAD/Artwork/demo.webp",
+      "image_page": "https://github.com/pa/twohand",
+      "image_credit": "图源：pa · Twohand 官方操作演示截帧",
+      "image_alt": "双指滑动的触控板示意与左右分区的 Mac 窗口预览并列。",
+      "frame_index": 495
+    },
+    {
+      "key": "klatka",
+      "local": "/assets/2026-12-27/klatka.webp",
+      "page": "https://github.com/bishonen/klatka",
+      "original": "https://raw.githubusercontent.com/bishonen/klatka/HEAD/docs/editor.jpg",
+      "image_page": "https://github.com/bishonen/klatka",
+      "image_credit": "图源：Klatka · 仓库编辑器截图，示例照片署名见补充资料",
+      "image_alt": "中央预览显示西海岸旅行标题，左侧为素材，底部时间轴展示镜头和音轨。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "invoice-review",
+      "local": "/assets/2026-12-27/invoice-review.webp",
+      "page": "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation",
+      "original": "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation",
+      "image_page": "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation",
+      "image_credit": "图源：Opportunity Hunter · 发票核对样例截图，已筛选并裁切",
+      "image_alt": "筛选后列出三笔待复核款项，每行右侧解释原因与下一步。",
+      "crop_px": [
+        70,
+        270,
+        1290,
+        864
+      ]
+    },
+    {
+      "key": "graphite",
+      "local": "/assets/2026-12-27/graphite.webp",
+      "page": "https://write.aroice.in/",
+      "original": "https://write.aroice.in/",
+      "image_page": "https://write.aroice.in/",
+      "image_credit": "图源：Graphite · 官网专注模式截图，已裁切",
+      "image_alt": "编辑器保留左侧文档栏，光标所在的欢迎标题清晰可见，下方正文变淡。",
+      "crop_px": [
+        0,
+        0,
+        1230,
+        676
+      ]
+    },
+    {
+      "key": "localmetaclean",
+      "local": "/assets/2026-12-27/localmetaclean.webp",
+      "page": "https://localmetaclean.com/remove-metadata-from-video/",
+      "original": "https://localmetaclean.com/remove-metadata-from-video/",
+      "image_page": "https://localmetaclean.com/remove-metadata-from-video/",
+      "image_credit": "图源：LocalMetaClean · 官方 MOV 样本对照表截图，已裁切",
+      "image_alt": "示例文件表格并排列出元数据字段、原始值和处理结果，包含位置与设备信息。",
+      "crop_px": [
+        493,
+        155,
+        1277,
+        745
+      ]
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2026-12-27/alignment.svg",
+      "page": "https://github.com/MaxGramser/homeassistant_espscreen/releases/tag/screens-v0.4.133",
+      "image_alt": "控制器发出了关闭指令，缺少位置反馈时，卷帘可能完全关闭，也可能停在半途。",
+      "image_credit": "科技新品雷达原创图解。根据 Tessera 更新说明绘制。两种停靠位置为教学假设。",
+      "references": [
+        "https://github.com/MaxGramser/homeassistant_espscreen/releases/tag/screens-v0.4.133",
+        "https://raw.githubusercontent.com/MaxGramser/homeassistant_espscreen/HEAD/screen_manager/CHANGELOG.md"
+      ]
+    },
+    {
+      "key": "invoice",
+      "local": "/assets/2026-12-27/invoice.svg",
+      "page": "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation",
+      "image_alt": "实收 993 加手续费 7 等于 1000。104 号加 105 号和 104 号加 106 号均能凑出相同金额。",
+      "image_credit": "科技新品雷达原创图解。来自工具内置的虚构账单，金额单位为美元。两组配对只能选其一。",
+      "references": [
+        "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation",
+        "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation#invoice"
+      ]
+    },
+    {
+      "key": "footnotes",
+      "local": "/assets/2026-12-27/footnotes.svg",
+      "page": "https://nostos.page/journal/export-a-draft-with-footnotes/",
+      "image_alt": "原稿甲和乙各有一条脚注。删除甲段后，Word 中乙的脚注变为一号，普通上标仍为二号。",
+      "image_credit": "科技新品雷达原创图解。以两段各含一条脚注的草稿推演。假设按默认顺序编号，未手动整理文末列表。",
+      "references": [
+        "https://nostos.page/journal/export-a-draft-with-footnotes/",
+        "https://nostos.page/#studio"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "日期输入与纠错",
+    "sources": [
+      "https://design-system.service.gov.uk/components/date-input/",
+      "https://design-system.service.gov.uk/patterns/dates/",
+      "https://design-system.service.gov.uk/components/date-input/error/index.html",
+      "https://design-system.service.gov.uk/components/date-input/error-single/index.html",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "date-missing",
+        "local": "/assets/2026-12-27/date-missing.png",
+        "page": "https://design-system.service.gov.uk/components/date-input/",
+        "image_page": "https://design-system.service.gov.uk/components/date-input/error-single/index.html",
+        "original": "https://design-system.service.gov.uk/components/date-input/error-single/index.html",
+        "crop_px": [
+          12,
+          10,
+          1088,
+          502
+        ],
+        "image_credit": "GOV.UK Design System · Date input，官方示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "GOV.UK 护照签发日期示例，日为 6，月为 3，年份空白，只有年份输入框标红。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1076,
+        "height": 492
+      },
+      {
+        "key": "date-invalid",
+        "local": "/assets/2026-12-27/date-invalid.png",
+        "page": "https://design-system.service.gov.uk/components/date-input/",
+        "image_page": "https://design-system.service.gov.uk/components/date-input/error/index.html",
+        "original": "https://design-system.service.gov.uk/components/date-input/error/index.html",
+        "crop_px": [
+          12,
+          10,
+          1088,
+          502
+        ],
+        "image_credit": "GOV.UK Design System · Date input，官方示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "同一问题的整组错误示例，日期填为 2076 年 3 月 6 日，三个输入框都有红边。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1076,
+        "height": 492
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "tessera",
+      "local": "/assets/2026-12-27/80-logo.svg",
+      "source": "https://raw.githubusercontent.com/MaxGramser/homeassistant_espscreen/HEAD/docs/images/tessera-mark.svg"
+    },
+    {
+      "key": "nostos",
+      "local": "/assets/2026-12-27/20-logo.svg",
+      "source": "https://nostos.page/assets/brand/01_Primary_Mark/nostos-mark-primary.svg"
+    },
+    {
+      "key": "compact-agenda",
+      "local": "/assets/2026-12-27/15-logo.png",
+      "source": "https://compactagenda.com/assets/icon-256.png"
+    },
+    {
+      "key": "twohand",
+      "local": "/assets/2026-12-27/95-logo.png",
+      "source": "https://raw.githubusercontent.com/pa/twohand/HEAD/docs/icon.png"
+    },
+    {
+      "key": "klatka",
+      "local": "/assets/2026-12-27/91-logo.png",
+      "source": "https://raw.githubusercontent.com/bishonen/klatka/HEAD/docs/icon.png"
+    },
+    {
+      "key": "invoice-review",
+      "local": "/assets/2026-12-27/77-logo.svg",
+      "source": "https://opportunity-hunter-main.vercel.app/favicon.svg"
+    },
+    {
+      "key": "graphite",
+      "local": "/assets/2026-12-27/17-logo.png",
+      "source": "https://write.aroice.in/favicon-32.png"
+    },
+    {
+      "key": "localmetaclean",
+      "local": "/assets/2026-12-27/0-logo.svg",
+      "source": "https://localmetaclean.com/icon.svg?icon.049366n-lmhwh.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "tessera",
+      "primary_source": "https://github.com/MaxGramser/homeassistant_espscreen/releases/tag/screens-v0.4.133",
+      "product_source": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "source_published_utc": "2026-12-26T22:42:27Z",
+      "date_basis": "北京时间 12 月 27 日发布",
+      "additional_source": "https://github.com/MaxGramser/homeassistant_espscreen/releases/tag/screens-v0.4.133",
+      "release_status": "0.4.133 更新",
+      "announcement": "https://news.ycombinator.com/item?id=51059526",
+      "announcement_utc": "2026-12-26T10:26:18Z",
+      "changelog": "https://raw.githubusercontent.com/MaxGramser/homeassistant_espscreen/HEAD/screen_manager/CHANGELOG.md",
+      "manual": "https://tessera-maxgramser.on-forge.com/docs/pages"
+    },
+    {
+      "key": "every-sign-counts",
+      "primary_source": "https://news.ycombinator.com/item?id=51063868",
+      "product_source": "https://vrroom.github.io/everysigncounts/",
+      "source_published_utc": "2026-12-26T17:28:13Z",
+      "date_basis": "北京时间 12 月 27 日公开介绍",
+      "region_source": "https://arxiv.org/abs/2612.41394",
+      "region_basis": "论文和项目主页注明合作单位包括美国耶鲁大学。",
+      "additional_source": "https://arxiv.org/abs/2612.41394",
+      "release_status": "研究项目与在线演示",
+      "paper_submitted": "2026-12-24",
+      "dataset": "https://huggingface.co/datasets/sc0072/every-sign-counts"
+    },
+    {
+      "key": "nostos",
+      "primary_source": "https://news.ycombinator.com/item?id=51066624",
+      "product_source": "https://nostos.page/",
+      "source_published_utc": "2026-12-26T21:02:10Z",
+      "date_basis": "北京时间 12 月 27 日公开介绍",
+      "additional_source": "https://nostos.page/journal/export-a-draft-with-footnotes/",
+      "release_status": "托管版与自托管版可用",
+      "repository": "https://github.com/Christian-Gennari/Nostos"
+    },
+    {
+      "key": "compact-agenda",
+      "primary_source": "https://news.ycombinator.com/item?id=51066922",
+      "product_source": "https://compactagenda.com/",
+      "source_published_utc": "2026-12-26T21:29:17Z",
+      "date_basis": "北京时间 12 月 27 日公开介绍",
+      "additional_source": "https://compactagenda.com/features/meeting-notes/",
+      "release_status": "官网提供 2.0 版演示"
+    },
+    {
+      "key": "twohand",
+      "primary_source": "https://news.ycombinator.com/item?id=51058208",
+      "product_source": "https://github.com/pa/twohand",
+      "source_published_utc": "2026-12-26T06:53:44Z",
+      "date_basis": "北京时间 12 月 26 日公开介绍",
+      "region_source": "https://github.com/pa",
+      "region_basis": "开发者 GitHub 公开资料标注印度金奈。",
+      "additional_source": "https://github.com/pa/twohand/releases/tag/v0.2",
+      "release_status": "0.2 版可下载",
+      "release_utc": "2026-12-25T21:20:30Z",
+      "release_url": "https://github.com/pa/twohand/releases/tag/v0.2"
+    },
+    {
+      "key": "klatka",
+      "primary_source": "https://news.ycombinator.com/item?id=51058393",
+      "product_source": "https://github.com/bishonen/klatka",
+      "source_published_utc": "2026-12-26T07:25:22Z",
+      "date_basis": "北京时间 12 月 26 日公开介绍",
+      "additional_source": "https://raw.githubusercontent.com/bishonen/klatka/HEAD/docs/CREDITS.md",
+      "release_status": "源码可用，需自行构建"
+    },
+    {
+      "key": "invoice-review",
+      "primary_source": "https://news.ycombinator.com/item?id=51059828",
+      "product_source": "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation",
+      "source_published_utc": "2026-12-26T11:13:30Z",
+      "date_basis": "北京时间 12 月 26 日公开介绍",
+      "utc": "2026-12-26T11:13:30Z",
+      "page": "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51059828"
+    },
+    {
+      "key": "graphite",
+      "primary_source": "https://news.ycombinator.com/item?id=51066835",
+      "product_source": "https://write.aroice.in/",
+      "source_published_utc": "2026-12-26T21:21:04Z",
+      "date_basis": "北京时间 12 月 27 日公开介绍",
+      "utc": "2026-12-26T21:21:04Z",
+      "page": "https://write.aroice.in/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51066835"
+    },
+    {
+      "key": "localmetaclean",
+      "primary_source": "https://news.ycombinator.com/item?id=51069311",
+      "product_source": "https://localmetaclean.com/remove-metadata-from-video/",
+      "source_published_utc": "2026-12-27T01:59:22Z",
+      "date_basis": "北京时间 12 月 27 日公开介绍",
+      "utc": "2026-12-27T01:59:22Z",
+      "page": "https://localmetaclean.com/remove-metadata-from-video/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51069311"
+    }
+  ]
+}
