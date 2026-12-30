@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>把屋顶拿掉，参观者还能认出原来的房间吗？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="39" font-size="20" font-weight="700" fill="#c2d8ed">换了视角，仍能找到天井</text>
+<rect x="32" y="72" width="174" height="125" rx="6" fill="#385879"/>
+<rect x="86" y="108" width="66" height="54" rx="6" fill="#82eadb"/>
+<text x="119" y="141" font-size="18" font-weight="700" fill="#102339">天井</text>
+<text x="119" y="238" font-size="18" font-weight="500" fill="#c2d8ed">平面定位</text>
+<rect x="254" y="72" width="174" height="125" rx="6" fill="#385879"/>
+<rect x="308" y="108" width="66" height="54" rx="6" fill="#82eadb"/>
+<text x="341" y="141" font-size="18" font-weight="700" fill="#102339">天井</text>
+<text x="341" y="238" font-size="18" font-weight="500" fill="#c2d8ed">掀顶看房间</text>
+<path d="M305 72L305 197" stroke="#102339" stroke-width="3" stroke-linecap="round"/>
+<path d="M377 72L377 197" stroke="#102339" stroke-width="3" stroke-linecap="round"/>
+<path d="M254 136L305 136" stroke="#102339" stroke-width="3" stroke-linecap="round"/>
+<path d="M377 136L428 136" stroke="#102339" stroke-width="3" stroke-linecap="round"/>
+</svg>

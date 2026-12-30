@@ -1,0 +1,101 @@
+[
+  {
+    "key": "lidar-cities",
+    "section": "product",
+    "path": "/assets/2026-12-30/lidar-cities.webp",
+    "source": "https://projects.brethorsting.com/city-models/?city=seattle",
+    "page": "https://projects.brethorsting.com/city-models/",
+    "alt": "立体滨水街区右侧可调整太阳方位、高度和阴影，左下角注明测量年份。",
+    "credit": "图源：Aaron Brethorst · 西雅图模型截图，USGS 3DEP 数据，路网来自 OpenStreetMap 贡献者",
+    "bytes": 125968,
+    "local": true
+  },
+  {
+    "key": "utility-scoreboard",
+    "section": "product",
+    "path": "/assets/2026-12-30/utility-scoreboard.webp",
+    "source": "https://utilityscoreboard.com/",
+    "page": "https://utilityscoreboard.com/",
+    "alt": "加州地图上的不同大小圆圈与右侧供电机构排行并列，下方有时间轴。",
+    "credit": "图源：Utility Scoreboard · 官网数据截帧，底图 Esri",
+    "bytes": 116320,
+    "local": true
+  },
+  {
+    "key": "atlas-ocean",
+    "section": "product",
+    "path": "/assets/2026-12-30/atlas-ocean.webp",
+    "source": "https://atlasoceani.com/",
+    "page": "https://atlasoceani.com/",
+    "alt": "连续海洋地图下方显示小船所在位置的海床剖面和深度刻度。",
+    "credit": "图源：Atlas of the Ocean · 官网航行界面截图，海床数据来自 NOAA ETOPO1",
+    "bytes": 164290,
+    "local": true
+  },
+  {
+    "key": "sketchshot",
+    "section": "product",
+    "path": "/assets/2026-12-30/sketchshot.webp",
+    "source": "https://sketchshot.app/",
+    "page": "https://sketchshot.app/",
+    "alt": "截图上的批注连到右下方的编程助手对话，右侧解释定位方式。",
+    "credit": "图源：SketchShot · 官网批注流程演示截图，已裁切",
+    "bytes": 24108,
+    "local": true
+  },
+  {
+    "key": "three-body",
+    "section": "product",
+    "path": "/assets/2026-12-30/three-body.webp",
+    "source": "https://suvakov.github.io/three-body-catalogue/",
+    "page": "https://suvakov.github.io/three-body-catalogue/",
+    "alt": "多行轨道小图用三种颜色区分运动路径，底部提供排序和筛选。",
+    "credit": "图源：Milovan Šuvakov · 三体轨道目录截图",
+    "bytes": 132594,
+    "local": true
+  },
+  {
+    "key": "sun-path",
+    "section": "product",
+    "path": "/assets/2026-12-30/sun-path.webp",
+    "source": "https://flxcode.com/sky/sun-path/",
+    "page": "https://flxcode.com/sky/sun-path/",
+    "alt": "曲线按时刻显示太阳高度，并注明城市模式没有纳入周围地形。",
+    "credit": "图源：FLXCode · 官网上海城市级日照示例截图，已裁切",
+    "bytes": 48428,
+    "local": true
+  },
+  {
+    "key": "craft-3mf",
+    "section": "tool",
+    "path": "/assets/2026-12-30/craft-3mf.webp",
+    "source": "https://craft.yxtk.click/tools/3mf-to-stl",
+    "page": "https://craft.yxtk.click/tools/3mf-to-stl",
+    "alt": "文件选择区下方说明分件、排除修改器和毫米单位处理。",
+    "credit": "图源：纸板模型工坊 · 3MF 转换器入口截图，已裁切",
+    "bytes": 90318,
+    "local": true
+  },
+  {
+    "key": "smart-split",
+    "section": "tool",
+    "path": "/assets/2026-12-30/smart-split.webp",
+    "source": "https://pdfsplit.polebug.com",
+    "page": "https://pdfsplit.polebug.com",
+    "alt": "左侧框出姓名和编号，右侧按来源页码预览生成的文件名。",
+    "credit": "图源：PDF Smart Split · 官网虚构表单样例截图",
+    "bytes": 114698,
+    "local": true
+  },
+  {
+    "key": "reference-checker",
+    "section": "tool",
+    "path": "/assets/2026-12-30/reference-checker.webp",
+    "source": "https://referencechecker.app/",
+    "page": "https://referencechecker.app/",
+    "alt": "左边是参考文献输入框，右边标黄第三条记录的标题大小写问题。",
+    "credit": "图源：Reference Checker · 官网示例检查结果截图，已裁切",
+    "bytes": 67104,
+    "local": true
+  }
+]

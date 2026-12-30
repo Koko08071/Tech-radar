@@ -1,0 +1,320 @@
+{
+  "edition": "2026-12-29",
+  "published_at": "2026-12-30",
+  "backfilled": true,
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "referencer",
+      "local": "/assets/2026-12-29/referencer.webp",
+      "page": "https://referencer.io",
+      "original": "https://referencer.io",
+      "image_page": "https://referencer.io",
+      "image_credit": "图源：Referencer · 官网智能眼镜拆解检索示例，已裁切",
+      "image_alt": "小米、Ray-Ban 和 Bose 三款眼镜的铰链图并排出现。",
+      "crop_px": [
+        0,
+        399,
+        1360,
+        881
+      ]
+    },
+    {
+      "key": "seat-view",
+      "local": "/assets/2026-12-29/seat-view.webp",
+      "page": "https://www.theseatview.com/new-york/amc-lincoln-square",
+      "original": "https://www.theseatview.com/new-york/amc-lincoln-square",
+      "image_page": "https://www.theseatview.com/new-york/amc-lincoln-square",
+      "image_credit": "图源：The Seat View · 官网座位模拟截图，非影院实拍",
+      "image_alt": "左侧模拟坐席视野，右侧座位图标出所选座位和连座建议。"
+    },
+    {
+      "key": "subcode",
+      "local": "/assets/2026-12-29/subcode.webp",
+      "page": "https://www.subcode.studio/",
+      "original": "https://www.subcode.studio/",
+      "image_page": "https://www.subcode.studio/",
+      "image_credit": "图源：Subcode · 官网交互节奏示例截图，已裁切",
+      "image_alt": "四行乐器的节奏表达式和不同颜色的步进格并排显示。",
+      "crop_px": [
+        589,
+        91,
+        1275,
+        731
+      ]
+    },
+    {
+      "key": "starposure",
+      "local": "/assets/2026-12-29/starposure.webp",
+      "page": "https://starposure.com/",
+      "original": "https://starposure.com/",
+      "image_page": "https://starposure.com/",
+      "image_credit": "图源：Starposure · 官网优胜美地示例截图",
+      "image_alt": "星图下方标出日落、月落、日出和当前选定时刻，左侧列光污染和月相。"
+    },
+    {
+      "key": "pcbx",
+      "local": "/assets/2026-12-29/pcbx.webp",
+      "page": "https://pcbx.tools/",
+      "original": "https://pcbx.tools/",
+      "image_page": "https://pcbx.tools/",
+      "image_credit": "图源：PCBx Tools · 官网可切换标准的原理图截图，已裁切",
+      "image_alt": "示例原理图上方可切换原始、IEC、ANSI 和 ESKD 标准。",
+      "crop_px": [
+        57,
+        79,
+        815,
+        918
+      ]
+    },
+    {
+      "key": "livefly",
+      "local": "/assets/2026-12-29/livefly.webp",
+      "page": "https://livefly.net/",
+      "original": "https://livefly.net/",
+      "image_page": "https://livefly.net/",
+      "image_credit": "图源：LiveFly · 机场场景截图，地图来自 OpenStreetMap 贡献者与 FAA",
+      "image_alt": "旧金山机场夜间三维总览显示滑行道、航站楼和跑道。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "proof-takeoff",
+      "local": "/assets/2026-12-29/proof-takeoff.webp",
+      "page": "https://takeoff.vamsik.tech",
+      "original": "https://takeoff.vamsik.tech",
+      "image_page": "https://takeoff.vamsik.tech",
+      "image_credit": "图源：Proof Takeoff · 官网电气样图截图",
+      "image_alt": "样例图右侧提示先校准第一页的比例。"
+    },
+    {
+      "key": "moving-math",
+      "local": "/assets/2026-12-29/moving-math.webp",
+      "page": "https://moving-math.pjstack.dev/",
+      "original": "https://moving-math.pjstack.dev/sunflower/",
+      "image_page": "https://moving-math.pjstack.dev/sunflower/",
+      "image_credit": "图源：Moving Math · 向日葵互动示例截图",
+      "image_alt": "绿色画布上的向日葵随左侧角度和种子数量参数变化。"
+    },
+    {
+      "key": "analogous",
+      "local": "/assets/2026-12-29/analogous.webp",
+      "page": "https://analogouscolor.com/",
+      "original": "https://analogouscolor.com/generate",
+      "image_page": "https://analogouscolor.com/generate",
+      "image_credit": "图源：Analogous Colors · 官网生成器截图，已裁切",
+      "image_alt": "五个蓝紫色块旁边显示对应的页面预览。",
+      "crop_px": [
+        32,
+        78,
+        1344,
+        700
+      ]
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2026-12-29/alignment.svg",
+      "page": "https://referencer.io",
+      "image_alt": "镜内电池与外接供电两条路径，外接方案还需连接线和供电端。",
+      "image_credit": "科技新品雷达原创图解。按拆解库示例绘制，未测量整机重量。",
+      "references": [
+        "https://referencer.io",
+        "https://referencer.io/app?item=bose-frames-tenor.battery"
+      ]
+    },
+    {
+      "key": "angles",
+      "local": "/assets/2026-12-29/angles.svg",
+      "page": "https://www.theseatview.com/new-york/amc-lincoln-square",
+      "image_alt": "俯视图展示水平张角约七十五度，侧视图展示上缘仰角约三十二度。",
+      "image_credit": "科技新品雷达原创图解。数值取自 J 排 22 座的模型，示意线未按影院比例绘制。",
+      "references": [
+        "https://www.theseatview.com/new-york/amc-lincoln-square",
+        "https://news.ycombinator.com/item?id=51098205"
+      ]
+    },
+    {
+      "key": "beats",
+      "local": "/assets/2026-12-29/beats.svg",
+      "page": "https://www.subcode.studio/",
+      "image_alt": "四步中第一和第三步发声。删掉第二格后，原来的第三拍提前了一步。",
+      "image_credit": "科技新品雷达原创图解。第二行为假设的错误实现，未在产品中观察到此故障。",
+      "references": [
+        "https://www.subcode.studio/",
+        "https://news.ycombinator.com/item?id=51093199"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "标签页",
+    "sources": [
+      "https://design-system.service.gov.uk/components/tabs/",
+      "https://design-system.service.gov.uk/components/tabs/default/index.html",
+      "https://design-system.service.gov.uk/components/tabs/default/index.html#past-week",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "taba",
+        "local": "/assets/2026-12-29/taba.png",
+        "page": "https://design-system.service.gov.uk/components/tabs/",
+        "image_page": "https://design-system.service.gov.uk/components/tabs/default/index.html",
+        "original": "https://design-system.service.gov.uk/components/tabs/default/index.html",
+        "crop_px": [
+          15,
+          12,
+          1665,
+          854
+        ],
+        "image_credit": "GOV.UK Design System · tabs，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "过去一天的表格显示 David Francis 新开 3 件、关闭 0 件。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1650,
+        "height": 842
+      },
+      {
+        "key": "tabdemo",
+        "local": "/assets/2026-12-29/tabdemo.png",
+        "page": "https://design-system.service.gov.uk/components/tabs/",
+        "image_page": "https://design-system.service.gov.uk/components/tabs/default/index.html#past-week",
+        "original": "https://design-system.service.gov.uk/components/tabs/default/index.html#past-week",
+        "crop_px": [
+          15,
+          12,
+          1665,
+          854
+        ],
+        "image_credit": "GOV.UK Design System · tabs，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "过去一周的表格显示 David Francis 新开 24 件、关闭 18 件。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1650,
+        "height": 842
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "seat-view",
+      "local": "/assets/2026-12-29/202-logo.svg",
+      "source": "https://www.theseatview.com/favicon.svg"
+    },
+    {
+      "key": "subcode",
+      "local": "/assets/2026-12-29/248-logo.svg",
+      "source": "https://www.subcode.studio/favicon.svg"
+    },
+    {
+      "key": "starposure",
+      "local": "/assets/2026-12-29/155-logo.png",
+      "source": "https://starposure.com/favicon.png"
+    },
+    {
+      "key": "pcbx",
+      "local": "/assets/2026-12-29/172-logo.svg",
+      "source": "https://pcbx.tools/assets/pcbx.svg"
+    },
+    {
+      "key": "livefly",
+      "local": "/assets/2026-12-29/222-logo.svg",
+      "source": "https://livefly.net/favicon.svg"
+    },
+    {
+      "key": "proof-takeoff",
+      "local": "/assets/2026-12-29/133-logo.svg",
+      "source": "https://takeoff.vamsik.tech/favicon.svg"
+    },
+    {
+      "key": "analogous",
+      "local": "/assets/2026-12-29/193-logo.svg",
+      "source": "https://analogouscolor.com/favicon.svg?v=3"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "referencer",
+      "primary_source": "https://news.ycombinator.com/item?id=51089959",
+      "product_source": "https://referencer.io",
+      "source_published_utc": "2026-12-28T16:27:44Z",
+      "date_basis": "北京时间 12 月 29 日公开介绍",
+      "release_status": "拆解检索库开放注册"
+    },
+    {
+      "key": "seat-view",
+      "primary_source": "https://news.ycombinator.com/item?id=51098205",
+      "product_source": "https://www.theseatview.com/new-york/amc-lincoln-square",
+      "source_published_utc": "2026-12-29T02:50:01Z",
+      "date_basis": "北京时间 12 月 29 日公开介绍",
+      "release_status": "网页模拟器"
+    },
+    {
+      "key": "subcode",
+      "primary_source": "https://news.ycombinator.com/item?id=51093199",
+      "product_source": "https://www.subcode.studio/",
+      "source_published_utc": "2026-12-28T19:56:25Z",
+      "date_basis": "北京时间 12 月 29 日公开介绍",
+      "release_status": "网页工作室开发中"
+    },
+    {
+      "key": "starposure",
+      "primary_source": "https://news.ycombinator.com/item?id=51102057",
+      "product_source": "https://starposure.com/",
+      "source_published_utc": "2026-12-29T11:21:28Z",
+      "date_basis": "北京时间 12 月 29 日公开介绍",
+      "release_status": "在线规划工具"
+    },
+    {
+      "key": "pcbx",
+      "primary_source": "https://news.ycombinator.com/item?id=51100780",
+      "product_source": "https://pcbx.tools/",
+      "source_published_utc": "2026-12-29T08:28:27Z",
+      "date_basis": "北京时间 12 月 29 日公开介绍",
+      "release_status": "在线查看与转换"
+    },
+    {
+      "key": "livefly",
+      "primary_source": "https://news.ycombinator.com/item?id=51095813",
+      "product_source": "https://livefly.net/",
+      "source_published_utc": "2026-12-28T22:51:36Z",
+      "date_basis": "北京时间 12 月 29 日公开介绍",
+      "release_status": "旧金山机场网页演示"
+    },
+    {
+      "key": "proof-takeoff",
+      "primary_source": "https://news.ycombinator.com/item?id=51103123",
+      "product_source": "https://takeoff.vamsik.tech",
+      "source_published_utc": "2026-12-29T13:10:09Z",
+      "date_basis": "北京时间 12 月 29 日公开介绍",
+      "utc": "2026-12-29T13:10:09Z",
+      "page": "https://takeoff.vamsik.tech",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51103123"
+    },
+    {
+      "key": "moving-math",
+      "primary_source": "https://news.ycombinator.com/item?id=51101646",
+      "product_source": "https://moving-math.pjstack.dev/",
+      "source_published_utc": "2026-12-29T10:29:02Z",
+      "date_basis": "北京时间 12 月 29 日公开介绍",
+      "utc": "2026-12-29T10:29:02Z",
+      "page": "https://moving-math.pjstack.dev/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51101646"
+    },
+    {
+      "key": "analogous",
+      "primary_source": "https://news.ycombinator.com/item?id=51099014",
+      "product_source": "https://analogouscolor.com/",
+      "source_published_utc": "2026-12-29T04:49:29Z",
+      "date_basis": "北京时间 12 月 29 日公开介绍",
+      "utc": "2026-12-29T04:49:29Z",
+      "page": "https://analogouscolor.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51099014"
+    }
+  ]
+}

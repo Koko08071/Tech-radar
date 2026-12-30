@@ -14,16 +14,18 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.27
+## 最新刊期 · 2026.12.30
 
-- Tessera · 床头这块小屏，点一下开灯，长按切到晚安场景。
-- Every Sign Counts · 新闻里一闪而过的手语，怎么找到它？
-- Nostos · 从读书摘录写到交稿，脚注还能跟着走吗？
-- Compact Agenda · 会后勾掉提醒，纪要里的待办也一起打勾。
-- Twohand · 按住组合键，让触控板变成屏幕分区图。
-- Klatka · 让相册再剪一版，先锁住舍不得删的镜头。
+- Lidar Cities · 转动太阳，看西雅图街区的阴影怎么走。
+- Utility Scoreboard · 停电地图上，一个圆圈能读出多少信息？
+- Atlas of the Ocean · 当五大洋连成一片，船底下有多深？
+- SketchShot · 给编程助手提修改意见，先把批注钉在按钮上。
+- Three-Body Catalogue · 把一百多万条三体轨道铺成一面图墙。
+- FLXCode · 同一座城市，哪处阳台能多晒一小时？
 
-工具包括 Opportunity Hunter、Graphite、LocalMetaClean。产品研习讨论「日期输入与纠错」。
+工具包括 纸板模型工坊、PDF Smart Split、Reference Checker。产品研习讨论「文件上传」。
+
+[12 月 28 日刊 · 徽州建筑数字博物馆](https://tech-radar-daily.vercel.app/archive/2026-12-28.html) 和 [12 月 29 日刊 · Referencer](https://tech-radar-daily.vercel.app/archive/2026-12-29.html) 已于 12 月 30 日补发。
 
 ## 日报选品与配图
 
@@ -78,8 +80,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-27）
-│   ├── archive/                # 11 月 17 日–12 月 26 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-30）
+│   ├── archive/                # 11 月 17 日–12 月 29 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js
@@ -105,7 +107,7 @@ python -m http.server 8000 --directory site
 
 ## 每日发布与核验
 
-- 每天北京时间 **06:00** 启动一次日更。先核对正式站刊期，再完成选题、归档、配图和发布。同一天已有刊期时只做核验。
+- 每天北京时间 **06:00** 启动一次日更。任务在本机运行，休眠期间可能延迟。执行时先核对正式站和归档，按日期补齐漏刊并标注实际补发日。同一天已有刊期时只核验并补齐缺失的同步步骤。
 - 只有 Production 部署为 READY、正式域名 HTTP 200、当天内容和关键图片可访问，才算发布成功。
 - **每次更新（含日更、UI 微调、功能修复）均同步 GitHub `main`**：首页快照、实际生产源码、构建脚本、配置、部署清单和 README；不得只更新 Vercel。
 - 首页视觉或交互改版后，GitHub Actions 自动录制正式站 7 秒循环动图（优先 1440 × 810、12 fps，按 25 MB 上限自适应编码），更新 `docs/homepage-preview.gif` 并同步 README；不再用静态截图代替动态背景。

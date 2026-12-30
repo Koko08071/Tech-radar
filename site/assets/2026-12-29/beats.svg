@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>格子和代码都能改，停顿的位置谁来保留？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="37" font-size="20" font-weight="700" fill="#c2d8ed">休止也占一个时间位置</text>
+<text x="76" y="110" font-size="17" font-weight="500" fill="#c2d8ed">保留休止</text>
+<rect x="146" y="78" width="61" height="51" rx="6" fill="#82eadb"/>
+<text x="176" y="111" font-size="24" font-weight="700" fill="#102339">x</text>
+<rect x="218" y="78" width="61" height="51" rx="6" fill="#385879"/>
+<text x="248" y="111" font-size="24" font-weight="700" fill="#c2d8ed">~</text>
+<rect x="290" y="78" width="61" height="51" rx="6" fill="#82eadb"/>
+<text x="320" y="111" font-size="24" font-weight="700" fill="#102339">x</text>
+<rect x="362" y="78" width="61" height="51" rx="6" fill="#385879"/>
+<text x="392" y="111" font-size="24" font-weight="700" fill="#c2d8ed">~</text>
+<text x="76" y="214" font-size="17" font-weight="500" fill="#c2d8ed">误删一格</text>
+<rect x="146" y="182" width="61" height="51" rx="6" fill="#ffcf8d"/>
+<text x="176" y="215" font-size="24" font-weight="700" fill="#102339">x</text>
+<rect x="218" y="182" width="61" height="51" rx="6" fill="#ffcf8d"/>
+<text x="248" y="215" font-size="24" font-weight="700" fill="#102339">x</text>
+<rect x="290" y="182" width="61" height="51" rx="6" fill="#385879"/>
+<text x="320" y="215" font-size="24" font-weight="700" fill="#c2d8ed">~</text>
+</svg>

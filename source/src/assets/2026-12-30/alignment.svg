@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>停电户数少，受影响的比例也低吗？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="32" font-size="19" font-weight="700" fill="#c2d8ed">停电户数</text>
+<text x="59" y="74" font-size="16" font-weight="650" fill="#c2d8ed">PG&amp;E</text>
+<rect x="106" y="54" width="232.0" height="25" rx="4" fill="#82eadb"/>
+<text x="393" y="74" font-size="18" font-weight="700" fill="#82eadb">63,996</text>
+<text x="59" y="116" font-size="16" font-weight="650" fill="#c2d8ed">SMUD</text>
+<rect x="106" y="96" width="36.69816863553972" height="25" rx="4" fill="#ffcf8d"/>
+<text x="393" y="116" font-size="18" font-weight="700" fill="#ffcf8d">10,123</text>
+<text x="230" y="163" font-size="19" font-weight="700" fill="#c2d8ed">每十万户停电数</text>
+<text x="59" y="205" font-size="16" font-weight="650" fill="#c2d8ed">PG&amp;E</text>
+<rect x="106" y="185" width="173.4412331406551" height="25" rx="4" fill="#82eadb"/>
+<text x="393" y="205" font-size="18" font-weight="700" fill="#82eadb">1,164</text>
+<text x="59" y="247" font-size="16" font-weight="650" fill="#c2d8ed">SMUD</text>
+<rect x="106" y="227" width="232.0" height="25" rx="4" fill="#ffcf8d"/>
+<text x="393" y="247" font-size="18" font-weight="700" fill="#ffcf8d">1,557</text>
+</svg>

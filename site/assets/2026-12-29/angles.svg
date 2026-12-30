@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>银幕占满视野，脖子就一定舒服吗？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="38" font-size="20" font-weight="700" fill="#c2d8ed">同一座位，两种角度</text>
+<text x="93" y="90" font-size="17" font-weight="500" fill="#c2d8ed">水平张角</text>
+<text x="93" y="122" font-size="24" font-weight="700" fill="#82eadb">75°</text>
+<text x="93" y="208" font-size="17" font-weight="500" fill="#c2d8ed">上缘仰角</text>
+<text x="93" y="240" font-size="24" font-weight="700" fill="#ffcf8d">32°</text>
+<path d="M232 104L312 43" stroke="#82eadb" stroke-width="3" stroke-linecap="round"/>
+<path d="M232 104L312 165" stroke="#82eadb" stroke-width="3" stroke-linecap="round"/>
+<path d="M312 43L312 165" stroke="#c2d8ed" stroke-width="6" stroke-linecap="round"/>
+<circle cx="232" cy="104" r="6" fill="#82eadb"/>
+<path d="M232 237L392 237" stroke="#c2d8ed" stroke-width="2" stroke-linecap="round"/>
+<path d="M232 237L392 137" stroke="#ffcf8d" stroke-width="3" stroke-linecap="round"/>
+<path d="M392 137L392 237" stroke="#c2d8ed" stroke-width="6" stroke-linecap="round"/>
+<circle cx="232" cy="237" r="6" fill="#ffcf8d"/>
+</svg>

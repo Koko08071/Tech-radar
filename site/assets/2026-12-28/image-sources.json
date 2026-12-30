@@ -1,0 +1,101 @@
+[
+  {
+    "key": "huizhou",
+    "section": "product",
+    "path": "/assets/2026-12-28/huizhou.webp",
+    "source": "https://huizhou-museum.427795.xyz/yinyutang.html",
+    "page": "https://huizhou-museum.427795.xyz/",
+    "alt": "移去屋顶后，房间围绕天井排列，左下角是楼层平面图。",
+    "credit": "图源：徽州建筑数字博物馆 · 荫余堂互动模型截图",
+    "bytes": 100268,
+    "local": true
+  },
+  {
+    "key": "chordcast",
+    "section": "product",
+    "path": "/assets/2026-12-28/chordcast.webp",
+    "source": "https://chordcast.app/",
+    "page": "https://chordcast.app/",
+    "alt": "领奏和跟随两部手机并排显示乐谱。",
+    "credit": "图源：ChordCast · 官网双机同步演示截图，已裁切",
+    "bytes": 22666,
+    "local": true
+  },
+  {
+    "key": "mbe",
+    "section": "product",
+    "path": "/assets/2026-12-28/mbe.webp",
+    "source": "https://playground.thrice.me/mbe/",
+    "page": "https://playground.thrice.me/mbe/",
+    "alt": "左侧有部件探索和十二站导览，右侧为带有真空腔体和控制柜的设备。",
+    "credit": "图源：Thrice · 网页设备模型截图，已裁切",
+    "bytes": 100370,
+    "local": true
+  },
+  {
+    "key": "tessarum",
+    "section": "product",
+    "path": "/assets/2026-12-28/tessarum.webp",
+    "source": "https://tessarum.com/boards",
+    "page": "https://tessarum.com/boards",
+    "alt": "画墙按不同画幅排列，下方配有画名和作者。",
+    "credit": "图源：Tessarum · 公版馆藏浏览页截图",
+    "bytes": 126986,
+    "local": true
+  },
+  {
+    "key": "ai-hardware-lab",
+    "section": "product",
+    "path": "/assets/2026-12-28/ai-hardware-lab.webp",
+    "source": "https://aihwlab.com/",
+    "page": "https://aihwlab.com/",
+    "alt": "深色样板面板列出电流、铜厚和走线宽度等检查结果。",
+    "credit": "图源：AI Hardware Lab · 官网内置样板截图，已裁切",
+    "bytes": 82562,
+    "local": true
+  },
+  {
+    "key": "marbler",
+    "section": "product",
+    "path": "/assets/2026-12-28/marbler.webp",
+    "source": "https://marbler.corporateshill.com/welcome",
+    "page": "https://marbler.corporateshill.com/welcome",
+    "alt": "右侧展示多色梳理纹样，下方列出不同模拟方式。",
+    "credit": "图源：Marbler · 官网模拟器效果示例截图",
+    "bytes": 173486,
+    "local": true
+  },
+  {
+    "key": "matters-more",
+    "section": "tool",
+    "path": "/assets/2026-12-28/matters-more.webp",
+    "source": "https://mattersmore.hostedinthebarn.com/",
+    "page": "https://mattersmore.hostedinthebarn.com/",
+    "alt": "整理访谈记录和制作交互原型并排出现，下方可以选择同等重要。",
+    "credit": "图源：Matters More · 编辑输入四条示例任务，已裁切",
+    "bytes": 34784,
+    "local": true
+  },
+  {
+    "key": "same-line",
+    "section": "tool",
+    "path": "/assets/2026-12-28/same-line.webp",
+    "source": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+    "page": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+    "alt": "地图以两条纬度线连接意大利与迈阿密，左栏列出南北边界。",
+    "credit": "图源：Same Line · 官网地图截图，数据来自 Natural Earth 等",
+    "bytes": 129700,
+    "local": true
+  },
+  {
+    "key": "monitor",
+    "section": "tool",
+    "path": "/assets/2026-12-28/monitor.webp",
+    "source": "https://checkmymonitor.com/",
+    "page": "https://checkmymonitor.com/",
+    "alt": "检测页显示面板类型、灰阶和彩条测试图。",
+    "credit": "图源：CheckMyMonitor · 官网检测入口截图",
+    "bytes": 69104,
+    "local": true
+  }
+]

@@ -1,0 +1,329 @@
+{
+  "edition": "2026-12-30",
+  "published_at": "2026-12-30",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "lidar-cities",
+      "local": "/assets/2026-12-30/lidar-cities.webp",
+      "page": "https://projects.brethorsting.com/city-models/",
+      "original": "https://projects.brethorsting.com/city-models/?city=seattle",
+      "image_page": "https://projects.brethorsting.com/city-models/?city=seattle",
+      "image_credit": "图源：Aaron Brethorst · 西雅图模型截图，USGS 3DEP 数据，路网来自 OpenStreetMap 贡献者",
+      "image_alt": "立体滨水街区右侧可调整太阳方位、高度和阴影，左下角注明测量年份。"
+    },
+    {
+      "key": "utility-scoreboard",
+      "local": "/assets/2026-12-30/utility-scoreboard.webp",
+      "page": "https://utilityscoreboard.com/",
+      "original": "https://utilityscoreboard.com/",
+      "image_page": "https://utilityscoreboard.com/",
+      "image_credit": "图源：Utility Scoreboard · 官网数据截帧，底图 Esri",
+      "image_alt": "加州地图上的不同大小圆圈与右侧供电机构排行并列，下方有时间轴。"
+    },
+    {
+      "key": "atlas-ocean",
+      "local": "/assets/2026-12-30/atlas-ocean.webp",
+      "page": "https://atlasoceani.com/",
+      "original": "https://atlasoceani.com/",
+      "image_page": "https://atlasoceani.com/",
+      "image_credit": "图源：Atlas of the Ocean · 官网航行界面截图，海床数据来自 NOAA ETOPO1",
+      "image_alt": "连续海洋地图下方显示小船所在位置的海床剖面和深度刻度。"
+    },
+    {
+      "key": "sketchshot",
+      "local": "/assets/2026-12-30/sketchshot.webp",
+      "page": "https://sketchshot.app/",
+      "original": "https://sketchshot.app/",
+      "image_page": "https://sketchshot.app/",
+      "image_credit": "图源：SketchShot · 官网批注流程演示截图，已裁切",
+      "image_alt": "截图上的批注连到右下方的编程助手对话，右侧解释定位方式。",
+      "crop_px": [
+        179,
+        48,
+        1190,
+        568
+      ]
+    },
+    {
+      "key": "three-body",
+      "local": "/assets/2026-12-30/three-body.webp",
+      "page": "https://suvakov.github.io/three-body-catalogue/",
+      "original": "https://suvakov.github.io/three-body-catalogue/",
+      "image_page": "https://suvakov.github.io/three-body-catalogue/",
+      "image_credit": "图源：Milovan Šuvakov · 三体轨道目录截图",
+      "image_alt": "多行轨道小图用三种颜色区分运动路径，底部提供排序和筛选。"
+    },
+    {
+      "key": "sun-path",
+      "local": "/assets/2026-12-30/sun-path.webp",
+      "page": "https://flxcode.com/sky/sun-path/",
+      "original": "https://flxcode.com/sky/sun-path/",
+      "image_page": "https://flxcode.com/sky/sun-path/",
+      "image_credit": "图源：FLXCode · 官网上海城市级日照示例截图，已裁切",
+      "image_alt": "曲线按时刻显示太阳高度，并注明城市模式没有纳入周围地形。",
+      "crop_px": [
+        459,
+        58,
+        1280,
+        757
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "key": "craft-3mf",
+      "local": "/assets/2026-12-30/craft-3mf.webp",
+      "page": "https://craft.yxtk.click/tools/3mf-to-stl",
+      "original": "https://craft.yxtk.click/tools/3mf-to-stl",
+      "image_page": "https://craft.yxtk.click/tools/3mf-to-stl",
+      "image_credit": "图源：纸板模型工坊 · 3MF 转换器入口截图，已裁切",
+      "image_alt": "文件选择区下方说明分件、排除修改器和毫米单位处理。",
+      "crop_px": [
+        93,
+        78,
+        1268,
+        810
+      ]
+    },
+    {
+      "key": "smart-split",
+      "local": "/assets/2026-12-30/smart-split.webp",
+      "page": "https://pdfsplit.polebug.com",
+      "original": "https://pdfsplit.polebug.com",
+      "image_page": "https://pdfsplit.polebug.com",
+      "image_credit": "图源：PDF Smart Split · 官网虚构表单样例截图",
+      "image_alt": "左侧框出姓名和编号，右侧按来源页码预览生成的文件名。"
+    },
+    {
+      "key": "reference-checker",
+      "local": "/assets/2026-12-30/reference-checker.webp",
+      "page": "https://referencechecker.app/",
+      "original": "https://referencechecker.app/",
+      "image_page": "https://referencechecker.app/",
+      "image_credit": "图源：Reference Checker · 官网示例检查结果截图，已裁切",
+      "image_alt": "左边是参考文献输入框，右边标黄第三条记录的标题大小写问题。",
+      "crop_px": [
+        66,
+        173,
+        1297,
+        819
+      ]
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2026-12-30/alignment.svg",
+      "page": "https://utilityscoreboard.com/",
+      "image_alt": "左边 PG&E 停电户数更多，右边按每十万用户计算后，SMUD 的数值更高。",
+      "image_credit": "科技新品雷达原创图解。取自看板同一时刻的两家机构，分别按列缩放，非当前实时数据。",
+      "references": [
+        "https://utilityscoreboard.com/",
+        "https://news.ycombinator.com/item?id=51111203"
+      ]
+    },
+    {
+      "key": "terrain",
+      "local": "/assets/2026-12-30/terrain.svg",
+      "page": "https://projects.brethorsting.com/city-models/",
+      "image_alt": "当太阳高度为四十五度时，平地上一栋十米高的楼投影十米，二十米高则投影二十米。",
+      "image_credit": "科技新品雷达原创图解。理想平地、太阳高度 45° 的几何示例，非西雅图实测。",
+      "references": [
+        "https://projects.brethorsting.com/city-models/",
+        "https://flxcode.com/sky/sun-path/"
+      ]
+    },
+    {
+      "key": "checks",
+      "local": "/assets/2026-12-30/checks.svg",
+      "page": "https://referencechecker.app/",
+      "image_alt": "五条样例里一条有格式提示，来源核验一行五格均标为未核实。",
+      "image_credit": "科技新品雷达原创图解。按免费示例结果绘制，问号表示未查，不能据此判定引文真假。",
+      "references": [
+        "https://referencechecker.app/",
+        "https://news.ycombinator.com/item?id=51113555"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "文件上传",
+    "sources": [
+      "https://design-system.service.gov.uk/components/file-upload/",
+      "https://design-system.service.gov.uk/components/file-upload/default/index.html",
+      "https://design-system.service.gov.uk/components/file-upload/enhanced/index.html",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "upload",
+        "local": "/assets/2026-12-30/upload.png",
+        "page": "https://design-system.service.gov.uk/components/file-upload/",
+        "image_page": "https://design-system.service.gov.uk/components/file-upload/default/index.html",
+        "original": "https://design-system.service.gov.uk/components/file-upload/default/index.html",
+        "crop_px": [
+          14,
+          19,
+          1086,
+          470
+        ],
+        "image_credit": "GOV.UK Design System · file-upload，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "原生上传控件有选择文件按钮，旁边提示未选择文件。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1072,
+        "height": 451
+      },
+      {
+        "key": "enhanced",
+        "local": "/assets/2026-12-30/enhanced.png",
+        "page": "https://design-system.service.gov.uk/components/file-upload/",
+        "image_page": "https://design-system.service.gov.uk/components/file-upload/enhanced/index.html",
+        "original": "https://design-system.service.gov.uk/components/file-upload/enhanced/index.html",
+        "crop_px": [
+          14,
+          19,
+          1086,
+          470
+        ],
+        "image_credit": "GOV.UK Design System · file-upload，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "增强上传控件标出尚未选择文件，并提供选择按钮和拖放区域。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1072,
+        "height": 451
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "utility-scoreboard",
+      "local": "/assets/2026-12-30/23-logo.svg",
+      "source": "https://utilityscoreboard.com/"
+    },
+    {
+      "key": "atlas-ocean",
+      "local": "/assets/2026-12-30/56-logo.svg",
+      "source": "https://atlasoceani.com/favicon.svg"
+    },
+    {
+      "key": "sketchshot",
+      "local": "/assets/2026-12-30/59-logo.svg",
+      "source": "https://sketchshot.app/favicon.svg"
+    },
+    {
+      "key": "three-body",
+      "local": "/assets/2026-12-30/63-logo.svg",
+      "source": "https://suvakov.github.io/three-body-catalogue/"
+    },
+    {
+      "key": "sun-path",
+      "local": "/assets/2026-12-30/49-logo.svg",
+      "source": "https://flxcode.com/favicon.svg"
+    },
+    {
+      "key": "craft-3mf",
+      "local": "/assets/2026-12-30/2-logo.svg",
+      "source": "https://craft.yxtk.click/icon.svg?fef6d3fca4ec0ab7"
+    },
+    {
+      "key": "smart-split",
+      "local": "/assets/2026-12-30/98-logo.svg",
+      "source": "https://pdfsplit.polebug.com/icon.svg?3897ea1945ea3954"
+    },
+    {
+      "key": "reference-checker",
+      "local": "/assets/2026-12-30/4-logo.svg",
+      "source": "https://referencechecker.app/favicon.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "lidar-cities",
+      "primary_source": "https://news.ycombinator.com/item?id=51106562",
+      "product_source": "https://projects.brethorsting.com/city-models/",
+      "source_published_utc": "2026-12-29T17:05:23Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "region_source": "https://github.com/aaronbrethorst",
+      "region_basis": "开发者 GitHub 主页标注美国西雅图。",
+      "additional_source": "https://github.com/aaronbrethorst/city-models",
+      "release_status": "开放十二座美国城市模型"
+    },
+    {
+      "key": "utility-scoreboard",
+      "primary_source": "https://news.ycombinator.com/item?id=51111203",
+      "product_source": "https://utilityscoreboard.com/",
+      "source_published_utc": "2026-12-29T22:31:35Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "release_status": "加州独立数据看板"
+    },
+    {
+      "key": "atlas-ocean",
+      "primary_source": "https://news.ycombinator.com/item?id=51108021",
+      "product_source": "https://atlasoceani.com/",
+      "source_published_utc": "2026-12-29T18:47:31Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "additional_source": "https://atlasoceani.com/pacific-ocean/",
+      "release_status": "交互图集上线"
+    },
+    {
+      "key": "sketchshot",
+      "primary_source": "https://news.ycombinator.com/item?id=51107730",
+      "product_source": "https://sketchshot.app/",
+      "source_published_utc": "2026-12-29T18:26:07Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "release_status": "Mac 可下载，iPad 测试中"
+    },
+    {
+      "key": "three-body",
+      "primary_source": "https://news.ycombinator.com/item?id=51107317",
+      "product_source": "https://suvakov.github.io/three-body-catalogue/",
+      "source_published_utc": "2026-12-29T17:54:47Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "additional_source": "https://arxiv.org/abs/2612.44942",
+      "release_status": "论文配套目录"
+    },
+    {
+      "key": "sun-path",
+      "primary_source": "https://news.ycombinator.com/item?id=51108440",
+      "product_source": "https://flxcode.com/sky/sun-path/",
+      "source_published_utc": "2026-12-29T19:17:36Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "release_status": "网页工具开放"
+    },
+    {
+      "key": "craft-3mf",
+      "primary_source": "https://news.ycombinator.com/item?id=51113757",
+      "product_source": "https://craft.yxtk.click/tools/3mf-to-stl",
+      "source_published_utc": "2026-12-30T03:03:24Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "utc": "2026-12-30T03:03:24Z",
+      "page": "https://craft.yxtk.click/tools/3mf-to-stl",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51113757"
+    },
+    {
+      "key": "smart-split",
+      "primary_source": "https://news.ycombinator.com/item?id=51104601",
+      "product_source": "https://pdfsplit.polebug.com",
+      "source_published_utc": "2026-12-29T14:58:58Z",
+      "date_basis": "北京时间 12 月 29 日公开介绍",
+      "utc": "2026-12-29T14:58:58Z",
+      "page": "https://pdfsplit.polebug.com",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51104601"
+    },
+    {
+      "key": "reference-checker",
+      "primary_source": "https://news.ycombinator.com/item?id=51113555",
+      "product_source": "https://referencechecker.app/",
+      "source_published_utc": "2026-12-30T02:37:51Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "utc": "2026-12-30T02:37:51Z",
+      "page": "https://referencechecker.app/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51113555"
+    }
+  ]
+}

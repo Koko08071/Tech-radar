@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="7.25" fill="#09090b" />
+  <rect
+    x="0.25"
+    y="0.25"
+    width="31.5"
+    height="31.5"
+    rx="7"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="0.5"
+    stroke-opacity="0.32"
+  />
+  <path
+    fill="#ffffff"
+    d="M10 4H18V12H26V19L8 13V6A2 2 0 0 1 10 4Z M20 4L26 10H20Z M6 15L24 21V26A2 2 0 0 1 22 28H8A2 2 0 0 1 6 26Z"
+  />
+</svg>

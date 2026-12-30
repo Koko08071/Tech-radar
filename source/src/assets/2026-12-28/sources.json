@@ -1,0 +1,337 @@
+{
+  "edition": "2026-12-28",
+  "published_at": "2026-12-30",
+  "backfilled": true,
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "huizhou",
+      "local": "/assets/2026-12-28/huizhou.webp",
+      "page": "https://huizhou-museum.427795.xyz/",
+      "original": "https://huizhou-museum.427795.xyz/yinyutang.html",
+      "image_page": "https://huizhou-museum.427795.xyz/yinyutang.html",
+      "image_credit": "图源：徽州建筑数字博物馆 · 荫余堂互动模型截图",
+      "image_alt": "移去屋顶后，房间围绕天井排列，左下角是楼层平面图。"
+    },
+    {
+      "key": "chordcast",
+      "local": "/assets/2026-12-28/chordcast.webp",
+      "page": "https://chordcast.app/",
+      "original": "https://chordcast.app/",
+      "image_page": "https://chordcast.app/",
+      "image_credit": "图源：ChordCast · 官网双机同步演示截图，已裁切",
+      "image_alt": "领奏和跟随两部手机并排显示乐谱。",
+      "crop_px": [
+        692,
+        157,
+        1346,
+        833
+      ]
+    },
+    {
+      "key": "mbe",
+      "local": "/assets/2026-12-28/mbe.webp",
+      "page": "https://playground.thrice.me/mbe/",
+      "original": "https://playground.thrice.me/mbe/",
+      "image_page": "https://playground.thrice.me/mbe/",
+      "image_credit": "图源：Thrice · 网页设备模型截图，已裁切",
+      "image_alt": "左侧有部件探索和十二站导览，右侧为带有真空腔体和控制柜的设备。",
+      "crop_px": [
+        30,
+        98,
+        1328,
+        766
+      ]
+    },
+    {
+      "key": "tessarum",
+      "local": "/assets/2026-12-28/tessarum.webp",
+      "page": "https://tessarum.com/boards",
+      "original": "https://tessarum.com/boards",
+      "image_page": "https://tessarum.com/boards",
+      "image_credit": "图源：Tessarum · 公版馆藏浏览页截图",
+      "image_alt": "画墙按不同画幅排列，下方配有画名和作者。"
+    },
+    {
+      "key": "ai-hardware-lab",
+      "local": "/assets/2026-12-28/ai-hardware-lab.webp",
+      "page": "https://aihwlab.com/",
+      "original": "https://aihwlab.com/",
+      "image_page": "https://aihwlab.com/",
+      "image_credit": "图源：AI Hardware Lab · 官网内置样板截图，已裁切",
+      "image_alt": "深色样板面板列出电流、铜厚和走线宽度等检查结果。",
+      "crop_px": [
+        622,
+        80,
+        1290,
+        797
+      ]
+    },
+    {
+      "key": "marbler",
+      "local": "/assets/2026-12-28/marbler.webp",
+      "page": "https://marbler.corporateshill.com/welcome",
+      "original": "https://marbler.corporateshill.com/welcome",
+      "image_page": "https://marbler.corporateshill.com/welcome",
+      "image_credit": "图源：Marbler · 官网模拟器效果示例截图",
+      "image_alt": "右侧展示多色梳理纹样，下方列出不同模拟方式。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "matters-more",
+      "local": "/assets/2026-12-28/matters-more.webp",
+      "page": "https://mattersmore.hostedinthebarn.com/",
+      "original": "https://mattersmore.hostedinthebarn.com/",
+      "image_page": "https://mattersmore.hostedinthebarn.com/",
+      "image_credit": "图源：Matters More · 编辑输入四条示例任务，已裁切",
+      "image_alt": "整理访谈记录和制作交互原型并排出现，下方可以选择同等重要。",
+      "crop_px": [
+        160,
+        99,
+        1195,
+        628
+      ]
+    },
+    {
+      "key": "same-line",
+      "local": "/assets/2026-12-28/same-line.webp",
+      "page": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+      "original": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+      "image_page": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+      "image_credit": "图源：Same Line · 官网地图截图，数据来自 Natural Earth 等",
+      "image_alt": "地图以两条纬度线连接意大利与迈阿密，左栏列出南北边界。"
+    },
+    {
+      "key": "monitor",
+      "local": "/assets/2026-12-28/monitor.webp",
+      "page": "https://checkmymonitor.com/",
+      "original": "https://checkmymonitor.com/",
+      "image_page": "https://checkmymonitor.com/",
+      "image_credit": "图源：CheckMyMonitor · 官网检测入口截图",
+      "image_alt": "检测页显示面板类型、灰阶和彩条测试图。"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2026-12-28/alignment.svg",
+      "page": "https://huizhou-museum.427795.xyz/yinyutang.html",
+      "image_alt": "两张教学平面图用同一颜色标出天井，第二张增加房间分隔。",
+      "image_credit": "科技新品雷达原创图解。示意图只表达定位关系，未按真实宅院测绘。",
+      "references": [
+        "https://huizhou-museum.427795.xyz/yinyutang.html",
+        "https://playground.thrice.me/mbe/"
+      ]
+    },
+    {
+      "key": "pairs",
+      "local": "/assets/2026-12-28/pairs.svg",
+      "page": "https://mattersmore.hostedinthebarn.com/",
+      "image_alt": "四项有六对，十项有四十五对，二十项有一百九十对。",
+      "image_credit": "科技新品雷达原创图解。按 n × (n−1) ÷ 2 计算全部不同配对，不代表实测提问量。",
+      "references": [
+        "https://mattersmore.hostedinthebarn.com/",
+        "https://news.ycombinator.com/item?id=51089416"
+      ]
+    },
+    {
+      "key": "copper",
+      "local": "/assets/2026-12-28/copper.svg",
+      "page": "https://aihwlab.com/",
+      "image_alt": "一条导线和跨层并联路径的对照图，后者增加过孔与另一层铜皮。",
+      "image_credit": "科技新品雷达原创图解。教学路径不对应样板实际布线，线粗不代表电流。",
+      "references": [
+        "https://aihwlab.com/",
+        "https://aihwlab.com/sample-report/"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "分页导航",
+    "sources": [
+      "https://design-system.service.gov.uk/components/pagination/",
+      "https://design-system.service.gov.uk/components/pagination/for-list-pages/index.html",
+      "https://design-system.service.gov.uk/components/pagination/for-content-pages/index.html",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "pagelist",
+        "local": "/assets/2026-12-28/pagelist.png",
+        "page": "https://design-system.service.gov.uk/components/pagination/",
+        "image_page": "https://design-system.service.gov.uk/components/pagination/for-list-pages/index.html",
+        "original": "https://design-system.service.gov.uk/components/pagination/for-list-pages/index.html",
+        "crop_px": [
+          16,
+          28,
+          1084,
+          390
+        ],
+        "image_credit": "GOV.UK Design System · pagination，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "数字分页示例中第 7 页高亮，左右保留首尾页。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1068,
+        "height": 362
+      },
+      {
+        "key": "pagedoc",
+        "local": "/assets/2026-12-28/pagedoc.png",
+        "page": "https://design-system.service.gov.uk/components/pagination/",
+        "image_page": "https://design-system.service.gov.uk/components/pagination/for-content-pages/index.html",
+        "original": "https://design-system.service.gov.uk/components/pagination/for-content-pages/index.html",
+        "crop_px": [
+          16,
+          28,
+          1084,
+          390
+        ],
+        "image_credit": "GOV.UK Design System · pagination，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "上下两个链接在方向文字下分别给出上一节与下一节的标题。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1068,
+        "height": 362
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "huizhou",
+      "local": "/assets/2026-12-28/373-logo.svg",
+      "source": "https://huizhou-museum.427795.xyz/"
+    },
+    {
+      "key": "chordcast",
+      "local": "/assets/2026-12-28/303-logo.png",
+      "source": "https://chordcast.app/brand/icon-192.png"
+    },
+    {
+      "key": "mbe",
+      "local": "/assets/2026-12-28/453-logo.svg",
+      "source": "https://playground.thrice.me/mbe/icon.svg"
+    },
+    {
+      "key": "tessarum",
+      "local": "/assets/2026-12-28/306-logo.svg",
+      "source": "https://tessarum.com/boards-favicon.svg"
+    },
+    {
+      "key": "ai-hardware-lab",
+      "local": "/assets/2026-12-28/327-logo.svg",
+      "source": "https://aihwlab.com/favicon.svg"
+    },
+    {
+      "key": "marbler",
+      "local": "/assets/2026-12-28/312-logo.svg",
+      "source": "https://marbler.corporateshill.com/favicon.svg"
+    },
+    {
+      "key": "matters-more",
+      "local": "/assets/2026-12-28/301-logo.svg",
+      "source": "https://mattersmore.hostedinthebarn.com/favicon.svg"
+    },
+    {
+      "key": "same-line",
+      "local": "/assets/2026-12-28/350-logo.svg",
+      "source": "https://sameline.world/favicon.svg"
+    },
+    {
+      "key": "monitor",
+      "local": "/assets/2026-12-28/401-logo.svg",
+      "source": "https://checkmymonitor.com/icon.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "huizhou",
+      "primary_source": "https://news.ycombinator.com/item?id=51083615",
+      "product_source": "https://huizhou-museum.427795.xyz/",
+      "source_published_utc": "2026-12-28T08:05:42Z",
+      "date_basis": "北京时间 12 月 28 日公开介绍",
+      "additional_source": "https://huizhou-museum.427795.xyz/yinyutang.html",
+      "release_status": "在线互动展馆"
+    },
+    {
+      "key": "chordcast",
+      "primary_source": "https://news.ycombinator.com/item?id=51089376",
+      "product_source": "https://chordcast.app/",
+      "source_published_utc": "2026-12-28T15:48:48Z",
+      "date_basis": "北京时间 12 月 28 日公开介绍",
+      "additional_source": "https://chordcast.app/guide/",
+      "release_status": "iOS 可用，安卓与 Mac 测试中"
+    },
+    {
+      "key": "mbe",
+      "primary_source": "https://news.ycombinator.com/item?id=51075217",
+      "product_source": "https://playground.thrice.me/mbe/",
+      "source_published_utc": "2026-12-27T16:05:18Z",
+      "date_basis": "北京时间 12 月 28 日公开介绍",
+      "release_status": "三维教学演示"
+    },
+    {
+      "key": "tessarum",
+      "primary_source": "https://news.ycombinator.com/item?id=51089054",
+      "product_source": "https://tessarum.com/boards",
+      "source_published_utc": "2026-12-28T15:27:31Z",
+      "date_basis": "北京时间 12 月 28 日公开介绍",
+      "additional_source": "https://tessarum.com/boards/about",
+      "release_status": "网页开放"
+    },
+    {
+      "key": "ai-hardware-lab",
+      "primary_source": "https://news.ycombinator.com/item?id=51087482",
+      "product_source": "https://aihwlab.com/",
+      "source_published_utc": "2026-12-28T13:45:11Z",
+      "date_basis": "北京时间 12 月 28 日公开介绍",
+      "region_source": "https://aihwlab.com/",
+      "region_basis": "官网页脚标注中国上海。",
+      "additional_source": "https://aihwlab.com/sample-report/",
+      "release_status": "网页预检与付费审核"
+    },
+    {
+      "key": "marbler",
+      "primary_source": "https://news.ycombinator.com/item?id=51088408",
+      "product_source": "https://marbler.corporateshill.com/welcome",
+      "source_published_utc": "2026-12-28T14:48:38Z",
+      "date_basis": "北京时间 12 月 28 日公开介绍",
+      "additional_source": "https://marbler.corporateshill.com/how-it-works.html",
+      "release_status": "开源网页应用"
+    },
+    {
+      "key": "matters-more",
+      "primary_source": "https://news.ycombinator.com/item?id=51089416",
+      "product_source": "https://mattersmore.hostedinthebarn.com/",
+      "source_published_utc": "2026-12-28T15:50:44Z",
+      "date_basis": "北京时间 12 月 28 日公开介绍",
+      "utc": "2026-12-28T15:50:44Z",
+      "page": "https://mattersmore.hostedinthebarn.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51089416"
+    },
+    {
+      "key": "same-line",
+      "primary_source": "https://news.ycombinator.com/item?id=51085858",
+      "product_source": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+      "source_published_utc": "2026-12-28T11:33:41Z",
+      "date_basis": "北京时间 12 月 28 日公开介绍",
+      "utc": "2026-12-28T11:33:41Z",
+      "page": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51085858"
+    },
+    {
+      "key": "monitor",
+      "primary_source": "https://news.ycombinator.com/item?id=51079695",
+      "product_source": "https://checkmymonitor.com/",
+      "source_published_utc": "2026-12-28T00:01:35Z",
+      "date_basis": "北京时间 12 月 28 日公开介绍",
+      "utc": "2026-12-28T00:01:35Z",
+      "page": "https://checkmymonitor.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51079695"
+    }
+  ]
+}

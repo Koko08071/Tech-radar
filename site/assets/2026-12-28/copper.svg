@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>走线宽度报警，工程师还要核对什么？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="34" font-size="19" font-weight="700" fill="#c2d8ed">同一电源，两种布线路径</text>
+<text x="60" y="96" font-size="18" font-weight="500" fill="#82eadb">单线</text>
+<path d="M115 90L407 90" stroke="#82eadb" stroke-width="5" stroke-linecap="round"/>
+<circle cx="115" cy="90" r="8" fill="#82eadb"/>
+<circle cx="407" cy="90" r="8" fill="#82eadb"/>
+<text x="60" y="178" font-size="18" font-weight="500" fill="#ffcf8d">分流</text>
+<path d="M115 172L407 172" stroke="#ffcf8d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="115" cy="172" r="8" fill="#ffcf8d"/>
+<circle cx="407" cy="172" r="8" fill="#ffcf8d"/>
+<path d="M163 172L163 218" stroke="#c2d8ed" stroke-width="4" stroke-linecap="round"/>
+<path d="M355 172L355 218" stroke="#c2d8ed" stroke-width="4" stroke-linecap="round"/>
+<path d="M163 218L355 218" stroke="#ffcf8d" stroke-width="5" stroke-linecap="round"/>
+<text x="260" y="250" font-size="17" font-weight="500" fill="#c2d8ed">过孔连接另一层铜皮</text>
+</svg>

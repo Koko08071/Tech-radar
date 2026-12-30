@@ -1,0 +1,101 @@
+[
+  {
+    "key": "referencer",
+    "section": "product",
+    "path": "/assets/2026-12-29/referencer.webp",
+    "source": "https://referencer.io",
+    "page": "https://referencer.io",
+    "alt": "小米、Ray-Ban 和 Bose 三款眼镜的铰链图并排出现。",
+    "credit": "图源：Referencer · 官网智能眼镜拆解检索示例，已裁切",
+    "bytes": 50018,
+    "local": true
+  },
+  {
+    "key": "seat-view",
+    "section": "product",
+    "path": "/assets/2026-12-29/seat-view.webp",
+    "source": "https://www.theseatview.com/new-york/amc-lincoln-square",
+    "page": "https://www.theseatview.com/new-york/amc-lincoln-square",
+    "alt": "左侧模拟坐席视野，右侧座位图标出所选座位和连座建议。",
+    "credit": "图源：The Seat View · 官网座位模拟截图，非影院实拍",
+    "bytes": 107328,
+    "local": true
+  },
+  {
+    "key": "subcode",
+    "section": "product",
+    "path": "/assets/2026-12-29/subcode.webp",
+    "source": "https://www.subcode.studio/",
+    "page": "https://www.subcode.studio/",
+    "alt": "四行乐器的节奏表达式和不同颜色的步进格并排显示。",
+    "credit": "图源：Subcode · 官网交互节奏示例截图，已裁切",
+    "bytes": 19024,
+    "local": true
+  },
+  {
+    "key": "starposure",
+    "section": "product",
+    "path": "/assets/2026-12-29/starposure.webp",
+    "source": "https://starposure.com/",
+    "page": "https://starposure.com/",
+    "alt": "星图下方标出日落、月落、日出和当前选定时刻，左侧列光污染和月相。",
+    "credit": "图源：Starposure · 官网优胜美地示例截图",
+    "bytes": 82580,
+    "local": true
+  },
+  {
+    "key": "pcbx",
+    "section": "product",
+    "path": "/assets/2026-12-29/pcbx.webp",
+    "source": "https://pcbx.tools/",
+    "page": "https://pcbx.tools/",
+    "alt": "示例原理图上方可切换原始、IEC、ANSI 和 ESKD 标准。",
+    "credit": "图源：PCBx Tools · 官网可切换标准的原理图截图，已裁切",
+    "bytes": 46168,
+    "local": true
+  },
+  {
+    "key": "livefly",
+    "section": "product",
+    "path": "/assets/2026-12-29/livefly.webp",
+    "source": "https://livefly.net/",
+    "page": "https://livefly.net/",
+    "alt": "旧金山机场夜间三维总览显示滑行道、航站楼和跑道。",
+    "credit": "图源：LiveFly · 机场场景截图，地图来自 OpenStreetMap 贡献者与 FAA",
+    "bytes": 175688,
+    "local": true
+  },
+  {
+    "key": "proof-takeoff",
+    "section": "tool",
+    "path": "/assets/2026-12-29/proof-takeoff.webp",
+    "source": "https://takeoff.vamsik.tech",
+    "page": "https://takeoff.vamsik.tech",
+    "alt": "样例图右侧提示先校准第一页的比例。",
+    "credit": "图源：Proof Takeoff · 官网电气样图截图",
+    "bytes": 43906,
+    "local": true
+  },
+  {
+    "key": "moving-math",
+    "section": "tool",
+    "path": "/assets/2026-12-29/moving-math.webp",
+    "source": "https://moving-math.pjstack.dev/sunflower/",
+    "page": "https://moving-math.pjstack.dev/",
+    "alt": "绿色画布上的向日葵随左侧角度和种子数量参数变化。",
+    "credit": "图源：Moving Math · 向日葵互动示例截图",
+    "bytes": 163408,
+    "local": true
+  },
+  {
+    "key": "analogous",
+    "section": "tool",
+    "path": "/assets/2026-12-29/analogous.webp",
+    "source": "https://analogouscolor.com/generate",
+    "page": "https://analogouscolor.com/",
+    "alt": "五个蓝紫色块旁边显示对应的页面预览。",
+    "credit": "图源：Analogous Colors · 官网生成器截图，已裁切",
+    "bytes": 64040,
+    "local": true
+  }
+]
