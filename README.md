@@ -14,18 +14,16 @@
 
 *正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
 
-## 最新刊期 · 2026.12.30
+## 最新刊期 · 2026.12.31
 
-- Lidar Cities · 转动太阳，看西雅图街区的阴影怎么走。
-- Utility Scoreboard · 停电地图上，一个圆圈能读出多少信息？
-- Atlas of the Ocean · 当五大洋连成一片，船底下有多深？
-- SketchShot · 给编程助手提修改意见，先把批注钉在按钮上。
-- Three-Body Catalogue · 把一百多万条三体轨道铺成一面图墙。
-- FLXCode · 同一座城市，哪处阳台能多晒一小时？
+- Nianzu Keyboard · 分开打字，合起来用一根线充电。
+- TellCAD · 餐桌加长了，买料清单跟着怎么变？
+- ChipSrc · 沿着一条弧线找芯片贸易数据的出处。
+- Cadence · 一屏排满十二个月，跨月计划直接拖。
+- Panto · 给录屏里的关键点击补一个特写。
+- ButtonMap · 同一个鼠标侧键，移到另一个窗口就换用途。
 
-工具包括 纸板模型工坊、PDF Smart Split、Reference Checker。产品研习讨论「文件上传」。
-
-[12 月 28 日刊 · 徽州建筑数字博物馆](https://tech-radar-daily.vercel.app/archive/2026-12-28.html) 和 [12 月 29 日刊 · Referencer](https://tech-radar-daily.vercel.app/archive/2026-12-29.html) 已于 12 月 30 日补发。
+工具包括 BBBoxStudio、Loccomp、Open Stationery。产品研习讨论「表格数字对齐」。
 
 ## 日报选品与配图
 
@@ -80,8 +78,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-30）
-│   ├── archive/                # 11 月 17 日–12 月 29 日历史日报
+│   ├── index.html              # 最新日报首页（2026-12-31）
+│   ├── archive/                # 11 月 17 日–12 月 30 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── daily-background.js     # 当前刊期背景视频与静态封面
 │   ├── calendar-lunar.js

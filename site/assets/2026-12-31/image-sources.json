@@ -1,0 +1,101 @@
+[
+  {
+    "key": "nianzu",
+    "section": "product",
+    "path": "/assets/2026-12-31/nianzu.webp",
+    "source": "https://cdn.hackaday.io/images/4639851798670409897.JPG",
+    "page": "https://hackaday.io/project/208016-nianzu-keyboard",
+    "alt": "深色鞍形键帽下露出黄铜定位板，左右两半分开摆放在桌面上。",
+    "credit": "图源：Nianzu · Hackaday 项目实拍",
+    "bytes": 60680,
+    "local": true
+  },
+  {
+    "key": "tellcad",
+    "section": "product",
+    "path": "/assets/2026-12-31/tellcad.webp",
+    "source": "https://tellcad.com/",
+    "page": "https://tellcad.com/",
+    "alt": "餐桌三维模型下方的长度滑杆已调至 2200 毫米，宽度和高度保持不变。",
+    "credit": "图源：TellCAD · 官网餐桌交互演示截帧，已裁切",
+    "bytes": 21540,
+    "local": true
+  },
+  {
+    "key": "chipsrc",
+    "section": "product",
+    "path": "/assets/2026-12-31/chipsrc.webp",
+    "source": "https://chipsrc.com/",
+    "page": "https://chipsrc.com/",
+    "alt": "地球仪上不同颜色的贸易路线连接多个地区，左下角是环节图例，右下角是年份选择。",
+    "credit": "图源：ChipSrc · 地图界面截图",
+    "bytes": 144386,
+    "local": true
+  },
+  {
+    "key": "cadence-wall",
+    "section": "product",
+    "path": "/assets/2026-12-31/cadence-wall.webp",
+    "source": "https://raw.githubusercontent.com/ianchitdas/Cadence/HEAD/docs/screenshots/home.jpg",
+    "page": "https://github.com/ianchitdas/Cadence",
+    "alt": "窗口中一月至十二月各占一行，上方横排标出一个月的各个日期。",
+    "credit": "图源：Cadence · 官方年历界面截图",
+    "bytes": 45020,
+    "local": true
+  },
+  {
+    "key": "panto-recorder",
+    "section": "product",
+    "path": "/assets/2026-12-31/panto-recorder.webp",
+    "source": "https://raw.githubusercontent.com/AbayAtazhan/panto/HEAD/docs/screenshot.png",
+    "page": "https://github.com/AbayAtazhan/panto",
+    "alt": "录制设置列出屏幕、窗口、应用和区域，以及点击放大、快捷键与放大倍率。",
+    "credit": "图源：Panto · 项目提供的录制设置截图",
+    "bytes": 43372,
+    "local": true
+  },
+  {
+    "key": "buttonmap",
+    "section": "product",
+    "path": "/assets/2026-12-31/buttonmap.webp",
+    "source": "https://raw.githubusercontent.com/Kuberwastaken/buttonmap/HEAD/docs/images/main.png",
+    "page": "https://github.com/Kuberwastaken/buttonmap",
+    "alt": "左侧列出应用配置，右侧为当前键层中各个鼠标按键和滚轮分配的动作。",
+    "credit": "图源：ButtonMap · 官方配置窗口截图",
+    "bytes": 61090,
+    "local": true
+  },
+  {
+    "key": "bbboxstudio",
+    "section": "tool",
+    "path": "/assets/2026-12-31/bbboxstudio.webp",
+    "source": "https://bbboxstudio-a01d8.web.app",
+    "page": "https://bbboxstudio-a01d8.web.app",
+    "alt": "选中 3 毫米 B 坑厚瓦楞，旁边展示飞机盒的裁切线和压痕线。",
+    "credit": "图源：BBBoxStudio · 中文界面截图，已裁切",
+    "bytes": 59900,
+    "local": true
+  },
+  {
+    "key": "loccomp",
+    "section": "tool",
+    "path": "/assets/2026-12-31/loccomp.webp",
+    "source": "https://loccomp.com/",
+    "page": "https://loccomp.com/",
+    "alt": "散点图展示苏黎世、慕尼黑和里斯本三个岗位示例的年结余与空闲小时。",
+    "credit": "图源：Loccomp · 官方示例结果截图，已裁切",
+    "bytes": 11416,
+    "local": true
+  },
+  {
+    "key": "open-stationery",
+    "section": "tool",
+    "path": "/assets/2026-12-31/open-stationery.webp",
+    "source": "https://openstationery.com/calendars/long-weekend/",
+    "page": "https://openstationery.com/",
+    "alt": "2027 年 1 月月历，彩色图形下方的周末两列留有更宽的记录空间。",
+    "credit": "图源：Off duty / Open Stationery · Long weekend，CC BY 4.0，预览截图已裁切",
+    "bytes": 28206,
+    "local": true
+  }
+]

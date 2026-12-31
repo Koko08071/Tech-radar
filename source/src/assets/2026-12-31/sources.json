@@ -1,0 +1,341 @@
+{
+  "edition": "2026-12-31",
+  "published_at": "2026-12-31",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "nianzu",
+      "local": "/assets/2026-12-31/nianzu.webp",
+      "page": "https://hackaday.io/project/208016-nianzu-keyboard",
+      "original": "https://cdn.hackaday.io/images/4639851798670409897.JPG",
+      "image_page": "https://hackaday.io/project/208016-nianzu-keyboard",
+      "image_credit": "图源：Nianzu · Hackaday 项目实拍",
+      "image_alt": "深色鞍形键帽下露出黄铜定位板，左右两半分开摆放在桌面上。"
+    },
+    {
+      "key": "tellcad",
+      "local": "/assets/2026-12-31/tellcad.webp",
+      "page": "https://tellcad.com/",
+      "original": "https://tellcad.com/",
+      "image_page": "https://tellcad.com/",
+      "image_credit": "图源：TellCAD · 官网餐桌交互演示截帧，已裁切",
+      "image_alt": "餐桌三维模型下方的长度滑杆已调至 2200 毫米，宽度和高度保持不变。",
+      "crop_px": [
+        746,
+        128,
+        1276,
+        770
+      ]
+    },
+    {
+      "key": "chipsrc",
+      "local": "/assets/2026-12-31/chipsrc.webp",
+      "page": "https://chipsrc.com/",
+      "original": "https://chipsrc.com/",
+      "image_page": "https://chipsrc.com/",
+      "image_credit": "图源：ChipSrc · 地图界面截图",
+      "image_alt": "地球仪上不同颜色的贸易路线连接多个地区，左下角是环节图例，右下角是年份选择。"
+    },
+    {
+      "key": "cadence-wall",
+      "local": "/assets/2026-12-31/cadence-wall.webp",
+      "page": "https://github.com/ianchitdas/Cadence",
+      "original": "https://raw.githubusercontent.com/ianchitdas/Cadence/HEAD/docs/screenshots/home.jpg",
+      "image_page": "https://github.com/ianchitdas/Cadence",
+      "image_credit": "图源：Cadence · 官方年历界面截图",
+      "image_alt": "窗口中一月至十二月各占一行，上方横排标出一个月的各个日期。"
+    },
+    {
+      "key": "panto-recorder",
+      "local": "/assets/2026-12-31/panto-recorder.webp",
+      "page": "https://github.com/AbayAtazhan/panto",
+      "original": "https://raw.githubusercontent.com/AbayAtazhan/panto/HEAD/docs/screenshot.png",
+      "image_page": "https://github.com/AbayAtazhan/panto",
+      "image_credit": "图源：Panto · 项目提供的录制设置截图",
+      "image_alt": "录制设置列出屏幕、窗口、应用和区域，以及点击放大、快捷键与放大倍率。"
+    },
+    {
+      "key": "buttonmap",
+      "local": "/assets/2026-12-31/buttonmap.webp",
+      "page": "https://github.com/Kuberwastaken/buttonmap",
+      "original": "https://raw.githubusercontent.com/Kuberwastaken/buttonmap/HEAD/docs/images/main.png",
+      "image_page": "https://github.com/Kuberwastaken/buttonmap",
+      "image_credit": "图源：ButtonMap · 官方配置窗口截图",
+      "image_alt": "左侧列出应用配置，右侧为当前键层中各个鼠标按键和滚轮分配的动作。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "bbboxstudio",
+      "local": "/assets/2026-12-31/bbboxstudio.webp",
+      "page": "https://bbboxstudio-a01d8.web.app",
+      "original": "https://bbboxstudio-a01d8.web.app",
+      "image_page": "https://bbboxstudio-a01d8.web.app",
+      "image_credit": "图源：BBBoxStudio · 中文界面截图，已裁切",
+      "image_alt": "选中 3 毫米 B 坑厚瓦楞，旁边展示飞机盒的裁切线和压痕线。",
+      "crop_px": [
+        48,
+        156,
+        1302,
+        852
+      ]
+    },
+    {
+      "key": "loccomp",
+      "local": "/assets/2026-12-31/loccomp.webp",
+      "page": "https://loccomp.com/",
+      "original": "https://loccomp.com/",
+      "image_page": "https://loccomp.com/",
+      "image_credit": "图源：Loccomp · 官方示例结果截图，已裁切",
+      "image_alt": "散点图展示苏黎世、慕尼黑和里斯本三个岗位示例的年结余与空闲小时。",
+      "crop_px": [
+        245,
+        515,
+        1115,
+        906
+      ]
+    },
+    {
+      "key": "open-stationery",
+      "local": "/assets/2026-12-31/open-stationery.webp",
+      "page": "https://openstationery.com/",
+      "original": "https://openstationery.com/calendars/long-weekend/",
+      "image_page": "https://openstationery.com/calendars/long-weekend/",
+      "image_credit": "图源：Off duty / Open Stationery · Long weekend，CC BY 4.0，预览截图已裁切",
+      "image_alt": "2027 年 1 月月历，彩色图形下方的周末两列留有更宽的记录空间。",
+      "crop_px": [
+        54,
+        139,
+        717,
+        619
+      ],
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2026-12-31/alignment.svg",
+      "page": "https://bbboxstudio-a01d8.web.app",
+      "image_alt": "板厚从 1.5 增至 3 毫米，盖宽增加 3 毫米，槽宽增加 1.5 毫米，估算外长增加 6 毫米。",
+      "image_credit": "科技新品雷达原创图解。编辑对照两次网页计算结果绘制，单位为毫米。",
+      "references": [
+        "https://bbboxstudio-a01d8.web.app",
+        "https://tellcad.com/"
+      ]
+    },
+    {
+      "key": "route-basis",
+      "local": "/assets/2026-12-31/route-basis.svg",
+      "page": "https://chipsrc.com/asml-sales-by-country",
+      "image_alt": "企业销售按客户工厂所在地统计并包含服务，海关出口按目的地统计并覆盖多种用途。",
+      "image_credit": "科技新品雷达原创图解。编辑依据地图的两份 2025 年来源说明绘制。",
+      "references": [
+        "https://chipsrc.com/asml-sales-by-country",
+        "https://chipsrc.com/japan-wafer-exports"
+      ]
+    },
+    {
+      "key": "free-hour",
+      "local": "/assets/2026-12-31/free-hour.svg",
+      "page": "https://loccomp.com/",
+      "image_alt": "慕尼黑示例比苏黎世多 493 小时空闲，少存 20752 欧元，折合每小时约 42.1 欧元。",
+      "image_credit": "科技新品雷达原创图解。编辑按官网示例估算值计算。两个岗位仅作演示。",
+      "references": [
+        "https://loccomp.com/",
+        "https://news.ycombinator.com/item?id=51124778"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "表格数字对齐",
+    "sources": [
+      "https://design-system.service.gov.uk/components/table/",
+      "https://design-system.service.gov.uk/components/table/default/index.html",
+      "https://design-system.service.gov.uk/components/table/numbers/index.html",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "tbl",
+        "local": "/assets/2026-12-31/tbl.png",
+        "page": "https://design-system.service.gov.uk/components/table/",
+        "image_page": "https://design-system.service.gov.uk/components/table/default/index.html",
+        "original": "https://design-system.service.gov.uk/components/table/default/index.html",
+        "crop_px": [
+          25,
+          30,
+          1175,
+          544
+        ],
+        "image_credit": "GOV.UK Design System · Table，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "金额列左对齐，两行周金额都带有 per week，末行标明预计总额。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1150,
+        "height": 514
+      },
+      {
+        "key": "nums",
+        "local": "/assets/2026-12-31/nums.png",
+        "page": "https://design-system.service.gov.uk/components/table/",
+        "image_page": "https://design-system.service.gov.uk/components/table/numbers/index.html",
+        "original": "https://design-system.service.gov.uk/components/table/numbers/index.html",
+        "crop_px": [
+          25,
+          30,
+          1175,
+          544
+        ],
+        "image_credit": "GOV.UK Design System · Table，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "月份靠左，两列费率靠右，自行车费率从二月的 75 英镑升到三月的 165 英镑。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1150,
+        "height": 514
+      }
+    ]
+  },
+  "brand_logos": [
+    {
+      "key": "tellcad",
+      "local": "/assets/2026-12-31/125-logo.svg",
+      "source": "https://tellcad.com/favicon.svg"
+    },
+    {
+      "key": "chipsrc",
+      "local": "/assets/2026-12-31/56-logo.svg",
+      "source": "https://chipsrc.com/"
+    },
+    {
+      "key": "cadence-wall",
+      "local": "/assets/2026-12-31/78-logo.png",
+      "source": "https://raw.githubusercontent.com/ianchitdas/Cadence/HEAD/icon.png"
+    },
+    {
+      "key": "panto-recorder",
+      "local": "/assets/2026-12-31/153-logo.png",
+      "source": "https://raw.githubusercontent.com/AbayAtazhan/panto/HEAD/press/icon.png"
+    },
+    {
+      "key": "buttonmap",
+      "local": "/assets/2026-12-31/163-logo.png",
+      "source": "https://raw.githubusercontent.com/Kuberwastaken/buttonmap/HEAD/Resources/AppIcon-Source.png"
+    },
+    {
+      "key": "loccomp",
+      "local": "/assets/2026-12-31/24-logo.svg",
+      "source": "https://loccomp.com/img/icon.svg"
+    },
+    {
+      "key": "open-stationery",
+      "local": "/assets/2026-12-31/159-logo.svg",
+      "source": "https://openstationery.com/favicon.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "nianzu",
+      "primary_source": "https://news.ycombinator.com/item?id=51125780",
+      "product_source": "https://hackaday.io/project/208016-nianzu-keyboard",
+      "source_published_utc": "2026-12-30T22:52:36Z",
+      "date_basis": "北京时间 12 月 31 日公开介绍",
+      "region_source": "https://github.com/Nianzu",
+      "region_basis": "作者 GitHub 资料标注美国科罗拉多州朗蒙特。",
+      "additional_source": "https://www.nianzu.org/shop/p/keyboard",
+      "release_status": "成品少量发售",
+      "repository": "https://github.com/Nianzu/keyboard",
+      "project_created": "2026-12-30",
+      "project_date_basis": "Hackaday 页面标注的建项日，非首次销售日期。"
+    },
+    {
+      "key": "tellcad",
+      "primary_source": "https://news.ycombinator.com/item?id=51118543",
+      "product_source": "https://tellcad.com/",
+      "source_published_utc": "2026-12-30T13:16:30Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "additional_source": "https://tellcad.com/docs",
+      "release_status": "免费测试版"
+    },
+    {
+      "key": "chipsrc",
+      "primary_source": "https://news.ycombinator.com/item?id=51122498",
+      "product_source": "https://chipsrc.com/",
+      "source_published_utc": "2026-12-30T18:50:55Z",
+      "date_basis": "北京时间 12 月 31 日公开介绍",
+      "additional_source": "https://chipsrc.com/asml-sales-by-country",
+      "release_status": "交互地图已开放"
+    },
+    {
+      "key": "cadence-wall",
+      "primary_source": "https://news.ycombinator.com/item?id=51120846",
+      "product_source": "https://github.com/ianchitdas/Cadence",
+      "source_published_utc": "2026-12-30T16:34:48Z",
+      "date_basis": "北京时间 12 月 31 日公开介绍",
+      "region_source": "https://github.com/ianchitdas",
+      "region_basis": "维护者 GitHub 资料标注印度。",
+      "additional_source": "https://github.com/ianchitdas/Cadence/releases/tag/0.0.1",
+      "release_status": "Windows 0.0.1",
+      "release_utc": "2026-12-30T15:08:26Z",
+      "release_url": "https://github.com/ianchitdas/Cadence/releases/tag/0.0.1"
+    },
+    {
+      "key": "panto-recorder",
+      "primary_source": "https://news.ycombinator.com/item?id=51117169",
+      "product_source": "https://github.com/AbayAtazhan/panto",
+      "source_published_utc": "2026-12-30T10:36:58Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "additional_source": "https://github.com/AbayAtazhan/panto/releases/tag/v0.7.1",
+      "release_status": "macOS 0.7.1",
+      "release_utc": "2026-12-30T10:28:32Z",
+      "release_url": "https://github.com/AbayAtazhan/panto/releases/tag/v0.7.1"
+    },
+    {
+      "key": "buttonmap",
+      "primary_source": "https://news.ycombinator.com/item?id=51116543",
+      "product_source": "https://github.com/Kuberwastaken/buttonmap",
+      "source_published_utc": "2026-12-30T09:20:14Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "region_source": "https://github.com/Kuberwastaken",
+      "region_basis": "维护者 GitHub 资料标注印度新德里。",
+      "additional_source": "https://github.com/Kuberwastaken/buttonmap/releases/tag/v1.0.0",
+      "release_status": "macOS 1.0.0",
+      "release_utc": "2026-12-29T23:02:32Z",
+      "release_url": "https://github.com/Kuberwastaken/buttonmap/releases/tag/v1.0.0"
+    },
+    {
+      "key": "bbboxstudio",
+      "primary_source": "https://news.ycombinator.com/item?id=51126511",
+      "product_source": "https://bbboxstudio-a01d8.web.app",
+      "source_published_utc": "2026-12-31T00:05:49Z",
+      "date_basis": "北京时间 12 月 31 日公开介绍",
+      "utc": "2026-12-31T00:05:49Z",
+      "page": "https://bbboxstudio-a01d8.web.app",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51126511"
+    },
+    {
+      "key": "loccomp",
+      "primary_source": "https://news.ycombinator.com/item?id=51124778",
+      "product_source": "https://loccomp.com/",
+      "source_published_utc": "2026-12-30T21:38:23Z",
+      "date_basis": "北京时间 12 月 31 日公开介绍",
+      "utc": "2026-12-30T21:38:23Z",
+      "page": "https://loccomp.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51124778"
+    },
+    {
+      "key": "open-stationery",
+      "primary_source": "https://news.ycombinator.com/item?id=51116751",
+      "product_source": "https://openstationery.com/",
+      "source_published_utc": "2026-12-30T09:44:38Z",
+      "date_basis": "北京时间 12 月 30 日公开介绍",
+      "utc": "2026-12-30T09:44:38Z",
+      "page": "https://openstationery.com/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51116751"
+    }
+  ]
+}

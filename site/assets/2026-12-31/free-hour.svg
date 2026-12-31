@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>每年能多存两万欧元，要拿多少空闲时间换？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="37" font-size="22" font-weight="700" fill="#82eadb">多出来的空闲值多少？</text>
+<text x="117" y="79" font-size="19" font-weight="600" fill="#c2d8ed">苏黎世</text>
+<text x="117" y="113" font-size="23" font-weight="700" fill="#ffcf8d">€33,885</text>
+<text x="117" y="145" font-size="19" font-weight="600" fill="#82eadb">3,446 小时</text>
+<text x="343" y="79" font-size="19" font-weight="600" fill="#c2d8ed">慕尼黑</text>
+<text x="343" y="113" font-size="23" font-weight="700" fill="#ffcf8d">€13,133</text>
+<text x="343" y="145" font-size="19" font-weight="600" fill="#82eadb">3,939 小时</text>
+<path d="M230 63L230 146" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<path d="M35 166L425 166" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="230" y="199" font-size="17" font-weight="500" fill="#c2d8ed">年结余之差 ÷ 空闲小时之差</text>
+<text x="230" y="244" font-size="23" font-weight="700" fill="white">€20,752 ÷ 493 ≈ €42.1 / 小时</text>
+</svg>
