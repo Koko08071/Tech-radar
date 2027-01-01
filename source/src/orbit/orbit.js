@@ -116,7 +116,7 @@ function installCover() {
   section.setAttribute('aria-label','科技新品雷达 '+date);
   section.innerHTML = `
     <div class="workcell">
-      <img src="/orbit/workcell.webp" width="1512" height="1008" fetchpriority="high" alt="实验室内搬运金属框架的工业机械臂">
+      <img src="/orbit/workcell.webp" width="2688" height="1792" fetchpriority="high" alt="实验室内搬运金属框架的工业机械臂">
       <video muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
     </div>
     <h1 lang="en" aria-label="Tech Radar"><span>TECH</span> <span>RADAR</span></h1>
