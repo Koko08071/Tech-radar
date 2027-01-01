@@ -10,7 +10,7 @@
 
 ## 首页动态预览
 
-[![科技新品雷达首页动态预览（高清，7 秒循环）](https://raw.githubusercontent.com/Koko08071/Tech-radar/ea1e44231b78e2be533624ca4f44dbb582bd8733/docs/homepage-preview.gif)](https://tech-radar-daily.vercel.app/)
+[![科技新品雷达首页动态预览（高清，7 秒循环）](https://raw.githubusercontent.com/Koko08071/Tech-radar/146a91f8f067717c9396fe0f7db404d50574f257/docs/homepage-preview.gif)](https://tech-radar-daily.vercel.app/)
 
 *点击动图进入正式网站。移动指针可以改变晨光的位置，选择立体环图中的任一分段可以直达对应栏目。*
 
