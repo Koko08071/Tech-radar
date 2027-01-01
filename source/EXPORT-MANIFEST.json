@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_ELfg8JVDd5oP7bMPcYY5ZaLZqsGN",
-    "deployment_url": "https://tech-radar-daily-i46qq3pm1-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_GS66Yyx7Ud9P8u2A24CSZQHz65cq",
+    "deployment_url": "https://tech-radar-daily-6bwfflfn8-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-31",
-    "git_main_commit": "1759da49315d803bcdccbec433d8902067c6b222",
-    "created_at": "2027-01-01T07:20:47.991Z",
+    "git_main_commit": "6e63d15985040fa020769ac0115ee74d89bd501e",
+    "created_at": "2027-01-01T07:55:25.010Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_78cKFjyzQMukXi8SSYRdqSWuyJ1w",
+      "base_deployment_id": "dpl_ELfg8JVDd5oP7bMPcYY5ZaLZqsGN",
       "original_deployment_id": "dpl_38zHkV4CFjgZTzSJhSaGv334h9Bn"
     },
     "project_defaults": {
@@ -782,6 +782,11 @@
         ],
         "editions_checked": 43,
         "layout_checks": 86,
+        "cover_detail_viewport": [
+          1425,
+          735
+        ],
+        "cover_detail_device_scale_factor": 2,
         "unchanged_article_blocks": 556,
         "unchanged_article_links": 1148,
         "menu_and_calendar_checked": true,
@@ -806,6 +811,14 @@
       "cover_video": {
         "desktop": "/orbit/arm-loop.mp4",
         "compact": "/orbit/arm-compact.mp4",
+        "desktop_dimensions": [
+          2688,
+          1792
+        ],
+        "compact_dimensions": [
+          1200,
+          800
+        ],
         "fps": 30,
         "frames": 380,
         "audio": false
