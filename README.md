@@ -10,7 +10,7 @@
 
 ## 首页动态预览
 
-[![科技新品雷达首页动态预览（高清，7 秒循环）](https://raw.githubusercontent.com/Koko08071/Tech-radar/146a91f8f067717c9396fe0f7db404d50574f257/docs/homepage-preview.gif)](https://tech-radar-daily.vercel.app/)
+[![科技新品雷达首页动态预览（高清，7 秒循环）](https://raw.githubusercontent.com/Koko08071/Tech-radar/aac5f1a6adaed4084dd0a84ac603f68bdc876fe7/docs/homepage-preview.gif)](https://tech-radar-daily.vercel.app/)
 
 *点击动图进入正式网站。将指针移到发光刻度上可预览文章标题，点击直达正文。选择环图中的分段可跳转到对应栏目。*
 
