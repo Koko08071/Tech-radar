@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_7YpBd7U9JsvhB4V9PwLVaheTXGL5",
-    "deployment_url": "https://tech-radar-daily-el5vmvo7l-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_78cKFjyzQMukXi8SSYRdqSWuyJ1w",
+    "deployment_url": "https://tech-radar-daily-nbg7cimcf-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-31",
-    "git_main_commit": "ca5bba4a2d5b35488930db4bc00e4b792e3161fb",
-    "created_at": "2027-01-01T05:40:33.357Z",
+    "git_main_commit": "0b672819beb415e4c3b06aa29eb089a9211941eb",
+    "created_at": "2027-01-01T06:50:41.473Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_BLoeRBGTNQjriE48BjSLHtwB3Jkd",
+      "base_deployment_id": "dpl_7YpBd7U9JsvhB4V9PwLVaheTXGL5",
       "original_deployment_id": "dpl_38zHkV4CFjgZTzSJhSaGv334h9Bn"
     },
     "project_defaults": {
@@ -789,7 +789,9 @@
         "theme_switch_checked": true,
         "archive_default_visible": 6,
         "archive_expanded_visible": 42,
-        "webgl_motion_pause_and_ring_navigation_checked": true,
+        "article_markers_motion_pause_and_ring_checked": true,
+        "single_stream_direction_and_hover_checked": true,
+        "tool_and_product_gallery_zoom_and_navigation_checked": true,
         "preexisting_missing_illustrations": "2026-11-21 to 2026-11-23 use existing text fallbacks for unavailable media."
       },
       "production_check": "scripts/verify-published-edition.cjs"
@@ -798,12 +800,10 @@
     "compiled_image_manifest": "/assets/2026-12-31/image-sources.json",
     "media": {
       "verified_product_and_tool_images": 9,
-      "cover": "/orbit/earth.webp",
-      "renderer": "/orbit/planet.js",
-      "motion_textures": [
-        "/orbit/lights.webp",
-        "/orbit/clouds.webp"
-      ]
+      "cover": "/orbit/workcell.webp",
+      "cover_source": "https://www.pexels.com/photo/advanced-robotic-arm-in-mexico-city-laboratory-29320998/",
+      "reading_background": "/orbit/network.webp",
+      "reading_background_source": "https://www.pexels.com/photo/4657256/"
     }
   }
 }
