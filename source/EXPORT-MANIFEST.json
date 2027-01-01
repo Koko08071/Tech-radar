@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_78cKFjyzQMukXi8SSYRdqSWuyJ1w",
-    "deployment_url": "https://tech-radar-daily-nbg7cimcf-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_ELfg8JVDd5oP7bMPcYY5ZaLZqsGN",
+    "deployment_url": "https://tech-radar-daily-i46qq3pm1-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2026-12-31",
-    "git_main_commit": "0b672819beb415e4c3b06aa29eb089a9211941eb",
-    "created_at": "2027-01-01T06:50:41.473Z",
+    "git_main_commit": "1759da49315d803bcdccbec433d8902067c6b222",
+    "created_at": "2027-01-01T07:20:47.991Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_7YpBd7U9JsvhB4V9PwLVaheTXGL5",
+      "base_deployment_id": "dpl_78cKFjyzQMukXi8SSYRdqSWuyJ1w",
       "original_deployment_id": "dpl_38zHkV4CFjgZTzSJhSaGv334h9Bn"
     },
     "project_defaults": {
@@ -764,7 +764,7 @@
     },
     "verification": {
       "production_ready": true,
-      "verified_deployment_static_files": 790,
+      "verified_deployment_static_files": 792,
       "archive_links_http_200": 42,
       "homepage_http": 200,
       "previous_edition_http": 200,
@@ -787,6 +787,7 @@
         "menu_and_calendar_checked": true,
         "category_filters_checked": true,
         "theme_switch_checked": true,
+        "cover_loop_pause_resume_reduced_motion_save_data_and_video_fallback_checked": true,
         "archive_default_visible": 6,
         "archive_expanded_visible": 42,
         "article_markers_motion_pause_and_ring_checked": true,
@@ -801,7 +802,14 @@
     "media": {
       "verified_product_and_tool_images": 9,
       "cover": "/orbit/workcell.webp",
-      "cover_source": "https://www.pexels.com/photo/advanced-robotic-arm-in-mexico-city-laboratory-29320998/",
+      "cover_source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+      "cover_video": {
+        "desktop": "/orbit/arm-loop.mp4",
+        "compact": "/orbit/arm-compact.mp4",
+        "fps": 30,
+        "frames": 380,
+        "audio": false
+      },
       "reading_background": "/orbit/network.webp",
       "reading_background_source": "https://www.pexels.com/photo/4657256/"
     }
