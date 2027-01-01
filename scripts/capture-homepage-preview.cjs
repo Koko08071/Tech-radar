@@ -15,7 +15,7 @@ const FINAL_GIF = path.join(DOCS, "homepage-preview.gif");
 
   const browser = await chromium.launch({
     headless: true,
-    args: ["--no-sandbox", "--autoplay-policy=no-user-gesture-required"]
+    args: ["--no-sandbox", "--enable-unsafe-swiftshader"]
   });
 
   const context = await browser.newContext({
@@ -53,11 +53,15 @@ const FINAL_GIF = path.join(DOCS, "homepage-preview.gif");
       const p = await mobile.newPage();
       const response = await p.goto("https://tech-radar-daily.vercel.app/",{waitUntil:"domcontentloaded",timeout:60000});
       if (!response || response.status()!==200) throw new Error("mobile HTTP "+width);
-      await p.waitForSelector("#products .product");
+      await p.waitForSelector(".orbit-ready .orbit-menu");
+      await p.locator(".orbit-menu").tap();
+      await p.waitForSelector("#issue-links a[href='#radar']");
+      await p.waitForTimeout(350);
       const result=await p.evaluate(()=>({width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,nav:[...document.querySelectorAll("header .links a")].map(e=>{const r=e.getBoundingClientRect();return [r.left,r.right]}),theme:!!document.querySelector("#theme"),video:document.querySelector("#radar-background-video")?.getAttribute("src")}));
       const overflow=result.scrollWidth-result.width;
       if(overflow>2&&overflow<=8)console.warn("MOBILE_QA_MINOR_OVERFLOW",width,overflow,"px; preview remains valid, layout follow-up recommended");
       if(overflow>8||result.nav.some(([l,r])=>l<0||r>result.width+2)||!result.theme||(width<=760&&result.video))throw new Error("mobile layout "+width+" "+JSON.stringify(result));
+      await p.locator(".orbit-menu").tap();
       const theme=p.locator("#theme");await theme.click();
       if(!(await p.locator("body").evaluate(e=>e.classList.contains("light"))))throw new Error("theme toggle "+width);
       console.log("MOBILE_QA_OK",width,JSON.stringify(result));
@@ -65,19 +69,12 @@ const FINAL_GIF = path.join(DOCS, "homepage-preview.gif");
   }
 
   await page.waitForFunction(() => {
-    const video = document.querySelector("#radar-background-video");
-    const scene = video?.parentElement;
-    const fallback = scene?.querySelector(".radar-bg-fallback");
-    return !!((video && video.readyState >= 2 && !video.paused && scene?.classList.contains("radar-video-playing")) || (fallback && getComputedStyle(fallback).animationName !== "none" && getComputedStyle(fallback).animationPlayState === "running" && Number(getComputedStyle(fallback).opacity) > 0.1));
-  }, null, { timeout: 90000 });
-
-  await page.waitForFunction(() => {
-    return document.querySelector("#radar-nav-editorial-v1")
-      && document.querySelector("#home .radar-cinematic-title")
-      && document.querySelectorAll("#home .hero-copy .metrics .metric strong").length === 3
-      && document.querySelectorAll("#home .lf-ecosystem .radar-tag-window").length >= 2;
+    const globe = document.querySelector("#orbit-cover .orbit-earth");
+    return document.querySelector(".orbit-ready #orbit-cover h1")
+      && document.querySelectorAll(".orbit-key a").length === 3
+      && (document.querySelector(".has-planet") || getComputedStyle(globe,"::before").animationName==="breathe");
   }, null, { timeout: 30000 });
-
+  await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(1500);
   await page.addStyleTag({
     content: "html,body{scrollbar-width:none!important}::-webkit-scrollbar{display:none!important}"
@@ -86,8 +83,17 @@ const FINAL_GIF = path.join(DOCS, "homepage-preview.gif");
   const trimStart = Math.max(0, (Date.now() - pageStartedAt) / 1000 - 0.2);
   const video = page.video();
 
-  // Seven seconds captures the moving background and both horizontal tag tracks.
-  await page.waitForTimeout(7000);
+  // Show how the atmosphere responds to pointer movement and how the ring works.
+  await page.mouse.move(350, 400);
+  await page.waitForTimeout(1600);
+  await page.mouse.move(1190, 470, {steps: 16});
+  await page.waitForTimeout(1100);
+  await page.locator(".orbit-key a").first().hover();
+  await page.waitForTimeout(1150);
+  await page.locator(".orbit-key a").last().hover();
+  await page.waitForTimeout(1150);
+  await page.mouse.move(760, 450);
+  await page.waitForTimeout(2200);
   await context.close();
 
   const rawVideo = path.join(TMP, "homepage.webm");

@@ -1,0 +1,226 @@
+import {makeOrbitRing} from './ring.js';
+
+const one = (selector, root = document) => root.querySelector(selector);
+const all = (selector, root = document) => [...root.querySelectorAll(selector)];
+const archive = location.pathname.includes('/archive/');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const preference = new URLSearchParams(location.search).get('motion');
+const compact = matchMedia('(max-width: 760px)');
+const hero = one('section.hero');
+const header = one('header.top');
+const date = document.title.match(/\d{4}\.\d\d\.\d\d/)?.[0] || '';
+const day = new Date(date.replaceAll('.', '-')+'T00:00:00Z').getUTCDay();
+
+function installNavigation() {
+  const nav = one('.nav',header);
+  const links = one('nav',nav);
+  links.classList.add('links');
+  links.id = 'issue-links';
+  links.setAttribute('aria-label','本期栏目');
+  const brand = document.createElement('a');
+  brand.className = 'orbit-brand';
+  brand.setAttribute('aria-label',archive?'返回最新一期':'返回封面');
+  brand.href = archive ? '/' : '#orbit-cover';
+  brand.innerHTML = '<img src="/orbit/symbol.svg" alt="" width="42" height="42">';
+  one('.brand',nav).replaceWith(brand);
+  let controls = one('.radar-nav-controls',nav);
+  if (!controls) {
+    controls = document.createElement('div');
+    controls.className = 'radar-nav-controls';
+    controls.append(one('.calendar-wrap,.beijing-clock,.clock',nav),one('#theme',nav));
+    nav.append(controls);
+  }
+  const menu = document.createElement('button');
+  menu.className = 'orbit-menu';
+  menu.type = 'button';
+  menu.setAttribute('aria-controls',links.id);
+  menu.setAttribute('aria-label','栏目导航');
+  controls.append(menu);
+  function toggle(open) {
+    if (open && one('#calendar-toggle')?.getAttribute('aria-expanded')==='true') one('#cal-close')?.click();
+    header.classList.toggle('menu-open',open);
+    menu.setAttribute('aria-expanded',String(open));
+  }
+  toggle(false);
+  menu.onclick = () => toggle(menu.getAttribute('aria-expanded') !== 'true');
+  document.addEventListener('click',e=>{ if (!menu.contains(e.target)) toggle(false); });
+  document.addEventListener('focusin',e=>{ if (!header.contains(e.target)) toggle(false); });
+  document.addEventListener('keydown',e=>{
+    if (e.key === 'Escape' && header.classList.contains('menu-open')) {toggle(false); menu.focus();}
+  });
+  const theme = one('#theme');
+  const syncTheme = () => {
+    const light = document.body.classList.contains('light');
+    theme.setAttribute('aria-label', light ? '切换深色模式' : '切换浅色模式');
+    theme.title = theme.getAttribute('aria-label');
+  };
+  theme.addEventListener('click',syncTheme);
+  syncTheme();
+  // The first issues did not have scroll tracking.
+  if (!one('#radar-nav-section-state')) {
+    const sections = all('a',links);
+    const track = () => {
+      const active = sections.filter(a=>one(a.hash)?.getBoundingClientRect().top<header.offsetHeight+45).pop();
+      sections.forEach(a=>a===active?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+    };
+    addEventListener('scroll',track,{passive:true});
+    track();
+  }
+}
+
+function buildIndex() {
+  const sections = ['radar','try','insight'];
+  const labels = ['精选新品','体验工具','技术分析'];
+  const counts = sections.map(id=>all('#'+id+' article').filter(a=>!a.parentElement.closest('article')).length);
+  const chart = document.createElement('div');
+  chart.className = 'orbit-chart';
+  chart.setAttribute('role','group');
+  chart.setAttribute('aria-label','本期内容分布');
+  chart.innerHTML = '<div class="orbit-ring">'+makeOrbitRing(counts)+'<span></span></div><div class="orbit-key"></div>';
+  const total = counts.reduce((a,b)=>a+b,0);
+  const number = one('.orbit-ring span',chart);
+  const arcs = all('[data-slice]',chart);
+  const links = sections.map((id,i)=>{
+    const link = document.createElement('a');
+    link.href = '#'+id;
+    link.innerHTML = '<i></i>'+labels[i]+'<strong>'+counts[i]+'</strong>';
+    one('.orbit-key',chart).append(link);
+    const arc = one('[data-slice="'+i+'"]',chart);
+    arc.onclick = () => link.click();
+    for (const el of [link,arc]) {
+      el.addEventListener('pointerenter',()=>highlight(i));
+      el.addEventListener('pointerleave',()=>highlight(-1));
+      el.addEventListener('focus',()=>highlight(i));
+      el.addEventListener('blur',()=>highlight(-1));
+    }
+    return link;
+  });
+  function highlight(i) {
+    number.textContent = i<0 ? total : counts[i];
+    for (const arc of arcs) arc.classList.toggle('selected',+arc.dataset.slice===i);
+    links.forEach((link,n)=>link.classList.toggle('selected',n===i));
+  }
+  highlight(-1);
+  return chart;
+}
+
+function installCover() {
+  const section = document.createElement('section');
+  section.id = 'orbit-cover';
+  section.setAttribute('aria-label','科技新品雷达 '+date);
+  section.innerHTML = `
+    <div class="orbit-sky" aria-hidden="true"></div>
+    <h1 lang="en" aria-label="Tech Radar"><span>TECH</span> <span>RADAR</span></h1>
+    <div class="orbit-earth" aria-hidden="true"><canvas></canvas></div>
+    <div class="orbit-shade" aria-hidden="true"></div>
+    <div class="orbit-bottom">
+      <div class="orbit-issue">
+        <time datetime="${date.replaceAll('.','-')}">${date} <em></em> 星期${'日一二三四五六'[day]}</time>
+        <div>科技新品雷达</div>
+        <div class="orbit-actions">
+          <a href="#try" class="orbit-read">阅读本期<svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15M3 10l7 7 7-7"/></svg></a>
+          <button type="button" class="orbit-motion"></button>
+          ${archive?'<a class="orbit-latest" href="/">最新一期 ↗</a>':''}
+        </div>
+      </div>
+    </div>`;
+  one('.orbit-bottom',section).append(buildIndex());
+  const main = one('main');
+  (hero.id==='home'?hero:main).before(section);
+  // Preserve each edition's geographic breakdown near the briefs, including unknowns.
+  const region = all('.metric',hero).find(n=>n.textContent.includes('海外'));
+  if (region) {
+    const meta = document.createElement('span');
+    meta.className = 'orbit-regions';
+    const values = one('strong,b',region)?.textContent.split('/').map(x=>Number(x.trim()));
+    const names = one('small',region)?.textContent.split('/').map(x=>x.trim());
+    if (values && names?.length===values.length && values.every(Number.isFinite)) {
+      meta.textContent = names.map((label,i)=>label+' '+values[i]).join('　');
+      one('#radar .section-head').append(meta);
+    }
+  }
+  const foot = one('footer');
+  if (foot) {
+    one('#daily-scenery-credit',foot)?.remove();
+    const credit = document.createElement('span');
+    credit.className = 'orbit-credit';
+    credit.innerHTML = '封面渲染 · <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/" target="_blank" rel="noopener">NASA Earth Observatory</a> 夜光数据、<a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope</a> 云层（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>，已裁切调色）';
+    foot.append(credit);
+  }
+  return section;
+}
+
+function installMotion(cover) {
+  const button = one('.orbit-motion',cover);
+  const canvas = one('canvas',cover);
+  const controls = {x:0,y:0};
+  let x=0, y=0, seconds=0, frame=0, previous=0, draw, renderer, inView=true;
+  let playing;
+  function frameLoop(now) {
+    frame=0;
+    if (!playing || !inView || document.hidden || !draw) return;
+    if (now-previous>=32) {
+      seconds += Math.min(64,now-previous)/1000;
+      previous=now;
+      x += (controls.x-x)*.065;
+      y += (controls.y-y)*.065;
+      draw(seconds,x,y);
+      cover.classList.add('has-planet');
+    }
+    frame=requestAnimationFrame(frameLoop);
+  }
+  function schedule() {
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    if (!playing || !inView || document.hidden) return;
+    if (!renderer && (!compact.matches || preference==='on') && !navigator.connection?.saveData) {
+      renderer = import('./planet.js').then(m=>m.makePlanet(canvas))
+        .then(fn=>{draw=fn; schedule()}).catch(()=>cover.classList.remove('has-planet'));
+    }
+    if (draw) frame=requestAnimationFrame(frameLoop);
+  }
+  function scroll() {
+    header.classList.toggle('past-cover',scrollY>32);
+    const p = Math.min(1, Math.max(0, scrollY/cover.offsetHeight));
+    if (p!==1 || cover.style.getPropertyValue('--travel')!=='1')
+      cover.style.setProperty('--travel',playing ? p : 0);
+  }
+  function toggle(value) {
+    playing=value;
+    button.title = playing ? '暂停动效' : '播放动效';
+    button.setAttribute('aria-label', button.title);
+    document.documentElement.classList.toggle('orbit-still',!playing);
+    scroll();
+    schedule();
+  }
+  function defaults() {toggle(preference==='on' || (preference!=='off'&&!reduced.matches&&!navigator.connection?.saveData));}
+  button.onclick=()=>toggle(!playing);
+  reduced.addEventListener('change',defaults);
+  compact.addEventListener('change',schedule);
+  document.addEventListener('visibilitychange',schedule);
+  canvas.addEventListener('webglcontextlost',()=>{draw=null;cover.classList.remove('has-planet');schedule()});
+  canvas.addEventListener('webglcontextrestored',()=>{renderer=null;schedule()});
+  new IntersectionObserver(([entry])=>{
+    inView=entry.isIntersecting;
+    cover.classList.toggle('offscreen',!inView);
+    schedule();
+  }).observe(cover);
+  cover.addEventListener('pointermove',e=>{
+    controls.x=e.clientX/innerWidth*2-1;
+    controls.y=e.clientY/innerHeight*2-1;
+  });
+  cover.addEventListener('pointerleave',()=>{controls.x=controls.y=0});
+  addEventListener('scroll',scroll,{passive:true});
+  defaults();
+}
+
+if (header && hero) {
+  installNavigation();
+  const cover = installCover();
+  installMotion(cover);
+  document.documentElement.classList.add('orbit-ready');
+  // Deep links must land below the sticky header after the cover changes height.
+  if (['#radar','#try','#academy','#insight','#archive'].includes(location.hash)) {
+    one(location.hash).scrollIntoView({behavior:'instant'});
+  }
+}

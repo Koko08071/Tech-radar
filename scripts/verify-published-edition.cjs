@@ -8,10 +8,22 @@ const read = (file) => fs.readFileSync(path.join(site, file));
 const title = (html) => html.match(/<title>([^<]+)<\/title>/i)?.[1];
 
 async function download(file) {
-  const response = await fetch(new URL(file, origin), { signal: AbortSignal.timeout(30000) });
-  assert.equal(response.status, 200, file);
-  return Buffer.from(await response.arrayBuffer());
+  // Retry interrupted transfers only. A wrong URL or a differing asset still fails.
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const response = await fetch(new URL(file, origin), { signal: AbortSignal.timeout(30000) });
+      assert.equal(response.status, 200, file);
+      return Buffer.from(await response.arrayBuffer());
+    } catch (error) {
+      if (attempt === 2 || error instanceof assert.AssertionError) throw error;
+      await new Promise(resolve => setTimeout(resolve, 500 * (attempt + 1)));
+    }
+  }
 }
+
+// Git for Windows can check out a text SVG with CRLF instead of the repository's LF.
+const assetBytes = (file, bytes) => /\.svg$/i.test(file)
+  ? Buffer.from(bytes.toString("utf8").replaceAll("\r\n","\n")) : bytes;
 
 function verifyArchiveIndex(html, dates, edition, page) {
   const section = html.match(/<section\b[^>]*\bid="archive"[^>]*>[\s\S]*?<\/section>/i)?.[0];
@@ -35,6 +47,7 @@ async function main() {
   const edition = expected.match(/\d{4}\.\d{2}\.\d{2}/)[0].replaceAll(".", "-");
   const live = (await download("/")).toString("utf8");
   assert.equal(title(live), expected);
+  assert.ok(live.includes('src="/orbit/orbit.js"'), "Missing Orbit cover on homepage");
   const archiveDates = fs.readdirSync(path.join(site, "archive"))
     .filter(name => /^\d{4}-\d{2}-\d{2}\.html$/.test(name))
     .map(name => path.basename(name, ".html")).filter(date => date !== edition).sort().reverse();
@@ -44,6 +57,7 @@ async function main() {
     const file = "/archive/" + date + ".html";
     const html = (await download(file)).toString("utf8");
     assert.equal(title(html), title(read(file).toString("utf8")), file);
+    assert.ok(html.includes('src="/orbit/orbit.js"'), "Missing Orbit cover on " + file);
     verifyArchiveIndex(html, [edition, ...archiveDates], edition, file);
   }
 
@@ -54,7 +68,7 @@ async function main() {
   const files = [...new Set(media.map(entry => entry.local))];
   for (const file of files) {
     assert.ok(live.includes(file), "Missing homepage image " + file);
-    assert.ok((await download(file)).equals(read(file)), "Production image differs from GitHub " + file);
+    assert.ok(assetBytes(file,await download(file)).equals(assetBytes(file,read(file))), "Production image differs from GitHub " + file);
   }
   console.log(edition, "verified at", origin, "with", files.length, "distinct illustrations and", archiveDates.length, "archived editions");
 }

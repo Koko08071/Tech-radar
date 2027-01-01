@@ -12,7 +12,25 @@
 
 [![科技新品雷达首页动态预览（高清，7 秒循环）](https://raw.githubusercontent.com/Koko08071/Tech-radar/ea1e44231b78e2be533624ca4f44dbb582bd8733/docs/homepage-preview.gif)](https://tech-radar-daily.vercel.app/)
 
-*正式站录屏，包含动态背景、TECH RADAR 主标题、极简数字信息条与带彩色识别图标的横向滚动科技生态标签。点击动图可进入正式网站。*
+*点击动图进入正式网站。移动指针可以改变晨光的位置，选择立体环图中的任一分段可以直达对应栏目。*
+
+## 设计参考与思路
+
+**从地球的夜面看全球新品。** 城市灯光代表各地的产品与团队，地平线上升起的晨光呼应每天发布的节奏。TECH RADAR 的字脚隐入地平线，刊期、阅读入口和本期内容分布落在较暗的地表上。读者第一眼能认出刊名，接着就能选择从哪里开始读。
+
+| 参考网站 | 关注的设计 | 在 Tech Radar 中的应用 |
+| --- | --- | --- |
+| [MotionSites · 全部模板](https://motionsites.ai/templates/all) | Cinematic 分类里 Vespera 的前后景遮挡、Duck Dive 的亮色焦点和 Ansae 的空间感 | 把星空、刊名、地球分层处理。进入页面时，刊名从地平线后升起。向下滚动时，地球靠近，刊名逐渐退到画面后方。 |
+| [Framer Marketplace](https://www.framer.com/marketplace/templates/) | Spector 的红黑对比，PIXORA、CINTRA 的电影光影，Mike Bennet 的大字排版与 Sophia 的文字遮挡 | 用暖白色大字和橙红晨光构成封面。正文改用低反光的纯色底，给产品实拍、界面截图和分析图留出空间。 |
+| [Bencho](https://bencho.dev/) | Budget Donut 的立体切片、悬停与数值反馈 | 按每期实际的新品、工具和分析篇数计算弧长。悬停或用键盘聚焦图例时，对应切片抬起，圆心显示该栏数量。图例与切片均可跳转。 |
+| [Bolt Templates](https://bolt.new/resources/templates) | 内容索引、筛选和响应式导航 | 保留五个栏目与新品分类筛选。桌面端导航跟随阅读位置，手机端折叠成菜单，日历和往期索引可直接切换刊期。 |
+
+### 动效与阅读
+
+- 桌面端用 WebGL 将夜光与云层纹理映射到球面。地球缓慢转动，指针控制晨光位置和观察角度。封面离开视口或切换浏览器标签时暂停绘制。
+- 小屏幕将刊名拆成两行，默认使用同一场景的静帧和轻微推近效果。系统开启减少动态效果或节省流量时，默认静止。阅读按钮旁可手动暂停或播放。
+- 正文使用 Space Grotesk 与系统中文字体。章节标题和图片随滚动进入视野，正文保持稳定。深浅主题共用同一套文字层级、图注与链接规则。
+- 首页与历次归档共用 `site/orbit/`。构建时从各期原有标题与正文取得日期和栏目数据，保留各期独立的内容、图片和来源。
 
 ## 最新刊期 · 2026.12.31
 
@@ -57,11 +75,10 @@ Tech Radar 定位为面向产品经理的创新产品研究日报，而非普通
 
 ## 视觉与功能
 
-- 全屏真实科技主题动态背景、金属质感 TECH RADAR 标题、极简数字信息条与横向滚动科技生态标签。
-- 深色与浅色两套独立主题，太阳/月亮图标切换，支持响应式布局。
-- 导航左侧仅保留返回首页的品牌图标，五个栏目居中，日期和主题采用轻量图标控件，当前栏目随滚动高亮；首页统计数字不补前导零。
+- 全屏动态封面、可交互的刊期环图、横向滚动的本期产品与工具入口。地区分布位于 Innovation Briefs 标题旁，未披露地区单独统计。
+- 顶部雷达图标在首页返回封面，在历史日报返回最新一期。导航日期显示北京时间，封面日期标识当前阅读的刊期。
 - 统一英文栏目名：Tool Directory、Innovation Briefs、Technology Analysis、Product Frameworks、Edition Archive；正文保留中文。栏目间距采用紧凑排版，归档默认展示最近 6 期，点击 Show all issues 展开全部。
-- 导航与正文沿同一条边线对齐，内容区居中，最大宽度为 1320px。Tool Directory 和 Innovation Briefs 每行最多两项，900px 及以下单列阅读。Innovation Briefs 封面独占一行，筛选后其余卡片重新配对。版式参考 [Apple Newsroom](https://www.apple.com/newsroom/) 和 [Pentagram 作品索引](https://www.pentagram.com/work)。
+- 正文居中，最大宽度为 1320px。Tool Directory 和 Innovation Briefs 每行最多两项，900px 及以下单列阅读。Innovation Briefs 封面独占一行，筛选后其余卡片重新配对。
 - 产品和工具图保持原始比例，底部渐变取自同一张图。宽屏上的成对产品卡将配图与标题、简介并排，设计说明和规格接在下方。Product Frameworks 的标题、正文和对照图共用一个居中的阅读区；在 1920px 屏幕上正文约宽 1114px。桌面两幅图平分正文宽度，原理说明、对照图和实践说明依次阅读。图注和来源随图显示，手机上两图纵向排列，可点击查看原图。
 - 历史日报共用已发布刊期索引，可从旧日报的 Edition Archive 打开较早、较晚或最新一期，带日历的刊期也可通过日历切换。
 - 首页不展示额外副标题，突出刊期和主标题。
@@ -81,11 +98,12 @@ Tech-radar/
 │   ├── index.html              # 最新日报首页（2026-12-31）
 │   ├── archive/                # 11 月 17 日–12 月 30 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
-│   ├── daily-background.js     # 当前刊期背景视频与静态封面
+│   ├── orbit/                  # 各期共用的封面、地球渲染、环图、排版及字体
 │   ├── calendar-lunar.js
 │   └── *.css / *.js
 ├── source/
 │   ├── editorial-build.js      # 每日媒体抓取与生产构建入口
+│   ├── orbit-build.js          # 为首页与历史刊期接入共用设计
 │   ├── editorial-media.js      # 图片布局、图源标注与文字卡回退
 │   ├── EXPORT-MANIFEST.json    # Production deployment 核验清单
 │   ├── vercel.json             # source 目录作为根目录时的构建配置
@@ -123,11 +141,13 @@ python -m http.server 8000 --directory site
 
 ## 图片与版权
 
-产品图片、摄影作品、品牌标识及理论插图的权利归各自权利人；保留原始来源链接，未经许可不要将第三方图像作为独立素材再分发。日历依赖 lunar-javascript，按其上游许可使用。视觉参考：[Langflow](https://www.langflow.org/) 与 Apple 玻璃材质设计。
+产品图片、摄影作品、品牌标识及理论插图的权利归各自权利人。保留原始来源链接，未经许可不要将第三方图像作为独立素材再分发。日历依赖 lunar-javascript，按其上游许可使用。
+
+封面使用 NASA Earth Observatory 的 [Black Marble 2016 夜光数据](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg) 与 [Solar System Scope 的 Earth Clouds](https://www.solarsystemscope.com/textures/)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。纹理经裁切、灰度处理与球面投影，晨光和色彩为艺术处理。封面不表示实时观测结果。字体 [Anton](site/orbit/Anton-OFL.txt) 和 [Space Grotesk](site/orbit/SpaceGrotesk-OFL.txt) 遵循 SIL Open Font License 1.1。
 
 ## 背景与案例布局稳定性
 
-- 视频和静态封面共用同一层固定明暗遮罩，解码首帧后才显示视频；正常缓冲不切回封面。首屏提前恢复用户主题，保留低流量与减少动态效果降级。
+- 首屏先展示本地渲染的静态地球。WebGL 生成第一帧后再平滑切换，浏览器缺少 WebGL、纹理加载失败或渲染上下文丢失时继续显示静帧。
 - Product Frameworks 的案例只有正文或图片加载失败时自动使用单列，理论图正常显示；不保留空白媒体列。共用构建 `source/section-titles.js` 统一注入这些规则。
 
 ### 真实品牌 Logo 规范

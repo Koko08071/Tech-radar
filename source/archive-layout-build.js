@@ -1,5 +1,6 @@
 const fs = require("node:fs");
 const path = require("node:path");
+const installCover = require("./orbit-build");
 
 const styles = fs.readFileSync(path.join(__dirname, "archive-layout.css"), "utf8");
 const recentArchiveCount = 6;
@@ -86,9 +87,9 @@ function installArchiveLayout(directory) {
   const latest = issues.find(issue => issue.latest).date;
   return [index, ...filenames.map(file => path.join(archive, file))].map(file => {
     const original = file === index ? homepage : fs.readFileSync(file, "utf8");
-    const page = file === index
+    const page = installCover(file === index
       ? applyArchiveLayout(original, issues.filter(issue => !issue.latest), latest)
-      : applyArchiveLayout(original, issues, path.basename(file, ".html"));
+      : applyArchiveLayout(original, issues, path.basename(file, ".html")));
     if (page !== original) fs.writeFileSync(file, page);
     return page;
   });
