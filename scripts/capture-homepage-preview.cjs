@@ -69,10 +69,10 @@ const FINAL_GIF = path.join(DOCS, "homepage-preview.gif");
   }
 
   await page.waitForFunction(() => {
-    const globe = document.querySelector("#orbit-cover .orbit-earth");
+    const coverPhoto = document.querySelector(".workcell img");
     return document.querySelector(".orbit-ready #orbit-cover h1")
       && document.querySelectorAll(".orbit-key a").length === 3
-      && (document.querySelector(".has-planet") || getComputedStyle(globe,"::before").animationName==="breathe");
+      && coverPhoto?.naturalWidth && document.querySelector(".radar-echo");
   }, null, { timeout: 30000 });
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(1500);
@@ -83,10 +83,10 @@ const FINAL_GIF = path.join(DOCS, "homepage-preview.gif");
   const trimStart = Math.max(0, (Date.now() - pageStartedAt) / 1000 - 0.2);
   const video = page.video();
 
-  // Show how the atmosphere responds to pointer movement and how the ring works.
+  // Demonstrate the scanner, article targets and ring navigation.
   await page.mouse.move(350, 400);
   await page.waitForTimeout(1600);
-  await page.mouse.move(1190, 470, {steps: 16});
+  await page.locator(".radar-echo").first().hover();
   await page.waitForTimeout(1100);
   await page.locator(".orbit-key a").first().hover();
   await page.waitForTimeout(1150);

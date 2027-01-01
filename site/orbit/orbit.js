@@ -1,11 +1,12 @@
 import {makeOrbitRing} from './ring.js';
+import {installReader} from './reader.js';
+import {buildScanner} from './instrument.js';
 
 const one = (selector, root = document) => root.querySelector(selector);
 const all = (selector, root = document) => [...root.querySelectorAll(selector)];
 const archive = location.pathname.includes('/archive/');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const preference = new URLSearchParams(location.search).get('motion');
-const compact = matchMedia('(max-width: 760px)');
 const hero = one('section.hero');
 const header = one('header.top');
 const date = document.title.match(/\d{4}\.\d\d\.\d\d/)?.[0] || '';
@@ -68,10 +69,11 @@ function installNavigation() {
   }
 }
 
-function buildIndex() {
+function buildIndex(cover) {
   const sections = ['radar','try','insight'];
   const labels = ['精选新品','体验工具','技术分析'];
-  const counts = sections.map(id=>all('#'+id+' article').filter(a=>!a.parentElement.closest('article')).length);
+  const articles = sections.map(id=>all('#'+id+' article').filter(a=>!a.parentElement.closest('article')));
+  const counts = articles.map(group=>group.length);
   const chart = document.createElement('div');
   chart.className = 'orbit-chart';
   chart.setAttribute('role','group');
@@ -96,12 +98,16 @@ function buildIndex() {
     return link;
   });
   function highlight(i) {
+    const dial = one('.radar-instrument',cover);
+    if(i<0) delete dial.dataset.band;
+    else dial.dataset.band=i;
     number.textContent = i<0 ? total : counts[i];
     for (const arc of arcs) arc.classList.toggle('selected',+arc.dataset.slice===i);
     links.forEach((link,n)=>link.classList.toggle('selected',n===i));
   }
   highlight(-1);
-  return chart;
+  one('.orbit-bottom',cover).append(chart);
+  return buildScanner(one('.radar-instrument',cover),articles,highlight);
 }
 
 function installCover() {
@@ -109,14 +115,15 @@ function installCover() {
   section.id = 'orbit-cover';
   section.setAttribute('aria-label','科技新品雷达 '+date);
   section.innerHTML = `
-    <div class="orbit-sky" aria-hidden="true"></div>
+    <div class="workcell"><img src="/orbit/workcell.webp" width="2400" height="1600" fetchpriority="high" alt="实验室中的橙色工业机械臂"></div>
     <h1 lang="en" aria-label="Tech Radar"><span>TECH</span> <span>RADAR</span></h1>
-    <div class="orbit-earth" aria-hidden="true"><canvas></canvas></div>
-    <div class="orbit-shade" aria-hidden="true"></div>
+    <div class="radar-instrument" role="group" aria-label="本期文章，选择刻度阅读全文">
+      <div class="radar-screen"></div>
+      <span class="radar-label" aria-hidden="true"></span>
+    </div>
     <div class="orbit-bottom">
       <div class="orbit-issue">
         <time datetime="${date.replaceAll('.','-')}">${date} <em></em> 星期${'日一二三四五六'[day]}</time>
-        <div>科技新品雷达</div>
         <div class="orbit-actions">
           <a href="#try" class="orbit-read">阅读本期<svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15M3 10l7 7 7-7"/></svg></a>
           <button type="button" class="orbit-motion"></button>
@@ -124,7 +131,6 @@ function installCover() {
         </div>
       </div>
     </div>`;
-  one('.orbit-bottom',section).append(buildIndex());
   const main = one('main');
   (hero.id==='home'?hero:main).before(section);
   // Preserve each edition's geographic breakdown near the briefs, including unknowns.
@@ -144,7 +150,7 @@ function installCover() {
     one('#daily-scenery-credit',foot)?.remove();
     const credit = document.createElement('span');
     credit.className = 'orbit-credit';
-    credit.innerHTML = '封面渲染 · <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/" target="_blank" rel="noopener">NASA Earth Observatory</a> 夜光数据、<a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope</a> 云层（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>，已裁切调色）';
+    credit.innerHTML = '封面摄影 · <a href="https://www.pexels.com/photo/advanced-robotic-arm-in-mexico-city-laboratory-29320998/" target="_blank" rel="noopener">Diego Martinez</a>　背景摄影 · <a href="https://www.pexels.com/photo/4657256/" target="_blank" rel="noopener">Brett Sayles</a> / Pexels';
     foot.append(credit);
   }
   return section;
@@ -152,32 +158,10 @@ function installCover() {
 
 function installMotion(cover) {
   const button = one('.orbit-motion',cover);
-  const canvas = one('canvas',cover);
-  const controls = {x:0,y:0};
-  let x=0, y=0, seconds=0, frame=0, previous=0, draw, renderer, inView=true;
-  let playing;
-  function frameLoop(now) {
-    frame=0;
-    if (!playing || !inView || document.hidden || !draw) return;
-    if (now-previous>=32) {
-      seconds += Math.min(64,now-previous)/1000;
-      previous=now;
-      x += (controls.x-x)*.065;
-      y += (controls.y-y)*.065;
-      draw(seconds,x,y);
-      cover.classList.add('has-planet');
-    }
-    frame=requestAnimationFrame(frameLoop);
-  }
+  const run = buildIndex(cover);
+  let playing, inView=true;
   function schedule() {
-    if (frame) cancelAnimationFrame(frame);
-    frame = 0;
-    if (!playing || !inView || document.hidden) return;
-    if (!renderer && (!compact.matches || preference==='on') && !navigator.connection?.saveData) {
-      renderer = import('./planet.js').then(m=>m.makePlanet(canvas))
-        .then(fn=>{draw=fn; schedule()}).catch(()=>cover.classList.remove('has-planet'));
-    }
-    if (draw) frame=requestAnimationFrame(frameLoop);
+    run(playing && inView && !document.hidden);
   }
   function scroll() {
     header.classList.toggle('past-cover',scrollY>32);
@@ -196,20 +180,12 @@ function installMotion(cover) {
   function defaults() {toggle(preference==='on' || (preference!=='off'&&!reduced.matches&&!navigator.connection?.saveData));}
   button.onclick=()=>toggle(!playing);
   reduced.addEventListener('change',defaults);
-  compact.addEventListener('change',schedule);
   document.addEventListener('visibilitychange',schedule);
-  canvas.addEventListener('webglcontextlost',()=>{draw=null;cover.classList.remove('has-planet');schedule()});
-  canvas.addEventListener('webglcontextrestored',()=>{renderer=null;schedule()});
   new IntersectionObserver(([entry])=>{
     inView=entry.isIntersecting;
     cover.classList.toggle('offscreen',!inView);
     schedule();
   }).observe(cover);
-  cover.addEventListener('pointermove',e=>{
-    controls.x=e.clientX/innerWidth*2-1;
-    controls.y=e.clientY/innerHeight*2-1;
-  });
-  cover.addEventListener('pointerleave',()=>{controls.x=controls.y=0});
   addEventListener('scroll',scroll,{passive:true});
   defaults();
 }
@@ -218,6 +194,7 @@ if (header && hero) {
   installNavigation();
   const cover = installCover();
   installMotion(cover);
+  installReader();
   document.documentElement.classList.add('orbit-ready');
   // Deep links must land below the sticky header after the cover changes height.
   if (['#radar','#try','#academy','#insight','#archive'].includes(location.hash)) {

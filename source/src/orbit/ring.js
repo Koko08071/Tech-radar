@@ -2,9 +2,9 @@ export function makeOrbitRing(counts) {
   const serial = makeOrbitRing.serial = (makeOrbitRing.serial || 0) + 1;
   const total = counts.reduce((sum, n) => sum + n, 0);
   const paint = [
-    ['#ff503b', '#ff9277', '#ef3929', '#ad241c', '#f45437', '#761817'],
+    ['#ff5b16', '#ff9959', '#ed4311', '#9f270a', '#f45437', '#761817'],
     ['#f7f3eb', '#ffffff', '#dbd7d4', '#a49f9b', '#e2deda', '#736f71'],
-    ['#799afc', '#aecbff', '#5577ed', '#304dab', '#6588ea', '#20316d']
+    ['#82bec9', '#c3e9eb', '#548e9a', '#335866', '#6eb1c0', '#203b41']
   ];
   const point = (r, a) => [r * Math.cos(a), .65 * r * Math.sin(a)];
   const xy = ([x, y], z = 0) => x.toFixed(2) + ' ' + (y + z).toFixed(2);

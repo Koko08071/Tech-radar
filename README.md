@@ -12,23 +12,24 @@
 
 [![科技新品雷达首页动态预览（高清，7 秒循环）](https://raw.githubusercontent.com/Koko08071/Tech-radar/146a91f8f067717c9396fe0f7db404d50574f257/docs/homepage-preview.gif)](https://tech-radar-daily.vercel.app/)
 
-*点击动图进入正式网站。移动指针可以改变晨光的位置，选择立体环图中的任一分段可以直达对应栏目。*
+*点击动图进入正式网站。将指针移到发光刻度上可预览文章标题，点击直达正文。选择环图中的分段可跳转到对应栏目。*
 
 ## 设计参考与思路
 
-**从地球的夜面看全球新品。** 城市灯光代表各地的产品与团队，地平线上升起的晨光呼应每天发布的节奏。TECH RADAR 的字脚隐入地平线，刊期、阅读入口和本期内容分布落在较暗的地表上。读者第一眼能认出刊名，接着就能选择从哪里开始读。
+**把工业现场带上日报封面。** 大字刊名与机械臂实拍分居画面两侧。取机械臂的橙色标记阅读入口和当前栏目，按设备面板的刻度排列本期文章。封面只出现一次 TECH RADAR，日期、阅读入口和栏目数量各有固定位置。手机上将刊名排成一行，给机械臂和夹具留出空间。
 
 | 参考网站 | 关注的设计 | 在 Tech Radar 中的应用 |
 | --- | --- | --- |
-| [MotionSites · 全部模板](https://motionsites.ai/templates/all) | Cinematic 分类里 Vespera 的前后景遮挡、Duck Dive 的亮色焦点和 Ansae 的空间感 | 把星空、刊名、地球分层处理。进入页面时，刊名从地平线后升起。向下滚动时，地球靠近，刊名逐渐退到画面后方。 |
-| [Framer Marketplace](https://www.framer.com/marketplace/templates/) | Spector 的红黑对比，PIXORA、CINTRA 的电影光影，Mike Bennet 的大字排版与 Sophia 的文字遮挡 | 用暖白色大字和橙红晨光构成封面。正文改用低反光的纯色底，给产品实拍、界面截图和分析图留出空间。 |
+| [MotionSites · 全部模板](https://motionsites.ai/templates/all) | Cinematic 分类里 Vespera 的前后景遮挡、Duck Dive 的亮色焦点和 Ansae 的空间感 | 刊名从左向右逐行揭开，实拍照片缓慢推近。下滚时标题淡出，产品入口从画面右侧连续进入。 |
+| [Framer Marketplace](https://www.framer.com/marketplace/templates/) | Spector 的强对比，PIXORA、CINTRA 的电影光影，Mike Bennet 的大字排版与 Sophia 的文字遮挡 | 用暖白大字压住照片的暗部，保留橙色机械臂的轮廓。正文背景降低光纤照片的饱和度，图片和文字放在独立的阅读区。 |
 | [Bencho](https://bencho.dev/) | Budget Donut 的立体切片、悬停与数值反馈 | 按每期实际的新品、工具和分析篇数计算弧长。悬停或用键盘聚焦图例时，对应切片抬起，圆心显示该栏数量。图例与切片均可跳转。 |
 | [Bolt Templates](https://bolt.new/resources/templates) | 内容索引、筛选和响应式导航 | 保留五个栏目与新品分类筛选。桌面端导航跟随阅读位置，手机端折叠成菜单，日历和往期索引可直接切换刊期。 |
 
 ### 动效与阅读
 
-- 桌面端用 WebGL 将夜光与云层纹理映射到球面。地球缓慢转动，指针控制晨光位置和观察角度。封面离开视口或切换浏览器标签时暂停绘制。
-- 小屏幕将刊名拆成两行，默认使用同一场景的静帧和轻微推近效果。系统开启减少动态效果或节省流量时，默认静止。阅读按钮旁可手动暂停或播放。
+- 一个刻度对应一篇新品、工具或技术分析文章，颜色与环图一致。悬停和键盘聚焦都能预览标题、联动环图。封面离开视口或切换标签页时停止扫描。
+- 本期科技生态的所有入口合并成一条从右往左的连续滚动栏。仅在左右边缘淡入淡出，鼠标悬停暂停，也可拖动或触摸滑动。
+- 系统开启减少动态效果或节省流量时默认静止。阅读按钮旁可手动暂停或播放。
 - 正文使用 Space Grotesk 与系统中文字体。章节标题和图片随滚动进入视野，正文保持稳定。深浅主题共用同一套文字层级、图注与链接规则。
 - 首页与历次归档共用 `site/orbit/`。构建时从各期原有标题与正文取得日期和栏目数据，保留各期独立的内容、图片和来源。
 
@@ -78,8 +79,9 @@ Tech Radar 定位为面向产品经理的创新产品研究日报，而非普通
 - 全屏动态封面、可交互的刊期环图、横向滚动的本期产品与工具入口。地区分布位于 Innovation Briefs 标题旁，未披露地区单独统计。
 - 顶部雷达图标在首页返回封面，在历史日报返回最新一期。导航日期显示北京时间，封面日期标识当前阅读的刊期。
 - 统一英文栏目名：Tool Directory、Innovation Briefs、Technology Analysis、Product Frameworks、Edition Archive；正文保留中文。栏目间距采用紧凑排版，归档默认展示最近 6 期，点击 Show all issues 展开全部。
-- 正文居中，最大宽度为 1320px。Tool Directory 和 Innovation Briefs 每行最多两项，900px 及以下单列阅读。Innovation Briefs 封面独占一行，筛选后其余卡片重新配对。
-- 产品和工具图保持原始比例，底部渐变取自同一张图。宽屏上的成对产品卡将配图与标题、简介并排，设计说明和规格接在下方。Product Frameworks 的标题、正文和对照图共用一个居中的阅读区；在 1920px 屏幕上正文约宽 1114px。桌面两幅图平分正文宽度，原理说明、对照图和实践说明依次阅读。图注和来源随图显示，手机上两图纵向排列，可点击查看原图。
+- 正文居中，最大宽度为 1320px。三款工具在 1120px 及以上并排展示，官方入口沿卡片底部对齐。新品首条独占一行，其余卡片按筛选结果重新配对。900px 及以下改为单列阅读。
+- 产品实拍与工具截图按原比例完整展示，图注独立排在下方，保留坐标轴和界面底部的数值。点击可预览的图片进入大图模式，支持缩放、左右方向键切换、Esc 退出及打开原图。部分早期图片仍直接链接到发布方。
+- Product Frameworks 的原理说明、对照图和实践说明共用一个居中阅读区。桌面上两图并排，手机上纵向排列，图注和来源随图显示。
 - 历史日报共用已发布刊期索引，可从旧日报的 Edition Archive 打开较早、较晚或最新一期，带日历的刊期也可通过日历切换。
 - 首页不展示额外副标题，突出刊期和主标题。
 
@@ -98,7 +100,7 @@ Tech-radar/
 │   ├── index.html              # 最新日报首页（2026-12-31）
 │   ├── archive/                # 11 月 17 日–12 月 30 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
-│   ├── orbit/                  # 各期共用的封面、地球渲染、环图、排版及字体
+│   ├── orbit/                  # 共用的实拍封面、文章刻度、环图、图片预览与字体
 │   ├── calendar-lunar.js
 │   └── *.css / *.js
 ├── source/
@@ -143,11 +145,18 @@ python -m http.server 8000 --directory site
 
 产品图片、摄影作品、品牌标识及理论插图的权利归各自权利人。保留原始来源链接，未经许可不要将第三方图像作为独立素材再分发。日历依赖 lunar-javascript，按其上游许可使用。
 
-封面使用 NASA Earth Observatory 的 [Black Marble 2016 夜光数据](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg) 与 [Solar System Scope 的 Earth Clouds](https://www.solarsystemscope.com/textures/)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。纹理经裁切、灰度处理与球面投影，晨光和色彩为艺术处理。封面不表示实时观测结果。字体 [Anton](site/orbit/Anton-OFL.txt) 和 [Space Grotesk](site/orbit/SpaceGrotesk-OFL.txt) 遵循 SIL Open Font License 1.1。
+封面和正文背景均使用项目已有的摄影作品，按 [Pexels 许可](https://www.pexels.com/license/) 使用。只做明暗、色彩、尺寸及响应式取景调整，不使用 AI 生成图。照片用于网页背景，与当期产品配图区分。
+
+| 位置 | 原片与摄影师 | 网页文件 |
+| --- | --- | --- |
+| 封面 | [Diego Martinez · 墨西哥城实验室的工业机械臂](https://www.pexels.com/photo/advanced-robotic-arm-in-mexico-city-laboratory-29320998/) | [workcell.webp](site/orbit/workcell.webp) |
+| 正文 | [Brett Sayles · 机柜光纤](https://www.pexels.com/photo/4657256/) | [network.webp](site/orbit/network.webp) |
+
+字体 [Anton](site/orbit/Anton-OFL.txt) 和 [Space Grotesk](site/orbit/SpaceGrotesk-OFL.txt) 遵循 SIL Open Font License 1.1。
 
 ## 背景与案例布局稳定性
 
-- 首屏先展示本地渲染的静态地球。WebGL 生成第一帧后再平滑切换，浏览器缺少 WebGL、纹理加载失败或渲染上下文丢失时继续显示静帧。
+- 封面优先加载站内 WebP 照片。文字、按钮、刻度与环图独立于图片加载，关闭动画后仍可使用。
 - Product Frameworks 的案例只有正文或图片加载失败时自动使用单列，理论图正常显示；不保留空白媒体列。共用构建 `source/section-titles.js` 统一注入这些规则。
 
 ### 真实品牌 Logo 规范

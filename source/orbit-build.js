@@ -11,7 +11,8 @@ function installCover(html) {
   return html
     .replace(/<video\b[^>]*id="radar-background-video"[^>]*>[\s\S]*?<\/video>/gi, '')
     .replace(/<script\b[^>]*src="\/(?:daily-background|assets\/[\d-]+\/archive-background)\.js"[^>]*><\/script>/gi, '')
-    .replace('if(!reduced.matches&&!document.hidden&&!hover', 'if(!reduced.matches&&!document.documentElement.classList.contains("orbit-still")&&!document.hidden&&!hover');
+    // The shared reader owns one continuous track, including older two-row snapshots.
+    .replace(/<script id="radar-tag-marquee-runtime">[\s\S]*?<\/script>/gi, '');
 }
 
 if (require.main === module) {

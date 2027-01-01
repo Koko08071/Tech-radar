@@ -1968,22 +1968,4 @@ document.addEventListener("visibilitychange",function(){if(document.hidden)stop(
 function motionChange(){if(media.matches){wanted=false;stop();label()}}
 if(media.addEventListener)media.addEventListener("change",motionChange);else if(media.addListener)media.addListener(motionChange);
 label();btn.hidden=false;if(wanted){if("requestIdleCallback"in window)requestIdleCallback(start,{timeout:900});else setTimeout(start,100)}
-})();</script><script id="radar-tag-marquee-runtime">(function(){
- const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
- function marquee(parent,items,trackClass,speed){
-  if(!items.length)return;
-  const win=document.createElement("div");win.className="radar-tag-window";win.tabIndex=0;win.setAttribute("aria-label","横向滚动标签");
-  const track=document.createElement("div");track.className=trackClass+" radar-tag-track";items.forEach(el=>track.appendChild(el));win.appendChild(track);parent.appendChild(win);
-  let period=0,pos=0,last=0,hover=false,focus=false,touch=false,drag=false,hold=0,x=0,start=0,moved=false;
-  function size(){track.querySelectorAll("[data-marquee-copy]").forEach(n=>n.remove());const first=items[0],copy=first.cloneNode(true);track.appendChild(copy);period=copy.getBoundingClientRect().left-first.getBoundingClientRect().left;copy.remove();if(period<1)return;const copies=Math.max(2,Math.ceil(win.clientWidth/period)+2);for(let i=0;i<copies;i++)items.forEach(el=>{const n=el.cloneNode(true);n.dataset.marqueeCopy="1";n.setAttribute("aria-hidden","true");n.tabIndex=-1;track.appendChild(n)});pos=period+((win.scrollLeft%period+period)%period);win.scrollLeft=pos}
-  size();if("ResizeObserver"in window)new ResizeObserver(size).observe(win);
-  win.addEventListener("mouseenter",()=>hover=true);win.addEventListener("mouseleave",()=>hover=false);win.addEventListener("focusin",()=>focus=true);win.addEventListener("focusout",()=>{focus=false;hold=performance.now()+1000});
-  win.addEventListener("touchstart",()=>touch=true,{passive:true});for(const ev of ["touchend","touchcancel"])win.addEventListener(ev,()=>{touch=false;hold=performance.now()+1500},{passive:true});
-  win.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse"||e.button!==0)return;drag=true;moved=false;x=e.clientX;start=win.scrollLeft});
-  window.addEventListener("pointermove",e=>{if(!drag)return;const dx=e.clientX-x;if(Math.abs(dx)>5)moved=true;if(moved){e.preventDefault();win.scrollLeft=start-dx}},{passive:false});
-  window.addEventListener("pointerup",()=>{if(drag){drag=false;hold=performance.now()+1200}});win.addEventListener("click",e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);win.addEventListener("dragstart",e=>e.preventDefault());
-  win.addEventListener("wheel",e=>{if(Math.abs(e.deltaX)>0)hold=performance.now()+1200},{passive:true});
-  function frame(t){const dt=last?Math.min(t-last,45):0;last=t;if(!reduced.matches&&!document.documentElement.classList.contains("orbit-still")&&!document.hidden&&!hover&&!focus&&!drag&&!touch&&t>hold&&period>0){if(Math.abs(pos-win.scrollLeft)>1.1)pos=win.scrollLeft;pos+=dt*speed/1000;if(pos>=period*2)pos-=period;if(pos<period)pos+=period;win.scrollLeft=pos}else pos=win.scrollLeft;requestAnimationFrame(frame)}requestAnimationFrame(frame);
- }
- const eco=document.querySelector("#home .lf-ecosystem");if(eco&&!eco.querySelector(".radar-tag-window")){const rows=[...eco.querySelectorAll(".lf-ecosystem-row")];rows.forEach((row,i)=>{const items=[...row.querySelectorAll(".lf-pill")];if(items.length){row.remove();marquee(eco,items,"lf-ecosystem-row",i%2===0?32:-28)}})}
 })();</script><script id="radar-nav-section-state">(()=>{const links=[...document.querySelectorAll("header.top .links a[href^='#']")];const sections=links.map(a=>document.getElementById(a.getAttribute("href").slice(1)));let pending=false;function update(){pending=false;const offset=(document.querySelector("header.top")?.getBoundingClientRect().height||64)+35;let idx=-1;for(let i=0;i<sections.length;i++)if(sections[i]&&sections[i].getBoundingClientRect().top<=offset)idx=i;links.forEach((a,i)=>{if(i===idx)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current")})}function schedule(){if(!pending){pending=true;requestAnimationFrame(update)}}addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});update()})();</script></body></html>
