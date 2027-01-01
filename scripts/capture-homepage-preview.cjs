@@ -15,6 +15,8 @@ const FINAL_GIF = path.join(DOCS, "homepage-preview.gif");
 
   const browser = await chromium.launch({
     headless: true,
+    // Hosted Linux runners include Chrome with H.264 support.
+    ...(fs.existsSync("/usr/bin/google-chrome") ? { executablePath: "/usr/bin/google-chrome" } : {}),
     args: ["--no-sandbox", "--enable-unsafe-swiftshader"]
   });
 
@@ -69,10 +71,11 @@ const FINAL_GIF = path.join(DOCS, "homepage-preview.gif");
   }
 
   await page.waitForFunction(() => {
-    const coverPhoto = document.querySelector(".workcell img");
+    const video = document.querySelector(".workcell video");
     return document.querySelector(".orbit-ready #orbit-cover h1")
       && document.querySelectorAll(".orbit-key a").length === 3
-      && coverPhoto?.naturalWidth && document.querySelector(".radar-echo");
+      && video?.currentTime > 0 && !video.paused && video.muted && video.loop
+      && document.querySelector(".radar-echo");
   }, null, { timeout: 30000 });
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(1500);

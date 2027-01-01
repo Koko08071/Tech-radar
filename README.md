@@ -20,8 +20,8 @@
 
 | 参考网站 | 关注的设计 | 在 Tech Radar 中的应用 |
 | --- | --- | --- |
-| [MotionSites · 全部模板](https://motionsites.ai/templates/all) | Cinematic 分类里 Vespera 的前后景遮挡、Duck Dive 的亮色焦点和 Ansae 的空间感 | 刊名从左向右逐行揭开，实拍照片缓慢推近。下滚时标题淡出，产品入口从画面右侧连续进入。 |
-| [Framer Marketplace](https://www.framer.com/marketplace/templates/) | Spector 的强对比，PIXORA、CINTRA 的电影光影，Mike Bennet 的大字排版与 Sophia 的文字遮挡 | 用暖白大字压住照片的暗部，保留橙色机械臂的轮廓。正文背景降低光纤照片的饱和度，图片和文字放在独立的阅读区。 |
+| [MotionSites · 全部模板](https://motionsites.ai/templates/all) | Cinematic 分类里 Vespera 的前后景遮挡、Duck Dive 的亮色焦点和 Ansae 的空间感 | 刊名从左向右逐行揭开，机械臂在右侧抬升、转向、放下框架。下滚时标题淡出，产品入口从画面右侧连续进入。 |
+| [Framer Marketplace](https://www.framer.com/marketplace/templates/) | Spector 的强对比，PIXORA、CINTRA 的电影光影，Mike Bennet 的大字排版与 Sophia 的文字遮挡 | 用暖白大字压住画面的暗部，保留机械臂的轮廓。正文背景降低光纤照片的饱和度，图片和文字放在独立的阅读区。 |
 | [Bencho](https://bencho.dev/) | Budget Donut 的立体切片、悬停与数值反馈 | 按每期实际的新品、工具和分析篇数计算弧长。悬停或用键盘聚焦图例时，对应切片抬起，圆心显示该栏数量。图例与切片均可跳转。 |
 | [Bolt Templates](https://bolt.new/resources/templates) | 内容索引、筛选和响应式导航 | 保留五个栏目与新品分类筛选。桌面端导航跟随阅读位置，手机端折叠成菜单，日历和往期索引可直接切换刊期。 |
 
@@ -29,7 +29,8 @@
 
 - 一个刻度对应一篇新品、工具或技术分析文章，颜色与环图一致。悬停和键盘聚焦都能预览标题、联动环图。封面离开视口或切换标签页时停止扫描。
 - 本期科技生态的所有入口合并成一条从右往左的连续滚动栏。仅在左右边缘淡入淡出，鼠标悬停暂停，也可拖动或触摸滑动。
-- 系统开启减少动态效果或节省流量时默认静止。阅读按钮旁可手动暂停或播放。
+- 机械臂视频来自 4K 实拍素材。取原片 2.71 至 7.07 秒的搬运动作，稳定画面、调整速度，在转向处减速并往返播放，形成 12.67 秒的静音循环。暖橙色来自后期调色。
+- 视频与刻度共用阅读按钮旁的播放开关。离开首屏或隐藏标签页时暂停，返回后从原位置继续。开启减少动态效果或节省流量时，默认仅加载静态首帧，可手动播放。
 - 正文使用 Space Grotesk 与系统中文字体。章节标题和图片随滚动进入视野，正文保持稳定。深浅主题共用同一套文字层级、图注与链接规则。
 - 首页与历次归档共用 `site/orbit/`。构建时从各期原有标题与正文取得日期和栏目数据，保留各期独立的内容、图片和来源。
 
@@ -145,18 +146,18 @@ python -m http.server 8000 --directory site
 
 产品图片、摄影作品、品牌标识及理论插图的权利归各自权利人。保留原始来源链接，未经许可不要将第三方图像作为独立素材再分发。日历依赖 lunar-javascript，按其上游许可使用。
 
-封面和正文背景均使用项目已有的摄影作品，按 [Pexels 许可](https://www.pexels.com/license/) 使用。只做明暗、色彩、尺寸及响应式取景调整，不使用 AI 生成图。照片用于网页背景，与当期产品配图区分。
+封面与正文背景均采用项目已有的实拍素材，按 [Pexels 许可](https://www.pexels.com/license/) 使用。背景与当期产品配图区分，未使用 AI 生成画面。
 
 | 位置 | 原片与摄影师 | 网页文件 |
 | --- | --- | --- |
-| 封面 | [Diego Martinez · 墨西哥城实验室的工业机械臂](https://www.pexels.com/photo/advanced-robotic-arm-in-mexico-city-laboratory-29320998/) | [workcell.webp](site/orbit/workcell.webp) |
+| 封面 | [Usman Abdulrasheed Gambo · 实验室机械臂](https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/) | [桌面视频](site/orbit/arm-loop.mp4) · [手机视频](site/orbit/arm-compact.mp4) · [首帧](site/orbit/workcell.webp) |
 | 正文 | [Brett Sayles · 机柜光纤](https://www.pexels.com/photo/4657256/) | [network.webp](site/orbit/network.webp) |
 
 字体 [Anton](site/orbit/Anton-OFL.txt) 和 [Space Grotesk](site/orbit/SpaceGrotesk-OFL.txt) 遵循 SIL Open Font License 1.1。
 
 ## 背景与案例布局稳定性
 
-- 封面优先加载站内 WebP 照片。文字、按钮、刻度与环图独立于图片加载，关闭动画后仍可使用。
+- 封面先显示 WebP 首帧，视频开始播放后再平滑切换。宽度不超过 760px 的设备加载 900 × 600 版本，其余设备加载 1512 × 1008 版本。网络异常或浏览器无法解码时保留静态画面，栏目与阅读入口仍可使用。
 - Product Frameworks 的案例只有正文或图片加载失败时自动使用单列，理论图正常显示；不保留空白媒体列。共用构建 `source/section-titles.js` 统一注入这些规则。
 
 ### 真实品牌 Logo 规范

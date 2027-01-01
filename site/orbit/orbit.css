@@ -148,7 +148,7 @@
     header.top .clock time,header.top .beijing-clock time {display:none!important}
   }
 
-  /* The photograph is positioned around the robot's upper joint. */
+  /* Keep the filmed arm clear of the title through the entire sweep. */
   #orbit-cover {
     --height:clamp(660px,100svh,1160px);
     --center:43%;
@@ -170,15 +170,16 @@
     background:repeating-linear-gradient(90deg,#ffffff52 0 1px,transparent 1px 12px);
   }
   .workcell {
-    position:absolute;left:74%;top:46%;width:max(117vw,calc(var(--height)*1.58));aspect-ratio:1.5;
-    transform:translate(-46%,-46%) scale(calc(1 + var(--travel,0)*.09));z-index:-1;
-    mask-image:linear-gradient(90deg,transparent 0%,#0003 15%,black 39%);
+    position:absolute;left:73%;top:0;width:94%;height:100%;pointer-events:none;z-index:-1;
+    transform:translateX(-50%) scale(calc(1 + var(--travel,0)*.075));
+    mask-image:linear-gradient(90deg,transparent,#0003 14%,black 33%);
   }
-  .workcell img {
-    display:block;width:100%;height:100%;max-width:none;object-fit:cover;
-    animation:focus-lens 16s ease-in-out alternate infinite;
+  .workcell :is(img,video) {
+    display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;
+    object-fit:cover;object-position:50% 24%;
   }
-  .offscreen .workcell img {animation-play-state:paused}
+  .workcell video {opacity:0;transition:opacity .22s linear}
+  .workcell video.ready {opacity:1}
   #orbit-cover h1 {
     position:absolute!important;top:calc(var(--center) + 1.5%)!important;left:calc(50% - var(--measure)*.5)!important;
     transform:translate(-.015em,calc(-50% + var(--travel,0)*.62em))!important;
@@ -234,9 +235,9 @@
   @media(max-width:760px),(max-aspect-ratio:1/1) {
     #orbit-cover {background:#151719!important}
     .workcell {
-      width:max(130vw,calc(var(--height)*.9));left:50%;top:45%;
-      transform:translate(-42%,-50%) scale(calc(1 + var(--travel,0)*.12));
-      mask-image:linear-gradient(0deg,transparent 1%,black 27%,black 70%,transparent);
+      width:100%;height:min(63%,125vw);left:50%;top:49%;
+      transform:translate(-50%,-50%) scale(calc(1 + var(--travel,0)*.07));
+      mask-image:linear-gradient(0deg,transparent,black 28%,black 81%,transparent);
     }
     #orbit-cover h1 {
       left:50%!important;top:18%!important;text-align:center!important;
@@ -312,14 +313,12 @@
     .orbit-key strong {font-size:14px;margin-left:7px}
   }
   .orbit-still #orbit-cover :is(.orbit-bottom,h1 span) {animation:none!important}
-  .orbit-still #orbit-cover .workcell img {animation-play-state:paused!important}
   @media(prefers-reduced-motion:reduce){
     :root {scroll-behavior:auto!important}
     * {transition-duration:0s!important}
-    #orbit-cover :is(.orbit-bottom,h1 span,.workcell img) {animation:none!important}
+    #orbit-cover :is(.orbit-bottom,h1 span) {animation:none!important}
   }
 }
 @keyframes reveal-menu {from{opacity:0;translate:0 12px}}
 @keyframes rise-type {from{clip-path:inset(0 100% 0 0);translate:-.16em}to{clip-path:inset(0 -10% 0 0)}}
-@keyframes focus-lens {from{transform:scale(1.01)}to{transform:scale(1.085) translateX(-.9%)}}
 @keyframes roll {45%{transform:translateY(10px);opacity:0}46%{transform:translateY(-9px);opacity:0}}

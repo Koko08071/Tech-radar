@@ -115,7 +115,10 @@ function installCover() {
   section.id = 'orbit-cover';
   section.setAttribute('aria-label','科技新品雷达 '+date);
   section.innerHTML = `
-    <div class="workcell"><img src="/orbit/workcell.webp" width="2400" height="1600" fetchpriority="high" alt="实验室中的橙色工业机械臂"></div>
+    <div class="workcell">
+      <img src="/orbit/workcell.webp" width="1512" height="1008" fetchpriority="high" alt="实验室内搬运金属框架的工业机械臂">
+      <video muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+    </div>
     <h1 lang="en" aria-label="Tech Radar"><span>TECH</span> <span>RADAR</span></h1>
     <div class="radar-instrument" role="group" aria-label="本期文章，选择刻度阅读全文">
       <div class="radar-screen"></div>
@@ -150,7 +153,7 @@ function installCover() {
     one('#daily-scenery-credit',foot)?.remove();
     const credit = document.createElement('span');
     credit.className = 'orbit-credit';
-    credit.innerHTML = '封面摄影 · <a href="https://www.pexels.com/photo/advanced-robotic-arm-in-mexico-city-laboratory-29320998/" target="_blank" rel="noopener">Diego Martinez</a>　背景摄影 · <a href="https://www.pexels.com/photo/4657256/" target="_blank" rel="noopener">Brett Sayles</a> / Pexels';
+    credit.innerHTML = '封面视频 · <a href="https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/" target="_blank" rel="noopener">Usman Abdulrasheed Gambo</a>　背景摄影 · <a href="https://www.pexels.com/photo/4657256/" target="_blank" rel="noopener">Brett Sayles</a> / Pexels';
     foot.append(credit);
   }
   return section;
@@ -158,10 +161,33 @@ function installCover() {
 
 function installMotion(cover) {
   const button = one('.orbit-motion',cover);
+  const video = one('.workcell video',cover);
   const run = buildIndex(cover);
-  let playing, inView=true;
+  let playing, inView=false, request=0;
+  video.muted=true;
+  video.addEventListener('playing',()=>video.classList.add('ready'));
+  video.addEventListener('error',()=>video.classList.remove('ready'));
   function schedule() {
-    run(playing && inView && !document.hidden);
+    const active=playing && inView && !document.hidden;
+    const id=++request;
+    run(active);
+    if (!active) {
+      video.pause();
+      return;
+    }
+    // Attach just one encode, and only once the cover is actually being viewed.
+    if (!video.src && video.canPlayType('video/mp4')) {
+      video.src=matchMedia('(max-width: 760px)').matches || navigator.connection?.saveData
+        ? '/orbit/arm-compact.mp4' : '/orbit/arm-loop.mp4';
+    }
+    if (video.src && video.paused) {
+      video.play().catch(error=>{
+        if (id!==request || error.name==='AbortError') return;
+        // A gesture can start playback on devices that disallow muted autoplay.
+        if (error.name==='NotAllowedError') toggle(false);
+        else video.classList.remove('ready');
+      });
+    }
   }
   function scroll() {
     header.classList.toggle('past-cover',scrollY>32);
@@ -181,6 +207,7 @@ function installMotion(cover) {
   button.onclick=()=>toggle(!playing);
   reduced.addEventListener('change',defaults);
   document.addEventListener('visibilitychange',schedule);
+  addEventListener('pageshow',e=>{if(e.persisted)schedule()});
   new IntersectionObserver(([entry])=>{
     inView=entry.isIntersecting;
     cover.classList.toggle('offscreen',!inView);
