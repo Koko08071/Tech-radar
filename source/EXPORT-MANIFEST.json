@@ -742,19 +742,19 @@
     "credit": "Usman Abdulrasheed Gambo / Pexels"
   },
   "current_production_deployment": {
-    "deployment_id": "dpl_65KsmuRcmtnCyF9yz4naJ2MEt8at",
-    "deployment_url": "https://tech-radar-daily-dwvwps5pc-1161013527-4155.vercel.app",
+    "deployment_id": "dpl_CSbyBZrhcvPwavi4ZZ92oVeuGEWU",
+    "deployment_url": "https://tech-radar-daily-djhwmhky2-1161013527-4155.vercel.app",
     "production_alias": "https://tech-radar-daily.vercel.app",
     "target": "production",
     "state": "READY",
     "published_edition": "2027-01-02",
-    "git_main_commit": "76c306cd0f002634b0772ef0357d70dba6a78ed7",
-    "created_at": "2027-01-02T03:40:11.380Z",
+    "git_main_commit": "ada2a2e84e882033aea9c971f66773eb9dd4bc11",
+    "created_at": "2027-01-02T04:21:54.315Z",
     "deployment_build": {
       "command": "node source/editorial-build.js",
       "output_directory": "source/src",
       "method": "Vercel Build Output API v3, prebuilt",
-      "base_deployment_id": "dpl_GS66Yyx7Ud9P8u2A24CSZQHz65cq"
+      "base_deployment_id": "dpl_65KsmuRcmtnCyF9yz4naJ2MEt8at"
     },
     "project_defaults": {
       "root_directory": "source",
@@ -763,8 +763,7 @@
     },
     "verification": {
       "production_ready": true,
-      "verified_deployment_static_files": 832,
-      "public_http_files_verified": 136,
+      "verified_deployment_static_files": 836,
       "archive_links_http_200": 44,
       "homepage_http": 200,
       "previous_edition_http": 200,
@@ -773,10 +772,6 @@
         "2027-01-01"
       ],
       "backfill_date": "2027-01-02",
-      "previously_backfilled_editions_verified": [
-        "2026-12-28",
-        "2026-12-29"
-      ],
       "product_images": 6,
       "tool_images": 3,
       "analysis_articles": 3,
@@ -784,26 +779,29 @@
       "framework_images": 2,
       "verified_distinct_edition_image_files": 14,
       "browser_qa": {
-        "local_widths": [
+        "viewport_widths": [
           390,
-          768,
-          1024,
-          1440,
-          1920
-        ],
-        "production_widths": [
-          390,
+          750,
           1440
         ],
-        "editions_checked": [
-          "2027-01-02",
-          "2027-01-01"
+        "editions_checked": 45,
+        "layout_checks": 135,
+        "cover_detail_viewport": [
+          750,
+          770
         ],
-        "calendar_to_previous_edition_checked": true,
-        "archive_link_to_december_31_checked": true,
+        "cover_detail_device_scale_factor": 2,
+        "unchanged_article_blocks": 582,
+        "unchanged_article_links": 1309,
+        "comparison_basis": "Shared editorial build with original and updated Orbit on the same 45 editions",
+        "menu_and_calendar_checked": true,
+        "category_filters_checked": true,
+        "theme_switch_checked": true,
+        "cover_loop_pause_resume_reduced_motion_save_data_and_video_fallback_checked": true,
         "archive_default_visible": 6,
         "archive_expanded_visible": 44,
-        "category_filters_checked": true,
+        "article_markers_motion_pause_and_ring_checked": true,
+        "single_stream_direction_and_hover_checked": true,
         "tool_and_product_gallery_zoom_and_navigation_checked": true,
         "preexisting_missing_illustrations": "2026-11-21 to 2026-11-23 use existing text fallbacks for unavailable media."
       },
@@ -813,21 +811,25 @@
     "compiled_image_manifest": "/assets/2027-01-02/image-sources.json",
     "media": {
       "verified_product_and_tool_images": 9,
-      "cover": "/orbit/workcell.webp",
-      "cover_source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+      "cover": "/orbit/alma.webp",
+      "compact_cover": "/orbit/alma-mobile.webp",
+      "cover_source": "https://www.eso.org/public/videos/uhd_alma6_2014/",
+      "credit": "ALMA (ESO/NAOJ/NRAO)/UHD Team",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "edits": "Trimmed and resized for a silent 16 s forward/reverse loop with center crop on mobile.",
       "cover_video": {
-        "desktop": "/orbit/arm-loop.mp4",
-        "compact": "/orbit/arm-compact.mp4",
+        "desktop": "/orbit/alma.mp4",
+        "compact": "/orbit/alma-mobile.mp4",
         "desktop_dimensions": [
-          2688,
-          1792
+          2560,
+          1440
         ],
         "compact_dimensions": [
-          1200,
-          800
+          1400,
+          1120
         ],
-        "fps": 30,
-        "frames": 380,
+        "fps": 25,
+        "frames": 400,
         "audio": false
       },
       "reading_background": "/orbit/network.webp",
