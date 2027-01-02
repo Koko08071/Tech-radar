@@ -116,10 +116,15 @@ function installCover() {
   section.setAttribute('aria-label','科技新品雷达 '+date);
   section.innerHTML = `
     <div class="workcell">
-      <img src="/orbit/workcell.webp" width="2688" height="1792" fetchpriority="high" alt="实验室内搬运金属框架的工业机械臂">
+      <picture>
+        <source media="${navigator.connection?.saveData ? 'all' : '(max-width: 760px)'}" srcset="/orbit/alma-mobile.webp" width="1400" height="1120">
+        <img src="/orbit/alma.webp" width="2560" height="1440" fetchpriority="high" alt="智利查南托高原上转动的 ALMA 射电望远镜阵列">
+      </picture>
       <video muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
     </div>
-    <h1 lang="en" aria-label="Tech Radar"><span>TECH</span> <span>RADAR</span></h1>
+    <h1 lang="en" aria-label="Tech Radar"><span>Tech</span> <span>Radar</span></h1>
+    <a class="field-source" href="https://www.eso.org/public/videos/uhd_alma6_2014/" target="_blank" rel="noopener">ALMA (ESO/NAOJ/NRAO)/UHD Team<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    <button type="button" class="orbit-motion"></button>
     <div class="radar-instrument" role="group" aria-label="本期文章，选择刻度阅读全文">
       <div class="radar-screen"></div>
       <span class="radar-label" aria-hidden="true"></span>
@@ -129,8 +134,7 @@ function installCover() {
         <time datetime="${date.replaceAll('.','-')}">${date} <em></em> 星期${'日一二三四五六'[day]}</time>
         <div class="orbit-actions">
           <a href="#try" class="orbit-read">阅读本期<svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15M3 10l7 7 7-7"/></svg></a>
-          <button type="button" class="orbit-motion"></button>
-          ${archive?'<a class="orbit-latest" href="/">最新一期 ↗</a>':''}
+          ${archive?'<a class="orbit-latest" href="/" aria-label="最新一期">最新<span>一期</span> ↗</a>':''}
         </div>
       </div>
     </div>`;
@@ -153,7 +157,7 @@ function installCover() {
     one('#daily-scenery-credit',foot)?.remove();
     const credit = document.createElement('span');
     credit.className = 'orbit-credit';
-    credit.innerHTML = '封面视频 · <a href="https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/" target="_blank" rel="noopener">Usman Abdulrasheed Gambo</a>　背景摄影 · <a href="https://www.pexels.com/photo/4657256/" target="_blank" rel="noopener">Brett Sayles</a> / Pexels';
+    credit.innerHTML = '封面 <a href="https://www.eso.org/public/videos/uhd_alma6_2014/" target="_blank" rel="noopener">ALMA (ESO/NAOJ/NRAO)/UHD Team</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 已裁切并往返剪辑　背景 <a href="https://www.pexels.com/photo/4657256/" target="_blank" rel="noopener">Brett Sayles / Pexels</a>';
     foot.append(credit);
   }
   return section;
@@ -177,8 +181,8 @@ function installMotion(cover) {
     }
     // Attach just one encode, and only once the cover is actually being viewed.
     if (!video.src && video.canPlayType('video/mp4')) {
-      video.src=matchMedia('(max-width: 760px)').matches || navigator.connection?.saveData
-        ? '/orbit/arm-compact.mp4' : '/orbit/arm-loop.mp4';
+      video.src=matchMedia(one('picture source',cover).media).matches
+        ? '/orbit/alma-mobile.mp4' : '/orbit/alma.mp4';
     }
     if (video.src && video.paused) {
       video.play().catch(error=>{

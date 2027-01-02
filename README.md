@@ -16,21 +16,21 @@
 
 ## 设计参考与思路
 
-**把工业现场带上日报封面。** 大字刊名与机械臂实拍分居画面两侧。取机械臂的橙色标记阅读入口和当前栏目，按设备面板的刻度排列本期文章。封面只出现一次 TECH RADAR，日期、阅读入口和栏目数量各有固定位置。手机上将刊名排成一行，给机械臂和夹具留出空间。
+**在天线转动时读懂本期目录。** 封面取景于智利查南托高原的 ALMA 射电望远镜阵列。白色刊名放在蓝天上方，完整留出主天线的转动空间。底栏左侧显示刊期和阅读入口，中间的刻度对应文章，右侧环图显示各栏篇数。窄屏上，刻度移到日期上方，手指可以直接点选文章。
 
 | 参考网站 | 关注的设计 | 在 Tech Radar 中的应用 |
 | --- | --- | --- |
-| [MotionSites · 全部模板](https://motionsites.ai/templates/all) | Cinematic 分类里 Vespera 的前后景遮挡、Duck Dive 的亮色焦点和 Ansae 的空间感 | 刊名从左向右逐行揭开，机械臂在右侧抬升、转向、放下框架。下滚时标题淡出，产品入口从画面右侧连续进入。 |
-| [Framer Marketplace](https://www.framer.com/marketplace/templates/) | Spector 的强对比，PIXORA、CINTRA 的电影光影，Mike Bennet 的大字排版与 Sophia 的文字遮挡 | 用暖白大字压住画面的暗部，保留机械臂的轮廓。正文背景降低光纤照片的饱和度，图片和文字放在独立的阅读区。 |
-| [Bencho](https://bencho.dev/) | Budget Donut 的立体切片、悬停与数值反馈 | 按每期实际的新品、工具和分析篇数计算弧长。悬停或用键盘聚焦图例时，对应切片抬起，圆心显示该栏数量。图例与切片均可跳转。 |
+| [MotionSites · 全部模板](https://motionsites.ai/templates/all) | Cinematic 分类里 Vespera 的前后景层次、Duck Dive 的亮色焦点和 Ansae 的空间感 | 刊名从左向右揭开，前景的反射面缓缓转动。向下滚动时标题淡出，镜头轻微推近，随后是从右侧连续进入的产品入口。 |
+| [Framer Marketplace](https://www.framer.com/marketplace/templates/) | Spector 的明暗对比，PIXORA、CINTRA 的光影，Mike Bennet 与 Sophia 的大字排版 | 把天空留给刊名，保留日光下金属接缝和支架的影子。正文将光纤照片压暗，延续深蓝、银白和青色的配色。 |
+| [Bencho](https://bencho.dev/) | Budget Donut 的悬停和数值反馈 | 用各栏的实际篇数计算弧长。悬停或聚焦图例时，对应弧线加粗，圆心显示该栏数量。点击弧线或图例可跳转。 |
 | [Bolt Templates](https://bolt.new/resources/templates) | 内容索引、筛选和响应式导航 | 保留五个栏目与新品分类筛选。桌面端导航跟随阅读位置，手机端折叠成菜单，日历和往期索引可直接切换刊期。 |
 
 ### 动效与阅读
 
 - 一个刻度对应一篇新品、工具或技术分析文章，颜色与环图一致。悬停和键盘聚焦都能预览标题、联动环图。封面离开视口或切换标签页时停止扫描。
 - 本期科技生态的所有入口合并成一条从右往左的连续滚动栏。仅在左右边缘淡入淡出，鼠标悬停暂停，也可拖动或触摸滑动。
-- 机械臂视频来自 4K 实拍素材。取原片 2.71 至 7.07 秒的搬运动作，稳定画面、调整速度，在转向处减速并往返播放，形成 12.67 秒的静音循环。暖橙色来自后期调色。
-- 视频与刻度共用阅读按钮旁的播放开关。离开首屏或隐藏标签页时暂停，返回后从原位置继续。开启减少动态效果或节省流量时，默认仅加载静态首帧，可手动播放。
+- 从 ALMA 的 4K 实拍中截取 0.64 至 8.64 秒，以原片 3.52 秒处作为首帧。按原速往返剪辑，去掉重复的转向帧，得到 16 秒、25 fps 的静音循环。
+- 画面右下角的开关控制视频和刻度。离开首屏或隐藏标签页时暂停，返回后从原位置继续。开启减少动态效果或节省流量时，默认仅加载静态首帧，可手动播放。
 - 正文使用 Space Grotesk 与系统中文字体。章节标题和图片随滚动进入视野，正文保持稳定。深浅主题共用同一套文字层级、图注与链接规则。
 - 首页与历次归档共用 `site/orbit/`。构建时从各期原有标题与正文取得日期和栏目数据，保留各期独立的内容、图片和来源。
 
@@ -82,7 +82,7 @@ Tech Radar 定位为面向产品经理的创新产品研究日报，而非普通
 - 全屏动态封面、可交互的刊期环图、横向滚动的本期产品与工具入口。地区分布位于 Innovation Briefs 标题旁，未披露地区单独统计。
 - 顶部雷达图标在首页返回封面，在历史日报返回最新一期。导航日期显示北京时间，封面日期标识当前阅读的刊期。
 - 统一英文栏目名：Tool Directory、Innovation Briefs、Technology Analysis、Product Frameworks、Edition Archive；正文保留中文。栏目间距采用紧凑排版，归档默认展示最近 6 期，点击 Show all issues 展开全部。
-- 正文居中，最大宽度为 1320px。三款工具在 1120px 及以上并排展示，官方入口沿卡片底部对齐。新品首条独占一行，其余卡片按筛选结果重新配对。900px 及以下改为单列阅读。
+- 正文居中，最大宽度为 1320px。每款产品或工具独占一行。新品左图右文，工具左文右图。图栏宽度随原图宽高比调整，竖图旁放产品简介，横图留出更多宽度展示界面细节。平板上设计观察和规格移到下一行，660px 及以下按先图后文阅读。
 - 产品实拍与工具截图按原比例完整展示，图注独立排在下方，保留坐标轴和界面底部的数值。点击可预览的图片进入大图模式，支持缩放、左右方向键切换、Esc 退出及打开原图。部分早期图片仍直接链接到发布方。
 - Product Frameworks 的原理说明、对照图和实践说明共用一个居中阅读区。桌面上两图并排，手机上纵向排列，图注和来源随图显示。
 - 历史日报共用已发布刊期索引，可从旧日报的 Edition Archive 打开较早、较晚或最新一期，带日历的刊期也可通过日历切换。
@@ -148,19 +148,19 @@ python -m http.server 8000 --directory site
 
 产品图片、摄影作品、品牌标识及理论插图的权利归各自权利人。保留原始来源链接，未经许可不要将第三方图像作为独立素材再分发。日历依赖 lunar-javascript，按其上游许可使用。
 
-封面与正文背景均采用项目已有的实拍素材，按 [Pexels 许可](https://www.pexels.com/license/) 使用。背景与当期产品配图区分，未使用 AI 生成画面。
+封面采用 **ALMA (ESO/NAOJ/NRAO)/UHD Team** 的实拍视频，依照 [ESO 使用说明](https://www.eso.org/public/copyright/) 和 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 裁切、缩放、往返剪辑并提取首帧。正文背景按 [Pexels 许可](https://www.pexels.com/license/) 使用。两处都使用实拍素材。
 
 | 位置 | 原片与摄影师 | 网页文件 |
 | --- | --- | --- |
-| 封面 | [Usman Abdulrasheed Gambo · 实验室机械臂](https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/) | [桌面视频](site/orbit/arm-loop.mp4) · [手机视频](site/orbit/arm-compact.mp4) · [首帧](site/orbit/workcell.webp) |
+| 封面 | [Closing in on the ALMA Array · ALMA (ESO/NAOJ/NRAO)/UHD Team](https://www.eso.org/public/videos/uhd_alma6_2014/) | [桌面视频](site/orbit/alma.mp4) · [移动视频](site/orbit/alma-mobile.mp4) · [桌面首帧](site/orbit/alma.webp) · [移动首帧](site/orbit/alma-mobile.webp) |
 | 正文 | [Brett Sayles · 机柜光纤](https://www.pexels.com/photo/4657256/) | [network.webp](site/orbit/network.webp) |
 
-字体 [Anton](site/orbit/Anton-OFL.txt) 和 [Space Grotesk](site/orbit/SpaceGrotesk-OFL.txt) 遵循 SIL Open Font License 1.1。
+页面使用的 [Space Grotesk](site/orbit/SpaceGrotesk-OFL.txt) 字体遵循 SIL Open Font License 1.1。
 
 ## 背景与案例布局稳定性
 
-- 封面先显示 2688 × 1792 的 WebP 首帧，视频开始播放后再平滑切换。视口宽度不超过 760px 时加载 1200 × 800 视频，其余设备加载 2688 × 1792 视频。节省流量模式下手动播放也使用小尺寸视频。网络异常或浏览器无法解码时保留静态画面，栏目与阅读入口仍可使用。
-- 两个尺寸都从 4K 原片裁切。调色时分开处理亮度和色彩，让关节螺栓的阴影、腕部漆面的反光和黑色线缆的轮廓在运动中仍然清楚。
+- 视口宽度不超过 760px 时选用 1400 × 1120 的居中裁切版，其余设备选用 2560 × 1440 的宽景版。节省流量模式下手动播放也使用小尺寸视频。每个版本都有同构图的 WebP 首帧，视频就绪后再切换。网络异常或无法解码时保留静态画面。
+- 正文图片和大图预览沿用原图比例。图注与操作按钮放在图外，保留图表刻度、软件界面和参数。图中原有的留白随图片保留。
 - Product Frameworks 的案例只有正文或图片加载失败时自动使用单列，理论图正常显示；不保留空白媒体列。共用构建 `source/section-titles.js` 统一注入这些规则。
 
 ### 真实品牌 Logo 规范

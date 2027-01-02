@@ -128,7 +128,8 @@ function installGallery() {
   function show(i){
     index=(i+group.length)%group.length;
     const box=group[index],source=box.querySelector('img');
-    const name=box.closest('article')?.querySelector('h3')?.innerText;
+    const name=box.closest('article')?.querySelector('h3')?.innerText.split('\n')[0];
+    dialog.style.setProperty('--viewer-width','min(1660px, calc((94dvh - 144px) * '+source.naturalWidth/source.naturalHeight+'))');
     photo.src=source.currentSrc||source.src;
     photo.alt=source.alt;
     dialog.querySelector('a').href=photo.src;
@@ -163,6 +164,18 @@ function installGallery() {
     mat.className='orbit-print';
     image.before(mat);
     mat.append(image);
+    // Screenshots, photos and narrow phone captures share their intrinsic aspect ratio.
+    const card = box.closest('article');
+    function measureImage() {
+      if(!card || !image.naturalHeight) return;
+      const ratio=image.naturalWidth/image.naturalHeight;
+      const maximum=card.closest('#try') ? 52 : 54;
+      const share=Math.max(25,Math.min(maximum, 15 + 24*ratio));
+      card.style.setProperty('--media',share.toFixed(2)+'%');
+      card.style.setProperty('--portrait-limit',Math.round(620*ratio)+'px');
+    }
+    image.addEventListener('load',measureImage);
+    measureImage();
     const link=box.closest('a[href]');
     // Older covers lead to the publisher. Keep that destination reachable.
     if(link && !/\.(webp|avif|png|jpe?g|gif|svg)(?:[?#]|$)/i.test(link.href))return;
@@ -193,5 +206,30 @@ export function installReader(){
     links[0].before(actions);
     actions.append(...links);
   });
+  // Keep the introduction alongside its image. At tablet widths the notes span both columns.
+  const groupBriefs = () => document.querySelectorAll('#products .product > .body').forEach(body=>{
+    const title=body.querySelector('h3');
+    if(!title)return;
+    const parts=title.textContent.match(/^(\d+\s*·\s*)(.+?)(\s+·\s+)(.+)$/);
+    if(parts && !title.children.length){
+      const number=document.createElement('span'), subject=document.createElement('span');
+      number.className='article-no';
+      subject.className='subject';
+      number.textContent=parts[1];
+      subject.textContent=parts[4];
+      const separator=document.createElement('span');
+      separator.hidden=true;
+      separator.textContent=parts[3];
+      title.replaceChildren(number,parts[2],separator,subject);
+    }
+    const opening=document.createElement('div');
+    opening.className='brief-opening';
+    const intro=body.querySelectorAll(':scope > :is(.cover-kicker,.meta,h3,.desc)');
+    body.prepend(opening);
+    opening.append(...intro);
+  });
+  // Earlier editions insert their cover marker at DOMContentLoaded, before this regrouping.
+  if(document.readyState==='complete') groupBriefs();
+  else document.addEventListener('DOMContentLoaded',groupBriefs,{once:true});
   installGallery();
 }

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><link rel="stylesheet" href="/orbit/orbit.css"><link rel="icon" href="/orbit/symbol.svg"><link rel="preload" href="/orbit/anton.woff2" as="font" type="font/woff2" crossorigin><script type="module" src="/orbit/orbit.js"></script><meta charset="utf-8"/><script id="reload-home">(() => {
+<html lang="zh-CN"><head><link rel="stylesheet" href="/orbit/orbit.css"><link rel="icon" href="/orbit/symbol.svg"><link rel="preload" href="/orbit/grotesk.woff2" as="font" type="font/woff2" crossorigin><script type="module" src="/orbit/orbit.js"></script><meta charset="utf-8"/><script id="reload-home">(() => {
   const navigation = performance.getEntriesByType?.("navigation")[0];
   const reloaded = navigation ? navigation.type === "reload" : performance.navigation?.type === 1;
   if (!reloaded) return;
@@ -1293,6 +1293,272 @@ html body .scene.radar-video-playing::after,html body.light .scene.radar-video-p
   }
 }
 </style>
+<style id="radar-ecosystem-polish">html body #home .lf-ecosystem a.lf-pill{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;white-space:nowrap!important}html body #home .lf-ecosystem a.lf-pill .radar-brand-logo{width:22px!important;height:22px!important;flex:0 0 22px!important;object-fit:contain!important;display:block!important;border-radius:4px!important;background:rgba(255,255,255,.92)!important;padding:2px!important}html body #home .lf-ecosystem a.lf-pill .radar-brand-logo[hidden]{display:none!important}</style><style id="radar-editorial-media-v3">
+
+html body #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){position:relative!important;isolation:isolate!important;overflow:hidden!important;box-sizing:border-box!important;display:none!important;width:100%!important;min-width:0!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;padding:0!important;border-radius:14px!important;border:0!important;background:#172433!important;align-self:start!important;margin:0!important}
+html body.light #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual){background:#dce7f1!important}
+html body #home :is(#radar,#try) .editorial-visual[data-radar-media="ready"]{display:block!important}
+html body #home :is(#radar,#try) .editorial-visual::before,html body #home :is(#radar,#try) .editorial-visual::after{content:none!important;display:none!important}
+html body #home :is(#radar,#try) .editorial-visual-bg{position:absolute!important;inset:-24px!important;display:block!important;background:var(--editorial-image) center/cover no-repeat!important;filter:blur(24px) brightness(.76) saturate(1.06)!important;transform:scale(1.08)!important;z-index:0!important;pointer-events:none!important}
+html body.light #home :is(#radar,#try) .editorial-visual-bg{filter:blur(24px) brightness(1.02) saturate(.95)!important}
+html body #home :is(#radar,#try) :is(.visual,.issue24-try-img,.try-visual) img{visibility:hidden!important}
+html body #home :is(#radar,#try) .editorial-visual[data-radar-media="ready"]>img.editorial-visual-main{position:absolute!important;inset:0!important;display:block!important;visibility:visible!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;padding:clamp(12px,1.5vw,22px) clamp(12px,1.5vw,22px) 32px!important;object-fit:contain!important;object-position:center!important;border:0!important;border-radius:0!important;box-shadow:none!important;filter:drop-shadow(0 9px 16px rgba(0,0,0,.24))!important;z-index:1!important}
+html body #home :is(#radar,#try) .editorial-visual :is(.credit,.try-credit,.radar-media-credit){position:absolute!important;left:12px!important;bottom:8px!important;right:auto!important;max-width:calc(100% - 24px)!important;z-index:2!important;font-size:10px!important;line-height:1.35!important;padding:3px 6px!important;background:rgba(8,18,32,.76)!important;color:#edf5ff!important;border-radius:4px!important;white-space:normal!important;display:block!important}
+html body #home :is(#radar,#try) .editorial-visual :is(.visual-fallback,.try-image-fallback){display:none!important}
+html body #home #radar #products .product,html body #home #try :is(.issue24-try-card,.try-card){min-height:0!important;height:auto!important}
+html body #home #radar #products .product:not(.cover-story),html body #home #try .issue24-try-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto 1fr!important;align-content:start!important}
+html body #home #radar #products .product.cover-story{grid-column:1/-1!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:18px!important;align-items:center!important;padding:16px!important}
+html body #home #radar #products .product.cover-story>.visual{aspect-ratio:16/10!important;min-height:0!important;align-self:center!important}
+html body #home #radar #products .product.cover-story>.body{padding:12px 8px!important}
+html body #home :is(#radar,#try) :is(.product,.issue24-try-card,.try-card):not(:has(>.editorial-visual[data-radar-media="ready"])){grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;min-height:0!important;height:auto!important;gap:0!important}
+html body #home :is(#radar,#try) .image-fallback-card>:is(.body,.issue24-try-copy,.try-content){grid-column:1/-1!important;width:100%!important}
+html body #home :is(#radar,#try) .image-fallback-card>.editorial-visual{display:none!important}
+html body img.radar-brand-logo[hidden],html body img[data-editorial-broken]{display:none!important}
+@media(max-width:900px){html body #home #radar #products .product.cover-story{grid-template-columns:minmax(0,1fr)!important;padding:10px!important;gap:0!important}}
+
+/* Match legacy selector specificity and keep the featured card in the filter flow. */
+html body #home #radar #products .product>.visual,html body #home #try .issue24-try-card>.issue24-try-img,html body #home #try .try-card>.try-visual{display:none!important;min-height:0!important;height:auto!important;aspect-ratio:16/10!important;width:100%!important;border-radius:14px!important;align-self:center!important}
+html body #home #radar #products .product>.visual.editorial-visual[data-radar-media="ready"],html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual[data-radar-media="ready"],html body #home #try .try-card>.try-visual.editorial-visual[data-radar-media="ready"]{display:block!important}
+html body #home #radar #products .product>.visual.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main,html body #home #try .try-card>.try-visual.editorial-visual[data-radar-media="ready"]>img.editorial-visual-main{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;object-fit:contain!important;visibility:visible!important;padding:16px 16px 30px!important;display:block!important}
+html body #home #radar #products .product>.visual.editorial-visual::before,html body #home #radar #products .product>.visual.editorial-visual::after,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual::before,html body #home #try .issue24-try-card>.issue24-try-img.editorial-visual::after{display:none!important;content:none!important}
+html body #home #radar #products .product:not(.cover-story){grid-template-columns:minmax(0,1fr)!important}
+html body #home #radar #products .product.image-fallback-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;gap:0!important}
+html body #home #radar #products.products > article.product[hidden]{display:none!important}
+html body #home #try .issue24-try-copy h3,html body #home #radar .product .body h3{overflow-wrap:anywhere}
+
+/* ===== Final editorial image system: consistent image slots, balanced cards ===== */
+html body #home #try .issue24-try-grid{
+ display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ gap:20px!important;align-items:stretch!important
+}
+html body #home #try .issue24-try-card{
+ display:flex!important;flex-direction:column!important;min-width:0!important;
+ min-height:0!important;height:100%!important;overflow:hidden!important;padding:0!important
+}
+html body #home #try .issue24-try-card>.issue24-try-img{
+ display:block!important;position:relative!important;flex:0 0 auto!important;
+ width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+ aspect-ratio:16/9!important;padding:0!important;border:0!important;
+ border-bottom:1px solid rgba(221,238,255,.14)!important;border-radius:0!important;
+ overflow:hidden!important;background:#152337!important
+}
+html body #home #try .issue24-try-copy{
+ display:flex!important;flex-direction:column!important;flex:1 1 auto!important;
+ min-width:0!important;padding:22px 23px 24px!important
+}
+html body #home #try .issue24-try-copy h3{
+ font-size:clamp(21px,1.7vw,27px)!important;line-height:1.24!important;
+ margin:0 0 10px!important;overflow-wrap:anywhere
+}
+html body #home #try .issue24-try-copy>strong{font-size:15px!important;line-height:1.5!important}
+html body #home #try .issue24-try-copy p{font-size:14px!important;line-height:1.68!important;margin:12px 0 14px!important}
+html body #home #try .issue24-try-copy .source{
+ display:inline-flex!important;align-items:center!important;align-self:flex-start!important;
+ margin:8px 8px 0 0!important;padding:7px 12px!important;border-radius:999px!important;
+ border:1px solid rgba(185,215,244,.22)!important;background:rgba(160,195,230,.08)!important;
+ font-size:12px!important;line-height:1.45!important;text-decoration:none!important
+}
+html body #home #try .issue24-try-img.editorial-visual .editorial-visual-main{
+ object-fit:contain!important;padding:14px 16px 30px!important
+}
+
+/* The news feed uses one featured story, two-column supporting cards, and a balanced final card. */
+html body #home #radar #products.products{
+ display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+ gap:20px!important;align-items:stretch!important
+}
+html body #home #radar #products>.product{
+ display:flex!important;flex-direction:column!important;min-width:0!important;
+ min-height:0!important;height:100%!important;align-self:stretch!important;
+ overflow:hidden!important;padding:0!important
+}
+html body #home #radar #products>.product:not(.cover-story)>.visual{
+ display:block!important;position:relative!important;flex:0 0 auto!important;
+ width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+ aspect-ratio:16/9!important;padding:0!important;border:0!important;
+ border-bottom:1px solid rgba(221,238,255,.14)!important;border-radius:0!important;
+ overflow:hidden!important;background:#172638!important
+}
+html body #home #radar #products>.product>.body{
+ display:flex!important;flex-direction:column!important;flex:1 1 auto!important;
+ min-width:0!important;padding:20px 22px 23px!important;align-self:stretch!important
+}
+html body #home #radar #products>.product .body h3{
+ font-size:clamp(21px,1.9vw,28px)!important;line-height:1.24!important;margin:9px 0 12px!important
+}
+html body #home #radar #products>.product .body .desc{font-size:14px!important;line-height:1.7!important}
+html body #home #radar #products>.product .body .why{margin:13px 0!important}
+html body #home #radar #products>.product .body .facts{gap:12px 18px!important;margin-top:14px!important}
+html body #home #radar #products>.product .body .facts strong{font-size:12px!important;line-height:1.55!important}
+html body #home #radar #products>.product.cover-story{
+ grid-column:1/-1!important;display:grid!important;
+ grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;
+ grid-template-areas:"body visual"!important;gap:0!important;align-items:stretch!important;
+ min-height:0!important;padding:0!important
+}
+html body #home #radar #products>.product.cover-story>.body{
+ grid-area:body!important;justify-content:center!important;padding:clamp(22px,2.7vw,38px)!important
+}
+html body #home #radar #products>.product.cover-story>.visual{
+ grid-area:visual!important;display:block!important;position:relative!important;
+ width:100%!important;height:100%!important;min-height:370px!important;max-height:none!important;
+ aspect-ratio:4/3!important;padding:0!important;border:0!important;
+ border-left:1px solid rgba(221,238,255,.14)!important;border-radius:0!important;overflow:hidden!important
+}
+html body #home #radar #products>.product.cover-story>.visual img.editorial-visual-main{
+ padding:22px 20px 38px!important;object-fit:contain!important
+}
+@media(min-width:901px){
+ html body #home #radar #products.products{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ html body #home #radar #products > :nth-child(odd of .product:not(.cover-story, [hidden])):nth-last-child(1 of .product:not(.cover-story, [hidden])){grid-column:1/-1!important}
+ html body #home #radar #products > :nth-child(odd of .product:not(.cover-story, [hidden])):nth-last-child(1 of .product:not(.cover-story, [hidden])):not(.image-fallback-card){
+  display:grid!important;
+  grid-template-columns:minmax(280px,40%) minmax(0,1fr)!important;
+  grid-template-rows:minmax(0,1fr)!important;align-items:stretch!important
+ }
+ html body #home #radar #products > :nth-child(odd of .product:not(.cover-story, [hidden])):nth-last-child(1 of .product:not(.cover-story, [hidden])):not(.image-fallback-card)>.visual{
+  grid-column:1!important;grid-row:1!important;width:100%!important;height:100%!important;
+  min-height:300px!important;aspect-ratio:auto!important;border:0!important;
+  border-right:1px solid rgba(221,238,255,.14)!important;border-bottom:0!important
+ }
+ html body #home #radar #products > :nth-child(odd of .product:not(.cover-story, [hidden])):nth-last-child(1 of .product:not(.cover-story, [hidden])):not(.image-fallback-card)>.body{
+  grid-column:2!important;grid-row:1!important;align-self:center!important
+ }
+}
+
+
+/* No verified source image means no invented visual: remove the media slot and let copy use the full card. */
+html body #home #radar #products>.product.image-fallback-card{
+ display:flex!important;flex-direction:column!important;
+ grid-template-columns:minmax(0,1fr)!important;grid-template-areas:none!important;
+ min-height:0!important;height:auto!important
+}
+html body #home #radar #products>.product.cover-story.image-fallback-card{
+ display:flex!important;flex-direction:column!important;grid-template-columns:minmax(0,1fr)!important;
+ grid-template-areas:none!important;gap:0!important;padding:0!important
+}
+html body #home #radar #products>.product.image-fallback-card>.body{
+ grid-area:auto!important;grid-column:1/-1!important;width:100%!important;
+ padding:clamp(22px,3vw,38px)!important
+}
+html body #home #try .issue24-try-card.image-fallback-card{
+ display:flex!important;flex-direction:column!important;grid-template-columns:minmax(0,1fr)!important;
+ grid-template-rows:auto!important;min-height:0!important;height:auto!important
+}
+html body #home #try .issue24-try-card.image-fallback-card>.issue24-try-copy{
+ width:100%!important;grid-column:1/-1!important;padding:22px 24px!important
+}
+html body #home #try .issue24-try-card.image-fallback-card .source{margin-top:7px!important}
+html body #home :is(#radar,#try) .editorial-visual[data-radar-media="pending"]{display:block!important}
+html body #home :is(#radar,#try) .editorial-visual[data-radar-media="ready"]{display:block!important}
+
+/* Product Frameworks: make the scenario label a quiet section marker, not a competing headline. */
+html body #home #academy .framework-kicker{
+ display:inline-flex!important;align-items:center!important;margin:0 0 10px!important;
+ padding:5px 9px!important;border:1px solid rgba(117,207,221,.28)!important;
+ border-radius:999px!important;background:rgba(93,186,203,.09)!important;
+ color:#8ee5ed!important;font-size:10px!important;line-height:1.35!important;
+ font-weight:800!important;letter-spacing:.13em!important
+}
+html body #home #academy .lesson-scenario{
+ display:grid!important;grid-template-columns:auto minmax(0,1fr)!important;
+ gap:24px!important;align-items:start!important;margin:24px 0 0!important;
+ padding:24px 0!important;border-top:1px solid rgba(210,225,248,.15)!important
+}
+@media(min-width:761px){
+ html body #home #academy .lesson-scenario:has(>figure){grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)!important}
+ html body #home #academy .lesson-scenario:has(>figure) .scene-kicker{grid-column:1/-1}
+}
+html body #home #academy .lesson-scenario .scene-kicker{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ justify-self:start!important;padding:7px 12px!important;border-radius:999px!important;
+ border:1px solid rgba(117,207,221,.34)!important;background:rgba(93,186,203,.10)!important;
+ color:#8ee5ed!important;font-size:11px!important;line-height:1.4!important;
+ font-weight:800!important;letter-spacing:.12em!important;white-space:nowrap!important
+}
+html body #home #academy .lesson-scenario h3{
+ margin:0 0 10px!important;font-size:clamp(21px,2vw,28px)!important;line-height:1.28!important
+}
+html body #home #academy .lesson-scenario p{margin:0 0 10px!important;max-width:none!important}
+html body #home #academy .lesson-evidence{min-width:0!important;margin:0!important}
+html body #home #academy .lesson-evidence svg{display:block!important;width:100%!important;height:auto!important}
+html body #home #academy .lesson-evidence figcaption{
+ margin-top:9px!important;color:var(--muted)!important;font-size:12px!important;line-height:1.55!important
+}
+@media(max-width:760px){
+ html body #home #academy .lesson-scenario{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+ html body #home #academy .lesson-scenario .scene-kicker{margin-bottom:2px!important}
+ html body #home #academy .lesson-evidence svg{min-height:0!important}
+}
+
+
+
+/* Final card geometry: two real-image tools plus one honest text-only tool. */
+@media(min-width:901px){
+ html body #home #try .issue24-try-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:22px!important;align-items:stretch!important
+ }
+ html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card:has(>.issue24-try-copy:only-child){
+  grid-column:1/-1!important;display:flex!important;flex-direction:row!important
+ }
+ html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card>.issue24-try-copy{
+  width:100%!important;max-width:none!important;padding:24px 28px!important
+ }
+}
+html body #home #try .issue24-try-card>.issue24-try-img{
+ aspect-ratio:16/9!important;background:#e9eff6!important
+}
+html body #home #try .issue24-try-img.editorial-visual .editorial-visual-main{
+ width:100%!important;height:100%!important;object-fit:contain!important;
+ padding:14px!important;background:#e9eff6!important
+}
+html body #home #radar #products>.product>.visual{
+ background:#e9eff6!important
+}
+html body #home #radar #products>.product>.visual img.editorial-visual-main{
+ width:100%!important;height:100%!important;object-fit:contain!important;
+ background:#e9eff6!important
+}
+html body #home #radar #products>.product.cover-story>.visual{
+ min-height:360px!important;background:#e9eff6!important
+}
+html body #home #radar #products>.product.cover-story>.visual img.editorial-visual-main{
+ padding:24px!important;object-fit:contain!important
+}
+html body #home #radar #products>.product.image-fallback-card>.visual,
+html body #home #radar #products>.product>.visual.image-failed,
+html body #home #radar #products>.product>.visual:has(>img[hidden]){
+ display:none!important
+}
+html body #home #radar #products>.product.image-fallback-card{
+ display:flex!important;flex-direction:column!important;
+ grid-template-columns:minmax(0,1fr)!important;grid-template-areas:none!important
+}
+html body #home #radar #products>.product.image-fallback-card>.body{
+ width:100%!important;grid-area:auto!important;grid-column:1/-1!important;
+ padding:clamp(22px,3vw,38px)!important
+}
+html body #home #radar #products .visual-fallback{display:none!important}
+@media(max-width:900px){
+ html body #home #try .issue24-try-grid{grid-template-columns:minmax(0,1fr)!important}
+ html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card{grid-column:auto!important}
+ html body #home #try .issue24-try-grid>.issue24-try-card.image-fallback-card>.issue24-try-copy{padding:20px!important}
+ html body #home #radar #products>.product.cover-story>.visual{min-height:0!important;aspect-ratio:16/9!important}
+}
+/* Text-only editorial stories stay in the two-column feed; no empty image slot or oversized blank row. */
+html body #home #radar #products>.product.image-fallback-card:not(.cover-story){
+ display:flex!important;flex-direction:column!important;
+ min-height:0!important;height:auto!important;align-self:stretch!important
+}
+html body #home #radar #products>.product.image-fallback-card:not(.cover-story)>.body{
+ width:100%!important;padding:22px 23px 24px!important
+}
+html body #home #radar .section-head{margin-bottom:14px!important}
+html body #home #radar .news-toolbar{margin-bottom:14px!important}
+
+
+</style>
 <style id="archive-layout">
 #archive[data-archive-layout] {
   --archive-gap: 12px;
@@ -1494,7 +1760,7 @@ html :is(#home, body) #archive[data-archive-layout] .archive-item > small {
 <section class="section" id="try"><div class="section-head"><div><h2 lang="en">Tool Directory</h2></div></div><div class="issue24-try-grid"><article class="panel issue24-try-card"><a class="issue24-try-img" href="https://excalidraw.com/" style="--preview-image:url('/assets/2026-11-28-excalidraw.png')" target="_blank" rel="noopener"><img src="/assets/2026-11-28-excalidraw.png" alt="Excalidraw 界面" loading="lazy"></a><div class="issue24-try-copy"><h3>Excalidraw</h3><strong>在线手绘白板</strong><p>绘制流程、交互草图与架构图，直接导出 PNG 或 SVG。</p><p>浏览器直接体验 · 官方仓库界面图</p><a class="source" href="https://excalidraw.com/" target="_blank" rel="noopener noreferrer">立即体验 ↗</a> <a class="source" href="https://plus.excalidraw.com/how-to-start" target="_blank" rel="noopener noreferrer">官方说明 ↗</a></div></article><article class="panel issue24-try-card"><a class="issue24-try-img" href="https://squoosh.app/" style="--preview-image:url('/assets/2026-11-28-squoosh.jpg')" target="_blank" rel="noopener"><img src="/assets/2026-11-28-squoosh.jpg" alt="Squoosh 界面" loading="lazy"></a><div class="issue24-try-copy"><h3>Squoosh</h3><strong>浏览器图片压缩</strong><p>上传图片，比较不同编码格式和画质，减少文件体积。</p><p>浏览器直接体验 · Chrome 团队产品介绍配图</p><a class="source" href="https://squoosh.app/" target="_blank" rel="noopener noreferrer">立即体验 ↗</a> <a class="source" href="https://web.dev/blog/squoosh-v2" target="_blank" rel="noopener noreferrer">官方说明 ↗</a></div></article></div></section>
 <section class="section" id="radar"><div class="section-head"><div><div class="eyebrow">02 / DISCOVERY ZONE</div><h2 lang="en">Innovation Briefs</h2></div></div><div class="news-toolbar" id="news-toolbar" aria-label="筛选本期新闻"><div class="news-filters" role="group" aria-label="新闻分类筛选"><button class="news-filter" type="button" data-news-filter="all" aria-pressed="true">全部 <small>00</small></button><button class="news-filter" type="button" data-news-filter="ai" aria-pressed="false">AI / Agent <small>00</small></button><button class="news-filter" type="button" data-news-filter="hardware" aria-pressed="false">机器人 / 硬件 <small>00</small></button><button class="news-filter" type="button" data-news-filter="av" aria-pressed="false">影像 / 音频 <small>00</small></button><button class="news-filter" type="button" data-news-filter="life" aria-pressed="false">智能生活 <small>00</small></button></div><span id="news-result" aria-live="polite">6 条精选产品与更新</span></div><div class="products" id="products"></div></section>
 <section class="section" id="insight"><div class="section-head"><div><h2 lang="en">Technology Analysis</h2></div></div><div class="insights"><article class="panel insight"><h3>空间记忆走向跨任务复用</h3><p>LingBot-Navi 将历史空间证据接入导航，需检验长期漂移与跨任务成功率。</p><a class="source" href="https://newshub.medianet.com.au/2026/11/robbyant-open-sources-lingbot-map-2-0-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots/184413/" target="_blank" rel="noopener noreferrer">原始来源 ↗</a></article><article class="panel insight"><h3>工业机器人进入精密装配</h3><p>精灵 G2 由上下料拓展到精密装配，验收应关注节拍、良率和异常恢复。</p><a class="source" href="https://www.ithome.com/1/033/744.htm" target="_blank" rel="noopener noreferrer">原始来源 ↗</a></article><article class="panel insight"><h3>XR 走向空间计算平台</h3><p>AURA 将眼镜与 Android XR 应用和 Gemini 连接，关注佩戴、热量与应用可用性。</p><a class="source" href="https://www.docomo.ne.jp/product/xrealaura/" target="_blank" rel="noopener noreferrer">原始来源 ↗</a></article></div></section>
-<section class="section" id="academy"><div class="section-head"><div><h2 lang="en">Product Frameworks</h2></div></div><article class="panel issue24-lesson issue27-lesson"><h3>费茨定律：让高频操作更容易触达</h3><p class="issue24-lead">费茨定律（Fitts's Law）源于1954年人类运动研究，描述指向目标所需时间和目标距离 D、有效宽度 W 的关系。常见表达式 MT = a + b log₂(1 + D/W)，其中 a、b 由实验拟合。适用于触屏按钮、鼠标点击及硬件操作区。</p><a class="source" href="https://www.nngroup.com/articles/fitts-law/" target="_blank" rel="noopener noreferrer">理论来源：Nielsen Norman Group ↗</a><figure class="radar-theory-figure fitts-theory"><div class="radar-theory-scroll"><div class="fitts-mobile-diagram" role="img" aria-label="费茨定律：起点到目标中心距离相同，较宽的目标通常更易点击"><strong>费茨定律：距离与宽度</strong><div class="formula">MT = a + b log₂(1 + D/W)</div><div class="track"><span class="origin"></span><span class="distance">相同距离 D</span><span class="target-wrap"><span class="target"></span>窄目标 W</span></div><div class="track"><span class="origin"></span><span class="distance">相同距离 D</span><span class="target-wrap"><span class="target wide"></span>宽目标 W</span></div><div class="conclusion">目标越宽、距离越短，通常越容易点击。</div></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="费茨定律：同距离时更宽目标更易点击"><rect width="720" height="340" rx="12" fill="#eef5fb"/><g font-family="system-ui,sans-serif" fill="#17334e"><text x="28" y="40" font-size="25" font-weight="700">费茨定律 · 距离与宽度</text><text x="28" y="70" font-size="17">MT = a + b log₂(1 + D / W)</text><circle cx="90" cy="130" r="10" fill="#4682b4"/><path d="M104 130H520" stroke="#4682b4" stroke-width="3" stroke-dasharray="8 6"/><rect x="520" y="112" width="36" height="36" rx="4" fill="#c65d56"/><text x="320" y="118" font-size="17">距离 D</text><text x="575" y="136" font-size="16">窄 W</text><circle cx="90" cy="228" r="10" fill="#4682b4"/><path d="M104 228H484" stroke="#4682b4" stroke-width="3" stroke-dasharray="8 6"/><rect x="484" y="186" width="108" height="84" rx="8" fill="#398b79"/><text x="300" y="216" font-size="17">距离近似相同</text><text x="608" y="235" font-size="16">宽 W</text><text x="28" y="307" font-size="17">目标越宽、距离越短，指向运动通常越快。</text></g></svg></div><figcaption>依据 Nielsen Norman Group 理论说明绘制的矢量示意图（非 AI 生成图像）。</figcaption></figure><h3>经典案例：初代 iPhone 的多点触控</h3><p>Apple 在2007年公布初代 iPhone，使用大型多点触控屏，让用户直接用手指点击、滑动与捏合。将高频操作放在容易触达且足够宽的区域，可减少精细指向难度。这是理论教学拆解，并非 Apple 公布的内部实验。</p><a class="source" href="https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/" target="_blank" rel="noopener noreferrer">Apple 官方发布 ↗</a><h3>产品经理实践</h3><p>识别高频任务，观察拇指可达区，增加有效触控面积，控制间距；用任务完成时间、误触率和不同手型测试验证方案。</p><p><strong>一句话总结：</strong>让用户更容易点击正确的目标，而不是要求用户适应精细操作。</p></article></section><section data-archive-layout class="section" id="archive"><div class="section-head"><div><div class="eyebrow">05 / DAILY ARCHIVE</div><h2 lang="en">Edition Archive</h2></div><p>按日期回看已发布的完整刊期</p></div><div class="archive-grid">
+<section class="section" id="academy"><div class="section-head"><div><h2 lang="en">Product Frameworks</h2></div></div><article class="panel issue24-lesson issue27-lesson"><h3>费茨定律：让高频操作更容易触达</h3><p class="issue24-lead">费茨定律（Fitts's Law）源于1954年人类运动研究，描述指向目标所需时间和目标距离 D、有效宽度 W 的关系。常见表达式 MT = a + b log₂(1 + D/W)，其中 a、b 由实验拟合。适用于触屏按钮、鼠标点击及硬件操作区。</p><a class="source" href="https://www.nngroup.com/articles/fitts-law/" target="_blank" rel="noopener noreferrer">理论来源：Nielsen Norman Group ↗</a><figure class="radar-theory-figure fitts-theory"><div class="radar-theory-scroll"><div class="fitts-mobile-diagram" role="img" aria-label="费茨定律：起点到目标中心距离相同，较宽的目标通常更易点击"><strong>费茨定律：距离与宽度</strong><div class="formula">MT = a + b log₂(1 + D/W)</div><div class="track"><span class="origin"></span><span class="distance">相同距离 D</span><span class="target-wrap"><span class="target"></span>窄目标 W</span></div><div class="track"><span class="origin"></span><span class="distance">相同距离 D</span><span class="target-wrap"><span class="target wide"></span>宽目标 W</span></div><div class="conclusion">目标越宽、距离越短，通常越容易点击。</div></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="费茨定律：同距离时更宽目标更易点击"><rect width="720" height="340" rx="12" fill="#eef5fb"/><g font-family="system-ui,sans-serif" fill="#17334e"><text x="28" y="40" font-size="25" font-weight="700">费茨定律 · 距离与宽度</text><text x="28" y="70" font-size="17">MT = a + b log₂(1 + D / W)</text><circle cx="90" cy="130" r="10" fill="#4682b4"/><path d="M104 130H520" stroke="#4682b4" stroke-width="3" stroke-dasharray="8 6"/><rect x="520" y="112" width="36" height="36" rx="4" fill="#c65d56"/><text x="320" y="118" font-size="17">距离 D</text><text x="575" y="136" font-size="16">窄 W</text><circle cx="90" cy="228" r="10" fill="#4682b4"/><path d="M104 228H484" stroke="#4682b4" stroke-width="3" stroke-dasharray="8 6"/><rect x="484" y="186" width="108" height="84" rx="8" fill="#398b79"/><text x="300" y="216" font-size="17">距离近似相同</text><text x="608" y="235" font-size="16">宽 W</text><text x="28" y="307" font-size="17">目标越宽、距离越短，指向运动通常越快。</text></g></svg></div><figcaption>依据 Nielsen Norman Group 理论说明绘制的矢量示意图（非 AI 生成图像）。</figcaption></figure><h3>经典案例：初代 iPhone 的多点触控</h3><p>Apple 在2007年公布初代 iPhone，使用大型多点触控屏，让用户直接用手指点击、滑动与捏合。将高频操作放在容易触达且足够宽的区域，可减少精细指向难度。这是理论教学拆解，并非 Apple 公布的内部实验。</p><a class="source" href="https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/" target="_blank" rel="noopener noreferrer">Apple 官方发布 ↗</a><h3>实践</h3><p>识别高频任务，观察拇指可达区，增加有效触控面积，控制间距；用任务完成时间、误触率和不同手型测试验证方案。</p><p><strong>一句话总结：</strong>让用户更容易点击正确的目标，而不是要求用户适应精细操作。</p></article></section><section data-archive-layout class="section" id="archive"><div class="section-head"><div><div class="eyebrow">05 / DAILY ARCHIVE</div><h2 lang="en">Edition Archive</h2></div><p>按日期回看已发布的完整刊期</p></div><div class="archive-grid">
 <a class="panel archive-item" href="/"><span class="archive-date"><time datetime="2027-01-02">2027.01.02</time> <span class="archive-status">最新刊</span></span><strong>科技新品雷达 · 1月2日</strong><small>6 款精选 · 条件式追问</small></a>
 <a class="panel archive-item" href="/archive/2027-01-01.html"><span class="archive-date"><time datetime="2027-01-01">2027.01.01</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 1月1日</strong><small>6 款精选 · 表单错误摘要 · 1 月 2 日补刊</small></a>
 <a class="panel archive-item" href="/archive/2026-12-31.html"><span class="archive-date"><time datetime="2026-12-31">2026.12.31</time> <span class="archive-status">已归档</span></span><strong>科技新品雷达 · 12月31日</strong><small>6 款精选 · 表格数字对齐</small></a>
@@ -1926,4 +2192,104 @@ function sync(){
 }
 sync();
 new MutationObserver(sync).observe(root,{childList:true,subtree:true,attributes:true,attributeFilter:["src"]});
-})();</script><script id="radar-nav-section-state">(()=>{const links=[...document.querySelectorAll("header.top .links a[href^='#']")];const sections=links.map(a=>document.getElementById(a.getAttribute("href").slice(1)));let pending=false;function update(){pending=false;const offset=(document.querySelector("header.top")?.getBoundingClientRect().height||64)+35;let idx=-1;for(let i=0;i<sections.length;i++)if(sections[i]&&sections[i].getBoundingClientRect().top<=offset)idx=i;links.forEach((a,i)=>{if(i===idx)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current")})}function schedule(){if(!pending){pending=true;requestAnimationFrame(update)}}addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});update()})();</script></body></html>
+})();</script><script id="radar-nav-section-state">(()=>{const links=[...document.querySelectorAll("header.top .links a[href^='#']")];const sections=links.map(a=>document.getElementById(a.getAttribute("href").slice(1)));let pending=false;function update(){pending=false;const offset=(document.querySelector("header.top")?.getBoundingClientRect().height||64)+35;let idx=-1;for(let i=0;i<sections.length;i++)if(sections[i]&&sections[i].getBoundingClientRect().top<=offset)idx=i;links.forEach((a,i)=>{if(i===idx)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current")})}function schedule(){if(!pending){pending=true;requestAnimationFrame(update)}}addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});update()})();</script><script id="editorial-media-data" type="application/json">[{"region":"韩国","category":"智能生活 / 手机","name":"KT 三丽鸥儿童手机","short":"KT 三丽鸥儿童手机","image":"/assets/2026-11-28-kt.jpg","imageSource":"https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=900,fit=cover,f=auto,quality=high,sharpen=2,g=face/21/2026/11/2026112708435146141_1.jpg","credit":"KT 官方供图（媒体转引）","alt":"KT 三丽鸥儿童手机","source":"https://www.mt.co.kr/en/tech/2026/11/27/2026112708435146141","official":"https://www.yna.co.kr/view/AKR20261127052700017","date":"11月27日 · 韩国开售","desc":"基于三星 Galaxy A18 LTE，结合三丽鸥主题与家长管理服务。","why":"儿童手机的价值来自安全管理、易用性和配件生态。","who":"产品经理、工程师与科技爱好者","heat":"11月27日 · 韩国开售","cost":"约45万韩元，以渠道为准。","try":"查看官方或报道资料，核对真实使用条件与验证指标。","url":"https://www.mt.co.kr/en/tech/2026/11/27/2026112708435146141"},{"region":"日本市场","category":"影像 / XR","name":"XREAL AURA","short":"XREAL AURA","image":"/assets/2026-11-28-aura.jpg","imageSource":"https://prcdn.freetls.fastly.net/release_image/70978/277/70978-277-43febaa0b5c5eb1cbb5a84405b6d9e8e-1920x1280.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950","credit":"XREAL 官方产品宣传图","alt":"XREAL AURA","source":"https://www.docomo.ne.jp/product/xrealaura/","official":"https://ascii.jp/elem/000/004/447/4447994/","date":"11月27日 · 日本上市","desc":"搭载 Android XR 的空间计算眼镜，支持 Gemini 与空间应用。","why":"关注外接计算单元、眼镜重量、热量与应用生态的取舍。","who":"产品经理、工程师与科技爱好者","heat":"11月27日 · 日本上市","cost":"以当地销售页为准。","try":"查看官方或报道资料，核对真实使用条件与验证指标。","url":"https://www.docomo.ne.jp/product/xrealaura/"},{"region":"日本市场","category":"硬件 / 工作站","name":"ASRock Arc Pro B65 Creator 32GB","short":"ASRock Arc Pro B65 Creator 32GB","image":"/assets/2026-11-28-b65.jpg","imageSource":"https://www.gdm.or.jp/wp-content/uploads/2026/11/20/B65_Creator_32GB_002.jpg","credit":"ASRock 产品图","alt":"ASRock Arc Pro B65 Creator 32GB","source":"https://www.gdm.or.jp/pressrelease/2026/1120/661301","official":"https://www.asrock.com/Graphics-Card/Intel/Intel%20Arc%20Pro%20B65%20Creator%2032GB/index.us.asp","date":"11月27日 · 日本渠道上市","desc":"专业显卡搭载 Intel Arc Pro B65，32GB GDDR6，256-bit 总线。","why":"显存、驱动兼容性及真实工作负载决定专业卡价值。","who":"产品经理、工程师与科技爱好者","heat":"11月27日 · 日本渠道上市","cost":"日本预计含税289,800日元。","try":"查看官方或报道资料，核对真实使用条件与验证指标。","url":"https://www.gdm.or.jp/pressrelease/2026/1120/661301"},{"region":"中国香港","category":"机器人 / 智能生活","name":"OlloBot OlloNi SS1","short":"OlloBot OlloNi SS1","image":"/assets/2026-11-28-ollo.png","imageSource":"https://ml.globenewswire.com/Resource/Download/86a01296-4d02-4ee5-93be-b6ea0cca8ff7/0-3.png","credit":"OlloBot 官方新闻稿产品配图（此前展示）","alt":"OlloBot OlloNi SS1","source":"https://www.globenewswire.com/news-release/2026/11/27/3411350/0/en/holiday-gift-guide-2026-ollobot-introduces-olloni-ss1-bringing-emotionally-responsive-ai-companionship-home-ahead-of-ces-2027.html","official":"https://www.globenewswire.com/news-release/2026/09/25/3369130/0/en/ollobot-concludes-ifa-2026-with-new-recognition-for-its-ai-companion-olloni-ss1.html","date":"11月27日 · 预订计划公告","desc":"家庭 AI 陪伴机器人，强调主动互动与情境理解；计划2027年1月4日开放预订订金。","why":"陪伴产品应验证长期使用价值、隐私和售后，而不是只看拟人外观。","who":"产品经理、工程师与科技爱好者","heat":"11月27日 · 预订计划公告","cost":"最终售价与交付待确认，尚未正式上市。","try":"查看官方或报道资料，核对真实使用条件与验证指标。","url":"https://www.globenewswire.com/news-release/2026/11/27/3411350/0/en/holiday-gift-guide-2026-ollobot-introduces-olloni-ss1-bringing-emotionally-responsive-ai-companionship-home-ahead-of-ces-2027.html"},{"region":"中国","category":"具身智能 / 机器人","name":"智元精灵 G2 精密装配","short":"智元精灵 G2 精密装配","image":"/assets/2026-11-28-g2.jpg","imageSource":"https://x0.ifengimg.com/res/2026/1D9B3A6EED58C4F66B8B02D78DC782A6BB18FF6C_size193_w1706_h1279.jpg","credit":"智元精灵 G2 产品或部署报道配图","alt":"智元精灵 G2 精密装配","source":"https://www.ithome.com/1/033/744.htm","official":"https://www.yicai.com/news/103458320.html","date":"11月27日 · 产线部署进展","desc":"精灵 G2 在龙旗产线由质检上下料拓展至喇叭 BOX 安装，并实现并线生产。","why":"跨工序复用要考察换线时间、定位精度、良率与故障恢复。","who":"产品经理、工程师与科技爱好者","heat":"11月27日 · 产线部署进展","cost":"未公布该工位部署价格。","try":"查看官方或报道资料，核对真实使用条件与验证指标。","url":"https://www.ithome.com/1/033/744.htm"},{"region":"中国","category":"AI / 具身智能","name":"蚂蚁灵波 LingBot-Map 2.0 / Navi","short":"蚂蚁灵波 LingBot-Map 2.0 / Navi","image":"/assets/2026-11-28-ling.png","imageSource":"https://raw.githubusercontent.com/Robbyant/lingbot-navi/main/assets/figures/navigation_transformer.png","credit":"Robbyant 官方技术架构图（非实物照片）","alt":"蚂蚁灵波 LingBot-Map 2.0 / Navi","source":"https://newshub.medianet.com.au/2026/11/robbyant-open-sources-lingbot-map-2-0-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots/184413/","official":"https://github.com/Robbyant/lingbot-navi","date":"11月26日开源 · 27日新闻稿","desc":"流式三维重建模型与带空间记忆的导航模型，可利用历史场景证据进行目标定位、路径预测。","why":"空间记忆从单次建图延伸到跨任务复用。","who":"产品经理、工程师与科技爱好者","heat":"11月26日开源 · 27日新闻稿","cost":"开源资源可下载，算力成本另计。","try":"查看官方或报道资料，核对真实使用条件与验证指标。","url":"https://newshub.medianet.com.au/2026/11/robbyant-open-sources-lingbot-map-2-0-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots/184413/"}]</script><script id="radar-editorial-media-runtime-v3">(function(){
+ const selector='#radar #products .product .visual,#try .issue24-try-img,#try .try-visual';
+ const frameworkImages='#academy :is(.framework-photo, .mapping-comparison) img';
+ function retryEditionFigure(img){
+  if(!img.matches('#insight figure img, #academy figure img') || !img.hasAttribute('src'))return false;
+  const url=new URL(img.src);
+  if(url.origin!==location.origin || !/^\/assets\/\d{4}-\d{2}-\d{2}\//.test(url.pathname) || url.searchParams.has('radar-retry'))return false;
+  url.searchParams.set('radar-retry','1');
+  img.src=url.href;
+  return true;
+ }
+ const observedFrameworkImages=new WeakSet();
+ function observeFrameworkImage(img){
+  if(observedFrameworkImages.has(img))return;
+  const figure=img.closest('figure');
+  if(!figure)return;
+  observedFrameworkImages.add(img);
+  const ready=()=>{
+   delete img.dataset.editorialBroken;
+   delete img.dataset.radarMediaFailed;
+   figure.dataset.figureState='ready';
+  };
+  const failed=()=>{
+   if(img.getAttribute('srcset')&&img.getAttribute('src')&&img.currentSrc!==img.src){
+    figure.dataset.figureState='pending';
+    img.removeAttribute('srcset');
+    return;
+   }
+   if(!retryEditionFigure(img))figure.dataset.figureState='failed';
+  };
+  img.addEventListener('load',ready);
+  img.addEventListener('error',failed);
+  figure.dataset.figureState='pending';
+  // A deferred image can report zero width before the browser selects a resource.
+  if(img.complete&&img.currentSrc){
+   if(img.naturalWidth)ready();else failed();
+  }else if(!img.getAttribute('src')&&!img.getAttribute('srcset'))failed();
+ }
+ const seen=new WeakSet(); let items=[];try{items=JSON.parse(document.getElementById('editorial-media-data')?.textContent||'[]')}catch{}
+ const metadata=new Map(items.map(x=>[x.image,x]));
+ const valid=v=>{try{const u=new URL(v,location.href);return ['http:','https:'].includes(u.protocol)?u.href:null}catch{return null}};
+ function bind(box){
+  if(seen.has(box))return;seen.add(box);box.classList.add('editorial-visual');
+  const card=box.closest('.product,.issue24-try-card,.try-card'),img=box.querySelector('img');
+  const state=s=>{
+   box.dataset.radarMedia=s;
+   card?.classList.toggle('image-fallback-card',s!=='ready');
+   if(s!=='ready'){box.style.removeProperty('--editorial-image');box.querySelector('.radar-media-fallback')?.remove();}
+   else box.querySelector('.radar-media-fallback')?.remove();
+   if(s==='failed')box.remove();
+  };
+  state('pending');if(!img){state('failed');return}
+  const raw=img.getAttribute('src'),meta=metadata.get(raw)||{},backup=(img.dataset.radarBackup||'').split('|');
+  const candidates=[...new Set([raw,...backup,meta.imageSource,meta.directImage,...(meta.backups||[])].filter(Boolean).map(valid).filter(Boolean))].filter(u=>!(/\/2026-11-30\/led\.webp(?:$|\?)/i.test(u)));
+  img.removeAttribute('onload');img.removeAttribute('onerror');img.removeAttribute('srcset');img.classList.add('editorial-visual-main');img.loading='eager';img.decoding='async';
+  const bg=document.createElement('span');bg.className='editorial-visual-bg';bg.setAttribute('aria-hidden','true');box.prepend(bg);
+  if(!box.querySelector('.credit,.try-credit,.radar-media-credit')&&box.closest('#try')){const credit=document.createElement('span');credit.className='radar-media-credit';credit.textContent='图源：'+(box.closest('.issue24-try-card')?.querySelector('h3')?.textContent||'产品官方')+' 官方界面';box.append(credit)}
+  async function display(url){
+   if(img.src!==url)img.src=url;
+   await img.decode();
+   if(!img.naturalWidth)throw Error('Empty image');
+   img.hidden=false;
+   delete img.dataset.radarMediaFailed;
+   delete img.dataset.editorialBroken;
+   box.classList.remove('image-failed');
+   box.style.setProperty('--editorial-image','url('+JSON.stringify(url)+')');
+   state('ready');
+  }
+  async function load(){
+   for(const candidate of candidates){
+    const url=new URL(candidate);
+    if(url.origin===location.origin){
+     // Decode the existing request. Slow local media should stay on the card.
+     try{await display(url.href);return}catch{}
+     url.searchParams.set('radar-retry','1');
+     try{await display(url.href);return}catch{}
+    }else{
+     const probe=new Image();probe.referrerPolicy='no-referrer';
+     try{
+      await new Promise((resolve,reject)=>{
+       const timer=setTimeout(()=>reject(Error('Timed out')),8000);
+       probe.onload=()=>{clearTimeout(timer);resolve()};
+       probe.onerror=()=>{clearTimeout(timer);reject(Error('Image unavailable'))};
+       probe.src=candidate;
+      });
+      await display(candidate);return;
+     }catch{}
+    }
+   }
+   state('failed');
+  }
+  load();
+ }
+ function scan(){const cards=[...document.querySelectorAll('#radar #products .product')];cards.forEach((c,i)=>c.classList.toggle('cover-story',i===0));document.querySelectorAll(selector).forEach(bind);document.querySelectorAll('#home #radar #products .product').forEach(c=>{if(!c.querySelector('.visual'))c.classList.add('image-fallback-card')});document.querySelectorAll('#home #try .issue24-try-card').forEach(c=>{if(!c.querySelector('.issue24-try-img'))c.classList.add('image-fallback-card')});document.querySelectorAll('img:not(.editorial-visual-main)').forEach(i=>{
+  if(i.matches(frameworkImages)){observeFrameworkImage(i);return}
+  if(i.complete&&i.getAttribute('src')&&!i.naturalWidth&&!i.classList.contains('radar-brand-logo')){i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}
+ })}
+ document.addEventListener('load',e=>{const img=e.target;if(img.tagName==='IMG'&&img.matches('#insight figure img')){delete img.dataset.radarMediaFailed;delete img.dataset.editorialBroken}},true);
+ document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&!i.matches(frameworkImages)&&!i.closest(selector)){if(retryEditionFigure(i))return;if(i.classList.contains('radar-brand-logo')&&i.dataset.logoAsset&&!i.dataset.logoRetried)return;i.dataset.editorialBroken='1';const f=i.closest('figure.lesson-evidence');if(f){f.hidden=true;f.parentElement.style.gridTemplateColumns='minmax(0,1fr)'}}},true);
+ scan();new MutationObserver(scan).observe(document.getElementById('home')||document.body,{childList:true,subtree:true});
+})();</script></body></html>
