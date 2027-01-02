@@ -1,0 +1,332 @@
+{
+  "edition": "2027-01-01",
+  "published_at": "2027-01-02",
+  "backfilled_on": "2027-01-02",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "temp-range",
+      "local": "/assets/2027-01-01/temp-range.webp",
+      "page": "https://github.com/mawmawmawm/temp-range-card",
+      "original": "https://raw.githubusercontent.com/mawmawmawm/temp-range-card/v1.0.0/images/activity.png",
+      "image_page": "https://github.com/mawmawmawm/temp-range-card",
+      "image_credit": "图源：项目 1.0.0 文档 · 演示数据截图",
+      "image_alt": "室内温度曲线下方列出客厅、厨房和卧室的温度区间，图中叠加了供暖和制冷时段。"
+    },
+    {
+      "key": "manicule",
+      "local": "/assets/2027-01-01/manicule.webp",
+      "page": "https://vnymay.github.io/Manicule/",
+      "original": "https://vnymay.github.io/Manicule/",
+      "image_page": "https://vnymay.github.io/Manicule/",
+      "image_credit": "图源：Manicule · 官网交互示例截图，已裁切",
+      "image_alt": "左侧为饮品和杯数输入表，右侧是咖啡、茶和水的柱状图。",
+      "crop_px": [
+        18,
+        361,
+        1340,
+        925
+      ]
+    },
+    {
+      "key": "filestonas",
+      "local": "/assets/2027-01-01/filestonas.webp",
+      "page": "https://filestonas.com/",
+      "original": "https://filestonas.com/assets/step-run-backup-161.webp",
+      "image_page": "https://filestonas.com/",
+      "image_credit": "图源：FilesToNAS · 官方备份结果截图",
+      "image_alt": "蓝色结果面板显示从相机目录到存储设备的路径和本次备份完成情况。"
+    },
+    {
+      "key": "whimsy-ink",
+      "local": "/assets/2027-01-01/whimsy-ink.webp",
+      "page": "https://whimsy.fm/archive",
+      "original": "https://whimsy.fm/archive",
+      "image_page": "https://whimsy.fm/archive",
+      "image_credit": "图源：Whimsy Ink · 书库界面截图，已裁切",
+      "image_alt": "书库中按行展示多本经典作品的美术封面、书名和作者。",
+      "crop_px": [
+        122,
+        60,
+        1238,
+        835
+      ]
+    },
+    {
+      "key": "native-speech",
+      "local": "/assets/2027-01-01/native-speech.webp",
+      "page": "https://nativespeech.app/",
+      "original": "https://nativespeech.app/assets/images/nativespeech-hero-showcase.png",
+      "image_page": "https://nativespeech.app/assets/images/nativespeech-hero-showcase.png",
+      "image_credit": "图源：NativeSpeech · 官方产品界面展示图",
+      "image_alt": "手机与网页并列显示发音反馈、词语标记、各项评分及语音波形。"
+    },
+    {
+      "key": "ooopsie",
+      "local": "/assets/2027-01-01/ooopsie.webp",
+      "page": "https://ooopsie.dev/",
+      "original": "https://ooopsie.dev/",
+      "image_page": "https://ooopsie.dev/",
+      "image_credit": "图源：OoOpsie · 求和程序的模拟界面截图",
+      "image_alt": "上方为处理器状态，下方的指令表沿时间轴排列多种颜色的执行阶段。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "renodraw",
+      "local": "/assets/2027-01-01/renodraw.webp",
+      "page": "https://www.renodraw.com",
+      "original": "https://www.renodraw.com/tile-calculator",
+      "image_page": "https://www.renodraw.com/tile-calculator",
+      "image_credit": "图源：RenoDraw · 官网铺砖计算示例截图，已裁切",
+      "image_alt": "十二英尺乘十英尺房间内，青色整砖与橙色边砖错缝排列。",
+      "crop_px": [
+        565,
+        94,
+        1323,
+        735
+      ]
+    },
+    {
+      "key": "temanashi",
+      "local": "/assets/2027-01-01/temanashi.webp",
+      "page": "https://temanashi.pages.dev/tool",
+      "original": "https://temanashi.pages.dev/tool",
+      "image_page": "https://temanashi.pages.dev/tool",
+      "image_credit": "图源：TEMANASHI · 用编辑自拟票据文字演示，截图已裁切",
+      "image_alt": "票据核对区列出开具方、日期、总金额、消费税和币种等可编辑字段。",
+      "crop_px": [
+        211,
+        342,
+        1147,
+        711
+      ]
+    },
+    {
+      "key": "pendulums",
+      "local": "/assets/2027-01-01/pendulums.webp",
+      "page": "https://ruhrbin.site/Science/Physics/double-pendulum/",
+      "original": "https://ruhrbin.site/Science/Physics/double-pendulum/",
+      "image_page": "https://ruhrbin.site/Science/Physics/double-pendulum/",
+      "image_credit": "图源：Science · 双摆交互模拟截帧",
+      "image_alt": "左侧面板调节初始角和重力，右侧跟踪摆之间的距离变化。"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2027-01-01/alignment.svg",
+      "page": "https://github.com/mawmawmawm/temp-range-card",
+      "image_alt": "客厅与厨房当前都是二十一度，厨房温度区间更宽。",
+      "image_credit": "科技新品雷达原创图解。编辑自拟读数演示共用刻度，非住户实测。",
+      "references": [
+        "https://github.com/mawmawmawm/temp-range-card",
+        "https://raw.githubusercontent.com/mawmawmawm/temp-range-card/v1.0.0/README.md"
+      ]
+    },
+    {
+      "key": "tile-count",
+      "local": "/assets/2027-01-01/tile-count.svg",
+      "page": "https://www.renodraw.com/tile-calculator",
+      "image_alt": "同一方案列出整砖位置、边缘切片和实际采购单位。",
+      "image_credit": "科技新品雷达原创图解。编辑按 RenoDraw 默认示例的网页读数绘制。",
+      "references": [
+        "https://www.renodraw.com/tile-calculator",
+        "https://news.ycombinator.com/item?id=51143740"
+      ]
+    },
+    {
+      "key": "copy-state",
+      "local": "/assets/2027-01-01/copy-state.svg",
+      "page": "https://filestonas.com/",
+      "image_alt": "手机从两张旧图变成一旧一新，电脑端最终保留三张图。",
+      "image_credit": "科技新品雷达原创图解。按官方备份规则推演，字母代指测试照片。",
+      "references": [
+        "https://filestonas.com/",
+        "https://filestonas.com/faq/"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "表单错误摘要",
+    "sources": [
+      "https://design-system.service.gov.uk/components/error-summary/",
+      "https://design-system.service.gov.uk/components/error-summary/default/index.html",
+      "https://design-system.service.gov.uk/components/error-summary/linking/index.html",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "sum",
+        "local": "/assets/2027-01-01/sum.png",
+        "page": "https://design-system.service.gov.uk/components/error-summary/",
+        "image_page": "https://design-system.service.gov.uk/components/error-summary/default/index.html",
+        "original": "https://design-system.service.gov.uk/components/error-summary/default/index.html",
+        "crop_px": [
+          22,
+          22,
+          1178,
+          726
+        ],
+        "image_credit": "GOV.UK Design System · 官方设计系统，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "红框内有两个可点击的错误说明，分别涉及全名和护照签发日期。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1156,
+        "height": 704
+      },
+      {
+        "key": "err",
+        "local": "/assets/2027-01-01/err.png",
+        "page": "https://design-system.service.gov.uk/components/error-summary/",
+        "image_page": "https://design-system.service.gov.uk/components/error-summary/linking/index.html",
+        "original": "https://design-system.service.gov.uk/components/error-summary/linking/index.html",
+        "crop_px": [
+          22,
+          22,
+          1178,
+          726
+        ],
+        "image_credit": "GOV.UK Design System · 官方设计系统，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "姓名输入框上方重复显示页首摘要里的错误说明。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1156,
+        "height": 704
+      }
+    ]
+  },
+  "cover_media": {
+    "cover": "/orbit/workcell.webp",
+    "cover_source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "cover_video": {
+      "desktop": "/orbit/arm-loop.mp4",
+      "compact": "/orbit/arm-compact.mp4",
+      "desktop_dimensions": [
+        2688,
+        1792
+      ],
+      "compact_dimensions": [
+        1200,
+        800
+      ],
+      "fps": 30,
+      "frames": 380,
+      "audio": false
+    },
+    "reading_background": "/orbit/network.webp",
+    "reading_background_source": "https://www.pexels.com/photo/4657256/"
+  },
+  "brand_logos": [
+    {
+      "key": "manicule",
+      "local": "/assets/2027-01-01/101-logo.svg",
+      "source": "https://vnymay.github.io/Manicule/favicon.svg"
+    },
+    {
+      "key": "native-speech",
+      "local": "/assets/2027-01-01/112-logo.png",
+      "source": "https://nativespeech.app/assets/logo-64.png"
+    },
+    {
+      "key": "ooopsie",
+      "local": "/assets/2027-01-01/95-logo.svg",
+      "source": "https://ooopsie.dev/logo.svg"
+    },
+    {
+      "key": "renodraw",
+      "local": "/assets/2027-01-01/125-logo.svg",
+      "source": "https://www.renodraw.com/icon.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "temp-range",
+      "primary_source": "https://news.ycombinator.com/item?id=51147654",
+      "product_source": "https://github.com/mawmawmawm/temp-range-card",
+      "source_published_utc": "2027-01-01T15:16:22Z",
+      "date_basis": "北京时间 1 月 1 日公开介绍",
+      "region_source": "https://github.com/mawmawmawm",
+      "region_basis": "项目作者在 GitHub 标注德国卡尔斯鲁厄。",
+      "additional_source": "https://github.com/mawmawmawm/temp-range-card/releases/tag/v1.0.0",
+      "release_status": "正式版 1.0.0",
+      "release_utc": "2027-01-01T09:00:10Z",
+      "release_url": "https://github.com/mawmawmawm/temp-range-card/releases/tag/v1.0.0"
+    },
+    {
+      "key": "manicule",
+      "primary_source": "https://news.ycombinator.com/item?id=51145721",
+      "product_source": "https://vnymay.github.io/Manicule/",
+      "source_published_utc": "2027-01-01T11:50:41Z",
+      "date_basis": "北京时间 1 月 1 日公开介绍",
+      "release_status": "桌面版与网页版开放"
+    },
+    {
+      "key": "filestonas",
+      "primary_source": "https://news.ycombinator.com/item?id=51144911",
+      "product_source": "https://filestonas.com/",
+      "source_published_utc": "2027-01-01T10:04:31Z",
+      "date_basis": "北京时间 1 月 1 日公开介绍",
+      "additional_source": "https://filestonas.com/faq/",
+      "release_status": "Android 应用已上架"
+    },
+    {
+      "key": "whimsy-ink",
+      "primary_source": "https://news.ycombinator.com/item?id=51147606",
+      "product_source": "https://whimsy.fm/archive",
+      "source_published_utc": "2027-01-01T15:11:35Z",
+      "date_basis": "北京时间 1 月 1 日公开介绍",
+      "release_status": "在线书库已开放"
+    },
+    {
+      "key": "native-speech",
+      "primary_source": "https://news.ycombinator.com/item?id=51144807",
+      "product_source": "https://nativespeech.app/",
+      "source_published_utc": "2027-01-01T09:51:20Z",
+      "date_basis": "北京时间 1 月 1 日公开介绍",
+      "release_status": "在线练习已开放"
+    },
+    {
+      "key": "ooopsie",
+      "primary_source": "https://news.ycombinator.com/item?id=51146566",
+      "product_source": "https://ooopsie.dev/",
+      "source_published_utc": "2027-01-01T13:29:19Z",
+      "date_basis": "北京时间 1 月 1 日公开介绍",
+      "release_status": "交互模拟器开放"
+    },
+    {
+      "key": "renodraw",
+      "primary_source": "https://news.ycombinator.com/item?id=51143740",
+      "product_source": "https://www.renodraw.com",
+      "source_published_utc": "2027-01-01T06:56:28Z",
+      "date_basis": "北京时间 1 月 1 日公开介绍",
+      "utc": "2027-01-01T06:56:28Z",
+      "page": "https://www.renodraw.com",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51143740"
+    },
+    {
+      "key": "temanashi",
+      "primary_source": "https://news.ycombinator.com/item?id=51147289",
+      "product_source": "https://temanashi.pages.dev/tool",
+      "source_published_utc": "2027-01-01T14:36:26Z",
+      "date_basis": "北京时间 1 月 1 日公开介绍",
+      "utc": "2027-01-01T14:36:26Z",
+      "page": "https://temanashi.pages.dev/tool",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51147289"
+    },
+    {
+      "key": "pendulums",
+      "primary_source": "https://news.ycombinator.com/item?id=51145432",
+      "product_source": "https://ruhrbin.site/Science/Physics/double-pendulum/",
+      "source_published_utc": "2027-01-01T11:16:01Z",
+      "date_basis": "北京时间 1 月 1 日公开介绍",
+      "utc": "2027-01-01T11:16:01Z",
+      "page": "https://ruhrbin.site/Science/Physics/double-pendulum/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51145432"
+    }
+  ]
+}

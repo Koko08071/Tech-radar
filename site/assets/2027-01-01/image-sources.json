@@ -1,0 +1,101 @@
+[
+  {
+    "key": "temp-range",
+    "section": "product",
+    "path": "/assets/2027-01-01/temp-range.webp",
+    "source": "https://raw.githubusercontent.com/mawmawmawm/temp-range-card/v1.0.0/images/activity.png",
+    "page": "https://github.com/mawmawmawm/temp-range-card",
+    "alt": "室内温度曲线下方列出客厅、厨房和卧室的温度区间，图中叠加了供暖和制冷时段。",
+    "credit": "图源：项目 1.0.0 文档 · 演示数据截图",
+    "bytes": 38850,
+    "local": true
+  },
+  {
+    "key": "manicule",
+    "section": "product",
+    "path": "/assets/2027-01-01/manicule.webp",
+    "source": "https://vnymay.github.io/Manicule/",
+    "page": "https://vnymay.github.io/Manicule/",
+    "alt": "左侧为饮品和杯数输入表，右侧是咖啡、茶和水的柱状图。",
+    "credit": "图源：Manicule · 官网交互示例截图，已裁切",
+    "bytes": 17990,
+    "local": true
+  },
+  {
+    "key": "filestonas",
+    "section": "product",
+    "path": "/assets/2027-01-01/filestonas.webp",
+    "source": "https://filestonas.com/assets/step-run-backup-161.webp",
+    "page": "https://filestonas.com/",
+    "alt": "蓝色结果面板显示从相机目录到存储设备的路径和本次备份完成情况。",
+    "credit": "图源：FilesToNAS · 官方备份结果截图",
+    "bytes": 36226,
+    "local": true
+  },
+  {
+    "key": "whimsy-ink",
+    "section": "product",
+    "path": "/assets/2027-01-01/whimsy-ink.webp",
+    "source": "https://whimsy.fm/archive",
+    "page": "https://whimsy.fm/archive",
+    "alt": "书库中按行展示多本经典作品的美术封面、书名和作者。",
+    "credit": "图源：Whimsy Ink · 书库界面截图，已裁切",
+    "bytes": 160210,
+    "local": true
+  },
+  {
+    "key": "native-speech",
+    "section": "product",
+    "path": "/assets/2027-01-01/native-speech.webp",
+    "source": "https://nativespeech.app/assets/images/nativespeech-hero-showcase.png",
+    "page": "https://nativespeech.app/",
+    "alt": "手机与网页并列显示发音反馈、词语标记、各项评分及语音波形。",
+    "credit": "图源：NativeSpeech · 官方产品界面展示图",
+    "bytes": 94088,
+    "local": true
+  },
+  {
+    "key": "ooopsie",
+    "section": "product",
+    "path": "/assets/2027-01-01/ooopsie.webp",
+    "source": "https://ooopsie.dev/",
+    "page": "https://ooopsie.dev/",
+    "alt": "上方为处理器状态，下方的指令表沿时间轴排列多种颜色的执行阶段。",
+    "credit": "图源：OoOpsie · 求和程序的模拟界面截图",
+    "bytes": 121222,
+    "local": true
+  },
+  {
+    "key": "renodraw",
+    "section": "tool",
+    "path": "/assets/2027-01-01/renodraw.webp",
+    "source": "https://www.renodraw.com/tile-calculator",
+    "page": "https://www.renodraw.com",
+    "alt": "十二英尺乘十英尺房间内，青色整砖与橙色边砖错缝排列。",
+    "credit": "图源：RenoDraw · 官网铺砖计算示例截图，已裁切",
+    "bytes": 14646,
+    "local": true
+  },
+  {
+    "key": "temanashi",
+    "section": "tool",
+    "path": "/assets/2027-01-01/temanashi.webp",
+    "source": "https://temanashi.pages.dev/tool",
+    "page": "https://temanashi.pages.dev/tool",
+    "alt": "票据核对区列出开具方、日期、总金额、消费税和币种等可编辑字段。",
+    "credit": "图源：TEMANASHI · 用编辑自拟票据文字演示，截图已裁切",
+    "bytes": 15794,
+    "local": true
+  },
+  {
+    "key": "pendulums",
+    "section": "tool",
+    "path": "/assets/2027-01-01/pendulums.webp",
+    "source": "https://ruhrbin.site/Science/Physics/double-pendulum/",
+    "page": "https://ruhrbin.site/Science/Physics/double-pendulum/",
+    "alt": "左侧面板调节初始角和重力，右侧跟踪摆之间的距离变化。",
+    "credit": "图源：Science · 双摆交互模拟截帧",
+    "bytes": 102204,
+    "local": true
+  }
+]

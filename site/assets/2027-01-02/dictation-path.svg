@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>听写在本机完成，文字会去哪里？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="37" font-size="21" font-weight="700" fill="#82eadb">一次听写，三个数据去向</text>
+<path d="M24 60L436 60" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="79" y="96" font-size="18" font-weight="650" fill="#ffcf8d">录音</text>
+<text x="282" y="86" font-size="19" font-weight="650" fill="white">麦克风 → 本机识别</text>
+<text x="282" y="112" font-size="16" font-weight="500" fill="#c2d8ed">默认听写路径</text>
+<path d="M24 130L436 130" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="79" y="166" font-size="18" font-weight="650" fill="#ffcf8d">整理</text>
+<text x="282" y="156" font-size="19" font-weight="650" fill="white">识别文字 → 可选服务</text>
+<text x="282" y="182" font-size="16" font-weight="500" fill="#c2d8ed">仅在启用远端润色时外发</text>
+<path d="M24 200L436 200" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="79" y="236" font-size="18" font-weight="650" fill="#ffcf8d">留存</text>
+<text x="282" y="226" font-size="19" font-weight="650" fill="white">文字 → 本机历史</text>
+<text x="282" y="252" font-size="16" font-weight="500" fill="#c2d8ed">是否保留由单独选项决定</text>
+</svg>

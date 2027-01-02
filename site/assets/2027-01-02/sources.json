@@ -1,0 +1,331 @@
+{
+  "edition": "2027-01-02",
+  "published_at": "2027-01-02",
+  "image_policy": "使用可核实的产品实拍、界面截图与原理图，图旁标注来源。",
+  "background": {
+    "source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "video": "/assets/2026-12-08-background-robotics.mp4",
+    "poster": "/assets/2026-12-08-background-robotics.jpg",
+    "credit": "实验室机器人机械臂 · Usman Abdulrasheed Gambo / Pexels"
+  },
+  "items": [
+    {
+      "key": "headphone-dial",
+      "local": "/assets/2027-01-02/headphone-dial.webp",
+      "page": "https://github.com/kulaklikkontrol/headphone-dial",
+      "original": "https://raw.githubusercontent.com/kulaklikkontrol/headphone-dial/v1.8/docs/images/modes.png",
+      "image_page": "https://github.com/kulaklikkontrol/headphone-dial",
+      "image_credit": "图源：Headphone Dial · 官方模式面板截图",
+      "image_alt": "降噪、环境声和关闭三种模式下方列出办公室等预设，并有切回 Mac 和转到 iPhone 两个操作。"
+    },
+    {
+      "key": "plumamap",
+      "local": "/assets/2027-01-02/plumamap.webp",
+      "page": "https://plumamap.com/",
+      "original": "https://plumamap.com/map",
+      "image_page": "https://plumamap.com/map",
+      "image_credit": "图源：PlumaMap · 鱼鹰迁徙示意地图截图",
+      "image_alt": "世界地图上标出迁徙路线，左下角是鱼鹰资料卡，下方是月份时间轴。"
+    },
+    {
+      "key": "hollywood",
+      "local": "/assets/2027-01-02/hollywood.webp",
+      "page": "https://github.com/chuanqisun/hollywood",
+      "original": "https://raw.githubusercontent.com/chuanqisun/hollywood/HEAD/docs/assets/hero.webp",
+      "image_page": "https://github.com/chuanqisun/hollywood",
+      "image_credit": "图源：Hollywood · 官方录制界面展示图",
+      "image_alt": "录制界面并排展示音频频谱、相机画面和录制参数面板。"
+    },
+    {
+      "key": "jigsaw-town",
+      "local": "/assets/2027-01-02/jigsaw-town.webp",
+      "page": "https://jigsaw.town",
+      "original": "https://jigsaw.town",
+      "image_page": "https://jigsaw.town",
+      "image_credit": "图源：Jigsaw · 官网交互示例截图，已裁切",
+      "image_alt": "左侧显示 Supabase 的模块关系，右侧说明所选项目及其组成。",
+      "crop_px": [
+        110,
+        60,
+        1250,
+        770
+      ]
+    },
+    {
+      "key": "mochi-dictation",
+      "local": "/assets/2027-01-02/mochi-dictation.webp",
+      "page": "https://github.com/hatif03/mochi",
+      "original": "https://raw.githubusercontent.com/hatif03/mochi/v0.3.0/docs/media/settings.png",
+      "image_page": "https://github.com/hatif03/mochi",
+      "image_credit": "图源：Mochi · 官方 Windows 设置截图",
+      "image_alt": "左侧是历史、词典和设置入口，右边列出说话按键、快捷键和文字处理选项。"
+    },
+    {
+      "key": "omamobile",
+      "local": "/assets/2027-01-02/omamobile.webp",
+      "page": "https://github.com/lava/omamobile/tree/pixel6a",
+      "original": "https://raw.githubusercontent.com/lava/omamobile/pixel6a/docs/screenshots/pixel6a/assistant.png",
+      "image_page": "https://github.com/lava/omamobile/tree/pixel6a",
+      "image_credit": "图源：Omamobile · 作者提供的端侧助手演示截图",
+      "image_alt": "手机中的本地助手依次查询虚构联系人，并向购物清单添加面包。"
+    }
+  ],
+  "tools": [
+    {
+      "key": "fullscreen-text",
+      "local": "/assets/2027-01-02/fullscreen-text.webp",
+      "page": "https://full-screen.app",
+      "original": "https://full-screen.app",
+      "image_page": "https://full-screen.app",
+      "image_credit": "图源：Fullscreen Text · 网页截图，示例文字由编辑输入，已裁切",
+      "image_alt": "消息框内填入请在北门集合，下方有全屏按钮和多套颜色选项。",
+      "crop_px": [
+        157,
+        270,
+        1203,
+        913
+      ]
+    },
+    {
+      "key": "mathy-skills",
+      "local": "/assets/2027-01-02/mathy-skills.webp",
+      "page": "https://mathy.game/skill-trees",
+      "original": "https://mathy.game/skill-trees",
+      "image_page": "https://mathy.game/skill-trees",
+      "image_credit": "图源：Mathy · 技能树入口截图，已裁切",
+      "image_alt": "圆形数学地图四周排列几何、代数、机器人、机器学习等主题入口。",
+      "crop_px": [
+        99,
+        195,
+        1263,
+        918
+      ]
+    },
+    {
+      "key": "decaybook",
+      "local": "/assets/2027-01-02/decaybook.webp",
+      "page": "https://decaybook.kittenlabs.dev/",
+      "original": "https://decaybook.kittenlabs.dev/",
+      "image_page": "https://decaybook.kittenlabs.dev/",
+      "image_credit": "图源：DecayBook · 官方界面截图，已裁切，数据来自 PDG 2026（CC BY 4.0）",
+      "image_alt": "四个入口分别预览质量与寿命、实验覆盖、证据审阅和衰变流向。",
+      "crop_px": [
+        32,
+        45,
+        1327,
+        785
+      ],
+      "data_license_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "analysis_images": [
+    {
+      "key": "alignment",
+      "local": "/assets/2027-01-02/alignment.svg",
+      "page": "https://raw.githubusercontent.com/kulaklikkontrol/headphone-dial/v1.8/docs/images/devices.png",
+      "image_alt": "从看到设备列表到确认声源，再到选择目标设备，三个状态分开呈现。",
+      "image_credit": "科技新品雷达原创图解。编辑依据官方设备面板整理，最后一步包含验证建议。",
+      "references": [
+        "https://raw.githubusercontent.com/kulaklikkontrol/headphone-dial/v1.8/docs/images/devices.png",
+        "https://github.com/chuanqisun/hollywood"
+      ]
+    },
+    {
+      "key": "dictation-path",
+      "local": "/assets/2027-01-02/dictation-path.svg",
+      "page": "https://github.com/hatif03/mochi#privacy",
+      "image_alt": "录音由本地引擎识别，文字可选发给远端服务，历史记录另有设置。",
+      "image_credit": "科技新品雷达原创图解。编辑根据 Mochi 的隐私说明绘制默认路径及可选分支。",
+      "references": [
+        "https://github.com/hatif03/mochi#privacy",
+        "https://jigsaw.town"
+      ]
+    },
+    {
+      "key": "map-evidence",
+      "local": "/assets/2027-01-02/map-evidence.svg",
+      "page": "https://plumamap.com/map",
+      "image_alt": "月份示意、单次目击和持续追踪分别需要不同的数据。",
+      "image_credit": "科技新品雷达原创图解。编辑整理三类读图依据，个体追踪为教学对照。",
+      "references": [
+        "https://plumamap.com/map",
+        "https://plumamap.com/"
+      ]
+    }
+  ],
+  "framework": {
+    "title": "条件式追问",
+    "sources": [
+      "https://design-system.service.gov.uk/components/radios/",
+      "https://design-system.service.gov.uk/components/radios/conditional-reveal/index.html",
+      "https://design-system.service.gov.uk/components/radios/conditional-reveal/index.html",
+      "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    ],
+    "images": [
+      {
+        "key": "closed",
+        "local": "/assets/2027-01-02/closed.png",
+        "page": "https://design-system.service.gov.uk/components/radios/",
+        "image_page": "https://design-system.service.gov.uk/components/radios/conditional-reveal/index.html",
+        "original": "https://design-system.service.gov.uk/components/radios/conditional-reveal/index.html",
+        "crop_px": [
+          22,
+          22,
+          1178,
+          726
+        ],
+        "image_credit": "GOV.UK Design System · 官方设计系统，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "三项单选按钮都未选中，下方没有附加输入框。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1156,
+        "height": 704
+      },
+      {
+        "key": "radio",
+        "local": "/assets/2027-01-02/radio.png",
+        "page": "https://design-system.service.gov.uk/components/radios/",
+        "image_page": "https://design-system.service.gov.uk/components/radios/conditional-reveal/index.html",
+        "original": "https://design-system.service.gov.uk/components/radios/conditional-reveal/index.html",
+        "crop_px": [
+          22,
+          22,
+          1178,
+          726
+        ],
+        "image_credit": "GOV.UK Design System · 官方设计系统，官方组件示例截图，已裁切。Contains public sector information licensed under the Open Government Licence v3.0.",
+        "image_alt": "邮件选项已选中，下面展开一个 Email address 输入框。",
+        "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "width": 1156,
+        "height": 704
+      }
+    ]
+  },
+  "cover_media": {
+    "cover": "/orbit/workcell.webp",
+    "cover_source": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "cover_video": {
+      "desktop": "/orbit/arm-loop.mp4",
+      "compact": "/orbit/arm-compact.mp4",
+      "desktop_dimensions": [
+        2688,
+        1792
+      ],
+      "compact_dimensions": [
+        1200,
+        800
+      ],
+      "fps": 30,
+      "frames": 380,
+      "audio": false
+    },
+    "reading_background": "/orbit/network.webp",
+    "reading_background_source": "https://www.pexels.com/photo/4657256/"
+  },
+  "brand_logos": [
+    {
+      "key": "plumamap",
+      "local": "/assets/2027-01-02/72-logo.svg",
+      "source": "https://plumamap.com/favicon.svg"
+    },
+    {
+      "key": "jigsaw-town",
+      "local": "/assets/2027-01-02/5-logo.svg",
+      "source": "https://jigsaw.town/assets/icon-ibeVezUB.svg"
+    }
+  ],
+  "release_sources": [
+    {
+      "key": "headphone-dial",
+      "primary_source": "https://news.ycombinator.com/item?id=51151955",
+      "product_source": "https://github.com/kulaklikkontrol/headphone-dial",
+      "source_published_utc": "2027-01-01T20:47:10Z",
+      "date_basis": "北京时间 1 月 2 日公开介绍",
+      "additional_source": "https://github.com/kulaklikkontrol/headphone-dial/releases/tag/v1.8",
+      "release_status": "1.8 版已发布",
+      "release_utc": "2026-12-26T15:11:47Z",
+      "release_url": "https://github.com/kulaklikkontrol/headphone-dial/releases/tag/v1.8",
+      "device_controls": "https://raw.githubusercontent.com/kulaklikkontrol/headphone-dial/v1.8/docs/images/devices.png"
+    },
+    {
+      "key": "plumamap",
+      "primary_source": "https://news.ycombinator.com/item?id=51148413",
+      "product_source": "https://plumamap.com/",
+      "source_published_utc": "2027-01-01T16:26:10Z",
+      "date_basis": "北京时间 1 月 2 日公开介绍",
+      "additional_source": "https://plumamap.com/map",
+      "release_status": "交互地图已开放"
+    },
+    {
+      "key": "hollywood",
+      "primary_source": "https://news.ycombinator.com/item?id=51152257",
+      "product_source": "https://github.com/chuanqisun/hollywood",
+      "source_published_utc": "2027-01-01T21:11:37Z",
+      "date_basis": "北京时间 1 月 2 日公开介绍",
+      "region_source": "https://github.com/chuanqisun",
+      "region_basis": "项目维护者 GitHub 资料标注美国马萨诸塞州剑桥。",
+      "additional_source": "https://chuanqisun.github.io/hollywood/",
+      "release_status": "浏览器应用已开放"
+    },
+    {
+      "key": "jigsaw-town",
+      "primary_source": "https://news.ycombinator.com/item?id=51155350",
+      "product_source": "https://jigsaw.town",
+      "source_published_utc": "2027-01-02T02:18:11Z",
+      "date_basis": "北京时间 1 月 2 日公开介绍",
+      "additional_source": "https://github.com/buog/jigsaw",
+      "release_status": "Mac 版可下载"
+    },
+    {
+      "key": "mochi-dictation",
+      "primary_source": "https://news.ycombinator.com/item?id=51154818",
+      "product_source": "https://github.com/hatif03/mochi",
+      "source_published_utc": "2027-01-02T01:13:47Z",
+      "date_basis": "北京时间 1 月 2 日公开介绍",
+      "additional_source": "https://github.com/hatif03/mochi/releases/tag/v0.3.0",
+      "release_status": "0.3.0 版",
+      "release_utc": "2027-01-01T17:21:03Z",
+      "release_url": "https://github.com/hatif03/mochi/releases/tag/v0.3.0"
+    },
+    {
+      "key": "omamobile",
+      "primary_source": "https://news.ycombinator.com/item?id=51154591",
+      "product_source": "https://github.com/lava/omamobile/tree/pixel6a",
+      "source_published_utc": "2027-01-02T00:49:02Z",
+      "date_basis": "北京时间 1 月 2 日公开介绍",
+      "region_source": "https://github.com/lava",
+      "region_basis": "分支作者 GitHub 资料标注德国柏林。",
+      "additional_source": "https://github.com/lava/omamobile-apps/tree/main/omachat",
+      "release_status": "实验性 Linux 移植"
+    },
+    {
+      "key": "fullscreen-text",
+      "primary_source": "https://news.ycombinator.com/item?id=51155039",
+      "product_source": "https://full-screen.app",
+      "source_published_utc": "2027-01-02T01:42:17Z",
+      "date_basis": "北京时间 1 月 2 日公开介绍",
+      "utc": "2027-01-02T01:42:17Z",
+      "page": "https://full-screen.app",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51155039"
+    },
+    {
+      "key": "mathy-skills",
+      "primary_source": "https://news.ycombinator.com/item?id=51152027",
+      "product_source": "https://mathy.game/skill-trees",
+      "source_published_utc": "2027-01-01T20:53:05Z",
+      "date_basis": "北京时间 1 月 2 日公开介绍",
+      "utc": "2027-01-01T20:53:05Z",
+      "page": "https://mathy.game/skill-trees",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51152027"
+    },
+    {
+      "key": "decaybook",
+      "primary_source": "https://news.ycombinator.com/item?id=51153850",
+      "product_source": "https://decaybook.kittenlabs.dev/",
+      "source_published_utc": "2027-01-01T23:36:41Z",
+      "date_basis": "北京时间 1 月 2 日公开介绍",
+      "utc": "2027-01-01T23:36:41Z",
+      "page": "https://decaybook.kittenlabs.dev/",
+      "timestamp_source": "https://news.ycombinator.com/item?id=51153850"
+    }
+  ]
+}

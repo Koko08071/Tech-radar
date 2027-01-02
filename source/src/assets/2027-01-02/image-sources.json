@@ -1,0 +1,101 @@
+[
+  {
+    "key": "headphone-dial",
+    "section": "product",
+    "path": "/assets/2027-01-02/headphone-dial.webp",
+    "source": "https://raw.githubusercontent.com/kulaklikkontrol/headphone-dial/v1.8/docs/images/modes.png",
+    "page": "https://github.com/kulaklikkontrol/headphone-dial",
+    "alt": "降噪、环境声和关闭三种模式下方列出办公室等预设，并有切回 Mac 和转到 iPhone 两个操作。",
+    "credit": "图源：Headphone Dial · 官方模式面板截图",
+    "bytes": 28250,
+    "local": true
+  },
+  {
+    "key": "plumamap",
+    "section": "product",
+    "path": "/assets/2027-01-02/plumamap.webp",
+    "source": "https://plumamap.com/map",
+    "page": "https://plumamap.com/",
+    "alt": "世界地图上标出迁徙路线，左下角是鱼鹰资料卡，下方是月份时间轴。",
+    "credit": "图源：PlumaMap · 鱼鹰迁徙示意地图截图",
+    "bytes": 155144,
+    "local": true
+  },
+  {
+    "key": "hollywood",
+    "section": "product",
+    "path": "/assets/2027-01-02/hollywood.webp",
+    "source": "https://raw.githubusercontent.com/chuanqisun/hollywood/HEAD/docs/assets/hero.webp",
+    "page": "https://github.com/chuanqisun/hollywood",
+    "alt": "录制界面并排展示音频频谱、相机画面和录制参数面板。",
+    "credit": "图源：Hollywood · 官方录制界面展示图",
+    "bytes": 64588,
+    "local": true
+  },
+  {
+    "key": "jigsaw-town",
+    "section": "product",
+    "path": "/assets/2027-01-02/jigsaw-town.webp",
+    "source": "https://jigsaw.town",
+    "page": "https://jigsaw.town",
+    "alt": "左侧显示 Supabase 的模块关系，右侧说明所选项目及其组成。",
+    "credit": "图源：Jigsaw · 官网交互示例截图，已裁切",
+    "bytes": 48932,
+    "local": true
+  },
+  {
+    "key": "mochi-dictation",
+    "section": "product",
+    "path": "/assets/2027-01-02/mochi-dictation.webp",
+    "source": "https://raw.githubusercontent.com/hatif03/mochi/v0.3.0/docs/media/settings.png",
+    "page": "https://github.com/hatif03/mochi",
+    "alt": "左侧是历史、词典和设置入口，右边列出说话按键、快捷键和文字处理选项。",
+    "credit": "图源：Mochi · 官方 Windows 设置截图",
+    "bytes": 57094,
+    "local": true
+  },
+  {
+    "key": "omamobile",
+    "section": "product",
+    "path": "/assets/2027-01-02/omamobile.webp",
+    "source": "https://raw.githubusercontent.com/lava/omamobile/pixel6a/docs/screenshots/pixel6a/assistant.png",
+    "page": "https://github.com/lava/omamobile/tree/pixel6a",
+    "alt": "手机中的本地助手依次查询虚构联系人，并向购物清单添加面包。",
+    "credit": "图源：Omamobile · 作者提供的端侧助手演示截图",
+    "bytes": 51088,
+    "local": true
+  },
+  {
+    "key": "fullscreen-text",
+    "section": "tool",
+    "path": "/assets/2027-01-02/fullscreen-text.webp",
+    "source": "https://full-screen.app",
+    "page": "https://full-screen.app",
+    "alt": "消息框内填入请在北门集合，下方有全屏按钮和多套颜色选项。",
+    "credit": "图源：Fullscreen Text · 网页截图，示例文字由编辑输入，已裁切",
+    "bytes": 31248,
+    "local": true
+  },
+  {
+    "key": "mathy-skills",
+    "section": "tool",
+    "path": "/assets/2027-01-02/mathy-skills.webp",
+    "source": "https://mathy.game/skill-trees",
+    "page": "https://mathy.game/skill-trees",
+    "alt": "圆形数学地图四周排列几何、代数、机器人、机器学习等主题入口。",
+    "credit": "图源：Mathy · 技能树入口截图，已裁切",
+    "bytes": 177338,
+    "local": true
+  },
+  {
+    "key": "decaybook",
+    "section": "tool",
+    "path": "/assets/2027-01-02/decaybook.webp",
+    "source": "https://decaybook.kittenlabs.dev/",
+    "page": "https://decaybook.kittenlabs.dev/",
+    "alt": "四个入口分别预览质量与寿命、实验覆盖、证据审阅和衰变流向。",
+    "credit": "图源：DecayBook · 官方界面截图，已裁切，数据来自 PDG 2026（CC BY 4.0）",
+    "bytes": 70142,
+    "local": true
+  }
+]

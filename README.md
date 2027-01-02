@@ -34,16 +34,18 @@
 - 正文使用 Space Grotesk 与系统中文字体。章节标题和图片随滚动进入视野，正文保持稳定。深浅主题共用同一套文字层级、图注与链接规则。
 - 首页与历次归档共用 `site/orbit/`。构建时从各期原有标题与正文取得日期和栏目数据，保留各期独立的内容、图片和来源。
 
-## 最新刊期 · 2026.12.31
+## 最新刊期 · 2027.01.02
 
-- Nianzu Keyboard · 分开打字，合起来用一根线充电。
-- TellCAD · 餐桌加长了，买料清单跟着怎么变？
-- ChipSrc · 沿着一条弧线找芯片贸易数据的出处。
-- Cadence · 一屏排满十二个月，跨月计划直接拖。
-- Panto · 给录屏里的关键点击补一个特写。
-- ButtonMap · 同一个鼠标侧键，移到另一个窗口就换用途。
+- Headphone Dial · 耳机里听谁的，在 Mac 上直接选。
+- PlumaMap · 拖动月份，看鱼鹰沿哪条路线迁徙。
+- Hollywood · 录完演示，麦克风和共享屏幕还能分开剪。
+- Jigsaw · 从一张代码地图追到具体实现。
+- Mochi · 按住说话，松开后文字落在光标处。
+- Omamobile · 在 Pixel 6a 上，本地助手能查联系人、记清单。
 
-工具包括 BBBoxStudio、Loccomp、Open Stationery。产品研习讨论「表格数字对齐」。
+工具包括 Fullscreen Text、Mathy、DecayBook。产品研习讨论「条件式追问」。
+
+[1 月 1 日刊](https://tech-radar-daily.vercel.app/archive/2027-01-01.html) 于 1 月 2 日补发，选品截至北京时间 1 月 1 日。
 
 ## 日报选品与配图
 
@@ -98,8 +100,8 @@ Tech-radar/
 ├── .github/workflows/
 │   └── capture-homepage-preview.yml
 ├── site/
-│   ├── index.html              # 最新日报首页（2026-12-31）
-│   ├── archive/                # 11 月 17 日–12 月 30 日历史日报
+│   ├── index.html              # 最新日报首页（2027-01-02）
+│   ├── archive/                # 2026 年 11 月 17 日–2027 年 1 月 1 日历史日报
 │   ├── assets/YYYY-MM-DD/      # 每期来源清单、图片与背景媒体
 │   ├── orbit/                  # 共用的实拍封面、文章刻度、环图、图片预览与字体
 │   ├── calendar-lunar.js

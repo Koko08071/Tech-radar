@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="700" viewBox="0 0 460 280" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<title>手机删掉一张照片，电脑上还剩几张？</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".8">
+<stop stop-color="#203e60"/>
+<stop offset="1" stop-color="#102339"/>
+</linearGradient>
+</defs>
+<rect width="460" height="280" fill="url(#bg)"/>
+<text x="230" y="37" font-size="21" font-weight="700" fill="#82eadb">单向追加如何保留旧照片</text>
+<path d="M24 60L436 60" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="79" y="96" font-size="18" font-weight="650" fill="#ffcf8d">首次备份</text>
+<text x="282" y="86" font-size="19" font-weight="650" fill="white">手机有 A、B → 电脑有 A、B</text>
+<text x="282" y="112" font-size="16" font-weight="500" fill="#c2d8ed">两张都已成功复制</text>
+<path d="M24 130L436 130" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="79" y="166" font-size="18" font-weight="650" fill="#ffcf8d">手机清理</text>
+<text x="282" y="156" font-size="19" font-weight="650" fill="white">手机只剩 B → 电脑仍有 A、B</text>
+<text x="282" y="182" font-size="16" font-weight="500" fill="#c2d8ed">删除没有传到备份端</text>
+<path d="M24 200L436 200" stroke="#45617d" stroke-width="1" stroke-linecap="round"/>
+<text x="79" y="236" font-size="18" font-weight="650" fill="#ffcf8d">再次备份</text>
+<text x="282" y="226" font-size="19" font-weight="650" fill="white">手机新增 C → 电脑有 A、B、C</text>
+<text x="282" y="252" font-size="16" font-weight="500" fill="#c2d8ed">三份文件名称各不相同</text>
+</svg>

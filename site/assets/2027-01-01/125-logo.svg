@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="rd-bg-32d" x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff7a45"/>
+      <stop offset="100%" stop-color="#e94615"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#rd-bg-32d)"/>
+  <!-- Isometric target ring on ground plane -->
+  <ellipse cx="32" cy="50" rx="15" ry="5.6" fill="none" stroke="#ffe4d6" stroke-width="3.2"/>
+  <!-- Contact point dot inside ring -->
+  <ellipse cx="32" cy="50" rx="4.2" ry="1.8" fill="#ffffff"/>
+  <!-- Floating 3D plumb diamond hovering above target center -->
+  <polygon points="32,8 15,27 32,30.5" fill="#ffffff"/>
+  <polygon points="32,8 49,27 32,30.5" fill="#ffe4d6"/>
+  <polygon points="15,27 32,30.5 32,48.5" fill="#ffe4d6"/>
+  <polygon points="49,27 32,30.5 32,48.5" fill="#e2e8f0"/>
+</svg>
